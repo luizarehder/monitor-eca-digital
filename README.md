@@ -39,8 +39,8 @@ Sem a chave, o monitor funciona do mesmo jeito, mas sem classificação e sem re
 **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / pasta `/docs`.**
 O endereço fica no formato `https://SEU-USUARIO.github.io/monitor-eca-digital/`.
 
-Depois, em **Settings → Secrets and variables → Actions → aba Variables**, crie a variável `SITE_URL` com
-esse endereço. Ela é usada nos links do boletim e do feed.
+Esse endereço é usado automaticamente nos links do boletim e do feed. Se você usar um domínio próprio,
+crie a variável `SITE_URL` em **Settings → Secrets and variables → Actions → aba Variables**.
 
 ### 4. Rodar pela primeira vez
 **Actions → Atualizar monitor → Run workflow.** Depois disso, a rotina roda sozinha todo dia às 07:17
