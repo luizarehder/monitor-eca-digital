@@ -86,7 +86,7 @@ fontes:
   - {nome: "UE · DSA e menores", tipo: google_news, grupo: internacional, idioma: en,
      consulta: '"Digital Services Act" (minors OR children OR "age verification")'}
   - {nome: "EUA · KOSA / COPPA", tipo: google_news, grupo: internacional, idioma: en,
-     consulta: '"Kids Online Safety Act" OR COPPA OR "App Store Accountability Act" OR "children\'s online privacy"'}
+     consulta: '"Kids Online Safety Act" OR COPPA OR "App Store Accountability Act" OR "children''s online privacy"'}
   - {nome: "Austrália · idade mínima redes", tipo: google_news, grupo: internacional, idioma: en,
      consulta: 'eSafety (children OR "social media minimum age" OR "under-16")'}
   - {nome: "Global · age verification laws", tipo: google_news, grupo: internacional, idioma: en,

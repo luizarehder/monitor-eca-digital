@@ -158,5 +158,17 @@ class PipelineTest(unittest.TestCase):
             self.assertIn("indisponível", status["ia"])
 
 
+
+class ConfigTest(unittest.TestCase):
+    def test_real_sources_file_is_valid(self):
+        import yaml
+        cfg = yaml.safe_load((main_mod.ROOT / "config" / "sources.yaml").read_text(encoding="utf-8"))
+        tipos = {"google_news", "rss", "camara"}
+        self.assertGreater(len(cfg["fontes"]), 10)
+        for f in cfg["fontes"]:
+            self.assertIn(f["tipo"], tipos, f)
+            self.assertTrue(f.get("consulta") or f.get("url") or f.get("termos"), f)
+
+
 if __name__ == "__main__":
     unittest.main()
