@@ -6,6 +6,7 @@ import hashlib
 import html
 import logging
 import re
+import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
 from urllib.parse import quote_plus
@@ -49,10 +50,19 @@ def title_key(title: str, publisher: str = "") -> str:
     return normalize(title)
 
 
+PAUSA_ENTRE_REQUISICOES = 2.0  # segundos; evita bloqueio por excesso de acessos (HTTP 429)
+
+
 def _http_get(url: str, **kwargs) -> requests.Response:
-    resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT, **kwargs)
-    resp.raise_for_status()
-    return resp
+    """GET com pausa entre requisições e até 2 novas tentativas se o servidor pedir para esperar."""
+    for tentativa in range(3):
+        time.sleep(PAUSA_ENTRE_REQUISICOES)
+        resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT, **kwargs)
+        if resp.status_code in (429, 503) and tentativa < 2:
+            time.sleep(30 * (tentativa + 1))
+            continue
+        resp.raise_for_status()
+        return resp
 
 
 def _entry_date(entry) -> datetime | None:

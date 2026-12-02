@@ -10,6 +10,8 @@ from types import SimpleNamespace
 from unittest import mock
 
 import monitor.__main__ as main_mod
+import monitor.fetch
+monitor.fetch.PAUSA_ENTRE_REQUISICOES = 0
 from monitor import classify, fetch
 
 NOW = datetime.now(timezone.utc)
