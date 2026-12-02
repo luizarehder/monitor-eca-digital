@@ -2,12 +2,14 @@
 #
 # Tipos de fonte:
 #   google_news : busca no Google News (RSS). Aceita operadores como site:, OR, aspas.
-#   rss         : qualquer feed RSS/Atom. Use `filtrar: true` para manter só itens
-#                 que contenham alguma das palavras-chave globais (abaixo).
+#   rss         : qualquer feed RSS/Atom.
 #   camara      : API de Dados Abertos da Câmara dos Deputados (proposições).
 #
 # Campos comuns: nome, grupo (nacional | oficial | sociedade_civil | internacional), idioma.
 # Para desativar uma fonte sem apagá-la, use `ativo: false`.
+# `filtrar: true` (em qualquer tipo) mantém só itens cujo título/trecho contém alguma palavra-chave
+# global; útil para buscas amplas, em que o Google News às vezes ignora parte dos termos.
+# Evite `site:gov.br` genérico: há páginas de prefeituras/órgãos invadidas com spam de apostas.
 
 config:
   # Itens publicados há mais de N dias são ignorados (evita reprocessar arquivo antigo).
@@ -25,6 +27,11 @@ config:
     - adolescente
     - adolescentes
     - menores de idade
+    - infantil
+    - infantis
+    - infantojuvenil
+    - eca
+    - anpd
     - verificação de idade
     - verificação etária
     - aferição de idade
@@ -35,6 +42,17 @@ config:
     - age verification
     - age assurance
     - kids online
+    - kids
+    - teen
+    - teens
+    - teenagers
+    - youth
+    - under-16
+    - under 16
+    - online safety
+    - niños
+    - niñas
+    - menores
 
 fontes:
   # ───────────── Núcleo: ECA Digital (imprensa nacional) ─────────────
@@ -50,48 +68,40 @@ fontes:
      consulta: '("publicidade infantil" OR "loot box" OR "caixas de recompensa") digital'}
 
   # ───────────── Fontes oficiais (gov.br, Congresso, tribunais) ─────────────
-  - {nome: "ANPD (notícias)", tipo: google_news, grupo: oficial, idioma: pt,
+  - {nome: "ANPD (notícias)", tipo: google_news, filtrar: true, grupo: oficial, idioma: pt,
      consulta: 'ANPD (criança OR crianças OR adolescentes OR "ECA Digital")'}
-  - {nome: "gov.br · ECA Digital", tipo: google_news, grupo: oficial, idioma: pt,
-     consulta: 'site:gov.br ("ECA Digital" OR crianças OR adolescentes) digital'}
-  - {nome: "ANPD · RSS oficial", tipo: rss, grupo: oficial, idioma: pt, filtrar: true,
-     url: "https://www.gov.br/anpd/pt-br/assuntos/noticias/RSS"}
-  - {nome: "MJSP · RSS oficial", tipo: rss, grupo: oficial, idioma: pt, filtrar: true,
-     url: "https://www.gov.br/mj/pt-br/assuntos/noticias/RSS"}
-  - {nome: "MDHC · RSS oficial", tipo: rss, grupo: oficial, idioma: pt, filtrar: true,
-     url: "https://www.gov.br/mdh/pt-br/assuntos/noticias/RSS"}
-  - {nome: "Agência Câmara", tipo: google_news, grupo: oficial, idioma: pt,
+  - {nome: "Agência Câmara", tipo: google_news, filtrar: true, grupo: oficial, idioma: pt,
      consulta: 'site:camara.leg.br (crianças OR adolescentes) (internet OR digital OR redes OR plataformas)'}
-  - {nome: "Agência Senado", tipo: google_news, grupo: oficial, idioma: pt,
+  - {nome: "Agência Senado", tipo: google_news, filtrar: true, grupo: oficial, idioma: pt,
      consulta: 'site:senado.leg.br (crianças OR adolescentes) (internet OR digital OR redes OR plataformas)'}
   - {nome: "Câmara · Proposições (API)", tipo: camara, grupo: oficial, idioma: pt,
      termos: ["crianças internet", "adolescentes redes sociais", "ECA Digital", "verificação de idade",
               "crianças plataformas digitais", "publicidade infantil"]}
-  - {nome: "Tribunais (STF/STJ/TJs)", tipo: google_news, grupo: oficial, idioma: pt,
+  - {nome: "Tribunais (STF/STJ/TJs)", tipo: google_news, filtrar: true, grupo: oficial, idioma: pt,
      consulta: '(STF OR STJ OR TJSP OR tribunal OR "decisão judicial") (crianças OR adolescentes) ("redes sociais" OR plataformas OR "ECA Digital")'}
-  - {nome: "MPF / Ministério Público", tipo: google_news, grupo: oficial, idioma: pt,
+  - {nome: "MPF / Ministério Público", tipo: google_news, filtrar: true, grupo: oficial, idioma: pt,
      consulta: '("Ministério Público" OR MPF) (crianças OR adolescentes) (plataformas OR "redes sociais" OR jogos online)'}
-  - {nome: "Senacon / Procon", tipo: google_news, grupo: oficial, idioma: pt,
+  - {nome: "Senacon / Procon", tipo: google_news, filtrar: true, grupo: oficial, idioma: pt,
      consulta: '(Senacon OR Procon) (crianças OR infantil) (plataformas OR aplicativos OR jogos)'}
 
   # ───────────── Sociedade civil e academia ─────────────
-  - {nome: "Sociedade civil", tipo: google_news, grupo: sociedade_civil, idioma: pt,
+  - {nome: "Sociedade civil", tipo: google_news, filtrar: true, grupo: sociedade_civil, idioma: pt,
      consulta: '("Instituto Alana" OR SaferNet OR "Data Privacy Brasil" OR InternetLab OR "ITS Rio" OR Idec OR "Coalizão Direitos na Rede" OR "Criança e Consumo") (digital OR plataformas OR "ECA Digital")'}
-  - {nome: "Academia / pesquisa", tipo: google_news, grupo: sociedade_civil, idioma: pt,
+  - {nome: "Academia / pesquisa", tipo: google_news, filtrar: true, grupo: sociedade_civil, idioma: pt,
      consulta: '(pesquisa OR estudo OR "TIC Kids Online" OR Cetic) crianças internet'}
 
   # ───────────── Panorama internacional ─────────────
-  - {nome: "UK · Online Safety Act", tipo: google_news, grupo: internacional, idioma: en,
+  - {nome: "UK · Online Safety Act", tipo: google_news, filtrar: true, grupo: internacional, idioma: en,
      consulta: '"Online Safety Act" (children OR Ofcom OR "age assurance")'}
   - {nome: "UE · DSA e menores", tipo: google_news, grupo: internacional, idioma: en,
      consulta: '"Digital Services Act" (minors OR children OR "age verification")'}
-  - {nome: "EUA · KOSA / COPPA", tipo: google_news, grupo: internacional, idioma: en,
-     consulta: '"Kids Online Safety Act" OR COPPA OR "App Store Accountability Act" OR "children''s online privacy"'}
+  - {nome: "EUA · KOSA / COPPA", tipo: google_news, filtrar: true, grupo: internacional, idioma: en,
+     consulta: '"Kids Online Safety Act" OR "COPPA rule" OR "COPPA 2.0" OR "App Store Accountability Act" OR "Children''s Online Privacy Protection"'}
   - {nome: "Austrália · idade mínima redes", tipo: google_news, grupo: internacional, idioma: en,
      consulta: 'eSafety (children OR "social media minimum age" OR "under-16")'}
-  - {nome: "Global · age verification laws", tipo: google_news, grupo: internacional, idioma: en,
+  - {nome: "Global · age verification laws", tipo: google_news, filtrar: true, grupo: internacional, idioma: en,
      consulta: '("age verification" OR "age assurance") (law OR regulation OR regulator) social media'}
-  - {nome: "Global · organizações internacionais", tipo: google_news, grupo: internacional, idioma: en,
+  - {nome: "Global · organizações internacionais", tipo: google_news, filtrar: true, grupo: internacional, idioma: en,
      consulta: '(UNICEF OR OECD OR "5Rights" OR "UN Committee on the Rights of the Child") children digital environment'}
-  - {nome: "América Latina", tipo: google_news, grupo: internacional, idioma: es,
+  - {nome: "América Latina", tipo: google_news, filtrar: true, grupo: internacional, idioma: es,
      consulta: '("protección de menores" OR "niñas, niños y adolescentes") (plataformas digitales OR "redes sociales") ley'}

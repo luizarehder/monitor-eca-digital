@@ -27,7 +27,7 @@ DATA = DOCS / "data"
 ITEMS_PATH = DATA / "itens.json"
 
 # Limite de itens enviados à IA por execução (controle de custo).
-MAX_CLASSIFICAR = int(os.environ.get("MAX_CLASSIFICAR") or "250")
+MAX_CLASSIFICAR = int(os.environ.get("MAX_CLASSIFICAR") or "500")
 # Relevância mínima (0–5) para entrar no boletim e no feed RSS.
 MIN_RELEVANCIA = int(os.environ.get("MIN_RELEVANCIA") or "2")
 
@@ -70,6 +70,7 @@ def main(argv: list[str] | None = None) -> None:
     ia_status = "desativada"
     overview = ""
     client = None
+    pending = []
     if not args.sem_ia:
         from .classify import ClassificationUnavailable, classify_items, make_client, write_overview
         pending = [i for i in items if not i.get("ia")][:MAX_CLASSIFICAR]
@@ -83,11 +84,13 @@ def main(argv: list[str] | None = None) -> None:
             log.warning("IA indisponível: %s", exc)
             client = None
 
-    # 3. Boletim
-    digest = outputs.digest_items(new_items, MIN_RELEVANCIA)
-    if digest and client is not None:
-        overview = write_overview(client, digest, date_label)
+    # 3. Boletim: só com IA (sem classificação não há filtro de relevância).
+    #    Inclui os itens classificados nesta execução, inclusive pendentes de execuções anteriores.
+    digest = []
+    if client is not None:
+        digest = outputs.digest_items([i for i in pending if i.get("ia")], MIN_RELEVANCIA)
     if digest:
+        overview = write_overview(client, digest, date_label)
         outputs.save_digest(DOCS, date_label, overview, digest)
         if not args.sem_email:
             try:
