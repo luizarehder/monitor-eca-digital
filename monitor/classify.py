@@ -10,7 +10,10 @@ import anthropic
 
 log = logging.getLogger(__name__)
 
-MODEL = os.environ.get("CLAUDE_MODEL") or "claude-opus-5-5"
+# Haiku 5.5: modelo rápido e de baixo custo, adequado para classificação em volume.
+MODEL = os.environ.get("CLAUDE_MODEL") or "claude-haiku-5-5"
+# Modelos que aceitam o fallback automático do servidor em caso de recusa (o Haiku não aceita).
+FALLBACK_MODELS = {"claude-opus-5-5", "claude-opus-5", "claude-fable-5-1", "claude-fable-5-2", "claude-sonnet-5-5"}
 BATCH_SIZE = 12
 
 CATEGORIAS = {
@@ -96,12 +99,15 @@ def _call(client: anthropic.Anthropic, *, system: str, user: str, schema: dict |
         kwargs["output_config"] = {"effort": "low", "format": {"type": "json_schema", "schema": schema}}
     else:
         kwargs["output_config"] = {"effort": "low"}
-    response = client.beta.messages.create(
+    if MODEL in FALLBACK_MODELS:
+        # Se o modelo principal recusar, a API tenta automaticamente um modelo alternativo.
+        create = client.beta.messages.create
+        kwargs.update(betas=["server-side-fallback-2026-07-01"], fallbacks="default")
+    else:
+        create = client.messages.create
+    response = create(
         model=MODEL,
         max_tokens=max_tokens,
-        # Se o modelo principal recusar, a API tenta automaticamente um modelo alternativo.
-        betas=["server-side-fallback-2026-07-01"],
-        fallbacks="default",
         cache_control={"type": "ephemeral"},
         system=system,
         messages=[{"role": "user", "content": user}],

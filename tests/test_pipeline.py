@@ -102,7 +102,7 @@ class PipelineTest(unittest.TestCase):
     def test_full_run_and_rerun(self):
         with tempfile.TemporaryDirectory() as tmp:
             docs = Path(tmp) / "docs"
-            client = SimpleNamespace(beta=SimpleNamespace(messages=FakeMessages()))
+            client = SimpleNamespace(messages=FakeMessages())
             items = self.run_pipeline(docs, client)
 
             titles = [i["titulo"] for i in items]
@@ -116,9 +116,9 @@ class PipelineTest(unittest.TestCase):
             self.assertEqual(len(items), 4)
             self.assertTrue(all(i["ia"]["relevancia"] == 4 for i in items))
 
-            calls = client.beta.messages.calls
-            self.assertEqual(calls[0]["model"], "claude-opus-5-5")
-            self.assertEqual(calls[0]["fallbacks"], "default")
+            calls = client.messages.calls
+            self.assertEqual(calls[0]["model"], "claude-haiku-5-5")
+            self.assertNotIn("fallbacks", calls[0])  # Haiku não aceita fallback do servidor
 
             status = json.loads((docs / "data" / "status.json").read_text())
             self.assertEqual({s["fonte"]: s["status"] for s in status["fontes"]},

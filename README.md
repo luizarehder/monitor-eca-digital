@@ -63,15 +63,15 @@ Crie os *secrets* abaixo. Com Gmail, use uma [senha de app](https://myaccount.go
 - **Fontes e buscas**: edite `config/sources.yaml` direto no GitHub (ícone de lápis). Cada busca do Google
   News aceita `site:`, `OR` e aspas. Para pausar uma fonte, use `ativo: false`.
 - **A aba "Fontes e dados"** do painel mostra quais fontes falharam na última execução.
-- **Variáveis opcionais** (Settings → Variables): `CLAUDE_MODEL` (padrão `claude-opus-5-5`; com
-  `claude-haiku-5-5` o custo cai muito, mas a classificação fica menos precisa), `MIN_RELEVANCIA` (padrão `2`,
+- **Variáveis opcionais** (Settings → Variables): `CLAUDE_MODEL` (padrão `claude-haiku-5-5`, o modelo mais
+  barato; para classificação mais refinada, use `claude-sonnet-5-5` ou `claude-opus-5-5`), `MIN_RELEVANCIA` (padrão `2`,
   corte para o boletim) e `MAX_CLASSIFICAR` (padrão `250` itens por execução).
 
 ## Custo estimado da IA
 
-Com o modelo padrão, aproximadamente **US$ 0,01 por item** classificado. Com 30 a 80 itens novos por dia,
-o gasto fica em torno de **US$ 10 a 25 por mês**. A primeira execução custa um pouco mais, porque processa
-os últimos 10 dias. Dá para definir um limite mensal de gastos no Console da Anthropic.
+O modelo padrão é o **Claude Haiku 5.5** (US$ 0,10 por milhão de tokens de entrada e US$ 0,50 por milhão
+de saída). Estimativa: **menos de US$ 0,001 por item**. Com 30 a 80 itens novos por dia, o gasto fica
+**abaixo de US$ 1 por mês**. Trocar para o Opus 5.5 custaria por volta de 40 vezes mais. Dá para definir um limite mensal de gastos no Console da Anthropic.
 
 ## Uso dos dados em pesquisa
 
