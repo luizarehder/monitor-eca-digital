@@ -1,0 +1,133 @@
+{
+ "atualizado_em": "2026-12-02T16:20:51.260319+00:00",
+ "novos": 47,
+ "no_boletim": 0,
+ "total": 47,
+ "ia": "indisponível: ANTHROPIC_API_KEY não definida",
+ "fontes": [
+  {
+   "fonte": "Google News · ECA Digital",
+   "status": "ok",
+   "coletados": 62,
+   "mantidos": 10
+  },
+  {
+   "fonte": "Google News · PL 2628",
+   "status": "ok",
+   "coletados": 47,
+   "mantidos": 0
+  },
+  {
+   "fonte": "Google News · Verificação de idade",
+   "status": "ok",
+   "coletados": 33,
+   "mantidos": 0
+  },
+  {
+   "fonte": "Google News · Proteção de crianças online",
+   "status": "ok",
+   "coletados": 50,
+   "mantidos": 6
+  },
+  {
+   "fonte": "Google News · Publicidade infantil e jogos",
+   "status": "ok",
+   "coletados": 12,
+   "mantidos": 1
+  },
+  {
+   "fonte": "ANPD (notícias)",
+   "status": "ok",
+   "coletados": 49,
+   "mantidos": 3
+  },
+  {
+   "fonte": "Agência Câmara",
+   "status": "ok",
+   "coletados": 100,
+   "mantidos": 3
+  },
+  {
+   "fonte": "Agência Senado",
+   "status": "ok",
+   "coletados": 100,
+   "mantidos": 6
+  },
+  {
+   "fonte": "Câmara · Proposições (API)",
+   "status": "ok",
+   "coletados": 0,
+   "mantidos": 0
+  },
+  {
+   "fonte": "Tribunais (STF/STJ/TJs)",
+   "status": "ok",
+   "coletados": 33,
+   "mantidos": 2
+  },
+  {
+   "fonte": "MPF / Ministério Público",
+   "status": "ok",
+   "coletados": 32,
+   "mantidos": 0
+  },
+  {
+   "fonte": "Senacon / Procon",
+   "status": "ok",
+   "coletados": 58,
+   "mantidos": 0
+  },
+  {
+   "fonte": "Sociedade civil",
+   "status": "ok",
+   "coletados": 28,
+   "mantidos": 0
+  },
+  {
+   "fonte": "Academia / pesquisa",
+   "status": "ok",
+   "coletados": 44,
+   "mantidos": 0
+  },
+  {
+   "fonte": "UK · Online Safety Act",
+   "status": "ok",
+   "coletados": 100,
+   "mantidos": 4
+  },
+  {
+   "fonte": "UE · DSA e menores",
+   "status": "ok",
+   "coletados": 31,
+   "mantidos": 12
+  },
+  {
+   "fonte": "EUA · KOSA / COPPA",
+   "status": "erro",
+   "detalhe": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Kids+Online+Safety+Act%22+OR+%22COPPA+rule%22+OR+%22COPPA+2.0%22+OR+%22App+Store+Accountability+Act%22+OR+%22Childr"
+  },
+  {
+   "fonte": "Austrália · idade mínima redes",
+   "status": "ok",
+   "coletados": 27,
+   "mantidos": 0
+  },
+  {
+   "fonte": "Global · age verification laws",
+   "status": "ok",
+   "coletados": 46,
+   "mantidos": 2
+  },
+  {
+   "fonte": "Global · organizações internacionais",
+   "status": "erro",
+   "detalhe": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28UNICEF+OR+OECD+OR+%225Rights%22+OR+%22UN+Committee+on+the+Rights+of+the+Child%22%29+children+digital+environment&hl"
+  },
+  {
+   "fonte": "América Latina",
+   "status": "ok",
+   "coletados": 67,
+   "mantidos": 1
+  }
+ ]
+}
