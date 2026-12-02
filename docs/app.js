@@ -83,7 +83,7 @@ function card(it) {
   if (ia.categoria) tags.push(`<button class="tag" data-f="f-cat" data-v="${ia.categoria}">${esc(CATEGORIAS[ia.categoria])}</button>`);
   if (ia.jurisdicao) tags.push(`<button class="tag" data-f="f-jur" data-v="${ia.jurisdicao}">${esc(JURISDICOES[ia.jurisdicao])}</button>`);
   for (const t of ia.temas || []) tags.push(`<button class="tag" data-f="f-tema" data-v="${t}">${esc(TEMAS[t] || t)}</button>`);
-  if (!it.ia) tags.push(`<span class="tag plain">aguardando classificação</span>`);
+  if (!it.ia && it.grupo) tags.push(`<button class="tag" data-f="f-grupo" data-v="${it.grupo}">${esc(GRUPOS[it.grupo] || it.grupo)}</button>`);
   const summary = ia.resumo || it.trecho;
   return `<li class="item">
     <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.titulo)}</a></h3>
@@ -155,6 +155,10 @@ async function init() {
   ITEMS = items.sort((a, b) => dateOf(b).localeCompare(dateOf(a)));
   renderStatus(status);
   renderDigests(digests);
+  // Sem IA: esconde a aba de boletins e os filtros que dependem da classificação.
+  const hasIA = ITEMS.some((it) => it.ia);
+  if (!digests.length) document.querySelector('[data-tab="boletins"]').hidden = true;
+  if (!hasIA) for (const id of ["f-cat", "f-jur", "f-tema", "f-rel"]) $(id).hidden = true;
   render();
 
   $("filters").addEventListener("input", () => { shown = PAGE; render(); });
