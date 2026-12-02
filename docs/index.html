@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monitor ECA Digital</title>
+  <meta name="description" content="Notícias, normas e decisões sobre o ECA Digital e a proteção de crianças e adolescentes no ambiente digital.">
+  <link rel="alternate" type="application/rss+xml" title="Monitor ECA Digital" href="feed.xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>Monitor ECA Digital</h1>
+      <p class="sub">Notícias, normas e decisões sobre a Lei nº 15.211/2025 e a proteção de crianças e adolescentes no ambiente digital</p>
+      <p class="meta" id="status">Carregando…</p>
+      <nav class="tabs" role="tablist">
+        <button role="tab" data-tab="noticias" aria-selected="true">Notícias</button>
+        <button role="tab" data-tab="boletins" aria-selected="false">Boletins</button>
+        <button role="tab" data-tab="sobre" aria-selected="false">Fontes e dados</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="tab-noticias">
+      <form class="filters" id="filters" onsubmit="return false">
+        <input type="search" id="f-q" placeholder="Buscar em títulos, resumos e entidades…" aria-label="Buscar">
+        <select id="f-cat" aria-label="Categoria"><option value="">Todas as categorias</option></select>
+        <select id="f-jur" aria-label="Jurisdição"><option value="">Todas as jurisdições</option></select>
+        <select id="f-tema" aria-label="Tema"><option value="">Todos os temas</option></select>
+        <select id="f-grupo" aria-label="Tipo de fonte"><option value="">Todos os tipos de fonte</option></select>
+        <select id="f-periodo" aria-label="Período">
+          <option value="7">Últimos 7 dias</option>
+          <option value="30" selected>Últimos 30 dias</option>
+          <option value="90">Últimos 90 dias</option>
+          <option value="">Todo o período</option>
+        </select>
+        <select id="f-rel" aria-label="Relevância mínima">
+          <option value="4">Relevância alta (4+)</option>
+          <option value="2" selected>Relevância 2+</option>
+          <option value="0">Tudo, inclusive descartados</option>
+        </select>
+      </form>
+      <p class="count" id="count"></p>
+      <ol class="items" id="items"></ol>
+      <button class="more" id="more" hidden>Mostrar mais</button>
+    </section>
+
+    <section id="tab-boletins" hidden>
+      <div id="digests"></div>
+    </section>
+
+    <section id="tab-sobre" hidden>
+      <h2>Baixar os dados</h2>
+      <ul class="downloads">
+        <li><a href="data/eca_digital.csv" download>Planilha CSV</a>: todos os itens com classificação e resumo (abre no Excel, Google Sheets, R e Stata)</li>
+        <li><a href="data/itens.json">JSON</a>: mesma base, para uso programático</li>
+        <li><a href="feed.xml">Feed RSS</a>: assine no seu leitor de feeds (relevância 3+)</li>
+      </ul>
+      <p class="note">No Google Sheets, a fórmula <code id="sheets-formula">=IMPORTDATA("…/data/eca_digital.csv")</code> mantém uma planilha sempre atualizada.</p>
+      <h2>Como funciona</h2>
+      <p>Uma rotina automática roda diariamente: coleta notícias e documentos das fontes configuradas (Google News, gov.br, Câmara dos Deputados, sociedade civil e fontes internacionais), remove duplicatas e usa IA (Claude, da Anthropic) para classificar relevância, categoria, jurisdição e temas, além de escrever um resumo. <strong>Os resumos são gerados automaticamente e podem conter imprecisões. Sempre confira a fonte original antes de citar.</strong></p>
+      <h2>Situação das fontes na última execução</h2>
+      <table class="sources"><thead><tr><th>Fonte</th><th>Situação</th><th>Coletados</th><th>Mantidos</th></tr></thead><tbody id="sources"></tbody></table>
+    </section>
+  </main>
+
+  <footer class="wrap foot">Projeto de pesquisa · FGV · dados atualizados automaticamente via GitHub Actions</footer>
+  <script src="app.js"></script>
+</body>
+</html>

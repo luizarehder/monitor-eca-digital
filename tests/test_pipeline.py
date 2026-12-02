@@ -1,0 +1,162 @@
+"""Teste de ponta a ponta com rede e API simuladas: python -m unittest -v"""
+
+import json
+import tempfile
+import unittest
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime
+from pathlib import Path
+from types import SimpleNamespace
+from unittest import mock
+
+import monitor.__main__ as main_mod
+from monitor import classify, fetch
+
+NOW = datetime.now(timezone.utc)
+
+
+def rss(entries):
+    items = "".join(
+        f"""<item><title>{t} - {pub}</title><link>{link}</link>
+        <pubDate>{format_datetime(date)}</pubDate>
+        <description>&lt;a href="{link}"&gt;{t}&lt;/a&gt; {pub}</description>
+        <source url="https://x">{pub}</source></item>"""
+        for t, pub, link, date in entries
+    )
+    return f'<?xml version="1.0"?><rss version="2.0"><channel><title>Feed</title>{items}</channel></rss>'.encode()
+
+
+GN = rss([
+    ("ANPD abre consulta pública sobre regulamentação do ECA Digital", "Folha", "https://a/1", NOW - timedelta(hours=3)),
+    ("ANPD abre consulta pública sobre regulamentação do ECA Digital", "Estadão", "https://b/1", NOW - timedelta(hours=2)),
+    ("Notícia antiga sobre crianças", "G1", "https://a/old", NOW - timedelta(days=40)),
+    ("Ofcom fines platform under Online Safety Act", "BBC", "https://c/1", NOW - timedelta(hours=5)),
+])
+GOVBR = rss([
+    ("ANPD publica guia de verificação de idade", "gov.br", "https://gov/1", NOW - timedelta(hours=1)),
+    ("ANPD participa de evento sobre inteligência artificial", "gov.br", "https://gov/2", NOW - timedelta(hours=1)),
+])
+CAMARA = {"dados": [{"id": 999, "siglaTipo": "PL", "numero": 123, "ano": 2026,
+                     "ementa": "Altera a Lei nº 15.211, de 2025, para dispor sobre jogos eletrônicos."}]}
+
+
+def fake_get(url, **kwargs):
+    resp = mock.Mock()
+    resp.raise_for_status = lambda: None
+    if "news.google.com" in url:
+        resp.content = GN
+    elif "gov.br" in url:
+        resp.content = GOVBR
+    elif "camara" in url:
+        resp.json = lambda: CAMARA
+    else:
+        raise ConnectionError("fonte fora do ar")
+    return resp
+
+
+class FakeMessages:
+    def __init__(self):
+        self.calls = []
+
+    def create(self, **kw):
+        self.calls.append(kw)
+        if "format" in kw["output_config"]:
+            ids = [json.loads(line)["id"] for line in kw["messages"][0]["content"].splitlines()[1:]]
+            out = {"itens": [{
+                "id": i, "relevancia": 4, "categoria": "regulamentacao", "jurisdicao": "brasil",
+                "temas": ["verificacao_idade"], "resumo": "Resumo de teste.", "por_que_importa": "Teste.",
+                "entidades": ["ANPD"],
+            } for i in ids]}
+            text = json.dumps(out)
+        else:
+            text = "Panorama de teste."
+        return SimpleNamespace(stop_reason="end_turn", stop_details=None,
+                               content=[SimpleNamespace(type="text", text=text)])
+
+
+CONFIG = {
+    "config": {"max_idade_dias": 10, "palavras_chave": ["verificação de idade", "crianças"]},
+    "fontes": [
+        {"nome": "GN", "tipo": "google_news", "grupo": "nacional", "idioma": "pt", "consulta": "x"},
+        {"nome": "ANPD RSS", "tipo": "rss", "grupo": "oficial", "idioma": "pt", "filtrar": True, "url": "https://gov.br/rss"},
+        {"nome": "Câmara", "tipo": "camara", "grupo": "oficial", "termos": ["a", "b"]},
+        {"nome": "Quebrada", "tipo": "rss", "url": "https://offline/rss"},
+        {"nome": "Desligada", "tipo": "rss", "url": "https://offline/rss", "ativo": False},
+    ],
+}
+
+
+class PipelineTest(unittest.TestCase):
+    def run_pipeline(self, docs: Path, client):
+        cfg = docs.parent / "sources.yaml"
+        cfg.write_text(json.dumps(CONFIG))  # JSON é YAML válido
+        with mock.patch.object(main_mod, "DOCS", docs), \
+             mock.patch.object(main_mod, "DATA", docs / "data"), \
+             mock.patch.object(main_mod, "ITEMS_PATH", docs / "data" / "itens.json"), \
+             mock.patch.object(fetch.requests, "get", side_effect=fake_get), \
+             mock.patch.object(classify, "make_client", return_value=client), \
+             mock.patch.dict("os.environ", {"SITE_URL": "https://exemplo.github.io/monitor"}):
+            main_mod.main(["--config", str(cfg), "--sem-email"])
+        return json.loads((docs / "data" / "itens.json").read_text())
+
+    def test_full_run_and_rerun(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            docs = Path(tmp) / "docs"
+            client = SimpleNamespace(beta=SimpleNamespace(messages=FakeMessages()))
+            items = self.run_pipeline(docs, client)
+
+            titles = [i["titulo"] for i in items]
+            # duplicata (mesma manchete em 2 veículos) removida; item antigo descartado;
+            # RSS gov.br filtrado por palavra-chave; proposição da Câmara incluída 1x (2 termos)
+            self.assertEqual(titles.count("ANPD abre consulta pública sobre regulamentação do ECA Digital"), 1)
+            self.assertNotIn("Notícia antiga sobre crianças", titles)
+            self.assertIn("ANPD publica guia de verificação de idade", titles)
+            self.assertNotIn("ANPD participa de evento sobre inteligência artificial", titles)
+            self.assertEqual(sum(t.startswith("PL 123/2026") for t in titles), 1)
+            self.assertEqual(len(items), 4)
+            self.assertTrue(all(i["ia"]["relevancia"] == 4 for i in items))
+
+            calls = client.beta.messages.calls
+            self.assertEqual(calls[0]["model"], "claude-opus-5-5")
+            self.assertEqual(calls[0]["fallbacks"], "default")
+
+            status = json.loads((docs / "data" / "status.json").read_text())
+            self.assertEqual({s["fonte"]: s["status"] for s in status["fontes"]},
+                             {"GN": "ok", "ANPD RSS": "ok", "Câmara": "ok", "Quebrada": "erro"})
+
+            digests = json.loads((docs / "data" / "boletins.json").read_text())
+            self.assertEqual(digests[0]["panorama"], "Panorama de teste.")
+            self.assertEqual(len(digests[0]["ids"]), 4)
+            md = (docs / "boletins" / f"{digests[0]['data']}.md").read_text()
+            self.assertIn("## Brasil · Regulamentação", md)
+
+            csv_text = (docs / "data" / "eca_digital.csv").read_text(encoding="utf-8-sig")
+            self.assertIn("verificacao_idade", csv_text)
+            self.assertIn("<item>", (docs / "feed.xml").read_text())
+
+            # Segunda execução: nada novo, nenhuma chamada extra à IA
+            n_calls = len(calls)
+            items2 = self.run_pipeline(docs, client)
+            self.assertEqual(len(items2), 4)
+            self.assertEqual(len(calls), n_calls)
+
+    def test_without_api_key_still_collects(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            docs = Path(tmp) / "docs"
+            cfg = Path(tmp) / "sources.yaml"
+            cfg.write_text(json.dumps(CONFIG))
+            with mock.patch.object(main_mod, "DOCS", docs), \
+                 mock.patch.object(main_mod, "DATA", docs / "data"), \
+                 mock.patch.object(main_mod, "ITEMS_PATH", docs / "data" / "itens.json"), \
+                 mock.patch.object(fetch.requests, "get", side_effect=fake_get), \
+                 mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "", "ANTHROPIC_AUTH_TOKEN": ""}):
+                main_mod.main(["--config", str(cfg), "--sem-email"])
+            items = json.loads((docs / "data" / "itens.json").read_text())
+            self.assertEqual(len(items), 4)
+            self.assertTrue(all("ia" not in i for i in items))
+            status = json.loads((docs / "data" / "status.json").read_text())
+            self.assertIn("indisponível", status["ia"])
+
+
+if __name__ == "__main__":
+    unittest.main()

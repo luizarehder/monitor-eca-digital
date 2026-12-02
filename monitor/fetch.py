@@ -1,0 +1,191 @@
+"""Coleta de itens a partir das fontes configuradas em config/sources.yaml."""
+
+from __future__ import annotations
+
+import hashlib
+import html
+import logging
+import re
+import unicodedata
+from datetime import datetime, timedelta, timezone
+from urllib.parse import quote_plus
+
+import feedparser
+import requests
+
+log = logging.getLogger(__name__)
+
+USER_AGENT = "Mozilla/5.0 (compatible; MonitorECADigital/1.0; pesquisa academica)"
+TIMEOUT = 30
+
+GOOGLE_NEWS_LOCALE = {
+    "pt": "hl=pt-BR&gl=BR&ceid=BR:pt-419",
+    "en": "hl=en-US&gl=US&ceid=US:en",
+    "es": "hl=es-419&gl=MX&ceid=MX:es-419",
+}
+
+
+# ───────────────────────── utilidades ─────────────────────────
+
+def normalize(text: str) -> str:
+    """Minúsculas, sem acentos, só letras/números — usado para comparar títulos e palavras-chave."""
+    text = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
+
+
+def strip_html(text: str) -> str:
+    text = re.sub(r"<[^>]+>", " ", text or "")
+    return re.sub(r"\s+", " ", html.unescape(text)).strip()
+
+
+def make_id(url: str, title: str) -> str:
+    return hashlib.sha1((url or title).encode("utf-8")).hexdigest()[:16]
+
+
+def title_key(title: str, publisher: str = "") -> str:
+    """Chave para deduplicação: título sem o sufixo ' - Veículo' que o Google News adiciona."""
+    if publisher and title.endswith(f" - {publisher}"):
+        title = title[: -len(publisher) - 3]
+    return normalize(title)
+
+
+def _http_get(url: str, **kwargs) -> requests.Response:
+    resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT, **kwargs)
+    resp.raise_for_status()
+    return resp
+
+
+def _entry_date(entry) -> datetime | None:
+    for key in ("published_parsed", "updated_parsed"):
+        value = entry.get(key)
+        if value:
+            return datetime(*value[:6], tzinfo=timezone.utc)
+    return None
+
+
+def _matches_keywords(text: str, keywords: list[str]) -> bool:
+    text_n = f" {normalize(text)} "
+    return any(f" {normalize(k)} " in text_n for k in keywords)
+
+
+# ───────────────────────── coletores ─────────────────────────
+
+def parse_feed(content: bytes, source: dict) -> list[dict]:
+    """Converte um feed RSS/Atom em itens no formato interno."""
+    feed = feedparser.parse(content)
+    items = []
+    for entry in feed.entries:
+        title = strip_html(entry.get("title", ""))
+        url = entry.get("link", "")
+        if not title or not url:
+            continue
+        publisher = ""
+        if entry.get("source") and entry.source.get("title"):
+            publisher = entry.source.get("title")
+        snippet = strip_html(entry.get("summary", ""))
+        if publisher and title.endswith(f" - {publisher}"):
+            title = title[: -len(publisher) - 3]
+        # No Google News o resumo costuma repetir o título + veículo; descarta nesse caso.
+        if snippet and normalize(snippet).startswith(normalize(title)[:60]):
+            snippet = ""
+        published = _entry_date(entry)
+        items.append({
+            "id": make_id(url, title),
+            "titulo": title,
+            "url": url,
+            "veiculo": publisher or feed.feed.get("title", "") or source["nome"],
+            "fonte": source["nome"],
+            "grupo": source.get("grupo", "nacional"),
+            "idioma": source.get("idioma", "pt"),
+            "trecho": snippet[:800],
+            "publicado_em": published.isoformat() if published else None,
+        })
+    return items
+
+
+def fetch_google_news(source: dict) -> list[dict]:
+    locale = GOOGLE_NEWS_LOCALE.get(source.get("idioma", "pt"), GOOGLE_NEWS_LOCALE["pt"])
+    url = f"https://news.google.com/rss/search?q={quote_plus(source['consulta'])}&{locale}"
+    return parse_feed(_http_get(url).content, source)
+
+
+def fetch_rss(source: dict) -> list[dict]:
+    return parse_feed(_http_get(source["url"]).content, source)
+
+
+def fetch_camara(source: dict, since: datetime) -> list[dict]:
+    """Proposições apresentadas recentemente na Câmara cujas ementas contêm os termos."""
+    items, seen = [], set()
+    for termo in source.get("termos", []):
+        resp = _http_get(
+            "https://dadosabertos.camara.leg.br/api/v2/proposicoes",
+            params={
+                "keywords": termo,
+                "dataApresentacaoInicio": since.date().isoformat(),
+                "ordem": "DESC",
+                "ordenarPor": "id",
+                "itens": 50,
+            },
+        )
+        for p in resp.json().get("dados", []):
+            if p["id"] in seen:
+                continue
+            seen.add(p["id"])
+            title = f"{p['siglaTipo']} {p['numero']}/{p['ano']}: {p.get('ementa', '').strip()}"
+            url = f"https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao={p['id']}"
+            items.append({
+                "id": make_id(url, title),
+                "titulo": title[:300],
+                "url": url,
+                "veiculo": "Câmara dos Deputados",
+                "fonte": source["nome"],
+                "grupo": source.get("grupo", "oficial"),
+                "idioma": "pt",
+                "trecho": p.get("ementa", ""),
+                "publicado_em": datetime.now(timezone.utc).isoformat(),
+            })
+    return items
+
+
+# ───────────────────────── orquestração ─────────────────────────
+
+def collect(config: dict) -> tuple[list[dict], list[dict]]:
+    """Coleta todas as fontes ativas. Retorna (itens, relatório por fonte).
+
+    Uma fonte que falhar não interrompe as demais; o erro fica registrado no relatório.
+    """
+    settings = config.get("config", {})
+    max_age = timedelta(days=settings.get("max_idade_dias", 10))
+    since = datetime.now(timezone.utc) - max_age
+    keywords = settings.get("palavras_chave", [])
+
+    all_items, report = [], []
+    for source in config.get("fontes", []):
+        if source.get("ativo", True) is False:
+            continue
+        try:
+            if source["tipo"] == "google_news":
+                items = fetch_google_news(source)
+            elif source["tipo"] == "rss":
+                items = fetch_rss(source)
+            elif source["tipo"] == "camara":
+                items = fetch_camara(source, since)
+            else:
+                raise ValueError(f"tipo de fonte desconhecido: {source['tipo']}")
+        except Exception as exc:  # noqa: BLE001 — uma fonte fora do ar não deve parar a coleta
+            log.warning("Falha na fonte %s: %s", source["nome"], exc)
+            report.append({"fonte": source["nome"], "status": "erro", "detalhe": str(exc)[:200]})
+            continue
+
+        kept = []
+        for item in items:
+            if item["publicado_em"] and datetime.fromisoformat(item["publicado_em"]) < since:
+                continue
+            if source.get("filtrar") and not _matches_keywords(
+                f"{item['titulo']} {item['trecho']}", keywords
+            ):
+                continue
+            kept.append(item)
+        report.append({"fonte": source["nome"], "status": "ok", "coletados": len(items), "mantidos": len(kept)})
+        all_items.extend(kept)
+    return all_items, report
