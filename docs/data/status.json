@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-04T07:09:23.132795+00:00",
- "novos": 23,
+ "atualizado_em": "2026-12-04T19:02:30.625054+00:00",
+ "novos": 12,
  "no_boletim": 0,
- "total": 70,
+ "total": 82,
  "ia": "indisponível: ANTHROPIC_API_KEY não definida",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 15
+   "mantidos": 12
   },
   {
    "fonte": "Google News · PL 2628",
@@ -20,32 +20,32 @@
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 92,
+   "coletados": 89,
    "mantidos": 1
   },
   {
    "fonte": "Google News · Proteção de crianças online",
    "status": "ok",
-   "coletados": 48,
-   "mantidos": 6
+   "coletados": 100,
+   "mantidos": 8
   },
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 11,
+   "coletados": 50,
    "mantidos": 0
   },
   {
    "fonte": "ANPD (notícias)",
    "status": "ok",
-   "coletados": 100,
-   "mantidos": 8
+   "coletados": 51,
+   "mantidos": 7
   },
   {
    "fonte": "Agência Câmara",
    "status": "ok",
-   "coletados": 75,
-   "mantidos": 2
+   "coletados": 100,
+   "mantidos": 3
   },
   {
    "fonte": "Agência Senado",
@@ -62,55 +62,55 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 33,
-   "mantidos": 1
+   "coletados": 76,
+   "mantidos": 0
   },
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 78,
-   "mantidos": 0
+   "coletados": 34,
+   "mantidos": 1
   },
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 24,
-   "mantidos": 0
+   "coletados": 25,
+   "mantidos": 1
   },
   {
    "fonte": "Sociedade civil",
    "status": "ok",
-   "coletados": 100,
-   "mantidos": 1
+   "coletados": 29,
+   "mantidos": 0
   },
   {
    "fonte": "Academia / pesquisa",
    "status": "ok",
-   "coletados": 100,
+   "coletados": 44,
    "mantidos": 0
   },
   {
    "fonte": "UK · Online Safety Act",
    "status": "ok",
-   "coletados": 100,
-   "mantidos": 1
+   "coletados": 60,
+   "mantidos": 5
   },
   {
    "fonte": "UE · DSA e menores",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 4
+   "mantidos": 2
   },
   {
    "fonte": "EUA · KOSA / COPPA",
    "status": "ok",
-   "coletados": 22,
-   "mantidos": 0
+   "coletados": 100,
+   "mantidos": 1
   },
   {
    "fonte": "Austrália · idade mínima redes",
    "status": "ok",
-   "coletados": 25,
+   "coletados": 100,
    "mantidos": 0
   },
   {
@@ -122,13 +122,13 @@
   {
    "fonte": "Global · organizações internacionais",
    "status": "ok",
-   "coletados": 55,
-   "mantidos": 0
+   "coletados": 100,
+   "mantidos": 1
   },
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 30,
+   "coletados": 73,
    "mantidos": 1
   }
  ]
