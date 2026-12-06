@@ -1,57 +1,57 @@
 {
- "atualizado_em": "2026-12-05T18:46:47.037218+00:00",
- "novos": 9,
+ "atualizado_em": "2026-12-06T18:43:42.932259+00:00",
+ "novos": 3,
  "no_boletim": 0,
- "total": 91,
+ "total": 94,
  "ia": "indisponível: ANTHROPIC_API_KEY não definida",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 13
+   "mantidos": 9
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 47,
+   "coletados": 46,
    "mantidos": 0
   },
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 97,
+   "coletados": 93,
    "mantidos": 1
   },
   {
    "fonte": "Google News · Proteção de crianças online",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 6
+   "mantidos": 7
   },
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 52,
-   "mantidos": 2
+   "coletados": 50,
+   "mantidos": 1
   },
   {
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 9
+   "mantidos": 8
   },
   {
    "fonte": "Agência Câmara",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3
+   "mantidos": 2
   },
   {
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 9
+   "mantidos": 8
   },
   {
    "fonte": "Câmara · Proposições (API)",
@@ -74,7 +74,7 @@
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 63,
+   "coletados": 62,
    "mantidos": 0
   },
   {
@@ -128,7 +128,7 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 70,
+   "coletados": 71,
    "mantidos": 1
   }
  ]
