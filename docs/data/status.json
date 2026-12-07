@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-06T18:43:42.932259+00:00",
- "novos": 3,
+ "atualizado_em": "2026-12-07T23:49:53.945083+00:00",
+ "novos": 7,
  "no_boletim": 0,
- "total": 94,
+ "total": 101,
  "ia": "indisponível: ANTHROPIC_API_KEY não definida",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 9
+   "mantidos": 12
   },
   {
    "fonte": "Google News · PL 2628",
@@ -20,38 +20,38 @@
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 93,
-   "mantidos": 1
+   "coletados": 95,
+   "mantidos": 0
   },
   {
    "fonte": "Google News · Proteção de crianças online",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 7
+   "mantidos": 5
   },
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 50,
+   "coletados": 51,
    "mantidos": 1
   },
   {
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 8
+   "mantidos": 6
   },
   {
    "fonte": "Agência Câmara",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2
+   "mantidos": 0
   },
   {
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 8
+   "mantidos": 6
   },
   {
    "fonte": "Câmara · Proposições (API)",
@@ -68,7 +68,7 @@
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 77,
+   "coletados": 78,
    "mantidos": 0
   },
   {
@@ -93,7 +93,7 @@
    "fonte": "UK · Online Safety Act",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3
+   "mantidos": 2
   },
   {
    "fonte": "UE · DSA e menores",
@@ -105,13 +105,13 @@
    "fonte": "EUA · KOSA / COPPA",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1
+   "mantidos": 2
   },
   {
    "fonte": "Austrália · idade mínima redes",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0
+   "mantidos": 1
   },
   {
    "fonte": "Global · age verification laws",
@@ -128,7 +128,7 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 71,
+   "coletados": 69,
    "mantidos": 1
   }
  ]
