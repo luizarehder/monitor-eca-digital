@@ -1,51 +1,51 @@
 {
- "atualizado_em": "2026-12-07T23:49:53.945083+00:00",
- "novos": 7,
+ "atualizado_em": "2026-12-08T21:57:12.848848+00:00",
+ "novos": 17,
  "no_boletim": 0,
- "total": 101,
+ "total": 118,
  "ia": "indisponível: ANTHROPIC_API_KEY não definida",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 12
+   "mantidos": 14
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 46,
+   "coletados": 47,
    "mantidos": 0
   },
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 95,
+   "coletados": 88,
    "mantidos": 0
   },
   {
    "fonte": "Google News · Proteção de crianças online",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 5
+   "mantidos": 3
   },
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 51,
+   "coletados": 52,
    "mantidos": 1
   },
   {
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 6
+   "mantidos": 8
   },
   {
    "fonte": "Agência Câmara",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0
+   "mantidos": 1
   },
   {
    "fonte": "Agência Senado",
@@ -62,7 +62,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 76,
+   "coletados": 77,
    "mantidos": 0
   },
   {
@@ -74,7 +74,7 @@
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 62,
+   "coletados": 59,
    "mantidos": 0
   },
   {
@@ -87,13 +87,13 @@
    "fonte": "Academia / pesquisa",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0
+   "mantidos": 1
   },
   {
    "fonte": "UK · Online Safety Act",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2
+   "mantidos": 7
   },
   {
    "fonte": "UE · DSA e menores",
@@ -105,7 +105,7 @@
    "fonte": "EUA · KOSA / COPPA",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2
+   "mantidos": 3
   },
   {
    "fonte": "Austrália · idade mínima redes",
@@ -117,7 +117,7 @@
    "fonte": "Global · age verification laws",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1
+   "mantidos": 0
   },
   {
    "fonte": "Global · organizações internacionais",
@@ -128,7 +128,7 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 69,
+   "coletados": 68,
    "mantidos": 1
   }
  ]
