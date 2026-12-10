@@ -1,27 +1,27 @@
 {
- "atualizado_em": "2026-12-08T21:57:12.848848+00:00",
- "novos": 17,
+ "atualizado_em": "2026-12-10T00:54:18.472333+00:00",
+ "novos": 37,
  "no_boletim": 0,
- "total": 118,
+ "total": 155,
  "ia": "indisponível: ANTHROPIC_API_KEY não definida",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 14
+   "mantidos": 22
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 47,
+   "coletados": 48,
    "mantidos": 0
   },
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 88,
-   "mantidos": 0
+   "coletados": 89,
+   "mantidos": 4
   },
   {
    "fonte": "Google News · Proteção de crianças online",
@@ -32,26 +32,26 @@
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 52,
+   "coletados": 53,
    "mantidos": 1
   },
   {
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 8
+   "mantidos": 10
   },
   {
    "fonte": "Agência Câmara",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1
+   "mantidos": 3
   },
   {
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 6
+   "mantidos": 7
   },
   {
    "fonte": "Câmara · Proposições (API)",
@@ -62,7 +62,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 77,
+   "coletados": 76,
    "mantidos": 0
   },
   {
@@ -74,7 +74,7 @@
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 59,
+   "coletados": 62,
    "mantidos": 0
   },
   {
@@ -93,31 +93,31 @@
    "fonte": "UK · Online Safety Act",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 7
+   "mantidos": 8
   },
   {
    "fonte": "UE · DSA e menores",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3
+   "mantidos": 4
   },
   {
    "fonte": "EUA · KOSA / COPPA",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3
+   "mantidos": 2
   },
   {
    "fonte": "Austrália · idade mínima redes",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1
+   "mantidos": 13
   },
   {
    "fonte": "Global · age verification laws",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0
+   "mantidos": 1
   },
   {
    "fonte": "Global · organizações internacionais",
@@ -128,8 +128,8 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 68,
-   "mantidos": 1
+   "coletados": 74,
+   "mantidos": 0
   }
  ]
 }
