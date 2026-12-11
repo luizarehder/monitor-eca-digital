@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-10T00:54:18.472333+00:00",
- "novos": 37,
+ "atualizado_em": "2026-12-11T03:24:23.248510+00:00",
+ "novos": 22,
  "no_boletim": 0,
- "total": 155,
+ "total": 177,
  "ia": "indisponível: ANTHROPIC_API_KEY não definida",
  "fontes": [
   {
@@ -32,14 +32,14 @@
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 53,
-   "mantidos": 1
+   "coletados": 51,
+   "mantidos": 0
   },
   {
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 10
+   "mantidos": 11
   },
   {
    "fonte": "Agência Câmara",
@@ -51,7 +51,7 @@
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 7
+   "mantidos": 8
   },
   {
    "fonte": "Câmara · Proposições (API)",
@@ -62,7 +62,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 76,
+   "coletados": 77,
    "mantidos": 0
   },
   {
@@ -75,7 +75,7 @@
    "fonte": "Senacon / Procon",
    "status": "ok",
    "coletados": 62,
-   "mantidos": 0
+   "mantidos": 1
   },
   {
    "fonte": "Sociedade civil",
@@ -87,13 +87,13 @@
    "fonte": "Academia / pesquisa",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1
+   "mantidos": 0
   },
   {
    "fonte": "UK · Online Safety Act",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 8
+   "mantidos": 7
   },
   {
    "fonte": "UE · DSA e menores",
@@ -111,7 +111,7 @@
    "fonte": "Austrália · idade mínima redes",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 13
+   "mantidos": 24
   },
   {
    "fonte": "Global · age verification laws",
@@ -123,7 +123,7 @@
    "fonte": "Global · organizações internacionais",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0
+   "mantidos": 1
   },
   {
    "fonte": "América Latina",
