@@ -1,26 +1,26 @@
 {
- "atualizado_em": "2026-12-14T01:54:29.460451+00:00",
- "novos": 7,
+ "atualizado_em": "2026-12-15T07:39:21.488089+00:00",
+ "novos": 15,
  "no_boletim": 0,
- "total": 206,
+ "total": 221,
  "ia": "indisponível: ANTHROPIC_API_KEY não definida",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 26
+   "mantidos": 29
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 48,
+   "coletados": 47,
    "mantidos": 0
   },
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 89,
+   "coletados": 93,
    "mantidos": 5
   },
   {
@@ -32,26 +32,26 @@
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 51,
+   "coletados": 50,
    "mantidos": 0
   },
   {
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 10
+   "mantidos": 11
   },
   {
    "fonte": "Agência Câmara",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1
+   "mantidos": 2
   },
   {
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3
+   "mantidos": 4
   },
   {
    "fonte": "Câmara · Proposições (API)",
@@ -69,12 +69,12 @@
    "fonte": "MPF / Ministério Público",
    "status": "ok",
    "coletados": 79,
-   "mantidos": 3
+   "mantidos": 2
   },
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 68,
+   "coletados": 72,
    "mantidos": 0
   },
   {
@@ -93,19 +93,19 @@
    "fonte": "UK · Online Safety Act",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 7
+   "mantidos": 11
   },
   {
    "fonte": "UE · DSA e menores",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1
+   "mantidos": 0
   },
   {
    "fonte": "EUA · KOSA / COPPA",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 5
+   "mantidos": 4
   },
   {
    "fonte": "Austrália · idade mínima redes",
@@ -117,13 +117,13 @@
    "fonte": "Global · age verification laws",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1
+   "mantidos": 2
   },
   {
    "fonte": "Global · organizações internacionais",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0
+   "mantidos": 1
   },
   {
    "fonte": "América Latina",
