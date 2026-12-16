@@ -1,26 +1,26 @@
 {
- "atualizado_em": "2026-12-16T04:44:42.952386+00:00",
- "novos": 12,
+ "atualizado_em": "2026-12-16T19:55:05.825399+00:00",
+ "novos": 16,
  "no_boletim": 0,
- "total": 233,
+ "total": 249,
  "ia": "indisponível: ANTHROPIC_API_KEY não definida",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 26
+   "mantidos": 33
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 47,
+   "coletados": 46,
    "mantidos": 0
   },
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 94,
+   "coletados": 98,
    "mantidos": 5
   },
   {
@@ -32,26 +32,26 @@
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 54,
+   "coletados": 51,
    "mantidos": 0
   },
   {
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 10
+   "mantidos": 12
   },
   {
    "fonte": "Agência Câmara",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3
+   "mantidos": 5
   },
   {
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 4
+   "mantidos": 9
   },
   {
    "fonte": "Câmara · Proposições (API)",
@@ -62,19 +62,19 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 77,
+   "coletados": 79,
    "mantidos": 0
   },
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 78,
-   "mantidos": 3
+   "coletados": 77,
+   "mantidos": 1
   },
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 71,
+   "coletados": 70,
    "mantidos": 0
   },
   {
@@ -87,7 +87,7 @@
    "fonte": "Academia / pesquisa",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0
+   "mantidos": 1
   },
   {
    "fonte": "UK · Online Safety Act",
@@ -105,13 +105,13 @@
    "fonte": "EUA · KOSA / COPPA",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 4
+   "mantidos": 5
   },
   {
    "fonte": "Austrália · idade mínima redes",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 27
+   "mantidos": 22
   },
   {
    "fonte": "Global · age verification laws",
@@ -128,7 +128,7 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 72,
+   "coletados": 69,
    "mantidos": 0
   }
  ]
