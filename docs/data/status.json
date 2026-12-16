@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-15T07:39:21.488089+00:00",
- "novos": 15,
+ "atualizado_em": "2026-12-16T04:44:42.952386+00:00",
+ "novos": 12,
  "no_boletim": 0,
- "total": 221,
+ "total": 233,
  "ia": "indisponível: ANTHROPIC_API_KEY não definida",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 29
+   "mantidos": 26
   },
   {
    "fonte": "Google News · PL 2628",
@@ -20,32 +20,32 @@
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 93,
+   "coletados": 94,
    "mantidos": 5
   },
   {
    "fonte": "Google News · Proteção de crianças online",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 6
+   "mantidos": 10
   },
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 50,
+   "coletados": 54,
    "mantidos": 0
   },
   {
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 11
+   "mantidos": 10
   },
   {
    "fonte": "Agência Câmara",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2
+   "mantidos": 3
   },
   {
    "fonte": "Agência Senado",
@@ -62,19 +62,19 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 78,
+   "coletados": 77,
    "mantidos": 0
   },
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 79,
-   "mantidos": 2
+   "coletados": 78,
+   "mantidos": 3
   },
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 72,
+   "coletados": 71,
    "mantidos": 0
   },
   {
@@ -93,13 +93,13 @@
    "fonte": "UK · Online Safety Act",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 11
+   "mantidos": 6
   },
   {
    "fonte": "UE · DSA e menores",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0
+   "mantidos": 1
   },
   {
    "fonte": "EUA · KOSA / COPPA",
@@ -123,7 +123,7 @@
    "fonte": "Global · organizações internacionais",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1
+   "mantidos": 0
   },
   {
    "fonte": "América Latina",
