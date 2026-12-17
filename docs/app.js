@@ -157,6 +157,12 @@ function fmtDate(iso) {
   const p = partes(iso), mes = T("meses")[p.month - 1];
   return LANG === "en" ? `${mes} ${p.day}, ${p.year}` : `${p.day} ${mes} ${p.year}`;
 }
+// Data numérica do cabeçalho: DD/MM/AAAA em português (em inglês continua "Dec 17, 2026").
+function fmtDateNum(iso) {
+  if (LANG === "en") return fmtDate(iso);
+  const p = partes(iso), dd = (n) => String(n).padStart(2, "0");
+  return `${dd(p.day)}/${dd(p.month)}/${p.year}`;
+}
 function fmtTime(iso) {
   const o = { timeZone: "America/Sao_Paulo", hour: "numeric", minute: "2-digit" };
   if (LANG === "en") return new Intl.DateTimeFormat("en-US", o).format(new Date(iso));
@@ -392,7 +398,7 @@ function renderStatus() {
   $("updated").hidden = !up;
   if (up) {
     $("updated-time").dateTime = up;
-    $("updated-time").textContent = T("atualizado")(fmtDate(up), fmtTime(up));
+    $("updated-time").textContent = T("atualizado")(fmtDateNum(up), fmtTime(up));
   }
   $("side-rss").href = LANG === "en" ? "feed-en.xml" : "feed.xml";
   $("sources").innerHTML = (st?.fontes || []).map((s) => `<tr>
