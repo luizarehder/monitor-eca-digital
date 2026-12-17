@@ -418,8 +418,10 @@ def pdf(rel: dict, por_id: dict, lang: str, destino: Path) -> None:
             "sec2", fontName="Fraunces", fontSize=12.5, leading=15, textColor=tinta, spaceAfter=4))]
         corpo += [Paragraph(f'• <link href="{escape(i["url"])}">{escape(_limpo(_txt(i, lang)["titulo"]))}</link> '
                             f'({escape(_limpo(i["veiculo"]))})', est["lista"]) for i in outros]
-    corpo += [Spacer(1, 14), HRFlowable(width="100%", thickness=0.5, color=colors.HexColor("#d5dbe2"), spaceAfter=6),
-              P(t["aviso"], "aviso")]
+    fecho = [Spacer(1, 14), HRFlowable(width="100%", thickness=0.5, color=colors.HexColor("#d5dbe2"), spaceAfter=6),
+             P(t["aviso"], "aviso")]
+    # o aviso final não fica sozinho numa página: vai junto com a última linha antes dele
+    corpo = corpo[:-1] + [KeepTogether([corpo[-1]] + fecho)] if corpo else fecho
 
     site = _site(lang)
 
