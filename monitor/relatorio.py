@@ -1,0 +1,438 @@
+"""Relatório semanal: os itens de maior impacto prático na aplicação do ECA Digital, com panorama.
+
+Cada relatório fica registrado em docs/data/relatorios.json (período, panorama e ids dos itens) e é
+renderizado em seis arquivos, em docs/relatorios/:
+
+    AAAA-MM-DD-pt.md   AAAA-MM-DD-en.md     texto pronto para newsletter (Markdown)
+    AAAA-MM-DD-pt.html AAAA-MM-DD-en.html   HTML com estilos embutidos (para colar ou enviar por e-mail)
+    AAAA-MM-DD-pt.pdf  AAAA-MM-DD-en.pdf    PDF para baixar e arquivar
+
+Os arquivos são refeitos a cada publicação a partir do registro. Assim, um item removido pela equipe
+sai também dos relatórios, e as traduções entram assim que ficam prontas.
+"""
+
+from __future__ import annotations
+
+import json
+import logging
+import os
+import unicodedata
+from datetime import datetime, timedelta
+from html import escape
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+log = logging.getLogger(__name__)
+
+TZ = ZoneInfo("America/Sao_Paulo")
+MIN_DESTAQUE = int(os.environ.get("MIN_RELEVANCIA_RELATORIO") or "4")
+MAX_INTERNACIONAL = 8
+MAX_OUTROS = 12
+
+ORDEM = ["jurisprudencia", "regulamentacao", "fiscalizacao", "legislacao", "implementacao",
+         "sociedade_civil_academia", "debate_publico"]
+CORES = {  # as mesmas do site
+    "jurisprudencia": "#7A2048", "regulamentacao": "#1D4F91", "fiscalizacao": "#8A5A00",
+    "legislacao": "#1E6B4A", "implementacao": "#4B3FA8", "sociedade_civil_academia": "#0E6E78",
+    "debate_publico": "#55606E", "internacional": "#3D4A5C",
+}
+TXT = {
+    "pt": {
+        "titulo": "Monitor ECA Digital", "relatorio": "Relatório semanal",
+        "cat": {
+            "jurisprudencia": "Decisões judiciais", "regulamentacao": "ANPD e regulamentação",
+            "fiscalizacao": "Fiscalização e sanções", "legislacao": "Legislativo",
+            "implementacao": "Plataformas", "sociedade_civil_academia": "Estudos e materiais",
+            "debate_publico": "Notícias e debate",
+        },
+        "destaques": "Destaques da semana", "internacional": "Panorama internacional",
+        "outros": "Também nesta semana", "impacto": "Impacto prático:", "curadoria": "curadoria da equipe",
+        "vazio": "Nenhum item com impacto prático relevante nesta semana.",
+        "aviso": ("Resumos gerados por IA a partir de títulos e trechos das fontes, com revisão da equipe. "
+                  "Confira sempre a fonte original antes de citar."),
+        "ver_site": "Ver todos os itens no monitor", "pagina": "Página",
+        "meses": ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro",
+                  "outubro", "novembro", "dezembro"],
+    },
+    "en": {
+        "titulo": "ECA Digital Monitor", "relatorio": "Weekly report",
+        "cat": {
+            "jurisprudencia": "Court decisions", "regulamentacao": "ANPD and regulation",
+            "fiscalizacao": "Enforcement and sanctions", "legislacao": "Legislation",
+            "implementacao": "Platforms", "sociedade_civil_academia": "Studies and resources",
+            "debate_publico": "News and debate",
+        },
+        "destaques": "This week's highlights", "internacional": "International outlook",
+        "outros": "Also this week", "impacto": "Practical impact:", "curadoria": "team pick",
+        "vazio": "No items with significant practical impact this week.",
+        "aviso": ("AI-generated summaries based on source titles and excerpts, reviewed by the team, and "
+                  "machine-translated from Portuguese. Always check the original source before citing."),
+        "ver_site": "See every item in the monitor", "pagina": "Page",
+        "meses": ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+                  "October", "November", "December"],
+    },
+}
+
+
+# ───────────────────────── seleção ─────────────────────────
+
+def _rel(item: dict) -> int:
+    return (item.get("ia") or {}).get("relevancia", 0)
+
+
+def _cat(item: dict) -> str:
+    return (item.get("ia") or {}).get("categoria", "debate_publico")
+
+
+def _brasil(item: dict) -> bool:
+    ia = item.get("ia") or {}
+    if "jurisdicao" in ia:
+        return ia["jurisdicao"] == "brasil"
+    return item.get("grupo") != "internacional"
+
+
+def selecionar(items: list[dict], inicio: datetime, fim: datetime) -> dict:
+    """Escolhe os itens coletados (ou adicionados pela equipe) no período."""
+    def no_periodo(i):
+        quando = i.get("coletado_em") or i.get("publicado_em")
+        return bool(quando) and inicio < datetime.fromisoformat(quando) <= fim
+
+    semana = [i for i in items if no_periodo(i)]
+    chave = lambda i: (ORDEM.index(_cat(i)) if _cat(i) in ORDEM else 99, -_rel(i), i.get("publicado_em") or "")
+    destaques = sorted([i for i in semana if _brasil(i) and (i.get("manual") or _rel(i) >= MIN_DESTAQUE)], key=chave)
+    internacional = sorted([i for i in semana if not _brasil(i) and _rel(i) >= 3],
+                           key=lambda i: -_rel(i))[:MAX_INTERNACIONAL]
+    outros = sorted([i for i in semana if _brasil(i) and not i.get("manual") and _rel(i) == MIN_DESTAQUE - 1],
+                    key=chave)[:MAX_OUTROS]
+    return {"destaques": destaques, "internacional": internacional, "outros": outros}
+
+
+def periodo_texto(inicio: str, fim: str, lang: str) -> str:
+    a, b = datetime.fromisoformat(inicio).astimezone(TZ), datetime.fromisoformat(fim).astimezone(TZ)
+    a = a + timedelta(seconds=1)  # o início é exclusivo
+    meses = TXT[lang]["meses"]
+    if lang == "en":
+        if a.month == b.month and a.year == b.year:
+            return f"{meses[b.month - 1]} {a.day}–{b.day}, {b.year}"
+        return f"{meses[a.month - 1]} {a.day} – {meses[b.month - 1]} {b.day}, {b.year}"
+    if a.month == b.month and a.year == b.year:
+        return f"{a.day} a {b.day} de {meses[b.month - 1]} de {b.year}"
+    return f"{a.day} de {meses[a.month - 1]} a {b.day} de {meses[b.month - 1]} de {b.year}"
+
+
+# ───────────────────────── geração ─────────────────────────
+
+def carregar(data_dir: Path) -> list[dict]:
+    path = data_dir / "relatorios.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+
+
+def salvar(data_dir: Path, relatorios: list[dict]) -> None:
+    relatorios.sort(key=lambda r: r["data"], reverse=True)
+    (data_dir / "relatorios.json").write_text(json.dumps(relatorios, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def gerar(items: list[dict], client, agora: datetime, data_dir: Path) -> dict | None:
+    """Cria (ou refaz, se já houver um no mesmo dia) o relatório da semana. Retorna o registro."""
+    from .classify import write_overview
+
+    data_label = agora.astimezone(TZ).date().isoformat()
+    relatorios = [r for r in carregar(data_dir) if r["data"] != data_label]
+    anteriores = sorted(relatorios, key=lambda r: r["fim"], reverse=True)
+    inicio = datetime.fromisoformat(anteriores[0]["fim"]) if anteriores else agora - timedelta(days=7)
+    sel = selecionar(items, inicio, agora)
+    if not any(sel.values()):
+        log.info("Relatório: nenhum item relevante no período; não gerado.")
+        return None
+    periodo = periodo_texto(inicio.isoformat(), agora.isoformat(), "pt")
+    panorama = ""
+    if client is not None:
+        panorama = write_overview(client, [i for i in sel["destaques"] + sel["internacional"] if i.get("ia")], periodo)
+    registro = {
+        "data": data_label, "inicio": inicio.isoformat(), "fim": agora.isoformat(), "panorama": panorama,
+        **{k: [i["id"] for i in v] for k, v in sel.items()},
+    }
+    relatorios.append(registro)
+    salvar(data_dir, relatorios)
+    log.info("Relatório %s: %d destaques, %d internacionais.", data_label, len(sel["destaques"]),
+             len(sel["internacional"]))
+    return registro
+
+
+# ───────────────────────── textos do item ─────────────────────────
+
+def _txt(item: dict, lang: str) -> dict:
+    ia = item.get("ia") or {}
+    if lang == "en":
+        en = item.get("en") or {}
+        return {"titulo": en.get("titulo") or item["titulo"], "resumo": en.get("resumo", ""),
+                "impacto": en.get("por_que_importa", "")}
+    return {"titulo": (item.get("pt") or {}).get("titulo") or item["titulo"], "resumo": ia.get("resumo", ""),
+            "impacto": ia.get("por_que_importa", "")}
+
+
+def _data_curta(item: dict, lang: str) -> str:
+    quando = item.get("publicado_em")
+    if not quando:
+        return ""
+    d = datetime.fromisoformat(quando).astimezone(TZ)
+    return f"{TXT['en']['meses'][d.month - 1][:3]} {d.day}" if lang == "en" else f"{d.day:02d}/{d.month:02d}"
+
+
+def _secoes(rel: dict, por_id: dict, lang: str) -> list[tuple[str, str, list[dict]]]:
+    """[(chave_cor, título da seção, itens)] na ordem do relatório."""
+    t = TXT[lang]
+    destaques = [por_id[i] for i in rel.get("destaques", []) if i in por_id]
+    secoes = []
+    for cat in ORDEM:
+        sub = [i for i in destaques if _cat(i) == cat]
+        if sub:
+            secoes.append((cat, t["cat"][cat], sub))
+    inter = [por_id[i] for i in rel.get("internacional", []) if i in por_id]
+    if inter:
+        secoes.append(("internacional", t["internacional"], inter))
+    return secoes
+
+
+def _outros(rel: dict, por_id: dict) -> list[dict]:
+    return [por_id[i] for i in rel.get("outros", []) if i in por_id]
+
+
+def _panorama(rel: dict, lang: str) -> str:
+    return (rel.get("panorama_en") if lang == "en" else rel.get("panorama")) or ""
+
+
+def _site(lang: str) -> str:
+    site = os.environ.get("SITE_URL", "").rstrip("/")
+    return f"{site}/?lang=en" if site and lang == "en" else site
+
+
+# ───────────────────────── Markdown ─────────────────────────
+
+def markdown(rel: dict, por_id: dict, lang: str) -> str:
+    t = TXT[lang]
+    linhas = [f"# {t['relatorio']} · {t['titulo']}", "", f"**{periodo_texto(rel['inicio'], rel['fim'], lang)}**", ""]
+    if _panorama(rel, lang):
+        linhas += [p for par in _panorama(rel, lang).split("\n") if par.strip() for p in (par.strip(), "")]
+    secoes = _secoes(rel, por_id, lang)
+    if not secoes:
+        linhas += [f"_{t['vazio']}_", ""]
+    for _, titulo, itens in secoes:
+        linhas += [f"## {titulo}", ""]
+        for i in itens:
+            tx = _txt(i, lang)
+            extra = f" · {t['curadoria']}" if i.get("manual") else ""
+            linhas.append(f"**[{tx['titulo']}]({i['url']})**  ")
+            linhas.append(f"{i['veiculo']}, {_data_curta(i, lang)}{extra}")
+            linhas.append("")
+            if tx["resumo"]:
+                linhas += [tx["resumo"], ""]
+            if tx["impacto"]:
+                linhas += [f"*{t['impacto']}* {tx['impacto']}", ""]
+    outros = _outros(rel, por_id)
+    if outros:
+        linhas += [f"## {t['outros']}", ""]
+        linhas += [f"- [{_txt(i, lang)['titulo']}]({i['url']}) ({i['veiculo']})" for i in outros]
+        linhas.append("")
+    linhas += ["---", "", f"_{t['aviso']}_"]
+    if _site(lang):
+        linhas += ["", f"[{t['ver_site']}]({_site(lang)})"]
+    return "\n".join(linhas) + "\n"
+
+
+# ───────────────────────── HTML (newsletter e e-mail) ─────────────────────────
+
+def html(rel: dict, por_id: dict, lang: str) -> str:
+    """HTML com estilos embutidos: funciona colado em Substack, beehiiv, Gmail etc."""
+    t = TXT[lang]
+    p = ['<div style="font-family:Georgia,\'Times New Roman\',serif;max-width:640px;color:#1b2430;line-height:1.55">',
+         f'<p style="font-family:Arial,sans-serif;font-size:13px;color:#5a6472;margin:0">{escape(t["titulo"])}</p>',
+         f'<h1 style="font-family:Arial,sans-serif;font-size:24px;margin:4px 0 2px">{escape(t["relatorio"])}</h1>',
+         f'<p style="font-family:Arial,sans-serif;font-size:14px;color:#5a6472;margin:0 0 18px">'
+         f'{escape(periodo_texto(rel["inicio"], rel["fim"], lang))}</p>']
+    for par in _panorama(rel, lang).split("\n"):
+        if par.strip():
+            p.append(f'<p style="font-size:16px;margin:0 0 12px">{escape(par.strip())}</p>')
+    secoes = _secoes(rel, por_id, lang)
+    if not secoes:
+        p.append(f'<p style="color:#5a6472"><em>{escape(t["vazio"])}</em></p>')
+    for cor, titulo, itens in secoes:
+        p.append(f'<h2 style="font-family:Arial,sans-serif;font-size:17px;color:{CORES[cor]};'
+                 f'border-bottom:2px solid {CORES[cor]};padding-bottom:4px;margin:26px 0 12px">{escape(titulo)}</h2>')
+        for i in itens:
+            tx = _txt(i, lang)
+            extra = f' · {escape(t["curadoria"])}' if i.get("manual") else ""
+            p.append(f'<div style="margin:0 0 16px;padding-left:12px;border-left:3px solid {CORES[cor]}">')
+            p.append(f'<a href="{escape(i["url"])}" style="font-family:Arial,sans-serif;font-size:16px;'
+                     f'font-weight:bold;color:#1b2430;text-decoration:none">{escape(tx["titulo"])}</a>')
+            p.append(f'<div style="font-family:Arial,sans-serif;font-size:12px;color:#5a6472;margin:2px 0 6px">'
+                     f'{escape(i["veiculo"])}, {escape(_data_curta(i, lang))}{extra}</div>')
+            if tx["resumo"]:
+                p.append(f'<div style="font-size:15px">{escape(tx["resumo"])}</div>')
+            if tx["impacto"]:
+                p.append(f'<div style="font-size:14px;margin-top:6px"><strong>{escape(t["impacto"])}</strong> '
+                         f'{escape(tx["impacto"])}</div>')
+            p.append("</div>")
+    outros = _outros(rel, por_id)
+    if outros:
+        p.append(f'<h2 style="font-family:Arial,sans-serif;font-size:15px;margin:26px 0 8px">{escape(t["outros"])}</h2><ul style="padding-left:18px;font-size:14px">')
+        p += [f'<li><a href="{escape(i["url"])}" style="color:#1d4f91">{escape(_txt(i, lang)["titulo"])}</a> '
+              f'({escape(i["veiculo"])})</li>' for i in outros]
+        p.append("</ul>")
+    p.append(f'<p style="font-family:Arial,sans-serif;font-size:12px;color:#5a6472;margin-top:28px;border-top:1px solid #d5dbe2;padding-top:10px">{escape(t["aviso"])}')
+    if _site(lang):
+        p.append(f'<br><a href="{escape(_site(lang))}" style="color:#1d4f91">{escape(t["ver_site"])}</a>')
+    p.append("</p></div>")
+    return "\n".join(p)
+
+
+# ───────────────────────── PDF ─────────────────────────
+
+def _limpo(texto: str) -> str:
+    """Normaliza caracteres que a fonte do PDF não tem (ex.: letras "negrito" matemáticas de redes sociais)."""
+    texto = unicodedata.normalize("NFKC", texto or "")
+    return "".join(c if ord(c) < 0x2500 or c in "€" else " " for c in texto)
+
+
+def pdf(rel: dict, por_id: dict, lang: str, destino: Path) -> None:
+    from reportlab import rl_config
+    rl_config.invariant = 1  # PDF idêntico para o mesmo conteúdo (sem data de criação variável)
+    import reportlab
+    from reportlab.lib import colors
+    from reportlab.lib.enums import TA_LEFT
+    from reportlab.lib.pagesizes import A4
+    from reportlab.lib.styles import ParagraphStyle
+    from reportlab.lib.units import mm
+    from reportlab.pdfbase import pdfmetrics
+    from reportlab.pdfbase.ttfonts import TTFont
+    from reportlab.platypus import HRFlowable, KeepTogether, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+
+    pasta = Path(reportlab.__file__).parent / "fonts"
+    for nome, arq in [("Vera", "Vera.ttf"), ("Vera-Bold", "VeraBd.ttf"), ("Vera-Italic", "VeraIt.ttf"),
+                      ("Vera-BoldItalic", "VeraBI.ttf")]:
+        if nome not in pdfmetrics.getRegisteredFontNames():
+            pdfmetrics.registerFont(TTFont(nome, str(pasta / arq)))
+    pdfmetrics.registerFontFamily("Vera", normal="Vera", bold="Vera-Bold", italic="Vera-Italic",
+                                  boldItalic="Vera-BoldItalic")
+
+    t = TXT[lang]
+    tinta, cinza = colors.HexColor("#1b2430"), colors.HexColor("#5a6472")
+    est = {
+        "marca": ParagraphStyle("marca", fontName="Vera", fontSize=9, textColor=cinza, leading=12),
+        "h1": ParagraphStyle("h1", fontName="Vera-Bold", fontSize=20, leading=24, textColor=tinta, spaceAfter=2),
+        "periodo": ParagraphStyle("periodo", fontName="Vera", fontSize=11, textColor=cinza, leading=14, spaceAfter=12),
+        "corpo": ParagraphStyle("corpo", fontName="Vera", fontSize=10, leading=15, textColor=tinta, spaceAfter=7,
+                                alignment=TA_LEFT),
+        "item": ParagraphStyle("item", fontName="Vera-Bold", fontSize=10.5, leading=14, textColor=tinta),
+        "meta": ParagraphStyle("meta", fontName="Vera", fontSize=8, leading=11, textColor=cinza, spaceAfter=3),
+        "resumo": ParagraphStyle("resumo", fontName="Vera", fontSize=9.5, leading=13.5, textColor=tinta),
+        "impacto": ParagraphStyle("impacto", fontName="Vera", fontSize=9, leading=13, textColor=tinta, spaceBefore=3),
+        "lista": ParagraphStyle("lista", fontName="Vera", fontSize=9, leading=13, textColor=tinta, leftIndent=8,
+                                spaceAfter=2),
+        "aviso": ParagraphStyle("aviso", fontName="Vera-Italic", fontSize=8, leading=11, textColor=cinza),
+    }
+
+    def P(texto, estilo):
+        return Paragraph(escape(_limpo(texto)), est[estilo])
+
+    corpo = [P(t["titulo"], "marca"), P(t["relatorio"], "h1"),
+             P(periodo_texto(rel["inicio"], rel["fim"], lang), "periodo")]
+    for par in _panorama(rel, lang).split("\n"):
+        if par.strip():
+            corpo.append(P(par.strip(), "corpo"))
+    secoes = _secoes(rel, por_id, lang)
+    if not secoes:
+        corpo.append(P(t["vazio"], "corpo"))
+    for cor, titulo, itens in secoes:
+        c = colors.HexColor(CORES[cor])
+        corpo += [Spacer(1, 8), Paragraph(escape(titulo), ParagraphStyle(
+            "sec", fontName="Vera-Bold", fontSize=12.5, leading=16, textColor=c)),
+            HRFlowable(width="100%", thickness=1.5, color=c, spaceBefore=2, spaceAfter=8)]
+        for i in itens:
+            tx = _txt(i, lang)
+            extra = f" · {t['curadoria']}" if i.get("manual") else ""
+            bloco = [Paragraph(f'<link href="{escape(i["url"])}">{escape(_limpo(tx["titulo"]))}</link>', est["item"]),
+                     P(f"{i['veiculo']}, {_data_curta(i, lang)}{extra}", "meta")]
+            if tx["resumo"]:
+                bloco.append(P(tx["resumo"], "resumo"))
+            if tx["impacto"]:
+                bloco.append(Paragraph(f"<b>{escape(t['impacto'])}</b> {escape(_limpo(tx['impacto']))}", est["impacto"]))
+            tabela = Table([[bloco]], colWidths=[170 * mm])
+            tabela.setStyle(TableStyle([
+                ("LINEBEFORE", (0, 0), (0, 0), 2.5, c), ("LEFTPADDING", (0, 0), (-1, -1), 9),
+                ("TOPPADDING", (0, 0), (-1, -1), 1), ("BOTTOMPADDING", (0, 0), (-1, -1), 1),
+            ]))
+            corpo += [KeepTogether([tabela]), Spacer(1, 9)]
+    outros = _outros(rel, por_id)
+    if outros:
+        corpo += [Spacer(1, 6), Paragraph(escape(t["outros"]), ParagraphStyle(
+            "sec2", fontName="Vera-Bold", fontSize=11, leading=15, textColor=tinta, spaceAfter=4))]
+        corpo += [Paragraph(f'• <link href="{escape(i["url"])}">{escape(_limpo(_txt(i, lang)["titulo"]))}</link> '
+                            f'({escape(_limpo(i["veiculo"]))})', est["lista"]) for i in outros]
+    corpo += [Spacer(1, 14), HRFlowable(width="100%", thickness=0.5, color=colors.HexColor("#d5dbe2"), spaceAfter=6),
+              P(t["aviso"], "aviso")]
+
+    site = _site(lang)
+
+    def rodape(canvas, doc):
+        canvas.saveState()
+        canvas.setFont("Vera", 7.5)
+        canvas.setFillColor(cinza)
+        canvas.drawString(20 * mm, 12 * mm, _limpo(f"{t['titulo']} · {site}" if site else t["titulo"]))
+        canvas.drawRightString(190 * mm, 12 * mm, f"{t['pagina']} {doc.page}")
+        canvas.restoreState()
+
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    doc = SimpleDocTemplate(str(destino), pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm,
+                            topMargin=18 * mm, bottomMargin=20 * mm,
+                            title=f"{t['relatorio']} · {t['titulo']} · {rel['data']}", author=t["titulo"],
+                            lang="pt-BR" if lang == "pt" else "en")
+    doc.build(corpo, onFirstPage=rodape, onLaterPages=rodape)
+
+
+# ───────────────────────── publicação ─────────────────────────
+
+def renderizar(items: list[dict], docs: Path) -> int:
+    """Refaz os arquivos de todos os relatórios registrados. Retorna quantos."""
+    relatorios = carregar(docs / "data")
+    if not relatorios:
+        return 0
+    por_id = {i["id"]: i for i in items}
+    pasta = docs / "relatorios"
+    pasta.mkdir(parents=True, exist_ok=True)
+    for rel in relatorios:
+        for lang in ("pt", "en"):
+            base = pasta / f"{rel['data']}-{lang}"
+            base.with_suffix(".md").write_text(markdown(rel, por_id, lang), encoding="utf-8")
+            base.with_suffix(".html").write_text(html(rel, por_id, lang), encoding="utf-8")
+            try:
+                pdf(rel, por_id, lang, base.with_suffix(".pdf"))
+            except Exception as exc:  # noqa: BLE001 — um PDF com problema não deve impedir o resto
+                log.error("PDF %s não gerado: %s", base.name, exc)
+    return len(relatorios)
+
+
+def enviar_email(rel: dict, items: list[dict]) -> bool:
+    """Envia o relatório por SMTP, se configurado (opcional)."""
+    import smtplib
+    from email.message import EmailMessage
+    from email.utils import format_datetime
+
+    host, to = os.environ.get("SMTP_HOST"), os.environ.get("BOLETIM_PARA")
+    if not host or not to:
+        return False
+    por_id = {i["id"]: i for i in items}
+    msg = EmailMessage()
+    msg["Subject"] = f"Relatório semanal ECA Digital · {periodo_texto(rel['inicio'], rel['fim'], 'pt')}"
+    msg["From"] = os.environ.get("BOLETIM_DE") or os.environ.get("SMTP_USER", "")
+    msg["To"] = msg["From"]
+    msg["Bcc"] = ", ".join(a.strip() for a in to.split(",") if a.strip())
+    msg["Date"] = format_datetime(datetime.now(TZ))
+    msg.set_content(markdown(rel, por_id, "pt"))
+    msg.add_alternative(html(rel, por_id, "pt"), subtype="html")
+    with smtplib.SMTP(host, int(os.environ.get("SMTP_PORT") or "587"), timeout=60) as smtp:
+        smtp.starttls()
+        if os.environ.get("SMTP_USER"):
+            smtp.login(os.environ["SMTP_USER"], os.environ.get("SMTP_PASSWORD", ""))
+        smtp.send_message(msg)
+    return True

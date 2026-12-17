@@ -4,83 +4,108 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Monitor ECA Digital</title>
-  <meta name="description" content="Notícias, normas e decisões sobre o ECA Digital e a proteção de crianças e adolescentes no ambiente digital. News, rules and decisions on Brazil's ECA Digital (Law 15.211/2025).">
+  <meta name="description" content="Notícias, decisões, atos da ANPD e materiais sobre o ECA Digital (Lei nº 15.211/2025), com relatório semanal. News, court decisions and ANPD guidance on Brazil's ECA Digital, with a weekly report.">
   <link rel="alternate" type="application/rss+xml" title="Monitor ECA Digital" href="feed.xml">
   <link rel="alternate" type="application/rss+xml" title="ECA Digital Monitor (English)" href="feed-en.xml">
   <link rel="alternate" hreflang="pt-BR" href="./">
   <link rel="alternate" hreflang="en" href="./?lang=en">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="top">
+  <header class="masthead">
     <div class="wrap">
-      <div class="title-row">
-        <h1 data-i18n="titulo">Monitor ECA Digital</h1>
+      <div class="brand-row">
+        <div>
+          <h1 class="brand" data-i18n="titulo">Monitor ECA Digital</h1>
+          <p class="tagline" data-i18n="subtitulo"></p>
+        </div>
         <button class="lang" id="lang" type="button" aria-label="Mudar idioma / Change language">English</button>
       </div>
-      <p class="sub" data-i18n="subtitulo">Notícias, normas e decisões sobre a Lei nº 15.211/2025 e a proteção de crianças e adolescentes no ambiente digital</p>
-      <p class="meta" id="status">Carregando…</p>
-      <p class="mt-note" id="mt-note" hidden></p>
-      <nav class="tabs" role="tablist">
-        <button role="tab" data-tab="noticias" aria-selected="true" data-i18n="aba_noticias">Notícias</button>
-        <button role="tab" data-tab="boletins" aria-selected="false" data-i18n="aba_boletins">Boletins</button>
-        <button role="tab" data-tab="sobre" aria-selected="false" data-i18n="aba_sobre">Fontes e dados</button>
+      <nav class="views" aria-label="Seções">
+        <a href="#monitor" data-view="monitor" data-i18n="v_monitor">Monitor</a>
+        <a href="#relatorios" data-view="relatorios" data-i18n="v_relatorios">Relatórios</a>
+        <a href="#sobre" data-view="sobre" data-i18n="v_sobre">Sobre e dados</a>
       </nav>
     </div>
   </header>
 
   <main class="wrap">
-    <section id="tab-noticias">
-      <form class="filters" id="filters" onsubmit="return false">
-        <input type="search" id="f-q" data-i18n-ph="busca" placeholder="Buscar em títulos, resumos e entidades…" aria-label="Buscar">
-        <select id="f-cat" aria-label="Categoria"></select>
-        <select id="f-jur" aria-label="Jurisdição"></select>
-        <select id="f-tema" aria-label="Tema"></select>
-        <select id="f-grupo" aria-label="Tipo de fonte"></select>
-        <select id="f-periodo" aria-label="Período"></select>
-        <select id="f-rel" aria-label="Relevância mínima"></select>
-      </form>
-      <p class="count" id="count"></p>
-      <ol class="items" id="items"></ol>
-      <button class="more" id="more" hidden data-i18n="mais">Mostrar mais</button>
+    <p class="mt-note" id="mt-note" hidden></p>
+
+    <!-- ───────── Monitor ───────── -->
+    <section id="view-monitor">
+      <a class="report-teaser" id="teaser" href="#relatorios" hidden></a>
+
+      <div class="binder">
+        <div class="binder-tabs" role="tablist" id="tabs" aria-label="Tipo de conteúdo"></div>
+        <div class="binder-sheet" id="sheet">
+          <p class="sheet-intro" id="sheet-intro"></p>
+          <form class="filters" id="filters" onsubmit="return false">
+            <input type="search" id="f-q" data-i18n-ph="busca" aria-label="Buscar">
+            <select id="f-periodo" aria-label="Período"></select>
+            <details class="more-filters">
+              <summary data-i18n="mais_filtros">Mais filtros</summary>
+              <div class="more-grid">
+                <select id="f-tema" aria-label="Tema"></select>
+                <select id="f-grupo" aria-label="Tipo de fonte"></select>
+                <select id="f-rel" aria-label="Impacto mínimo"></select>
+              </div>
+            </details>
+          </form>
+          <p class="count" id="count" aria-live="polite"></p>
+          <ol class="entries" id="items"></ol>
+          <button class="more" id="more" type="button" hidden data-i18n="mostrar_mais">Mostrar mais</button>
+        </div>
+      </div>
     </section>
 
-    <section id="tab-boletins" hidden>
-      <div id="digests"></div>
+    <!-- ───────── Relatórios ───────── -->
+    <section id="view-relatorios" hidden>
+      <div id="report"></div>
+      <h2 class="archive-title" id="archive-title" data-i18n="anteriores" hidden>Relatórios anteriores</h2>
+      <ul class="archive" id="archive"></ul>
     </section>
 
-    <section id="tab-sobre" hidden>
+    <!-- ───────── Sobre e dados ───────── -->
+    <section id="view-sobre" class="about" hidden>
       <div data-lang="pt">
+        <h2>Como funciona</h2>
+        <p>Toda sexta-feira, uma rotina automática coleta notícias e documentos de cerca de 20 fontes (Google News, gov.br, Câmara e Senado, tribunais, sociedade civil e fontes internacionais) e remove duplicatas. Uma IA classifica cada item por tipo e pelo <strong>impacto prático na aplicação do ECA Digital</strong>, numa escala de 0 a 5: decisões judiciais, guias e resoluções da ANPD e sanções ficam no topo. A equipe revisa a varredura, retira falsos positivos e acrescenta decisões, normas e materiais que a busca automática não encontra (marcados como <em>curadoria da equipe</em>).</p>
+        <p>O relatório semanal reúne os itens de impacto 4 ou 5 da semana, com um panorama escrito pela IA, e sai em PDF e em texto pronto para newsletter. Títulos e resumos são traduzidos automaticamente para o inglês (DeepL).</p>
+        <p class="caveat">Resumos e traduções automáticos podem conter imprecisões. Confira sempre a fonte original antes de citar.</p>
         <h2>Baixar os dados</h2>
         <ul class="downloads">
-          <li><a href="data/eca_digital.csv" download>Planilha CSV</a>: todos os itens, com classificação, resumo e versões em inglês (abre no Excel, Google Sheets, R e Stata)</li>
-          <li><a href="data/itens.json">JSON</a>: mesma base, para uso programático</li>
-          <li><a href="feed.xml">Feed RSS em português</a> e <a href="feed-en.xml">em inglês</a>: assine no seu leitor de feeds</li>
+          <li><a href="data/eca_digital.csv" download>Planilha CSV</a>: todos os itens, com classificação, resumos e versões em inglês</li>
+          <li><a href="data/itens.json">JSON</a>: a mesma base, para uso programático</li>
+          <li><a href="feed.xml">Feed RSS em português</a> e <a href="feed-en.xml">em inglês</a></li>
         </ul>
-        <p class="note">No Google Sheets, a fórmula <code class="sheets-formula">=IMPORTDATA("…/data/eca_digital.csv")</code> mantém uma planilha sempre atualizada.</p>
-        <h2>Como funciona</h2>
-        <p>Toda sexta-feira, uma rotina automática coleta notícias e documentos das fontes configuradas (Google News, gov.br, Câmara dos Deputados, sociedade civil e fontes internacionais) e remove duplicatas. A equipe revisa a varredura, retira falsos positivos e acrescenta manualmente decisões, normas e materiais que a busca automática não encontra (itens marcados como <em>Curadoria da equipe</em>).</p>
-        <p>Títulos e resumos são traduzidos automaticamente para o inglês (DeepL). Quando a classificação por IA está ativa, os resumos também são gerados automaticamente. <strong>Traduções e resumos automáticos podem conter imprecisões. Sempre confira a fonte original antes de citar.</strong></p>
+        <p class="note">No Google Sheets, <code class="sheets-formula"></code> mantém uma planilha sempre atualizada.</p>
         <h2>Situação das fontes na última varredura</h2>
       </div>
       <div data-lang="en" hidden>
+        <h2>How it works</h2>
+        <p>Every Friday, an automated routine collects news and documents from about 20 sources (Google News, Brazilian government sites, Congress, courts, civil society and international sources) and removes duplicates. An AI model classifies each item by type and by its <strong>practical impact on how Brazil's Digital Statute for Children and Adolescents (ECA Digital, Law 15.211/2025) is applied</strong>, on a 0–5 scale: court decisions, guidance and resolutions from the National Data Protection Agency (ANPD) and sanctions rank highest. The team reviews each scan, removes false positives and adds decisions, rules and materials that automated search misses (marked <em>team pick</em>).</p>
+        <p>The weekly report brings together the week's items with impact 4 or 5, with an AI-written overview, as a PDF and as newsletter-ready text. Titles and summaries are machine-translated from Portuguese (DeepL).</p>
+        <p class="caveat">Automated summaries and translations may contain inaccuracies. Always check the original source before citing.</p>
         <h2>Download the data</h2>
         <ul class="downloads">
-          <li><a href="data/eca_digital.csv" download>CSV spreadsheet</a>: every item, with classification, summary and English versions (opens in Excel, Google Sheets, R and Stata)</li>
+          <li><a href="data/eca_digital.csv" download>CSV spreadsheet</a>: every item, with classification, summaries and English versions</li>
           <li><a href="data/itens.json">JSON</a>: the same dataset, for programmatic use</li>
           <li><a href="feed-en.xml">RSS feed in English</a> and <a href="feed.xml">in Portuguese</a></li>
         </ul>
-        <p class="note">In Google Sheets, <code class="sheets-formula">=IMPORTDATA("…/data/eca_digital.csv")</code> keeps a spreadsheet up to date.</p>
-        <h2>How it works</h2>
-        <p>Every Friday, an automated routine collects news and documents from the configured sources (Google News, Brazilian government sites, the Chamber of Deputies, civil society and international sources) and removes duplicates. The team reviews each scan, removes false positives and manually adds decisions, rules and materials that automated search misses (items marked <em>Team pick</em>).</p>
-        <p>Brazil's Digital Statute for Children and Adolescents (<em>ECA Digital</em>, Law 15.211/2025) has been in force since March 2026 and is enforced by the National Data Protection Agency (ANPD). <strong>Titles and summaries are machine-translated from Portuguese (DeepL) and may contain inaccuracies. Always check the original source before citing.</strong></p>
+        <p class="note">In Google Sheets, <code class="sheets-formula"></code> keeps a spreadsheet up to date.</p>
         <h2>Source status in the latest scan</h2>
       </div>
+      <p class="meta" id="status"></p>
       <table class="sources"><thead><tr><th data-i18n="col_fonte">Fonte</th><th data-i18n="col_situacao">Situação</th><th data-i18n="col_coletados">Coletados</th><th data-i18n="col_mantidos">Mantidos</th></tr></thead><tbody id="sources"></tbody></table>
     </section>
   </main>
 
-  <footer class="wrap foot" data-i18n="rodape">Projeto de pesquisa · FGV · atualização semanal via GitHub Actions</footer>
+  <footer class="wrap foot" data-i18n="rodape"></footer>
+  <div class="toast" id="toast" role="status" hidden></div>
   <script src="app.js"></script>
 </body>
 </html>

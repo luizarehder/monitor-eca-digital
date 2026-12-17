@@ -290,3 +290,44 @@ class CuradoriaTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RelatorioTest(unittest.TestCase):
+    def test_selecao_por_impacto_e_curadoria(self):
+        from monitor import relatorio
+        ini, fim = datetime(2026, 12, 11, 10, tzinfo=timezone.utc), datetime(2026, 12, 18, 10, tzinfo=timezone.utc)
+        dentro, fora = "2026-12-15T12:00:00+00:00", "2026-12-01T12:00:00+00:00"
+
+        def it(id_, rel, cat="regulamentacao", jur="brasil", quando=dentro, manual=False):
+            x = item(id_, f"Item {id_}")
+            x["coletado_em"] = quando
+            if manual:
+                x["manual"] = True
+            x["ia"] = {"relevancia": rel, "categoria": cat, "jurisdicao": jur, "temas": [], "resumo": "r",
+                       "por_que_importa": "p", "entidades": []}
+            return x
+
+        itens = [it("a", 5, "jurisprudencia"), it("b", 4), it("c", 3), it("d", 2), it("e", 4, quando=fora),
+                 it("f", 3, jur="reino_unido"), it("g", 1, "debate_publico", manual=True)]
+        sel = relatorio.selecionar(itens, ini, fim)
+        self.assertEqual([i["id"] for i in sel["destaques"]], ["a", "b", "g"])  # decisões primeiro
+        self.assertEqual([i["id"] for i in sel["internacional"]], ["f"])
+        self.assertEqual([i["id"] for i in sel["outros"]], ["c"])
+
+    def test_periodo_e_pdf_com_caracteres_estranhos(self):
+        from monitor import relatorio
+        self.assertEqual(relatorio.periodo_texto("2026-12-11T10:17:00+00:00", "2026-12-18T10:17:00+00:00", "pt"),
+                         "11 a 18 de dezembro de 2026")
+        self.assertEqual(relatorio.periodo_texto("2026-11-27T10:17:00+00:00", "2026-12-04T10:17:00+00:00", "en"),
+                         "November 27 – December 4, 2026")
+        x = item("k", "𝐒𝐨𝐧𝐢𝐚 fala sobre crianças & <regras> 🚸", resumo="Resumo com “aspas” e €.")
+        x["ia"]["categoria"] = "fiscalizacao"
+        rel = {"data": "2026-12-18", "inicio": "2026-12-11T10:00:00+00:00", "fim": "2026-12-18T10:00:00+00:00",
+               "panorama": "Parágrafo um.\nParágrafo dois.", "destaques": ["k"], "internacional": [], "outros": []}
+        with tempfile.TemporaryDirectory() as tmp:
+            destino = Path(tmp) / "r.pdf"
+            relatorio.pdf(rel, {"k": x}, "pt", destino)
+            primeiro = destino.read_bytes()
+            self.assertTrue(primeiro.startswith(b"%PDF"))
+            relatorio.pdf(rel, {"k": x}, "pt", destino)
+            self.assertEqual(primeiro, destino.read_bytes())  # determinístico: não gera commits à toa

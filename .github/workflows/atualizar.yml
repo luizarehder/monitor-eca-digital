@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 10 * * 5"   # toda sexta-feira às 07:17 (horário de Brasília)
   workflow_dispatch:          # permite rodar manualmente pela aba Actions
+    inputs:
+      relatorio:
+        description: "Gerar o relatório semanal nesta execução"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -29,7 +34,7 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Coletar, classificar, traduzir e publicar
+      - name: Coletar, classificar, traduzir, gerar relatório e publicar
         env:
           GITHUB_TOKEN: ${{ github.token }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -42,7 +47,14 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           BOLETIM_DE: ${{ secrets.BOLETIM_DE }}
           BOLETIM_PARA: ${{ secrets.BOLETIM_PARA }}
-        run: python -m monitor --abrir-issue
+          CLAUDE_MODEL_RELATORIO: ${{ vars.CLAUDE_MODEL_RELATORIO }}
+          GERAR_RELATORIO: ${{ github.event_name == 'schedule' || inputs.relatorio }}
+        run: |
+          if [ "$GERAR_RELATORIO" = "true" ]; then
+            python -m monitor --abrir-issue --relatorio
+          else
+            python -m monitor --abrir-issue
+          fi
 
       - name: Salvar resultados no repositório
         run: |

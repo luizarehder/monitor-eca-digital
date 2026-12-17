@@ -89,7 +89,7 @@ CONFIG = {
 
 
 class PipelineTest(unittest.TestCase):
-    def run_pipeline(self, docs: Path, client):
+    def run_pipeline(self, docs: Path, client, extra=("--relatorio",)):
         cfg = docs.parent / "sources.yaml"
         cfg.write_text(json.dumps(CONFIG))  # JSON é YAML válido
         with mock.patch.object(main_mod, "DOCS", docs), \
@@ -98,13 +98,14 @@ class PipelineTest(unittest.TestCase):
              mock.patch.object(fetch.requests, "get", side_effect=fake_get), \
              mock.patch.object(classify, "make_client", return_value=client), \
              mock.patch.dict("os.environ", {"SITE_URL": "https://exemplo.github.io/monitor"}):
-            main_mod.main(["--config", str(cfg), "--sem-email"])
+            main_mod.main(["--config", str(cfg), "--sem-email", *extra])
         return json.loads((docs / "data" / "itens.json").read_text())
 
     def test_full_run_and_rerun(self):
         with tempfile.TemporaryDirectory() as tmp:
             docs = Path(tmp) / "docs"
-            client = SimpleNamespace(messages=FakeMessages())
+            fake = FakeMessages()
+            client = SimpleNamespace(messages=fake, beta=SimpleNamespace(messages=fake))
             items = self.run_pipeline(docs, client)
 
             titles = [i["titulo"] for i in items]
@@ -118,7 +119,7 @@ class PipelineTest(unittest.TestCase):
             self.assertEqual(len(items), 4)
             self.assertTrue(all(i["ia"]["relevancia"] == 4 for i in items))
 
-            calls = client.messages.calls
+            calls = fake.calls
             self.assertEqual(calls[0]["model"], "claude-haiku-5-5")
             self.assertNotIn("fallbacks", calls[0])  # Haiku não aceita fallback do servidor
 
@@ -126,11 +127,18 @@ class PipelineTest(unittest.TestCase):
             self.assertEqual({s["fonte"]: s["status"] for s in status["fontes"]},
                              {"GN": "ok", "ANPD RSS": "ok", "Câmara": "ok", "Quebrada": "erro"})
 
-            digests = json.loads((docs / "data" / "boletins.json").read_text())
-            self.assertEqual(digests[0]["panorama"], "Panorama de teste.")
-            self.assertEqual(len(digests[0]["ids"]), 4)
-            md = (docs / "boletins" / f"{digests[0]['data']}.md").read_text()
-            self.assertIn("## Brasil · Regulamentação", md)
+            relatorios = json.loads((docs / "data" / "relatorios.json").read_text())
+            self.assertEqual(relatorios[0]["panorama"], "Panorama de teste.")
+            self.assertEqual(len(relatorios[0]["destaques"]), 4)  # impacto 4 => destaque
+            self.assertEqual(calls[-1]["model"], "claude-sonnet-5-5")  # panorama usa o modelo do relatório
+            base = docs / "relatorios" / relatorios[0]["data"]
+            md = Path(f"{base}-pt.md").read_text()
+            self.assertIn("## ANPD e regulamentação", md)
+            self.assertIn("Impacto prático:", md)
+            self.assertIn("## ANPD and regulation", Path(f"{base}-en.md").read_text())
+            for lang in ("pt", "en"):
+                self.assertTrue(Path(f"{base}-{lang}.pdf").read_bytes().startswith(b"%PDF"))
+                self.assertIn("border-left", Path(f"{base}-{lang}.html").read_text())
 
             csv_text = (docs / "data" / "eca_digital.csv").read_text(encoding="utf-8-sig")
             self.assertIn("verificacao_idade", csv_text)
@@ -138,7 +146,7 @@ class PipelineTest(unittest.TestCase):
 
             # Segunda execução: nada novo, nenhuma chamada extra à IA
             n_calls = len(calls)
-            items2 = self.run_pipeline(docs, client)
+            items2 = self.run_pipeline(docs, client, extra=())
             self.assertEqual(len(items2), 4)
             self.assertEqual(len(calls), n_calls)
 

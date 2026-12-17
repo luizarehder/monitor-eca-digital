@@ -5,6 +5,7 @@ Uso:
     python -m monitor --sem-ia        # só coleta, sem chamar a API do Claude
     python -m monitor --sem-email     # não envia e-mail
     python -m monitor --abrir-issue   # abre a issue de revisão da varredura (usado pelo GitHub Actions)
+    python -m monitor --relatorio     # gera o relatório semanal (usado na varredura de sexta)
 """
 
 from __future__ import annotations
@@ -19,7 +20,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from . import outputs
+from . import outputs, relatorio
 from .fetch import collect, title_key
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -30,7 +31,7 @@ OCULTOS_PATH = ROOT / "config" / "ocultos.json"
 
 # Limite de itens enviados à IA por execução (controle de custo).
 MAX_CLASSIFICAR = int(os.environ.get("MAX_CLASSIFICAR") or "500")
-# Relevância mínima (0–5) para entrar no boletim e no feed RSS.
+# Relevância mínima (0–5) para entrar no feed RSS (o feed usa MIN_RELEVANCIA + 1).
 MIN_RELEVANCIA = int(os.environ.get("MIN_RELEVANCIA") or "2")
 
 log = logging.getLogger("monitor")
@@ -54,6 +55,7 @@ def save_ocultos(ocultos: list[dict], path: Path | None = None) -> None:
 def traduzir(items: list[dict], data_dir: Path) -> str:
     """Traduz itens e panoramas pendentes. Retorna uma frase de situação para o status.json."""
     from .translate import TraducaoIndisponivel, Tradutor, pendentes, traduzir_boletins, traduzir_itens
+    from .relatorio import carregar, salvar
 
     try:
         tradutor = Tradutor()
@@ -62,11 +64,9 @@ def traduzir(items: list[dict], data_dir: Path) -> str:
         return f"indisponível: {exc}"
     try:
         n = traduzir_itens(items, tradutor)
-        boletins_path = data_dir / "boletins.json"
-        if boletins_path.exists():
-            boletins = json.loads(boletins_path.read_text(encoding="utf-8"))
-            if traduzir_boletins(boletins, tradutor):
-                boletins_path.write_text(json.dumps(boletins, ensure_ascii=False, indent=1), encoding="utf-8")
+        relatorios = carregar(data_dir)
+        if traduzir_boletins(relatorios, tradutor):  # panorama dos relatórios
+            salvar(data_dir, relatorios)
     except TraducaoIndisponivel as exc:
         log.warning("Tradução interrompida: %s", exc)
         return f"interrompida: {exc}"
@@ -91,6 +91,7 @@ def publicar(items: list[dict], docs: Path, status: dict) -> None:
     atual.update(status)
     atual["total"] = len(items)
     status_path.write_text(json.dumps(atual, ensure_ascii=False, indent=1), encoding="utf-8")
+    relatorio.renderizar(items, docs)
 
 
 # ───────────────────────── execução ─────────────────────────
@@ -101,13 +102,14 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--sem-email", action="store_true", help="não envia o boletim por e-mail")
     parser.add_argument("--sem-traducao", action="store_true", help="não chama o DeepL")
     parser.add_argument("--abrir-issue", action="store_true", help="abre a issue de revisão no GitHub")
+    parser.add_argument("--relatorio", action="store_true", help="gera o relatório semanal")
     parser.add_argument("--config", default=str(ROOT / "config" / "sources.yaml"))
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
 
     config = yaml.safe_load(Path(args.config).read_text(encoding="utf-8"))
     now = datetime.now(timezone.utc)
-    date_label = now.astimezone(ZoneInfo("America/Sao_Paulo")).date().isoformat()
+    date_label = now.astimezone(ZoneInfo("America/Sao_Paulo")).date().isoformat()  # usado na issue
 
     DATA.mkdir(parents=True, exist_ok=True)
 
@@ -135,11 +137,9 @@ def main(argv: list[str] | None = None) -> None:
 
     # 2. Classificação com IA (itens novos + pendentes de execuções anteriores)
     ia_status = "desativada"
-    overview = ""
     client = None
-    pending = []
     if not args.sem_ia:
-        from .classify import ClassificationUnavailable, classify_items, make_client, write_overview
+        from .classify import ClassificationUnavailable, classify_items, make_client
         pending = [i for i in items if not i.get("ia")][:MAX_CLASSIFICAR]
         try:
             client = make_client()
@@ -151,18 +151,8 @@ def main(argv: list[str] | None = None) -> None:
             log.warning("IA indisponível: %s", exc)
             client = None
 
-    # 3. Boletim: só com IA (sem classificação não há filtro de relevância).
-    digest = []
-    if client is not None:
-        digest = outputs.digest_items([i for i in pending if i.get("ia")], MIN_RELEVANCIA)
-    if digest:
-        overview = write_overview(client, digest, date_label)
-        outputs.save_digest(DOCS, date_label, overview, digest)
-        if not args.sem_email:
-            try:
-                outputs.send_email(date_label, overview, digest)
-            except Exception as exc:  # noqa: BLE001 — falha de e-mail não deve perder a coleta
-                log.error("Falha ao enviar e-mail: %s", exc)
+    # 3. Relatório semanal (destaques por impacto prático + panorama escrito pela IA)
+    registro = relatorio.gerar(items, client, now, DATA) if args.relatorio else None
 
     # 4. Tradução (depois da IA, para traduzir também os resumos)
     traducao_status = "desativada" if args.sem_traducao else traduzir(items, DATA)
@@ -171,11 +161,17 @@ def main(argv: list[str] | None = None) -> None:
     publicar(items, DOCS, {
         "atualizado_em": now.isoformat(),
         "novos": len(new_items),
-        "no_boletim": len(digest),
+        "relatorio": registro["data"] if registro else None,
         "ia": ia_status,
         "traducao": traducao_status,
         "fontes": report,
     })
+
+    if registro and not args.sem_email:
+        try:
+            relatorio.enviar_email(registro, items)
+        except Exception as exc:  # noqa: BLE001 — falha de e-mail não deve perder a coleta
+            log.error("Falha ao enviar e-mail: %s", exc)
 
     # 6. Issue de revisão da varredura
     if args.abrir_issue and new_items:

@@ -17,12 +17,12 @@ FALLBACK_MODELS = {"claude-opus-5-5", "claude-opus-5", "claude-fable-5-1", "clau
 BATCH_SIZE = 12
 
 CATEGORIAS = {
+    "jurisprudencia": "Decisões judiciais: liminares, sentenças, acórdãos e julgamentos de tribunais (STF, STJ, TJs, TRFs)",
+    "regulamentacao": "Atos da ANPD e de outros órgãos: guias, resoluções, notas técnicas, orientações, consultas públicas, decretos e portarias",
+    "fiscalizacao": "Fiscalização e sanções: processos, notificações, monitoramentos, multas, TACs e ações de ANPD, Senacon, Procon e Ministério Público",
     "legislacao": "Projetos de lei, tramitação, audiências e votações no Legislativo",
-    "regulamentacao": "Decretos, resoluções, guias, consultas públicas e normas infralegais (ANPD e outros órgãos)",
-    "fiscalizacao": "Fiscalização e sanções: processos, notificações, TACs, ações de ANPD, Senacon, Procon, MP",
-    "jurisprudencia": "Decisões e julgamentos de tribunais",
     "implementacao": "Adequação de empresas e plataformas (mudanças de produto, verificação de idade, políticas)",
-    "sociedade_civil_academia": "Estudos, pesquisas, notas técnicas, posicionamentos e eventos de organizações e academia",
+    "sociedade_civil_academia": "Estudos, pesquisas, notas técnicas, posicionamentos, materiais e eventos de organizações e academia",
     "debate_publico": "Reportagens gerais, artigos de opinião e debate público",
 }
 JURISDICOES = [
@@ -43,11 +43,19 @@ autoridade administrativa central para o ECA Digital.
 
 Você receberá uma lista de itens coletados automaticamente (título, veículo, trecho). Para cada item:
 
-1. relevancia (0 a 5): quão útil é para essa pesquisa.
-   5 = desenvolvimento normativo, regulatório ou judicial direto sobre o ECA Digital ou proteção de crianças online;
-   3 = notícia substantiva sobre o tema (ex.: adequação de plataformas, estudos relevantes, leis estrangeiras);
-   1 = menção tangencial; 0 = fora do tema (ex.: "ECA" em outro sentido, crimes comuns sem dimensão digital, \
-esportes, promoções). Seja rigorosa: falsos positivos de busca devem receber 0.
+1. relevancia (0 a 5): IMPACTO PRÁTICO na aplicação do ECA Digital, isto é, o quanto o item muda ou esclarece \
+o que empresas, autoridades, famílias e operadores do direito precisam fazer.
+   5 = ato com efeito direto na aplicação no Brasil: decisão judicial que aplica ou interpreta o ECA Digital ou a \
+proteção de crianças online; guia, resolução, nota técnica, orientação ou decreto da ANPD ou do governo; sanção, \
+processo de fiscalização ou prazo de adequação imposto a plataformas;
+   4 = passo concreto que vai afetar a aplicação: consulta pública aberta, PL aprovado em comissão ou plenário, \
+abertura de fiscalização ou monitoramento, mudança relevante anunciada por grande plataforma para se adequar;
+   3 = informação útil sem efeito imediato: estudos e pesquisas, posicionamentos de órgãos ou entidades, leis, \
+decisões e regulações estrangeiras relevantes para comparação;
+   2 = notícia geral ou opinião sobre o tema, sem fato novo; 1 = menção tangencial;
+   0 = fora do tema (ex.: "ECA" em outro sentido, crimes comuns sem dimensão digital, políticas sociais para \
+crianças sem relação com o ambiente digital, esportes, promoções). Seja rigorosa: falsos positivos de busca recebem 0.
+   Itens estrangeiros recebem no máximo 3, salvo se tiverem efeito direto no Brasil.
 2. categoria: uma de {json.dumps(CATEGORIAS, ensure_ascii=False)}
 3. jurisdicao: a jurisdição principal tratada.
 4. temas: de 1 a 3 temas da lista permitida.
@@ -55,7 +63,9 @@ esportes, promoções). Seja rigorosa: falsos positivos de busca devem receber 0
 (ex.: proposta, aprovado, em consulta, decidido). Mesmo se o item estiver em inglês ou espanhol, escreva em português. \
 Use apenas o que está no título e no trecho; não invente datas, números ou desdobramentos. Se a informação for \
 insuficiente, diga isso brevemente.
-6. por_que_importa: 1 frase sobre a relevância para quem estuda o ECA Digital (ou string vazia se relevancia <= 1).
+6. por_que_importa: 1 frase sobre o impacto prático: o que muda na aplicação do ECA Digital (obrigações, \
+prazos, interpretação, fiscalização) ou, para itens estrangeiros, o que serve de referência para o Brasil. \
+String vazia se relevancia <= 2.
 7. entidades: órgãos, empresas, tribunais, normas e pessoas centrais citadas (no máximo 6).
 
 Devolva um objeto para cada id recebido, mantendo o id exatamente igual."""
@@ -93,20 +103,22 @@ def make_client() -> anthropic.Anthropic:
     return anthropic.Anthropic(max_retries=4)
 
 
-def _call(client: anthropic.Anthropic, *, system: str, user: str, schema: dict | None, max_tokens: int):
+def _call(client: anthropic.Anthropic, *, system: str, user: str, schema: dict | None, max_tokens: int,
+          model: str | None = None):
+    model = model or MODEL
     kwargs = {}
     if schema is not None:
         kwargs["output_config"] = {"effort": "low", "format": {"type": "json_schema", "schema": schema}}
     else:
         kwargs["output_config"] = {"effort": "low"}
-    if MODEL in FALLBACK_MODELS:
+    if model in FALLBACK_MODELS:
         # Se o modelo principal recusar, a API tenta automaticamente um modelo alternativo.
         create = client.beta.messages.create
         kwargs.update(betas=["server-side-fallback-2026-07-01"], fallbacks="default")
     else:
         create = client.messages.create
     response = create(
-        model=MODEL,
+        model=model,
         max_tokens=max_tokens,
         cache_control={"type": "ephemeral"},
         system=system,
@@ -166,24 +178,31 @@ def classify_items(client: anthropic.Anthropic, items: list[dict]) -> int:
     return done
 
 
-def write_overview(client: anthropic.Anthropic, items: list[dict], date_label: str) -> str:
-    """Parágrafos de panorama para o boletim, a partir dos resumos já gerados."""
+# Modelo do panorama do relatório semanal: uma chamada por semana, então vale um modelo mais forte.
+MODELO_RELATORIO = os.environ.get("CLAUDE_MODEL_RELATORIO") or "claude-sonnet-5-5"
+
+
+def write_overview(client: anthropic.Anthropic, items: list[dict], periodo: str) -> str:
+    """Panorama do relatório semanal, a partir dos resumos já gerados."""
     if not items:
         return ""
     listing = "\n".join(
-        f"- [{i['ia']['categoria']} | {i['ia']['jurisdicao']} | relevância {i['ia']['relevancia']}] "
-        f"{i['titulo']} ({i['veiculo']}): {i['ia']['resumo']}"
+        f"- [{i['ia']['categoria']} | {i['ia']['jurisdicao']} | impacto {i['ia']['relevancia']}] "
+        f"{i['titulo']} ({i['veiculo']}): {i['ia']['resumo']} {i['ia'].get('por_que_importa', '')}"
         for i in items
     )
-    system = ("Você redige o boletim de monitoramento sobre o ECA Digital e a proteção de crianças e "
-              "adolescentes no ambiente digital para uma equipe de pesquisa da FGV.")
-    user = (f"Itens novos do boletim de {date_label}:\n{listing}\n\n"
-            "Escreva um panorama em português com 1 a 3 parágrafos curtos (no máximo 180 palavras no total): "
-            "comece pelos desenvolvimentos normativos, regulatórios e judiciais no Brasil, depois o cenário "
-            "internacional, se houver. Use só as informações acima, sem inventar fatos. Texto corrido, sem "
-            "títulos, listas ou markdown.")
-    try:
-        return _call(client, system=system, user=user, schema=None, max_tokens=4000).strip()
-    except (anthropic.APIStatusError, anthropic.APIConnectionError, RuntimeError) as exc:
-        log.warning("Panorama não gerado: %s", exc)
-        return ""
+    system = ("Você redige o relatório semanal de monitoramento do ECA Digital (Lei nº 15.211/2025) para uma "
+              "equipe de pesquisa da FGV e seus parceiros. O público é formado por juristas, pesquisadores e "
+              "organizações da sociedade civil.")
+    user = (f"Itens da semana ({periodo}):\n{listing}\n\n"
+            "Escreva um panorama em português com 2 ou 3 parágrafos curtos (no máximo 220 palavras no total). "
+            "Comece pelo que tem impacto prático na aplicação do ECA Digital no Brasil: decisões judiciais, atos "
+            "e orientações da ANPD e de outros órgãos, fiscalização. Depois o Legislativo e as plataformas, e por "
+            "fim o cenário internacional, se houver. Diga o que mudou e para quem. Use só as informações acima, "
+            "sem inventar fatos, datas ou números. Texto corrido, sem títulos, listas ou markdown.")
+    for modelo in dict.fromkeys([MODELO_RELATORIO, MODEL]):  # se o modelo do relatório falhar, tenta o padrão
+        try:
+            return _call(client, system=system, user=user, schema=None, max_tokens=4000, model=modelo).strip()
+        except (anthropic.APIStatusError, anthropic.APIConnectionError, RuntimeError) as exc:
+            log.warning("Panorama não gerado com %s: %s", modelo, exc)
+    return ""
