@@ -90,10 +90,10 @@
    "titulo": "Artificial Intelligence and Children's Rights: A Narrative Review of the Evidence",
    "autoria": "Jayadeva, S.; Livingstone, Sonia",
    "ano": 2026,
-   "categoria": "Outros",
-   "cat_ordem": "9",
-   "subcategoria": "",
-   "sub_ordem": "9",
+   "categoria": "Institucional",
+   "cat_ordem": "3",
+   "subcategoria": "Relatório de Pesquisa",
+   "sub_ordem": "3.2",
    "link": "https://www.digital-futures-for-children.net/our-work/ai-and-childrens-rights-narrative-review-of-evidence",
    "resumo": ""
   },
@@ -138,10 +138,10 @@
    "titulo": "ClassInd 2026: atualizações para pediatras, pais e responsáveis",
    "autoria": "Sociedade Brasileira de Pediatria (SBP). Grupo de Trabalho Saúde Digital",
    "ano": 2026,
-   "categoria": "Acadêmico",
-   "cat_ordem": "2",
-   "subcategoria": "Artigo científico",
-   "sub_ordem": "2.1",
+   "categoria": "Institucional",
+   "cat_ordem": "3",
+   "subcategoria": "Documento Institucional",
+   "sub_ordem": "3.1",
    "link": "https://www.sbp.com.br/classind-2026-atualizacoes-para-os-pediatraspais-e-responsaveis-ministerio-de-justica-e-seguranca-publica/",
    "resumo": "Documento da Sociedade Brasileira de Pediatria que atualiza pediatras, pais e responsáveis sobre a Classificação Indicativa após a Portaria MJSP nº 1.048/2025 e as normas de março de 2026 que incorporaram o ECA Digital, com destaque para produtos digitais e ferramentas de controle parental."
   },
@@ -150,10 +150,10 @@
    "titulo": "Co-ordinating the Use of Digital Tools at the School Level",
    "autoria": "Organização para a Cooperação e Desenvolvimento Econômico (OCDE)",
    "ano": 2026,
-   "categoria": "Acadêmico",
-   "cat_ordem": "2",
-   "subcategoria": "Working Paper",
-   "sub_ordem": "2.8",
+   "categoria": "Institucional",
+   "cat_ordem": "3",
+   "subcategoria": "Relatório Técnico",
+   "sub_ordem": "3.3",
    "link": "https://www.oecd.org/en/publications/co-ordinating-the-use-of-digital-tools-at-the-school-level_adacc4d1-en.html",
    "resumo": "Documento de trabalho da OCDE que revisa a literatura sobre a coordenação do uso de ferramentas digitais nas escolas e os diferentes papéis de coordenação de TIC. Destaca a complexidade crescente dessa função e os apoios estruturais que aumentam a eficácia dos coordenadores."
   },
@@ -356,8 +356,8 @@
    "ano": 2026,
    "categoria": "Acadêmico",
    "cat_ordem": "2",
-   "subcategoria": "Artigo científico",
-   "sub_ordem": "2.1",
+   "subcategoria": "Capítulo de Livro",
+   "sub_ordem": "2.3",
    "link": "https://kuleuven.limo.libis.be/discovery/fulldisplay?docid=lirias4408617&context=SearchWebhook&vid=32KUL_KUL:Lirias&lang=en&search_scope=lirias_profile&adaptor=SearchWebhook&tab=LIRIAS&query=any,contains,LIRIAS4408617&offset=0",
    "resumo": "Texto que discute a interseção entre o ECA Digital e a LGPD, tratando a proteção de dados pessoais como eixo da tutela dos direitos digitais de crianças e adolescentes. Destaca que modelos de negócio baseados em engajamento e o uso de dados para recomendação e publicidade intensificam riscos como aliciamento, exploração sexual e bullying."
   },
@@ -384,18 +384,6 @@
    "sub_ordem": "3.1",
    "link": "https://www.ibira.net/eca-digital-o-que-esta-definido-e-o-que-ainda-esta-em-aberto",
    "resumo": "Painel do IBIRA que organiza por temas as obrigações do ECA Digital e indica, para cada uma, se tem aplicação imediata pela lei, se foi detalhada pelo Decreto nº 12.880/2026 ou se ainda aguarda regulamentação."
-  },
-  {
-   "id": "43",
-   "titulo": "ECA Digital: Policy Forum",
-   "autoria": "Instituto de Tecnologia e Sociedade do Rio de Janeiro (ITS Rio)",
-   "ano": 2026,
-   "categoria": "Institucional",
-   "cat_ordem": "3",
-   "subcategoria": "Relatório Técnico",
-   "sub_ordem": "3.3",
-   "link": "https://itsrio.org/pt/publicacoes/relatorio-a-implementacao-do-eca-digital-no-brasil-e-a-protecao-online-de-criancas-e-adolescentes/",
-   "resumo": "Relatório do Policy Forum do ITS Rio, que reuniu governo, empresas, academia e sociedade civil para discutir a implementação do ECA Digital. Aponta que a proteção efetiva depende tanto de educação e conscientização quanto da capacidade do Estado de aplicar e acompanhar as novas regras."
   },
   {
    "id": "120",
@@ -531,7 +519,7 @@
   },
   {
    "id": "26",
-   "titulo": "No Wishes for Kids in Brazil: The Repercussions of Law 15.211 in Genshin Impact",
+   "titulo": "No Wishes for Kids in Brazil: The Repercussions of Law 15:111 in Genshin Impact",
    "autoria": "Kurtz, Gabriela Birnfeld; Freitas, Camila; Lima, Leandro",
    "ano": 2026,
    "categoria": "Acadêmico",
@@ -642,10 +630,10 @@
    "titulo": "Pontuação 0,12: vidas jovens como riscos estatísticos aceitáveis para o Discord",
    "autoria": "Bertolozzi, Thayla Bicalho",
    "ano": 2026,
-   "categoria": "Acadêmico",
-   "cat_ordem": "2",
-   "subcategoria": "Artigo científico",
-   "sub_ordem": "2.1",
+   "categoria": "Mídia",
+   "cat_ordem": "4",
+   "subcategoria": "Artigo de jornal/opinião",
+   "sub_ordem": "4.1",
    "link": "https://jornal.usp.br/artigos/pontuacao-012-vidas-jovens-como-riscos-estatisticos-aceitaveis-para-o-discord/",
    "resumo": "Artigo de opinião sobre a morte de uma adolescente de 13 anos em Naviraí (MS) após transmissões no Discord e a decisão da ANPD que suspendeu o recurso Go Live no Brasil. Discute os limites da moderação automatizada de transmissões ao vivo, a pontuação de risco de 0,12 atribuída ao caso e a responsabilização das plataformas."
   },
@@ -666,10 +654,10 @@
    "titulo": "Práticas Pediátricas na Era Digital: uso ético, legal e responsável da imagem, das informações e dos dados digitais de crianças e adolescentes",
    "autoria": "Sociedade Brasileira de Pediatria (SBP). Grupo de Trabalho Saúde Digital",
    "ano": 2026,
-   "categoria": "Acadêmico",
-   "cat_ordem": "2",
-   "subcategoria": "Artigo científico",
-   "sub_ordem": "2.1",
+   "categoria": "Institucional",
+   "cat_ordem": "3",
+   "subcategoria": "Documento Institucional",
+   "sub_ordem": "3.1",
    "link": "https://www.sbp.com.br/praticas-pediatricas-na-era-digital-uso-etico-legal-e-responsavel-da-imagem-das-informacoes-e-dos-dados-digitais-de-criancas-e-adolescentes/",
    "resumo": "Documento do Grupo de Trabalho Saúde Digital da Sociedade Brasileira de Pediatria sobre o uso ético e legal da imagem, das informações e dos dados de crianças e adolescentes na prática pediátrica. Alerta para a falsa percepção de anonimização em relatos clínicos e para o sharenting médico."
   },
@@ -1034,18 +1022,6 @@
    "resumo": ""
   },
   {
-   "id": "82",
-   "titulo": "Early Adultization: A Critical Narrative Review of a Multifactorial Phenomenon in Childhood and Adolescence",
-   "autoria": "Bonilha, Giulia et al.",
-   "ano": 2025,
-   "categoria": "Acadêmico",
-   "cat_ordem": "2",
-   "subcategoria": "Artigo científico",
-   "sub_ordem": "2.1",
-   "link": "https://periodicos.newsciencepubl.com/editoraimpacto/pt_BR/article/view/8999",
-   "resumo": "Versão em inglês da revisão narrativa crítica sobre adultização precoce de crianças e adolescentes, baseada em literatura de 1980 a 2025. Associa o fenômeno a ansiedade, depressão, transtornos alimentares e maior risco de suicídio e defende políticas públicas, regulação da mídia e da indústria de cosméticos e educação familiar."
-  },
-  {
    "id": "10",
    "titulo": "ECA Digital e cultura de direitos digitais",
    "autoria": "Zanatta, Rafael A. F.",
@@ -1247,7 +1223,7 @@
    "subcategoria": "Artigo científico",
    "sub_ordem": "2.1",
    "link": "https://faacz.com.br/portal/wp-content/uploads/2025/12/INFANCIA-MIDIA-E-DIREITOS-UMA-ANALISE-DA-RESPONSABILIDADE-CIVIL-DOS-PAIS-NA-EXPOSICAO-MIDIATICA-DE-CRIANCAS-E-ADOLESCENTES.pdf",
-   "resumo": "Artigo que analisa o trabalho infantil no Brasil sob perspectiva histórica, social e jurídica, com base na Constituição, no ECA e nas Convenções nº 138 e nº 182 da OIT, e avalia se as políticas e normas vigentes bastam para garantir o desenvolvimento e a dignidade de crianças e adolescentes."
+   "resumo": "Artigo que analisa o trabalho infantil no Brasil sob as perspectivas histórica, social e jurídica, com base na Constituição, no ECA e nas Convenções nº 138 e nº 182 da OIT, e discute a responsabilidade civil dos pais na exposição midiática de crianças e adolescentes. Avalia se as normas e políticas vigentes bastam para garantir a proteção integral."
   },
   {
    "id": "187",
@@ -1526,18 +1502,6 @@
    "resumo": "Relatório do Comitê Consultivo criado pela Portaria MJSP nº 924/2025 para propor metodologia e fluxo centralizado de recepção de denúncias de crimes digitais contra crianças e adolescentes. Como o ECA Digital foi aprovado durante os trabalhos (maio a novembro de 2025), o documento enfatiza as medidas necessárias para regulamentar e implementar a lei."
   },
   {
-   "id": "36",
-   "titulo": "Relatório do Comitê Consultivo para Formulação de Proposta de Metodologia e Fluxo Centralizado de Recepção de Denúncias de Crimes Digitais contra Crianças e Adolescentes",
-   "autoria": "Ministério da Justiça e Segurança Pública (MJSP)",
-   "ano": 2025,
-   "categoria": "Institucional",
-   "cat_ordem": "3",
-   "subcategoria": "Documento Institucional",
-   "sub_ordem": "3.1",
-   "link": "https://www.gov.br/mj/pt-br/assuntos/arquivos-imprensa/sedigi/relatorio_comite_denuncia.pdf",
-   "resumo": "Relatório do Comitê Consultivo do MJSP que propõe um fluxo centralizado e um centro nacional de triagem para denúncias de crimes digitais contra crianças e adolescentes, articulando ECA Digital, canais de denúncia e cooperação interinstitucional."
-  },
-  {
    "id": "102",
    "titulo": "Responsabilidade das plataformas e democracia digital: os direitos fundamentais da infância",
    "autoria": "Paula, Bruna Souza et al.",
@@ -1698,10 +1662,10 @@
    "titulo": "Influencers mirins: um estudo sobre trabalho infantil nas redes sociais",
    "autoria": "Nicchio, Luiza et al.",
    "ano": 2024,
-   "categoria": "Acadêmico",
-   "cat_ordem": "2",
-   "subcategoria": "Artigo científico",
-   "sub_ordem": "2.1",
+   "categoria": "Institucional",
+   "cat_ordem": "3",
+   "subcategoria": "Policy Paper",
+   "sub_ordem": "3.4",
    "link": "https://direitosp.fgv.br/sites/default/files/arquivos/policy-paper_0.pdf",
    "resumo": "Policy paper que investiga se a atividade de influenciadores mirins menores de 12 anos configura trabalho e se seria permitida pelo ordenamento jurídico. Analisa o cenário normativo e as violações de direitos envolvidas, com o objetivo de subsidiar legisladores."
   },
@@ -1875,7 +1839,7 @@
   },
   {
    "id": "19",
-   "titulo": "O dever geral de cuidado das plataformas no tratamento de dados pessoais de crianças e adolescentes: considerações a partir da LGPD",
+   "titulo": "Dever geral de cuidado das plataformas diante de crianças e adolescentes",
    "autoria": "Frazão, Ana",
    "ano": 2020,
    "categoria": "Institucional",

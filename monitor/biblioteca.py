@@ -3,7 +3,8 @@
 Uso: python -m monitor.biblioteca caminho/da/planilha.xlsx
 
 A planilha segue o modelo do levantamento: colunas ID, Title, Categoria, Subcategoria, Autoria, Ano,
-Link e Resumo, com o cabeçalho na linha 4. Categorias e subcategorias vêm numeradas ("2.1. Artigo
+Link e Resumo, com o cabeçalho na linha 4. Células marcadas com [TBD] (pendentes de conferência) entram no site
+sem a marca; um resumo só com [TBD] fica vazio. Categorias e subcategorias vêm numeradas ("2.1. Artigo
 científico"); a numeração é usada só para ordenar.
 """
 from __future__ import annotations
@@ -21,7 +22,10 @@ COLUNAS = {"id": "id", "title": "titulo", "titulo": "titulo", "título": "titulo
 
 
 def _limpo(v) -> str:
-    return re.sub(r"\s+", " ", str(v)).strip() if v is not None else ""
+    """Texto sem espaços extras e sem as marcas [TBD] de pendência da planilha."""
+    if v is None:
+        return ""
+    return re.sub(r"\s+", " ", str(v).replace("[TBD]", "")).strip()
 
 
 def _rotulo(v: str) -> tuple[str, str]:
