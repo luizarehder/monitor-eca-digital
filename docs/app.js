@@ -7,7 +7,7 @@ const L = {
     titulo: "Monitor ECA Digital",
     subtitulo: "Decisões, atos da ANPD, projetos de lei, estudos e notícias sobre a Lei nº 15.211/2025 e a proteção de crianças e adolescentes no ambiente digital.",
     v_monitor: "Monitor", v_sobre: "Sobre e dados",
-    busca: "Buscar por palavra, órgão, empresa ou tribunal", mais_filtros: "Mais filtros", mostrar_mais: "Mostrar mais",
+    busca: "Buscar no monitor", mais_filtros: "Mais filtros", mostrar_mais: "Mostrar mais",
     periodos: [["7", "Últimos 7 dias"], ["30", "Últimos 30 dias"], ["90", "Últimos 90 dias"], ["365", "Últimos 12 meses"], ["", "Todo o período"]],
     todos_temas: "Todos os temas", todos_grupos: "Todos os tipos de fonte",
     rels: [["2", "Impacto 2 ou mais"], ["4", "Só impacto alto (4 e 5)"], ["0", "Tudo, inclusive fora do tema"]],
@@ -17,6 +17,10 @@ const L = {
     traducao_auto: "tradução automática", assinatura: "requer assinatura",
     col_fonte: "Fonte", col_situacao: "Situação", col_coletados: "Coletados", col_mantidos: "Mantidos", erro: "erro",
     status: (d, total) => `Última varredura em ${d}. ${total} itens na base.`,
+    como_ler: "Como ler", curadoria_rot: "Curadoria", assinatura_rot: "requer assinatura",
+    leg_impacto: "Impacto prático na aplicação do ECA Digital, de 0 a 5. Decisões judiciais e atos da ANPD ficam no topo.",
+    leg_curadoria: "incluído manualmente na revisão.", leg_assinatura: "o link continua disponível.",
+    baixar_csv: "Baixar planilha (CSV)", assinar_rss: "Assinar o feed RSS", titulo_fontes: "Situação das fontes na última varredura",
     rodape: "Monitor ECA Digital, por Luiza Rehder. Atualização semanal.",
     botao_lang: "English", aviso_mt: "",
     meses: ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"],
@@ -26,7 +30,7 @@ const L = {
     titulo: "ECA Digital Monitor",
     subtitulo: "Court decisions, ANPD guidance, bills, studies and news on Brazil's Digital Statute for Children and Adolescents (Law 15.211/2025) and child online safety.",
     v_monitor: "Monitor", v_sobre: "About & data",
-    busca: "Search by keyword, agency, company or court", mais_filtros: "More filters", mostrar_mais: "Show more",
+    busca: "Search the monitor", mais_filtros: "More filters", mostrar_mais: "Show more",
     periodos: [["7", "Last 7 days"], ["30", "Last 30 days"], ["90", "Last 90 days"], ["365", "Last 12 months"], ["", "All time"]],
     todos_temas: "All topics", todos_grupos: "All source types",
     rels: [["2", "Impact 2 or higher"], ["4", "High impact only (4 and 5)"], ["0", "Everything, including off-topic"]],
@@ -36,6 +40,10 @@ const L = {
     traducao_auto: "machine translation", assinatura: "subscription required",
     col_fonte: "Source", col_situacao: "Status", col_coletados: "Collected", col_mantidos: "Kept", erro: "error",
     status: (d, total) => `Latest scan on ${d}. ${total} items in the dataset.`,
+    como_ler: "How to read", curadoria_rot: "Curated", assinatura_rot: "subscription required",
+    leg_impacto: "Practical impact on how ECA Digital is applied, from 0 to 5. Court decisions and ANPD acts rank highest.",
+    leg_curadoria: "added by hand during review.", leg_assinatura: "the link is still provided.",
+    baixar_csv: "Download spreadsheet (CSV)", assinar_rss: "Subscribe to the RSS feed", titulo_fontes: "Source status in the latest scan",
     rodape: "ECA Digital Monitor, by Luiza Rehder. Updated weekly.",
     botao_lang: "Português",
     aviso_mt: "Titles and summaries on this page are machine-translated from Portuguese and may contain inaccuracies.",
@@ -271,6 +279,8 @@ function setTab(key, { focus } = {}) {
 function renderStatus() {
   const st = STATUS;
   $("status").textContent = st ? T("status")(fmtDate(st.atualizado_em), st.total) : "";
+  $("side-status").textContent = $("status").textContent;
+  $("side-rss").href = LANG === "en" ? "feed-en.xml" : "feed.xml";
   $("sources").innerHTML = (st?.fontes || []).map((s) => `<tr>
     <td>${esc(s.fonte)}</td>
     <td class="${s.status === "erro" ? "err" : ""}" title="${esc(s.detalhe || "")}">${s.status === "erro" ? esc(T("erro")) : "ok"}</td>

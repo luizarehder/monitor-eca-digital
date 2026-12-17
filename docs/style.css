@@ -63,7 +63,7 @@ body {
   color: var(--ink);
   font: 16px/1.55 var(--sans);
 }
-.wrap { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+.wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
 a { color: var(--link); }
 :focus-visible { outline: 3px solid var(--link); outline-offset: 2px; border-radius: 3px; }
 [hidden] { display: none !important; }
@@ -75,7 +75,7 @@ a { color: var(--link); }
   font-family: var(--serif); font-weight: 600; font-size: clamp(1.8rem, 4.2vw, 2.6rem);
   line-height: 1.05; letter-spacing: -0.015em; margin: 0;
 }
-.tagline { margin: 8px 0 0; color: var(--muted); max-width: 62ch; font-size: 0.98rem; }
+.tagline { margin: 8px 0 0; color: var(--muted); max-width: 70ch; font-size: 0.98rem; }
 .lang {
   flex: none; font: 600 0.85rem var(--sans); color: var(--link); background: transparent; cursor: pointer;
   border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px;
@@ -133,14 +133,14 @@ main.wrap { padding-top: 22px; padding-bottom: 48px; }
 .sheet-title { font: 600 1.25rem/1.25 var(--serif); color: var(--active, var(--ink)); margin: 0 0 4px; }
 .sheet-intro { margin: 0 0 16px; color: var(--muted); max-width: 70ch; font-size: 0.95rem; }
 
-.filters { display: grid; grid-template-columns: 1fr 190px; gap: 8px; align-items: start; }
+.filters { display: grid; grid-template-columns: 1fr; gap: 8px; align-items: start; }
 .filters input, .filters select {
   width: 100%; padding: 9px 11px; font: 0.92rem var(--sans); color: var(--ink);
   background: var(--sheet); border: 1px solid var(--line); border-radius: 6px;
 }
 .more-filters { grid-column: 1 / -1; font-size: 0.88rem; }
 .more-filters summary { cursor: pointer; color: var(--link); font-weight: 600; width: max-content; }
-.more-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; margin-top: 8px; }
+.more-grid { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 8px; }
 .count { color: var(--muted); font-size: 0.85rem; margin: 18px 0 4px; }
 
 /* ───────── itens ───────── */
@@ -258,3 +258,35 @@ html.pastel .binder-sheet::before { background: var(--active-s); height: 8px; }
 html.pastel .entry::before { background: var(--cs); width: 5px; }
 html.pastel .why { background: color-mix(in srgb, var(--cs) 50%, var(--sheet)); }
 html.pastel .sheet-title { color: var(--ink); }
+
+
+/* ───────── duas colunas: lista à esquerda, busca e legenda à direita ───────── */
+.binder-sheet { display: grid; grid-template-columns: minmax(0, 1fr) 290px; column-gap: 44px; align-items: start; }
+.sheet-head { grid-column: 1; }
+.main-col { grid-column: 1; min-width: 0; }
+.side { grid-column: 2; grid-row: 1 / span 2; position: sticky; top: 16px; display: grid; gap: 14px; }
+.side-box { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; background: var(--sheet); }
+.side-box h3 { font: 600 0.95rem var(--serif); margin: 0 0 8px; }
+.legend { font-size: 0.82rem; color: var(--muted); margin: 0 0 8px; line-height: 1.45; }
+.legend:last-child { margin-bottom: 0; }
+.legend .impact { --c: var(--c-anpd); margin-right: 2px; vertical-align: 1px; }
+.legend .paywall { margin-left: 0; }
+.side-meta { font-size: 0.8rem; color: var(--muted); margin: 0 0 8px; }
+.side-links { display: grid; gap: 4px; margin: 0; font-size: 0.85rem; font-weight: 600; }
+.count { margin-top: 0; }
+.entries .entry h3, .entries .sum, .entries .why { max-width: 82ch; }
+
+.about:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) 340px; column-gap: 48px; align-items: start; max-width: none; }
+.about-main { max-width: 84ch; }
+.about-side { position: sticky; top: 16px; }
+.about-side h2 { margin-top: 0; font-size: 1.1rem; }
+.table-wrap { overflow-x: auto; }
+
+@media (max-width: 900px) {
+  .binder-sheet { display: block; }
+  .side { position: static; margin: 4px 0 16px; }
+  .side-box:not(.side-data) { display: none; }  /* no celular a legenda sai para não empurrar a lista */
+  .side-data { display: none; }
+  .about:not([hidden]) { display: block; }
+  .about-side { position: static; margin-top: 24px; }
+}
