@@ -1,100 +1,5 @@
 [
  {
-  "id": "0c684149a1acaa53",
-  "titulo": "Câmara aprova projeto que autoriza habilitação para adolescentes com menos de 18 anos",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZm1GaGpBbFZrTFZVYmxrSVA2N1lxWkQtTzU1TkEzZFRsQy1ORGpKODJENUpSQVJxRVRibnB1bF84dHhUaE5wMkUxNGJGWVhrRFp2WHd6WFJsTXZzc3MyLUFZdUQtMDFJNTdiX0ExUkdiRE9xaVAyMDI2eDlxTnJ5VnFOUFhTN1hHcXljckE5NXVjUENHbHY3MjNwUFdVc2l4alNZQlZHZVJicjRWWWNGRGNBekpqbEhYeG1ra3pwQ1VoNHlacUx2ZUd5c2ExTkpieDY2djVDSW1fem5FVDFTQXctaHZpcHM?oc=5",
-  "veiculo": "Portal da Câmara dos Deputados",
-  "fonte": "Agência Câmara",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-17T10:30:00+00:00",
-  "coletado_em": "2026-12-17T14:41:55.553213+00:00",
-  "en": {
-   "titulo": "House of Representatives Approves Bill Authorizing Driver's Licenses for Teenagers Under 18"
-  },
-  "trad_hash": "01fe1ee62230",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "A Câmara dos Deputados aprovou projeto que autoriza habilitação para adolescentes menores de 18 anos. O tema não tem relação com o ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Câmara dos Deputados"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
-  "id": "b2f997254725741c",
-  "titulo": "Prioridade no Minha Casa a famílias que tenham crianças com câncer vai à sanção",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVlNPRXoxeVNDa0xPTklyYkhWSXBudFN0MFhldDZqeFVRaG1ydTc3aEF1VE4zOEpDVWF2VUt2V3BrUHQ5ZDBwR2ZYNE9fYXVVSFp1c2RTWFVYN3pCLTJRTHZ1OEpNWWtTTVJadmE1WEhpYzBkR0EycWhyeVBDaE1GWlZrSmUtVVkxcV8wRGVMeVBLem9Ldk9QZHlsdE1ZZmNEajNGTGxwb1lhcnAxR2t4Z2hrYUNWNnRUbzlBWVhCYVM0dXU5NjdOblJKZw?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-17T03:51:48+00:00",
-  "coletado_em": "2026-12-17T14:41:55.553213+00:00",
-  "en": {
-   "titulo": "Bill granting priority in the “Minha Casa” program to families with children who have cancer is set to be signed into law"
-  },
-  "trad_hash": "575beb5d2728",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Projeto que dá prioridade no Minha Casa, Minha Vida a famílias com crianças com câncer foi enviado à sanção. Não há relação com o ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal",
-    "Minha Casa, Minha Vida"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
-  "id": "e8c7460a376908ff",
-  "titulo": "Prioridade no Minha Casa, Minha Vida para famílias que tenham crianças com câncer vai à sanção",
-  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeHlOU0VPa0RIbEZGeGhrVXpONHFFaGRHV25TczdPU3k1NjZYSmwtU3BQQk91bk1hOEN0enVoZ0VzcWJXV3FuTzU2R1BURzJENnJMVm5aNVZUNEg4a3lScnhuNjJIUWNKeFlYVFlrV1U3NWdQSkNwYVhnT1dMRkdZWnZSNXQ0Y0FUQ2dZR2FyZ25sSlVIcTdGMHQ4VGFyOUxsUGl6YjlxRWtEQzlLOHF3VTRYNGRnc19fVWhfbzhfVkZBZjNvc04xMldyMU1BM1BuOXlmRERCNkM3YVZiV3FVQVlueW8?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-17T03:50:00+00:00",
-  "coletado_em": "2026-12-17T14:41:55.553213+00:00",
-  "en": {
-   "titulo": "Priority in the “Minha Casa, Minha Vida” program for families with children who have cancer is set to be signed into law"
-  },
-  "trad_hash": "2604b04a74c1",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Projeto que dá prioridade no Minha Casa, Minha Vida a famílias com crianças com câncer foi enviado à sanção. Não há relação com o ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal",
-    "Minha Casa, Minha Vida"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
   "id": "cb836b6e24cb0c70",
   "titulo": "FTC Finalizes Changes To The Children's Online Privacy Protection Rule",
   "url": "https://www.legal500.com/intelligence/united-states/privacy/ftc-finalizes-changes-to-the-children's-online-privacy-protection-rule",
@@ -259,37 +164,6 @@
   "oficial": true
  },
  {
-  "id": "020d785576340d50",
-  "titulo": "Novas regras para concessão de comenda pela alfabetização infantil avançam",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWDh3UDlNeFN3MGh3RXl0TExpMUZjck5XdEQtOGdza016MHlxb05NRUw3NEZib0tDNVBlZHpEaWJhWDRUaW5veWlMQ0ZIOXdRc1RoUmNqSlBicFFQZjZSb2JUN01xY0hzUDd2UkdlU1B5YkdLNXdSVmgxU01sTEcyWDNCaVhzdlBiY3BSMmcwbWV1TTF6M21rWDVHUkYyUXlva1MxdTdYdWhDSU1xQkw5MFFjbjEtOUgwZnJxTVR3eDVPeTVHM253R2pCdw?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-16T18:26:38+00:00",
-  "coletado_em": "2026-12-16T19:55:05.825399+00:00",
-  "en": {
-   "titulo": "New rules for awarding commendations for children's literacy move forward"
-  },
-  "trad_hash": "4cd7f5da431a",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Avançam no Senado novas regras para concessão de comenda pela alfabetização infantil. Não há relação com o ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
   "id": "2d7e360c7f8ac0bb",
   "titulo": "Projeto exige autorização para conteúdos comerciais com menores na internet",
   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/projeto-exige-autorizacao-para-conteudos-comerciais-com-menores-na-internet",
@@ -434,37 +308,6 @@
     "outro"
    ],
    "resumo": "Reportagem da Agência Senado trata de maior proteção para crianças na atuação na internet. O trecho disponível é insuficiente para identificar o projeto ou ato específico.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
-  "id": "3b09315bdd4f6db4",
-  "titulo": "Salas de aula podem ganhar acervos de livros infantis",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMW9XX2NYck9yeUM5aWdCODIxNmFyb01rTDcwM2p1VFVQczQ4Zzg4LWtRa3N6TzBNcXF0X0FFODZOam5weE5zVlFsUnNvcUdSQm9tSEdHeVhFVUZJQm40VWhCN0tfZmVrZXZvaENnVkVxZTZWYzEtSmRBc2o4UVJzOW45LXBzc2t5NlJGUXJMVE1aSWZkbU1mVE5NX0IwNFUta09ubDRlUThtLVdN?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-16T17:19:00+00:00",
-  "coletado_em": "2026-12-16T19:55:05.825399+00:00",
-  "en": {
-   "titulo": "Classrooms May Receive Collections of Children's Books"
-  },
-  "trad_hash": "8ce6b478dca0",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "debate_publico",
-   "jurisdicao": "brasil",
-   "temas": [
-    "educacao_escolas"
-   ],
-   "resumo": "Notícia do Senado sobre acervos de livros infantis para salas de aula. Não há relação com o ambiente digital.",
    "por_que_importa": "",
    "entidades": [
     "Senado Federal"
@@ -840,74 +683,6 @@
   "leitura": {
    "status": "sem_texto",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": true
- },
- {
-  "id": "e7f8e4aa1ac14e37",
-  "titulo": "Comissão pode votar relatório sobre violência sexual contra crianças e adolescentes",
-  "url": "https://www.camara.leg.br/noticias/1329196-comissao-pode-votar-relatorio-sobre-violencia-sexual-contra-criancas-e-adolescentes",
-  "veiculo": "Portal da Câmara dos Deputados",
-  "fonte": "Agência Câmara",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-14T17:55:00+00:00",
-  "coletado_em": "2026-12-15T07:39:21.488089+00:00",
-  "en": {
-   "titulo": "Committee May Vote on Report on Sexual Violence Against Children and Adolescents"
-  },
-  "trad_hash": "a35f275d70e4",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Comissão especial da Câmara dos Deputados, criada em maio, reúne-se para votar relatório do deputado Fernando Rodolfo sobre prevenção e enfrentamento da violência sexual infantojuvenil. O tema não trata do ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Câmara dos Deputados",
-    "Fernando Rodolfo"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWXVvVDQ4UHpMTEVmc1VSdi04djlMSHVJRWpCa2ZHellfYjNlT1RHbk92UUY3ang0eTdvUWlVd3RXajVGQUtIdjdEekZJZjZkVXN6Vy1CSVJTVGhoUlBmRXpSVTJRcFFDNFJRNkZqTGZGclN0QmE5bWhXMVFnbnN5R2Nxam1ZWFZDVzVvT1NPaWxkQkVxZzJ5dUMzOWJLdV9xN2huQkZ2WlFWcVA4eUtPOVBvNUNJNnVLRnZqTEFRYzN3TTVj?oc=5",
-  "leitura": {
-   "status": "ok",
-   "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": true
- },
- {
-  "id": "a30267f968cc28d6",
-  "titulo": "Menores de 16 anos poderão viajar ao lado de responsável sem custo",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQmp6YktLWWZ1M1dWOTR2anJJaWdyNGxabjkxbGY4blNIcHRSaG9nSkdHWUQ1RzhhSlNzaERQRHFqUTZMNHJOTWZSR180NnFwbDctQUplOWlqX003bW9BRU9yZ1gxRGxZS0xpaG9kNjh5TVR6TDRFWWowek9pQnFPYms5bzdneFd5Z3NrNkU2M2t0YlNQa2h4UnJPcGMxWUFQTzFXMy1yd3lEV3VaU0dsY01UT3Y3MDhGWW5BX213?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-14T15:17:00+00:00",
-  "coletado_em": "2026-12-15T07:39:21.488089+00:00",
-  "en": {
-   "titulo": "Children under 16 may travel with a guardian at no cost"
-  },
-  "trad_hash": "2ea1d728fb23",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Projeto sobre viagem de menores de 16 anos acompanhados de responsável sem custo, sem relação com o ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal"
-   ],
-   "modelo": "claude-haiku-5-5"
   },
   "oficial": true
  },
@@ -1650,37 +1425,6 @@
   "oficial": false
  },
  {
-  "id": "ff79b9d4d86fa070",
-  "titulo": "Projeto garante a menores de 16 anos assento ao lado do responsável em voos — Senado Notícias",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbEdibkxyUlNTY3l5UXRNUUlCaHZZNGN0cXZyaTEwU3ZVdXFPbUZsMmc3TzBtTFEwT1ZnZzZibUw2V1lDV3FLNU9waGlYQ2xqc1U5a0QzTVJVaC1jbzFSbmVOZF95dzAyY09Tc1VaR0p0Q1JRMFYzVGN5NHgydlJOeWV2RzZsX21qblNsYkI0QWtKMmF4SGxySUozTDFLUUxjTEJ5bEpCeDZURUxJbDNtZC13NFRRMkZkTHVRRVp3SFB0YlVIeGJzWnIzRks?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-09T20:26:10+00:00",
-  "coletado_em": "2026-12-10T00:54:18.472333+00:00",
-  "en": {
-   "titulo": "Bill Guarantees Children Under 16 a Seat Next to Their Guardian on Flights — Senate News"
-  },
-  "trad_hash": "315634b5f8de",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Projeto no Senado que garante a menores de 16 anos assento ao lado do responsável em voos. Não tem relação com o ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
   "id": "9b903abb03c058d8",
   "titulo": "STJ sedia encontro internacional pela proteção de crianças e adolescentes no ambiente digital",
   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTS1LZnNScjdsSWNCcDEwV1phWEpXTnN4ZEFHRXh3S2lEUjhQTDdWLWltQzFiamRfWXlkSl9OOFRkdlJibThoZjFqVThETFFKQ2N6VkVOV1h6YUo3VGZlYlpVdFNIMkRPM010SWw0ZVpmbnY5aTA4enJpMkc1RmgwWWhybzNIUkhtZVRCS3FDeTVEN0ZTeEhBWGVQSmNpcm13Wm45UjBEb2RzYTI4UDd0WXI3VFFkTzRUSWhMdTEyWVNEc1k5cVBWa0FyaDlNdzhtMHh1NmFoQWtsUFRDdlF6Y2x6NWlaRVlCTENCbG9jMUNTVjQ5T2pueGlHYkVxZ1dLSldHYXR5Z2tZdw?oc=5",
@@ -1710,100 +1454,6 @@
    "titulo": "STJ hosts international meeting on the protection of children and adolescents in the digital environment"
   },
   "trad_hash": "9d69a6fd7959",
-  "oficial": true
- },
- {
-  "id": "7f7e51d7ac264322",
-  "titulo": "CDH propõe medidas para reforçar buscas por crianças desaparecidas",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTnFWTDdrcnZPYWNtWHVaRlM3RUNob3JuQ0QzcjZ6RkU4TXpPaVZqenVjQ1RIdzEtVTI4TXBDaERvbDNEenRVSEk2dUlTOG1QOUNhc1NTeHFqdjNpOFYxVkVIUFg1dDR3eGVtQkFqdWVvemg5MWE0Z0VIRU9hZ3k3cXRYRTBFbUItNkJPTlF1RUl6WkdjVUFRTTZHMUxWcG1ZWjBoN3Q0Vzc4UjBwb3JQRHhqYklkcWZMVXAwN0w5RHo?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-09T18:25:29+00:00",
-  "coletado_em": "2026-12-10T00:54:18.472333+00:00",
-  "en": {
-   "titulo": "CDH Proposes Measures to Strengthen Searches for Missing Children"
-  },
-  "trad_hash": "83f6d6419d07",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "A CDH do Senado propõe medidas para reforçar buscas por crianças desaparecidas. Não há dimensão digital no trecho disponível.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal",
-    "CDH"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
-  "id": "a88131d4350020a7",
-  "titulo": "Projeto proíbe qualquer tipo de perdão a condenados por crimes contra crianças",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTlpCQ0E1a19rMjNnZzBINktlMVVhTHY3UXlNd2d4VFBFSnR3WldSMUdVdzdEY1JDbkJ6WjgzZ3k3VW9JcENzZlVCMDlpdFdLVDZET2RGOTRkMlU3bHZyUUgtT1RYZ0E0VmtNTGltOXIzVmxOUVNJYkI1Ynp4c1FUam1JcVFucXB0SzhSay1zRmhrNWhYamt4ZzJaeE4xY2M0a0dtSzQxMlJjNll0cnlTQTdwd0VkamFVNWRIUEhB?oc=5",
-  "veiculo": "Portal da Câmara dos Deputados",
-  "fonte": "Agência Câmara",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-09T18:22:00+00:00",
-  "coletado_em": "2026-12-10T00:54:18.472333+00:00",
-  "en": {
-   "titulo": "Bill bans any form of pardon for those convicted of crimes against children"
-  },
-  "trad_hash": "41ab0ad505eb",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Projeto que proíbe perdão a condenados por crimes contra crianças. Não tem relação com o ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Câmara dos Deputados"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
-  "id": "c1b3c66f07423744",
-  "titulo": "Projeto agrava penas para homicídio e lesão corporal contra crianças e adolescentes",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUDY3b2xjWmpMczZMNllWUklQTVhZWFpqRW0tbFUxZkNJV2FkU2tTXzFTY1ZfakdvWnNDUkZNUzltVEdyR0RjZGswUnhpWU10VklfVkZhclg5NllRa01EemRsbnVmcnlaNUN3eVpEbndIdjR4UGFwV0JnVThzYTRSQ19PT3Uxc3BBWEtmajZ6Z1g2ajR4MFRSM2JJMmx4eVQ2OEVWZGhNRE4wR1pOZjRJbVdoVGV6T1luUlhtajJzTDhFNVBoQUpSZDAzb2ZQWGdo?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-09T17:05:09+00:00",
-  "coletado_em": "2026-12-10T00:54:18.472333+00:00",
-  "en": {
-   "titulo": "Bill Increases Penalties for Homicide and Bodily Injury Against Children and Adolescents"
-  },
-  "trad_hash": "45d966e01cb2",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Projeto que agrava penas para homicídio e lesão corporal contra crianças e adolescentes. Não tem dimensão digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
   "oficial": true
  },
  {
@@ -1849,38 +1499,6 @@
    "em": "2026-12-17T16:05:18.915267+00:00"
   },
   "oficial": false
- },
- {
-  "id": "9a5596dcb2fd6b11",
-  "titulo": "CDH analisa marcação gratuita de assentos para menores de 16 anos em voos",
-  "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQUzUzTFY2dlM1NzJTdVRVSldZYXNDdDdzX0dNTUhPUVh4UVE2VnIwZzY1bm8yckJyek1wRWY1RWRBZEF2SDlWUE9qT0djVjBCZjU5aHc0N0NMQ2FJbDVKdDVuQjA4azlGNUNoV3UzdkJlOTZZNk1ManlaRE5IdHFsVGxYTm5YRW15WEhLUUd2QWJ0MXR1NzdzVDluX09sb1J2Q2MzUlc4TFNYWTZobW5SLVBPalVmSDROOTBUMUhtZGpWeUJfd2hKd2l1NmFCX09ldzZfMkVLdGJPSGlIdGZxa2RrMjFZR0JCcUoyVlU2VzlIM21oTS14X0Z5U1hGaDZDSXZIYUJkVFBwNHgzdE1YdzRocjg4NU9E?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-09T15:52:17+00:00",
-  "coletado_em": "2026-12-10T00:54:18.472333+00:00",
-  "en": {
-   "titulo": "CDH Reviews Free Seat Selection for Children Under 16 on Flights"
-  },
-  "trad_hash": "3c6dc7f4de8e",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "A CDH do Senado analisa a marcação gratuita de assentos para menores de 16 anos em voos. Não tem relação com o ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal",
-    "CDH"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
  },
  {
   "id": "55b73bdda55b58c1",
@@ -2073,38 +1691,6 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": true
- },
- {
-  "id": "808839ff57622543",
-  "titulo": "CCJ vota pena maior por homicídio de crianças – 9/12/26",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTlcwNmtJM1pfWmI1QnhwVmx0Qmp4UTAwQ1ZtUFVHVVFnVklXQmcyNXptSTFMTnR2cnl0MkV5RmFDOVBKVmxlbjVmMWlxTm5jYWNicl9td1NabVhMQ1RNMkJDWkxwcDB4T2xkTFd1WlBibWVSOUs5RnZkVnZDMDBZV1BHTDV4SG11NW56aGFxd3BqbW5wTi15T19lMktyQmdwNEtnWkZLYWF6akZDV0dGR1VURVVoQ0V5ZkE?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-09T12:08:13+00:00",
-  "coletado_em": "2026-12-10T00:54:18.472333+00:00",
-  "en": {
-   "titulo": "CCJ Votes to Impose Harsher Sentences for the Murder of Children – 12/9/26"
-  },
-  "trad_hash": "b1ab2b58e24f",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Notícia do Senado sobre votação de pena maior por homicídio de crianças. O trecho está vazio, e não há dimensão digital aparente.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal",
-    "Agência Senado"
-   ],
-   "modelo": "claude-haiku-5-5"
   },
   "oficial": true
  },
@@ -2795,68 +2381,6 @@
   "oficial": true
  },
  {
-  "id": "278fef0572d32a3c",
-  "titulo": "Debatedores cobram políticas públicas voltadas a crianças com doenças raras",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSVpST0tnR3NET0lPVGE4cU5vNkcxSFhCSkp0T0lVU0tjclFGYUtVaDVmQzFMTlcwbG9ocUZlbk9BVl9FZUQ2M05wb2R4MVhXNVpQc2lLelN5bkV1akRaNDFnNWlkZ2twZHNna2Z5eTluRTVvTGZQdWtDVGx1bk9iT2dUV2ZzZ1hOejk4eEgzWm5lMGpFTy1zeXpPVVJLdEpOU25MWlcwWkQ0djk3WmpuV3ZYQ2tBc0tzM2JvNkZ3ZHJVRFUydXc?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-08T11:55:07+00:00",
-  "coletado_em": "2026-12-08T21:57:12.848848+00:00",
-  "en": {
-   "titulo": "Panelists Call for Public Policies Aimed at Children with Rare Diseases"
-  },
-  "trad_hash": "0f4e4ad5d93e",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "debate_publico",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Debate no Senado sobre políticas públicas para crianças com doenças raras, sem relação com o ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
-  "id": "dbb72d281476c2ea",
-  "titulo": "Comissões debatem o atendimento a crianças com doenças raras",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbHVWRklSYV9yUVlnYi1YV1RHTjRKUXlkcUNJZk1oMjZLc193VUF6RU9CQVNubi1jNVdkS2ltc1BFODVRcXhiLVB5RldQZkQ0MUdaTnN3ZFRmV2QwYzdaMGFqOV9uZm54QUc1Z3RFMnJHSXluSkJiTjl4bnNzdFVUTmRCTC1kSkFwbUtTb2hkbWJPS202cVRyU2dRdUNfYWM5T2EyWjc2Y29tajNXdnBCVGMtanZMdHhUMUdQYQ?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-07T23:13:08+00:00",
-  "coletado_em": "2026-12-07T23:49:53.945083+00:00",
-  "en": {
-   "titulo": "Committees Discuss Care for Children with Rare Diseases"
-  },
-  "trad_hash": "d0551f4b63d4",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "debate_publico",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Comissões do Senado debatem atendimento a crianças com doenças raras, sem relação com o ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
   "id": "b853e1747541b06e",
   "titulo": "ECA Digital ganha Guia de Segurança por Design: referência inédita sobre padrões obscuros da arquitetura de redes sociais, jogos e plataformas",
   "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/eca-digital-ganha-guia-de-seguranca-por-design-referencia-inedita-sobre-padroes-obscuros-da-arquitetura-de-redes-sociais-jogos-e-plataformas",
@@ -3166,38 +2690,6 @@
   "oficial": false
  },
  {
-  "id": "767aaf5db2ce56ec",
-  "titulo": "Comissão de Educação debate combate ao casamento infantil e proteção a adolescentes",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZFRTd0hjY2tPRmpFZFpLRFh5SnBDbC1YX2RLUncwQVhTSnRfdTV5THJiQjNsVGhWZFhxWFhoRmNHdVExMzlDSnNDRkZBMnlWZ3NidE4zNXFnNjZIUmdjWnhUaVVabnBsZjNZSTBMY1JUVjFCd181eWpHd2JaT3c4UFdJU2QyS0VtZF9YUEhsVDlXbEs1T01hMU93Vmo5VUh2SWIzek5vbVQ5NWFNSndBQkR6U2o5MnRkZmtJRHpNVjRTUTVBUzJYTmRjcm9iVFlnYTFack1ITlJmRFE?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-04T03:54:56+00:00",
-  "coletado_em": "2026-12-04T07:09:23.132795+00:00",
-  "en": {
-   "titulo": "Education Committee Discusses Efforts to Combat Child Marriage and Protect Adolescents"
-  },
-  "trad_hash": "20e7d93e1a30",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "A Comissão de Educação do Senado debate combate ao casamento infantil e proteção a adolescentes. O tema não tem dimensão digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal",
-    "Comissão de Educação"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
   "id": "c3d35ef884c99111",
   "titulo": "ANPD abre processo contra governo do PR por coleta de biometria",
   "url": "https://www.poder360.com.br/poder-seguranca-publica/anpd-abre-processo-contra-governo-do-pr-por-coleta-de-biometria/",
@@ -3314,37 +2806,6 @@
   "oficial": false
  },
  {
-  "id": "0885540afab34033",
-  "titulo": "Participantes de audiência pública no Senado condenam o casamento infantil — Senado Notícias",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMWRzTlltRFdRc1dJZlplOE1WTHNvd2sxR0NnRzZtY1NRQ2ZEVS1iZ1VWa2ZsWVd3VUJKdV8xemFMaVFxNmJuS1lWQkRfNS0wZ1d3NEl3WU1NRmQxMTVjR0RvanptXzZhRDZBTzlTYVdJWVhFYUVHeEhidUVIcXBSQmZBcUJBSEFxQ1ROLVV0VHlVTkZLdllvLUJTa0hWX1JBNjVSM0V5WExUd1dHcVI3b3pERUoxdXdjUll2NlV2c09Gakd4?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-03T18:47:28+00:00",
-  "coletado_em": "2026-12-04T07:09:23.132795+00:00",
-  "en": {
-   "titulo": "Participants in a Senate public hearing condemn child marriage — Senate News"
-  },
-  "trad_hash": "a245fab4a0d5",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "debate_publico",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Participantes de audiência pública no Senado condenaram o casamento infantil. O tema não envolve o ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
   "id": "b4f47a16d599a8a4",
   "titulo": "NetChoice Asks Eleventh Circuit to Keep Georgia’s Social Media Age-Verification Law on Hold",
   "url": "https://natlawreview.com/article/netchoice-asks-eleventh-circuit-keep-georgias-social-media-age-verification-law",
@@ -3390,37 +2851,6 @@
   "oficial": false
  },
  {
-  "id": "8362d23d6b648b18",
-  "titulo": "Participantes de audiência pública condenam casamento infantil",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObHk2dHNHRWhaWjlkblB1LTN1TDQ4aHZSSFVrUFhZNHBGNHVGT3FxYlU3MEdUZDIwU0N1cEFyZ25FblFsckllRDFoTk4tcUcteW0zWXhyZ3FOSWV1VlAxRzdISnNXVkFVMzZYeldPUGhrbDFTWmFmNDdXdWMweTZab2VsLVJvaHBDSkhpVFpBZHRTY1l5VEtmTnc4aC1BVzMxNUhLZlByQnVGdFJTVHR2OGd6TEJfelps?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-03T17:28:00+00:00",
-  "coletado_em": "2026-12-04T07:09:23.132795+00:00",
-  "en": {
-   "titulo": "Participants in a public hearing condemn child marriage"
-  },
-  "trad_hash": "30f235e43f44",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "debate_publico",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Participantes de audiência pública condenaram o casamento infantil. O tema não envolve o ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
   "id": "1d00a6ffedb76c59",
   "titulo": "ANPD instaura processo sancionador contra Governo do Paraná por coleta de biometria dos estudantes",
   "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-instaura-processo-sancionador-contra-governo-do-parana-por-coleta-de-biometria-dos-estudantes",
@@ -3459,37 +2889,6 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": true
- },
- {
-  "id": "4d154f255c26af4d",
-  "titulo": "Crianças devem saber que têm doença grave",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTdlRnQ2NGa18wTWNHZzlEZ3BtV3pJVEItNUVQMWExVlhpdjZNTzhlR1MwUnFLZkdPOFVHYzhKTVZKaEFqV01FZlVzUDRKTHMtaTUtUUFQMVJSbWUwai1FQ3RGVTUxbGNrcnc?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-03T10:15:05+00:00",
-  "coletado_em": "2026-12-05T18:46:47.037218+00:00",
-  "en": {
-   "titulo": "Children should know that they have a serious illness"
-  },
-  "trad_hash": "852c0b75adc6",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "debate_publico",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Matéria da Agência Senado com título sobre comunicar a crianças que têm doença grave. Trecho não disponível; o conteúdo não trata de ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal"
-   ],
-   "modelo": "claude-haiku-5-5"
   },
   "oficial": true
  },
@@ -3537,37 +2936,6 @@
   "oficial": false
  },
  {
-  "id": "2dcdddfe14ce0a41",
-  "titulo": "Casamento infantil: debate no Senado alerta para número de casos e violência contra meninas",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRERmUlRCdVdjV0VpSDVHSFpIdXZtSlRzbi16WFBqb1NDemwtazVjbm9lRktoczVEOVhjRV9vc0VhRGZ5Zl8xMWp4TFIzQkJoNG5sNnJnWC1kOXJjeXM3UXpGWHpDWUFoOVhxTGhmbUJ1T3paano1bzZMcXNuVmxDaFU3Q0w3TDJhSmxtYVl3WDdqZTVVam9WRGpLWFFkRklHS1UxQ2puRG1vTC1fLWEtREZkQ0EwSnRuWnFJNkxuMlR2VFZvN21qMU9PdUhDYllKY3ZZeWQtTTd0QmFjOWVhcQ?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-02T23:03:29+00:00",
-  "coletado_em": "2026-12-04T07:09:23.132795+00:00",
-  "en": {
-   "titulo": "Child Marriage: Senate Debate Highlights the Number of Cases and Violence Against Girls"
-  },
-  "trad_hash": "1004effaa3a5",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "debate_publico",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Debate no Senado sobre casamento infantil e violência contra meninas. Não há relação com ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
   "id": "dede52ec5d0b224d",
   "titulo": "FANTASTICO and UNICEF Join Forces Once Again in a Campaign to Protect Children from Violence at School and Online",
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN3pQNVlhVy1qdjJTQVE2VUFQWEpSMllBSHFDU1NWLTFfMDNzUjdpNTI5R0RGY3R1QzBwOFBIbDFzS0JNa1NhclJheHZTN0NfbmNCekdHVzZhR1JPVlhVU3R4YWFOemw2elhySWI0cE03LWFtX2ZkSTRDSGh2Z053REtJSmd0UjRBR3FDYUxucWJKV3pwUjE5VEhhWjZNRC1maXhIWVdtVE11ejJHQU9VUndHbktLX21QVWhNM01OU3d6LVFSdmhzNw?oc=5",
@@ -3598,37 +2966,6 @@
    "entidades": [
     "UNICEF",
     "FANTASTICO"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
-  "id": "944a6ff1c905e5b7",
-  "titulo": "CE debate impactos do casamento infantil",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU1A4S1oxc2JTNnFLRU5fcTR4NUNhNFkyeGNKLS1JYUJpODdsaHRDSDNEQjJfd21SYi1sTnhGUUc0UWpwSkpUbEFyblJQTnZsUTM3Nld4YXc1WDVKX1dieEFReUozVzcwVEtvZ3VlcWE3azBJX2M3M0UtNXRHeGZVNVpjdTdoVnpfdWdNNTJpdEl6WEtPREZKX2g4S21IRkM2MGwyeFZzNC1BSzBwZEl6MmthWkhvRmUzMjVXa1lPUVJ2OWRETGhDRE16clhkUGFmeDh0eXJ3?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-02T17:27:55+00:00",
-  "coletado_em": "2026-12-04T07:09:23.132795+00:00",
-  "en": {
-   "titulo": "EC Discusses the Impacts of Child Marriage"
-  },
-  "trad_hash": "b84e3d24fd37",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "debate_publico",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Comissão de Educação do Senado debate impactos do casamento infantil. Não há relação com ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
   },
@@ -3705,37 +3042,6 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": true
- },
- {
-  "id": "85ce9e081578dee1",
-  "titulo": "Hipertensão atinge 28,3% das crianças e adolescentes do Brasil",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUUR6R3MtV25BTHZlRWVNNFdPLUp6NnQ3aGwtNnY0dmhzaWdYTGJjM1hBZzlfRE9UOWpqcDNMSlhaR2syVDJyUGhRbmNsbnM5MGl1aEJUeGU5c1pzcXN6QVB5WVdiVGRzaTgzNnpVMEIwZXhUVU55Qm4xSlUtcU56bU40RTlwLWQyakJwcFJPNU53azRJc0NxV3hiU2Vnb2RnWGIwV3hIeUF3ZDB5d1VPY2tWUQ?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-02T11:31:29+00:00",
-  "coletado_em": "2026-12-02T16:20:51.260319+00:00",
-  "en": {
-   "titulo": "High blood pressure affects 28.3% of children and adolescents in Brazil"
-  },
-  "trad_hash": "ac81ae6573f6",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "debate_publico",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Reportagem sobre prevalência de hipertensão em crianças e adolescentes brasileiros. Não tem relação com o ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal"
-   ],
-   "modelo": "claude-haiku-5-5"
   },
   "oficial": true
  },
@@ -3818,37 +3124,6 @@
    "em": "2026-12-17T16:05:18.915267+00:00"
   },
   "oficial": false
- },
- {
-  "id": "aa7e0e442a3c3245",
-  "titulo": "Trabalho infantil cai 9,2%, mas ainda afeta 1,5 milhão",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVy0zeUphdWNTc2hJUFFSZVRFbXNJbE9wQ3hxNWdlWlFLVWdoS3FTWU9oeW1YQlR1R3N2NER0UTlOMHIwMlpPZll3cTV0ZGJadTZMMXdUMnNwUkZtSjNOMXlycDBzLS1vcnU5LUNqd185OUs1aEhTSlM2VE9td1pKNkp5TWFnZmxvWE1yR1dkNjhSYW5VRXVFOTJTMUNqaDZ1bUNwR1Rabw?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-01T15:07:23+00:00",
-  "coletado_em": "2026-12-02T16:20:51.260319+00:00",
-  "en": {
-   "titulo": "Child labor drops 9.2%, but still affects 1.5 million"
-  },
-  "trad_hash": "90dfea889d44",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "debate_publico",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Reportagem sobre queda do trabalho infantil no Brasil. Não tem relação com o ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
  },
  {
   "id": "2aafdd627ca6c0e5",
@@ -4005,38 +3280,6 @@
   "oficial": false
  },
  {
-  "id": "8e44f44d6b560782",
-  "titulo": "Ensino básico obrigatório dos 4 aos 17 anos é incluído no ECA",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR0Z0UmxTZzdRNkNOTGFlS2RMbXFIRERMOU8tZEFRMXE4QXJQYWtFZ3Etbk80REhTLWRIQy11UWt6V1d5UmlObGxxR2xDdXZlS2J3bFppR196YzR1eHhrTXpYRWZTaEJYX3BXWDgtMEgxSFdnVXR1WDQzLVVIcVBfVTVSOWJCUDlubWp6SHZnTXdiS2dGcU1MaW0zazN4TXRyQmlmZ3pidFllbDVfUk0yM0szRlpoQ3c?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-11-30T21:39:00+00:00",
-  "coletado_em": "2026-12-02T16:20:51.260319+00:00",
-  "en": {
-   "titulo": "Compulsory basic education from ages 4 to 17 is included in the ECA"
-  },
-  "trad_hash": "84ac91328591",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "educacao_escolas"
-   ],
-   "resumo": "Matéria do Senado sobre inclusão de ensino básico obrigatório dos 4 aos 17 anos no ECA. Não se trata de ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal",
-    "ECA"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
   "id": "ab3cc12e6c54ac07",
   "titulo": "ANPD encerra hoje consulta sobre novas regras para aplicação de multas",
   "url": "https://telesintese.com.br/anpd-encerra-hoje-consulta-sobre-novas-regras-para-aplicacao-de-multas/",
@@ -4078,37 +3321,6 @@
    "em": "2026-12-17T16:05:18.915267+00:00"
   },
   "oficial": false
- },
- {
-  "id": "f7b72f857e144fd3",
-  "titulo": "Cancelado debate sobre aumento da violência sexual contra crianças e adolescentes",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbUh1eUh5b0w3QWU2aHFFdmEtT0hWU3N4aS1peURJeFNMSmdlWWpQcnlwbnQ4aE02N0M1VE1iY3RhaXUteFBlQnRPTU5MSnBJX2l6b0treHFOWEI5WWowREdHY2VheG9zRzBxbWJsOGtDdEpHd090dVRRYkF0UEhGcDVGZ2o5WEN4bmFXR1VBZHdBTkRTNWhvWEhpMDhNcjl2T0JEa1drcXgxZVZFMDhEa2NUV2trUlhQN3hyOVFPbDR2Zw?oc=5",
-  "veiculo": "Portal da Câmara dos Deputados",
-  "fonte": "Agência Câmara",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-11-30T17:53:00+00:00",
-  "coletado_em": "2026-12-02T16:20:51.260319+00:00",
-  "en": {
-   "titulo": "Debate on the Rise in Sexual Violence Against Children and Adolescents Canceled"
-  },
-  "trad_hash": "64019fad04b7",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Um debate na Câmara dos Deputados sobre violência sexual contra crianças e adolescentes foi cancelado. O tema não trata do ambiente digital no título apresentado.",
-   "por_que_importa": "",
-   "entidades": [
-    "Câmara dos Deputados"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
  },
  {
   "id": "78da0683acf03e70",
@@ -4226,38 +3438,6 @@
    "por_que_importa": "",
    "entidades": [
     "Câmara dos Deputados"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
-  "id": "f0b578f3a8d58002",
-  "titulo": "Sancionada lei que atualiza ECA para garantir educação básica obrigatória",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYnhycUtKTzUwM0s4Rk9TaVZlMU1JckQ0NDdveS1EekcwZ3FiQkxlY3VadkJyX2o1N2E4blhEazRXVFdqMGtnSU5nTnRHeDBMSXJuLUZoSFl5bG9qeUozeUlfaUhvUE1OOGY2YlBGQlhjcHNiS0FaZHQyTWpFUDFHVFVUQVVzUEFmNGt0ZUxHaG42dE1uMGZIdjZUTDJwbHc2WkJ6OUJDNlljUWl2TkVlVHFYcGJMR3k3WE5ILVdlQmFsQnVuLW03VXpn?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-11-27T14:43:00+00:00",
-  "coletado_em": "2026-12-02T16:20:51.260319+00:00",
-  "en": {
-   "titulo": "Law Enacted to Amend the ECA to Ensure Compulsory Basic Education"
-  },
-  "trad_hash": "7875c746f0fd",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "educacao_escolas"
-   ],
-   "resumo": "Lei sancionada atualiza o ECA para garantir educação básica obrigatória. Trata de educação, sem relação com o ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "ECA",
-    "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
   },
@@ -4408,37 +3588,6 @@
    "entidades": [
     "Ministério Público de São Paulo",
     "ECA Digital"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
-  "id": "ed800d484a1854c9",
-  "titulo": "ECA Ambiental: direito de crianças e adolescentes à natureza",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWGpzMzc1ZDRWZHNGMEZlcjVfYzcxNEN5UTd5blNnQkFfMU80X0tLTzFBSG1XR2FEUDMta3lqb1Q4clEwX2w3SXpMZ0UyRHVhZDdGcmdxMWtrVHRlWmREQWd0V2xZUlpHYkVJRHBCR1ROa3h4YXBuVzRKb1RvWlV4WlB3TXNrNUFDNzRWVXBGTWZOOU5lMjQ5REdmOS1VMV85RktFbWp3VktNRnpyaS1qSzE1VzJXaW9t?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-11-25T22:56:35+00:00",
-  "coletado_em": "2026-12-02T16:20:51.260319+00:00",
-  "en": {
-   "titulo": "ECA Ambiental: Children’s and Adolescents’ Right to Nature"
-  },
-  "trad_hash": "6c97ae2a95d9",
-  "ia": {
-   "relevancia": 0,
-   "categoria": "debate_publico",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Matéria trata do direito de crianças e adolescentes à natureza, em sentido ambiental. Não há relação com o ambiente digital.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
   },

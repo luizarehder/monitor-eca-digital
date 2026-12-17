@@ -213,6 +213,16 @@ def main(argv: list[str] | None = None) -> None:
             leitura_status = "nada a ler"
         log.info("Leitura: %s", leitura_status)
 
+    # 2c. Fora do tema (relevância 0 dada pela IA): sai da base e não volta nas próximas varreduras.
+    #     O escopo do monitor é o ambiente digital, que é o escopo do ECA Digital.
+    fora = [i for i in items if not i.get("manual") and (i.get("ia") or {}).get("relevancia") == 0]
+    if fora:
+        from .curadoria import _ocultar
+        for item in fora:
+            _ocultar(items, ocultos, item, "fora do tema (relevância 0 pela IA)", now)
+        save_ocultos(ocultos)
+        log.info("Removidos %d itens fora do tema.", len(fora))
+
     # 3. Relatório semanal (destaques por impacto prático + panorama escrito pela IA). Privado: vai por e-mail.
     registro, relatorio_status = None, "não solicitado"
     if args.relatorio and not args.sem_email and not relatorio.email_configurado():
