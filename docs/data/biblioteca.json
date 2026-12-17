@@ -86,6 +86,18 @@
    "resumo": "Artigo que examina como a arquitetura das redes sociais, voltada à retenção e à monetização da atenção, favorece o uso compulsivo e agrava riscos à saúde mental de crianças e adolescentes. Apresenta o ECA Digital como marco de proteção, com deveres de gestão de riscos desde a concepção e configurações padrão que reduzem o uso compulsivo."
   },
   {
+   "id": "127",
+   "titulo": "Análise comparada da legislação brasileira e argentina de proteção de dados pessoais: convergências, divergências e implicações nas relações de trabalho",
+   "autoria": "Silveira, Stefânia Amorim",
+   "ano": 2026,
+   "categoria": "Acadêmico",
+   "cat_ordem": "2",
+   "subcategoria": "Artigo científico",
+   "sub_ordem": "2.1",
+   "link": "https://ojs.revistadcs.com/index.php/revista/article/view/4884",
+   "resumo": "Artigo que compara as leis de proteção de dados do Brasil (LGPD) e da Argentina (Lei nº 25.326) e suas implicações para as relações de trabalho. Ambas reconhecem a proteção de dados como direito fundamental, mas a Argentina tem maior consolidação normativa e jurisprudencial sobre monitoramento de trabalhadores."
+  },
+  {
    "id": "189",
    "titulo": "Artificial Intelligence and Children's Rights: A Narrative Review of the Evidence",
    "autoria": "Jayadeva, S.; Livingstone, Sonia",
@@ -166,8 +178,20 @@
    "cat_ordem": "2",
    "subcategoria": "Livro",
    "sub_ordem": "2.2",
-   "link": "https://revista.iberc.org.br/iberc/article/view/380",
-   "resumo": ""
+   "link": "https://www.livrariart.com.br/comentarios-ao-eca-digital--lei-15-211-2025--/p?srsltid=AY6E960CsvVQ7ahIS1u2KEw5uoXKDQ6vfmlIUTZpmygGpO_SsJjElNfO",
+   "resumo": "Livro que analisa, de forma teórica e prática, o ECA Digital, abordando os deveres das plataformas, a relação com a LGPD e os impactos da inteligência artificial e da publicidade digital na proteção de crianças e adolescentes. Reúne 47 autores em 25 capítulos."
+  },
+  {
+   "id": "24",
+   "titulo": "Comentários ao Estatuto Digital da Criança e do Adolescente - Capítulo IX - Das Redes Sociais",
+   "autoria": "Jorge, Higor Vinicius Nogueira (org.)",
+   "ano": 2026,
+   "categoria": "Acadêmico",
+   "cat_ordem": "2",
+   "subcategoria": "Capítulo de Livro",
+   "sub_ordem": "2.3",
+   "link": "https://juspodivmdigital.com.br/cdn/pdf/JUS4944-Degustacao.pdf",
+   "resumo": "Obra de comentários ao ECA Digital, com foco nos capítulos sobre redes sociais (arts. 24 a 26) e sobre o combate a violações graves no ambiente digital (art. 27). Aborda controle parental para menores de 16 anos, verificação de idade, vedação de perfis comportamentais para publicidade, retenção de dados e responsabilidade compartilhada."
   },
   {
    "id": "73",
@@ -298,7 +322,7 @@
    "cat_ordem": "3",
    "subcategoria": "Documento Institucional",
    "sub_ordem": "3.1",
-   "link": "",
+   "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-divulga-relatorio-de-comite-consultivo-e-recomenda-que-plataformas-exijam-alvara-para-remunerar-produtorexs-de-conteudo-infantojuvenil/sumario-executivo-2014-recomendacoes-sedigi_mjsp.pdf",
    "resumo": "Sumário executivo do Comitê Consultivo da SEDIGI/MJSP com recomendações sobre alvará judicial, habitualidade, monetização e governança na atividade artística de crianças e adolescentes no ambiente digital."
   },
   {
@@ -322,7 +346,7 @@
    "cat_ordem": "3",
    "subcategoria": "Relatório de Pesquisa",
    "sub_ordem": "3.2",
-   "link": "https://www.gov.br/mec/pt-br/celular-escola/arquivos/relatorio-completo.pdf",
+   "link": "https://www.unicef.org/brazil/relatorios/disrupting-harm-brazil-2026",
    "resumo": "Relatório da série Disrupting Harm com dados sobre o uso da internet por crianças e adolescentes no Brasil, hábitos digitais, conhecimentos de segurança on-line e experiências de exploração e abuso sexual facilitados pela tecnologia."
   },
   {
@@ -396,18 +420,6 @@
    "sub_ordem": "4.1",
    "link": "https://www.cnnbrasil.com.br/internacional/espanha-proibira-o-uso-de-redes-sociais-por-menores-de-16-anos/",
    "resumo": "Reportagem sobre o anúncio de que a Espanha proibirá o uso de redes sociais por menores de 16 anos e exigirá verificação rigorosa de idade. Cita medidas semelhantes na Austrália, na França e na Dinamarca e planos de responsabilizar executivos que não removam conteúdo ilegal ou de ódio."
-  },
-  {
-   "id": "24",
-   "titulo": "Estatuto Digital da Criança e do Adolescente",
-   "autoria": "Jorge, Higor Vinicius Nogueira (org.)",
-   "ano": 2026,
-   "categoria": "Acadêmico",
-   "cat_ordem": "2",
-   "subcategoria": "Capítulo de Livro",
-   "sub_ordem": "2.3",
-   "link": "https://juspodivmdigital.com.br/cdn/pdf/JUS4944-Degustacao.pdf",
-   "resumo": "Obra de comentários ao ECA Digital, com foco nos capítulos sobre redes sociais (arts. 24 a 26) e sobre o combate a violações graves no ambiente digital (art. 27). Aborda controle parental para menores de 16 anos, verificação de idade, vedação de perfis comportamentais para publicidade, retenção de dados e responsabilidade compartilhada."
   },
   {
    "id": "193",
@@ -971,7 +983,7 @@
    "subcategoria": "Capítulo de Livro",
    "sub_ordem": "2.3",
    "link": "https://link.springer.com/chapter/10.1007/978-3-031-88964-6_5",
-   "resumo": ""
+   "resumo": "Capítulo que analisa como o direito da criança ao brincar, previsto na Convenção da ONU, interage com outros direitos nas formas digitais de brincadeira, como jogos, redes sociais e plataformas de vídeo. Mostra que esses serviços, raramente pensados para crianças, oferecem oportunidades de desenvolvimento, mas também riscos de uso obsessivo e de exploração econômica por marketing manipulativo."
   },
   {
    "id": "79",
@@ -1018,7 +1030,7 @@
    "cat_ordem": "1",
    "subcategoria": "Diretriz",
    "sub_ordem": "1.6",
-   "link": "https://www.google.com/goto?url=CAESlgEB6zswFfFmH8ET-8SZln0VDDDqJ7YxbFiqLwXXR1iqNkTWOKhZ4cJV4pfuvjnc9D-mZTJWKDG5OU36lgd6j1AQzNp9KUnnGb3LgQ05YLppfmSISZkgkbiYpwtLi9xVT8dLlSTNQcX5Kq50ZeO-_8ZGGfRufq1dlorgg3ZAPte8ArpiW8vAQrufoBXtZckb5-pDI_0kdOQ",
+   "link": "",
    "resumo": ""
   },
   {
@@ -1054,7 +1066,7 @@
    "cat_ordem": "2",
    "subcategoria": "Artigo científico",
    "sub_ordem": "2.1",
-   "link": "https://nic.br/media/docs/publicacoes/3/pt-br/20260930165827/nicbr_revistabr_edicao_24.pdf",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1155/hbe2/8187768",
    "resumo": "Artigo que testa, com 73 crianças de 3 a 5 anos, como o design persuasivo de aplicativos e a autorregulação afetam a capacidade de se desligar de dispositivos. Crianças com menor autorregulação demoraram mais e precisaram de mais apoio para parar diante de apps com design persuasivo moderado ou alto."
   },
   {
@@ -1067,7 +1079,7 @@
    "subcategoria": "Vídeo",
    "sub_ordem": "4.2",
    "link": "https://serenasbr.org/videoaulas/",
-   "resumo": ""
+   "resumo": "Vídeo da série de videoaulas da Serenas sobre educação para a segurança on-line de meninas no ambiente escolar."
   },
   {
    "id": "83",
@@ -1114,8 +1126,8 @@
    "cat_ordem": "2",
    "subcategoria": "Artigo científico",
    "sub_ordem": "2.1",
-   "link": "https://tinyurl.com/yz67dyej",
-   "resumo": ""
+   "link": "https://revista.iberc.org.br/iberc/article/view/380",
+   "resumo": "Artigo que discute a vedação às loot boxes (caixas de recompensa) prevista no ECA Digital e o desafio de qualificá-las juridicamente: entretenimento, microtransação legítima ou mecanismo de exploração comportamental infantil. Analisa a responsabilidade civil decorrente dessas práticas em jogos acessados por crianças e adolescentes."
   },
   {
    "id": "115",
@@ -1322,6 +1334,18 @@
    "resumo": "Monografia sobre o controle parental e o dever de cuidado decorrente do poder familiar diante do uso de redes sociais por crianças e adolescentes. Com base na Constituição, no Marco Civil, no ECA e no ECA Digital, conclui que a omissão na supervisão pode configurar falha no dever de vigilância e gerar responsabilidade civil."
   },
   {
+   "id": "157",
+   "titulo": "O direito à privacidade e à proteção de dados no ambiente digital: desafios na tutela dos dados pessoais de crianças e adolescentes na plataforma TikTok à luz da LGPD e do ECA",
+   "autoria": "Waholtz, Vitória Louise Kohls",
+   "ano": 2025,
+   "categoria": "Acadêmico",
+   "cat_ordem": "2",
+   "subcategoria": "Artigo científico",
+   "sub_ordem": "2.1",
+   "link": "http://repositorio.faculdadeam.edu.br/xmlui/bitstream/handle/123456789/1062/Vit%C3%B3ria%20Louise%20Kohls%20Waholtz%20-%20TCC%20DIR%202025%20-%20IMEDIATO.pdf?sequence=1&isAllowed=y",
+   "resumo": "Monografia que analisa se o uso de inteligência artificial pelo TikTok no tratamento de dados de crianças e adolescentes está em conformidade com a LGPD, o ECA e o ECA Digital. Examina as políticas da plataforma e o papel dos algoritmos de recomendação e conclui que a proteção ainda é pouco efetiva e exige atuação integrada de Estado, família, sociedade e plataformas."
+  },
+  {
    "id": "29",
    "titulo": "O Estatuto Digital da Criança e do Adolescente (Lei nº 15.211/2025): avanços regulatórios e os desafios na proteção dos direitos das crianças e adolescentes",
    "autoria": "Miolaro, Enzo; Piovesan, Flávia",
@@ -1464,6 +1488,18 @@
    "sub_ordem": "2.1",
    "link": "https://unicesusc-prd.s3.amazonaws.com/wp-content/uploads/2026/02/18130419/Cadernos-16a-JIIC-2025.pdf#page=123",
    "resumo": "Artigo que analisa, com base em Foucault, Deleuze e Guattari, os discursos da sessão da Câmara dos Deputados de 20 de agosto de 2025 sobre o PL nº 2.628/2022, realizada após o vídeo de Felca. Problematiza discursos sobre pedofilia centrados na individualização e na patologização."
+  },
+  {
+   "id": "75",
+   "titulo": "Reflexão sobre o uso de plataformas digitais por crianças e adolescentes no Brasil",
+   "autoria": "Lima, Camila Silva; Ferreira Júnior, José",
+   "ano": 2025,
+   "categoria": "Acadêmico",
+   "cat_ordem": "2",
+   "subcategoria": "Capítulo de Livro",
+   "sub_ordem": "2.3",
+   "link": "https://periodicos.ufs.br/revec/article/view/22699",
+   "resumo": "Artigo que discute os limites da presença de crianças e adolescentes no ambiente digital, a partir dos debates sobre a proibição de celulares nas escolas, os impactos na saúde mental e a responsabilização das plataformas. Com base em revisão bibliográfica, conclui que a educação tecnológica é o caminho mais eficaz para um uso seguro e para uma atuação mais ética das big techs."
   },
   {
    "id": "158",
@@ -1968,54 +2004,6 @@
    "sub_ordem": "3.2",
    "link": "https://infojustice.org/wp-content/uploads/2011/02/EU-KidsOnlineFinalReport-2009.pdf",
    "resumo": "Relatório final da rede EU Kids Online (2006-2009), que reuniu pesquisas de 21 países europeus sobre o uso da internet por crianças e jovens. Compara resultados, avalia fatores sociais, culturais e regulatórios que afetam oportunidades e riscos on-line e aponta lacunas e questões metodológicas da pesquisa comparada."
-  },
-  {
-   "id": "62",
-   "titulo": "A construção do eu através das redes sociais: desenvolvimento psicológico de crianças e adolescentes e a proteção dos direitos da personalidade",
-   "autoria": "Lopes, Eduardo de Oliveira",
-   "ano": null,
-   "categoria": "Acadêmico",
-   "cat_ordem": "2",
-   "subcategoria": "Monografia/TCC",
-   "sub_ordem": "2.6",
-   "link": "https://periodicorease.pro.br/rease/pt_BR/article/view/22294",
-   "resumo": "Monografia que analisa como as redes sociais, a datificação e o perfilamento publicitário afetam a formação da identidade de crianças e adolescentes. Examina a resposta da LGPD e do ECA Digital e conclui que a proteção depende de fiscalização efetiva, educação digital e conscientização."
-  },
-  {
-   "id": "127",
-   "titulo": "Análise comparada da legislação brasileira e argentina de proteção de dados pessoais: convergências, divergências e implicações nas relações de trabalho",
-   "autoria": "Silveira, Stefânia Amorim",
-   "ano": null,
-   "categoria": "Acadêmico",
-   "cat_ordem": "2",
-   "subcategoria": "Artigo científico",
-   "sub_ordem": "2.1",
-   "link": "https://ojs.revistadcs.com/index.php/revista/article/view/4884",
-   "resumo": "Artigo que compara as leis de proteção de dados do Brasil (LGPD) e da Argentina (Lei nº 25.326) e suas implicações para as relações de trabalho. Ambas reconhecem a proteção de dados como direito fundamental, mas a Argentina tem maior consolidação normativa e jurisprudencial sobre monitoramento de trabalhadores."
-  },
-  {
-   "id": "75",
-   "titulo": "Crianças, adolescentes e uso de plataformas digitais no Brasil",
-   "autoria": "Lima, Camila S.; Ferreira Junior, José",
-   "ano": null,
-   "categoria": "Acadêmico",
-   "cat_ordem": "2",
-   "subcategoria": "Capítulo de Livro",
-   "sub_ordem": "2.3",
-   "link": "https://journal.revistathemis.com.br/index.php/revista/article/view/79",
-   "resumo": ""
-  },
-  {
-   "id": "157",
-   "titulo": "O direito à privacidade e à proteção de dados no ambiente digital: desafios na tutela dos dados pessoais de crianças e adolescentes na plataforma TikTok à luz da LGPD e do ECA",
-   "autoria": "Waholtz, Vitória Louise Kohls",
-   "ano": null,
-   "categoria": "Acadêmico",
-   "cat_ordem": "2",
-   "subcategoria": "Artigo científico",
-   "sub_ordem": "2.1",
-   "link": "https://static.poder360.com.br/uploads/2026/07/Nota-Tecnica-No-242026-1.pdf",
-   "resumo": ""
   },
   {
    "id": "126",
