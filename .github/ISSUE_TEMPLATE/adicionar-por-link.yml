@@ -1,0 +1,27 @@
+name: Adicionar por link (o agente preenche)
+description: Cole só o link ou arraste o PDF. Um agente lê o documento e preenche título, data, tipo, resumo e "Por que importa".
+title: "[Link] "
+labels: ["novo-link"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cole o link **ou** arraste o PDF (por exemplo, um documento recebido no WhatsApp) e clique em **Create**.
+        Em 1 a 2 minutos o agente responde aqui com o que preencheu, e o item já aparece no site, marcado como *Curadoria*.
+        Se o site do órgão bloquear o acesso automático, o agente avisa: aí é só anexar o PDF editando esta issue.
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: Endereço oficial do documento ou da notícia. Se você só tiver o PDF, deixe em branco e anexe abaixo.
+      placeholder: https://
+  - type: textarea
+    id: pdf
+    attributes:
+      label: PDF
+      description: Arraste o arquivo para esta caixa (ou clique na barra abaixo dela para escolher). Ele é lido no lugar do link.
+  - type: textarea
+    id: observacoes
+    attributes:
+      label: Observações (opcional)
+      description: "Dicas ou correções para o agente. Ex.: \"caso Discord\", \"tipo: decisão judicial\", \"data: 12/08/2026\", \"título: ...\"."

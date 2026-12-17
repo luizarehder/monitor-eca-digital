@@ -1,6 +1,7 @@
 name: Curadoria
 
-# Aplica os formulários "Adicionar item" e "Remover item" e as revisões semanais fechadas.
+# Aplica os formulários "Adicionar por link", "Adicionar item" e "Remover item" e as revisões semanais fechadas.
+# Editar uma issue de inclusão já fechada (para corrigir algo) também roda de novo.
 on:
   issues:
     types: [opened, edited, closed]
@@ -19,6 +20,8 @@ jobs:
     # Só roda para issues de curadoria (economiza minutos e evita rodar em issues comuns).
     if: >-
       github.event_name == 'workflow_dispatch' ||
+      (github.event.action != 'closed' && contains(github.event.issue.labels.*.name, 'novo-link')) ||
+      (github.event.action != 'closed' && startsWith(github.event.issue.title, '[Link]')) ||
       (github.event.action != 'closed' && contains(github.event.issue.labels.*.name, 'novo-item')) ||
       (github.event.action != 'closed' && contains(github.event.issue.labels.*.name, 'remover')) ||
       (github.event.action == 'closed' && contains(github.event.issue.labels.*.name, 'varredura')) ||

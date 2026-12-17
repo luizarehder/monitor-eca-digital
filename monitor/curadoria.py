@@ -1,6 +1,7 @@
 """Curadoria pela equipe, feita por issues do GitHub (funciona no navegador e no app do celular).
 
-Três fluxos:
+Quatro fluxos:
+  0. "Adicionar por link": só o link (ou um PDF anexado); o agente (monitor/agente.py) lê e preenche o resto.
   1. "Adicionar item": formulário que inclui uma notícia, decisão ou material no monitor.
   2. "Remover item": formulário que tira um ou mais itens do site (por link ou id).
   3. Revisão da varredura: toda sexta, a rotina abre uma issue com os itens novos, todos marcados.
@@ -34,6 +35,7 @@ BOT = "github-actions[bot]"
 LIMITE_CORPO = 60000  # o GitHub aceita até 65.536 caracteres no corpo de uma issue
 
 ROTULOS = {
+    "novo-link": ("0e8a16", "Adicionar por link (o agente preenche)"),
     "novo-item": ("0e8a16", "Adicionar item ao monitor"),
     "remover": ("b60205", "Remover item do monitor"),
     "varredura": ("1d76db", "Revisão semanal da varredura"),
@@ -125,6 +127,12 @@ class GitHub:
     def rotular(self, numero: int, rotulos: list[str]) -> None:
         self._req("POST", f"/issues/{numero}/labels", json={"labels": rotulos})
 
+    def issue(self, numero: int) -> dict:
+        return self._req("GET", f"/issues/{numero}")
+
+    def renomear(self, numero: int, titulo: str) -> None:
+        self._req("PATCH", f"/issues/{numero}", json={"title": titulo[:250]})
+
     def criar_issue(self, titulo: str, corpo: str, rotulos: list[str]) -> dict:
         return self._req("POST", "/issues", json={"title": titulo, "body": corpo, "labels": rotulos})
 
@@ -213,6 +221,92 @@ def _ocultar(items: list[dict], ocultos: list[dict], alvo: dict, motivo: str, ag
                     "motivo": motivo, "em": agora.isoformat()})
 
 
+# ───────────────────────── agente (adicionar por link) ─────────────────────────
+
+CAT_ROTULO = {v: k for k, v in CATEGORIAS.items()}
+JUR_ROTULO = {v: k for k, v in JURISDICOES.items()}
+TEMA_ROTULO = {v: k for k, v in TEMAS.items()}
+
+
+def item_por_agente(campos: dict[str, str], agora: datetime, client=None, sessao=None) -> tuple[dict | None, str]:
+    """Lê o link/anexo do formulário e pede ao agente a ficha do item. Retorna (item, mensagem para a issue)."""
+    from . import agente
+
+    observacoes = _campo(campos, "Observações", "Observacoes")
+    anexos = agente.anexos(" ".join(campos.values()))
+    links = [u for u in agente.extrair_links(_campo(campos, "Link")) if u not in anexos]
+    if not links:  # link colado em outro campo
+        links = [u for u in agente.extrair_links(" ".join(campos.values())) if u not in anexos]
+    if not links and not anexos:
+        return None, ("Não encontrei nenhum link nem PDF anexado. Edite a issue (menu `···` → *Edit*) e cole o "
+                      "link no campo **Link** ou arraste o PDF para o campo **PDF**.")
+    url_publica = links[0] if links else anexos[0]
+    documento, falhas = None, []
+    for alvo in anexos + links:  # o anexo tem prioridade: é o que a pesquisadora conferiu
+        try:
+            documento = agente.baixar(alvo, sessao, os.environ.get("GITHUB_TOKEN", ""))
+            break
+        except agente.DocumentoIndisponivel as exc:
+            falhas.append(f"{alvo}: {exc}")
+    if documento is None:
+        return None, ("Não consegui abrir o documento (" + "; ".join(falhas) + "). Muitos sites de órgãos "
+                      "bloqueiam acessos automáticos. Baixe o PDF (ou salve a página como PDF) e arraste-o "
+                      "para o campo **PDF** editando a issue (menu `···` → *Edit*).")
+    try:
+        from .classify import make_client
+        client = client or make_client()
+        ficha = agente.preencher(client, documento, url_publica, observacoes)
+    except Exception as exc:  # noqa: BLE001
+        log.warning("Agente falhou: %s", exc)
+        return None, f"O agente não conseguiu ler o documento ({exc}). Tente de novo editando a issue."
+
+    publicado = _data(ficha["data"]) if ficha.get("data") else None
+    item = {
+        "id": make_id(url_publica, ficha["titulo"]),
+        "titulo": ficha["titulo"].strip(),
+        "url": url_publica,
+        "veiculo": ficha.get("fonte", "").strip() or "Curadoria",
+        "fonte": "Curadoria manual",
+        "grupo": "curadoria",
+        "idioma": ficha.get("idioma", "pt"),
+        "trecho": "",
+        "publicado_em": publicado or agora.isoformat(),
+        "coletado_em": agora.isoformat(),
+        "manual": True,
+        "ia": {
+            "relevancia": 5,
+            "categoria": ficha["categoria"],
+            "jurisdicao": ficha["jurisdicao"],
+            "temas": ficha.get("temas", []),
+            "resumo": ficha.get("resumo", "").strip(),
+            "por_que_importa": ficha.get("por_que_importa", "").strip(),
+            "entidades": [],
+            "modelo": "agente-curadoria",
+        },
+    }
+    if anexos and links:
+        item["anexo"] = anexos[0]
+    linhas = [
+        "| Campo | Preenchido |", "|---|---|",
+        f"| Título | {item['titulo']} |",
+        f"| Data | {datetime.fromisoformat(item['publicado_em']):%d/%m/%Y}"
+        + ("" if publicado else " (não achei a data no documento; usei hoje)") + " |",
+        f"| Órgão ou veículo | {item['veiculo']} |",
+        f"| Tipo | {CAT_ROTULO.get(item['ia']['categoria'], item['ia']['categoria'])} |",
+        f"| Jurisdição | {JUR_ROTULO.get(item['ia']['jurisdicao'], item['ia']['jurisdicao'])} |",
+        f"| Temas | {', '.join(TEMA_ROTULO.get(t, t) for t in item['ia']['temas']) or '—'} |",
+        f"| Resumo | {item['ia']['resumo']} |",
+        f"| Por que importa | {item['ia']['por_que_importa'] or '—'} |",
+    ]
+    texto = "Preenchi assim (confira):\n\n" + "\n".join(l.replace("\n", " ") for l in linhas)
+    if ficha.get("avisos", "").strip():
+        texto += f"\n\n**Para conferir:** {ficha['avisos'].strip()}"
+    texto += ("\n\n**Para corrigir:** edite esta issue (menu `···` → *Edit*) e escreva no campo **Observações** o "
+              "que mudar, por exemplo `tipo: decisão judicial` ou `data: 12/08/2026`. Ela é processada de novo, "
+              "mesmo fechada, e o item no site é substituído.")
+    return item, texto
+
+
 # ───────────────────────── processamento ─────────────────────────
 
 def _autorizada(issue: dict) -> bool:
@@ -225,6 +319,8 @@ def _rotulos(issue: dict) -> set[str]:
 
 def _tipo(issue: dict) -> str | None:
     rot, titulo = _rotulos(issue), issue.get("title", "")
+    if "novo-link" in rot or titulo.startswith("[Link]"):
+        return "link"
     if "novo-item" in rot or titulo.startswith("[Novo item]"):
         return "novo"
     if "remover" in rot or titulo.startswith("[Remover]"):
@@ -234,18 +330,48 @@ def _tipo(issue: dict) -> str | None:
     return None
 
 
+def _guardar(items: list[dict], por_url: dict, por_id: dict, item: dict, numero: int) -> bool:
+    """Inclui o item. Substitui o de mesmo link ou o que veio da mesma issue. True se substituiu."""
+    item["issue"] = numero
+    existente = por_url.get(_norm_url(item["url"])) or next((i for i in items if i.get("issue") == numero), None)
+    if existente:
+        if existente.get("url") and _norm_url(existente["url"]) == _norm_url(item["url"]):
+            item["id"] = existente["id"]
+        items.remove(existente)
+    items.append(item)
+    por_url[_norm_url(item["url"])] = por_id[item["id"]] = item
+    return bool(existente)
+
+
 def processar(gh: GitHub, items: list[dict], ocultos: list[dict], agora: datetime,
-              issue_evento: int | None = None) -> bool:
+              issue_evento: int | None = None, extras: list[dict] | None = None, client=None) -> bool:
     """Aplica todas as issues de curadoria pendentes. Retorna True se algo mudou na base."""
     mudou = False
     por_url = {_norm_url(i["url"]): i for i in items}
     por_id = {i["id"]: i for i in items}
 
-    for issue in gh.issues("open"):
+    abertas = gh.issues("open")
+    numeros = {i["number"] for i in abertas}
+    for issue in abertas + [e for e in (extras or []) if e["number"] not in numeros]:
         tipo = _tipo(issue)
-        if tipo not in ("novo", "remover") or not _autorizada(issue):
+        if tipo not in ("novo", "remover", "link") or not _autorizada(issue):
             continue
         numero, campos = issue["number"], ler_formulario(issue.get("body", ""))
+
+        if tipo == "link":
+            item, mensagem = item_por_agente(campos, agora, client)
+            if item is None:
+                if numero == issue_evento:
+                    gh.comentar(numero, mensagem)
+                continue
+            substituiu = _guardar(items, por_url, por_id, item, numero)
+            mudou = True
+            gh.comentar(numero, ("Item atualizado no site. " if substituiu else "Item adicionado ao site (aparece em "
+                                 "cerca de 1 minuto). ") + mensagem + f"\n\n`id: {item['id']}`")
+            gh.renomear(numero, f"[Link] {item['titulo']}")
+            if issue.get("state") != "closed":
+                gh.fechar(numero)
+            continue
 
         if tipo == "novo":
             item, problemas = item_manual(campos, agora)
@@ -254,17 +380,14 @@ def processar(gh: GitHub, items: list[dict], ocultos: list[dict], agora: datetim
                     gh.comentar(numero, "Não consegui adicionar ainda: " + "; ".join(problemas)
                                 + ".\n\nEdite a issue (menu `···` → *Edit*) para corrigir; ela é processada de novo.")
                 continue
-            existente = por_url.get(_norm_url(item["url"]))
-            if existente:  # mesmo link: a versão da equipe substitui a coletada automaticamente
-                item["id"] = existente["id"]
-                items.remove(existente)
-            items.append(item)
-            por_url[_norm_url(item["url"])] = por_id[item["id"]] = item
+            # mesmo link ou mesma issue: a versão da equipe substitui a anterior
+            existente = _guardar(items, por_url, por_id, item, numero)
             mudou = True
             acao = "atualizado (o link já estava no monitor)" if existente else "adicionado"
             gh.comentar(numero, f"Item {acao}. Ele aparece no site em cerca de 1 minuto, já com a versão em "
                                 f"inglês se a tradução estiver ativa.\n\n`id: {item['id']}`")
-            gh.fechar(numero)
+            if issue.get("state") != "closed":
+                gh.fechar(numero)
 
         else:  # remover
             alvos = [l.strip().strip("<>") for l in _campo(campos, "Links", "Link", "Itens").splitlines() if l.strip()]
@@ -366,15 +489,19 @@ def main() -> int:
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     gh = GitHub.from_env()
     gh.garantir_rotulos()
-    issue_evento = None
+    issue_evento, extras = None, []
     evento_path = os.environ.get("GITHUB_EVENT_PATH")
     if evento_path and os.path.exists(evento_path):
-        issue_evento = (json.load(open(evento_path, encoding="utf-8")).get("issue") or {}).get("number")
+        evento = json.load(open(evento_path, encoding="utf-8"))
+        issue_evento = (evento.get("issue") or {}).get("number")
+        # Issue já fechada e editada (correção): processa de novo
+        if evento.get("action") == "edited" and (evento.get("issue") or {}).get("state") == "closed":
+            extras.append(evento["issue"])
 
     agora = datetime.now(timezone.utc)
     items = base.outputs.load_items(base.ITEMS_PATH)
     ocultos = base.load_ocultos()
-    if not processar(gh, items, ocultos, agora, issue_evento):
+    if not processar(gh, items, ocultos, agora, issue_evento, extras):
         log.info("Nenhuma curadoria pendente.")
         return 0
     base.save_ocultos(ocultos)

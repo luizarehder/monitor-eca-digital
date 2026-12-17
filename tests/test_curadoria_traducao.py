@@ -168,6 +168,9 @@ class FakeGitHub(curadoria.GitHub):
         self.criadas.append((titulo, corpo, rotulos))
         return {"number": 99}
 
+    def renomear(self, numero, titulo):
+        self.renomeadas = getattr(self, "renomeadas", []) + [(numero, titulo)]
+
 
 def issue(numero, titulo, corpo, rotulos=(), estado="open", assoc="OWNER", autor="luiza"):
     return {"number": numero, "title": titulo, "body": corpo, "state": estado, "author_association": assoc,
@@ -291,6 +294,89 @@ class CuradoriaTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AgenteTest(unittest.TestCase):
+    FICHA = {"titulo": "Nota Técnica nº 1/2026/CGF/SFI/ANPD: medida preventiva contra o Discord", "data": "2026-08-12",
+             "fonte": "ANPD", "categoria": "fiscalizacao", "jurisdicao": "brasil",
+             "temas": ["conteudo_nocivo_moderacao", "inexistente"], "idioma": "pt",
+             "resumo": "A ANPD propôs suspender o Go Live no Brasil em 3 dias úteis.",
+             "por_que_importa": "Primeira medida preventiva da ANPD com base no ECA Digital.",
+             "avisos": "As medidas ainda são propostas."}
+
+    def _client(self, chamadas):
+        ficha = self.FICHA
+
+        class Msgs:
+            def create(self, **kw):
+                chamadas.append(kw)
+                return SimpleNamespace(stop_reason="end_turn", stop_details=None,
+                                       content=[SimpleNamespace(type="text", text=json.dumps(ficha))])
+        return SimpleNamespace(messages=Msgs())
+
+    def _sessao(self, respostas):
+        pedidos = []
+
+        class Sessao:
+            def get(self, url, headers=None, **kw):
+                pedidos.append((url, headers or {}))
+                status, corpo, tipo = respostas[url] if url in respostas else (404, b"", "text/html")
+                return SimpleNamespace(status_code=status, content=corpo, text=corpo.decode("latin-1"),
+                                       headers={"content-type": tipo})
+        return Sessao(), pedidos
+
+    def test_pdf_anexado_tem_prioridade_e_ficha_vira_item(self):
+        from unittest import mock
+        anexo = "https://github.com/user-attachments/files/123/nota.pdf"
+        oficial = "https://www.gov.br/anpd/nota.pdf"
+        corpo = (f"### Link\n\n{oficial}\n\n### PDF\n\n[nota.pdf]({anexo})\n\n"
+                 "### Observações (opcional)\n\ncaso Discord")
+        sessao, pedidos = self._sessao({anexo: (200, b"%PDF-1.7 conteudo", "application/pdf")})
+        chamadas = []
+        gh = FakeGitHub([issue(7, "[Link] ", corpo, ["novo-link"])])
+        itens = []
+        with mock.patch("monitor.agente.requests.Session", return_value=sessao):
+            self.assertTrue(curadoria.processar(gh, itens, [], AGORA, issue_evento=7, client=self._client(chamadas)))
+        self.assertEqual(pedidos[0][0], anexo)                       # leu o anexo, não o site oficial
+        self.assertNotIn("Authorization", pedidos[0][1])
+        enviado = chamadas[0]["messages"][0]["content"]
+        self.assertEqual(enviado[0]["type"], "document")              # PDF enviado direto ao modelo
+        self.assertIn("caso Discord", enviado[1]["text"])
+        it = itens[0]
+        self.assertEqual(it["url"], oficial)                          # o site mostra o link oficial
+        self.assertEqual(it["anexo"], anexo)
+        self.assertEqual(it["ia"]["categoria"], "fiscalizacao")
+        self.assertEqual(it["ia"]["temas"], ["conteudo_nocivo_moderacao"])
+        self.assertEqual(it["publicado_em"][:10], "2026-08-12")
+        self.assertTrue(it["manual"] and it["issue"] == 7)
+        self.assertEqual(gh.fechadas, [7])
+        self.assertIn("Fiscalização e sanções", gh.comentarios[0][1])
+        self.assertIn("Para conferir", gh.comentarios[0][1])
+        self.assertTrue(gh.renomeadas[0][1].startswith("[Link] Nota Técnica"))
+
+    def test_site_bloqueado_pede_pdf_e_correcao_substitui(self):
+        from unittest import mock
+        oficial = "https://www.gov.br/anpd/nota.pdf"
+        corpo = f"### Link\n\n{oficial}\n\n### PDF\n\n_No response_\n\n### Observações (opcional)\n\n_No response_"
+        sessao, _ = self._sessao({oficial: (403, b"", "text/html")})
+        gh = FakeGitHub([issue(8, "[Link] ", corpo, ["novo-link"])])
+        with mock.patch("monitor.agente.requests.Session", return_value=sessao):
+            self.assertFalse(curadoria.processar(gh, [], [], AGORA, issue_evento=8, client=self._client([])))
+        self.assertIn("arraste-o", gh.comentarios[0][1])
+        self.assertEqual(gh.fechadas, [])
+
+        # issue já fechada e editada: processada de novo e substitui o item da mesma issue
+        sessao, _ = self._sessao({oficial: (200, b"%PDF-1.7 x", "application/pdf")})
+        antigo = {"id": "velho", "url": "https://github.com/user-attachments/files/1/a.pdf", "titulo": "x",
+                  "issue": 8, "manual": True}
+        itens = [antigo]
+        fechada = issue(8, "[Link] x", corpo, ["novo-link"], estado="closed")
+        gh = FakeGitHub([fechada])
+        with mock.patch("monitor.agente.requests.Session", return_value=sessao):
+            curadoria.processar(gh, itens, [], AGORA, issue_evento=8, extras=[fechada], client=self._client([]))
+        self.assertEqual(len(itens), 1)
+        self.assertEqual(itens[0]["url"], oficial)
+        self.assertEqual(gh.fechadas, [])                             # já estava fechada
 
 
 class RelatorioTest(unittest.TestCase):
