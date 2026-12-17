@@ -6,7 +6,13 @@ const L = {
   pt: {
     titulo: "Monitor ECA Digital",
     subtitulo: "Decisões, atos da ANPD, projetos de lei, estudos e notícias sobre a Lei nº 15.211/2025 e a proteção de crianças e adolescentes no ambiente digital.",
-    v_monitor: "Monitor", v_sobre: "Sobre e dados",
+    v_monitor: "Monitor", v_sobre: "Sobre e dados", v_biblioteca: "Biblioteca",
+    bib_titulo: "Biblioteca",
+    bib_intro: "Levantamento bibliográfico sobre o ECA Digital e a proteção de crianças e adolescentes no ambiente digital: normas, documentos institucionais, pesquisa acadêmica e materiais de referência, do mais recente ao mais antigo.",
+    bib_busca: "Buscar título, autoria ou resumo", bib_json: "Baixar a lista (JSON)",
+    bib_todas: "Todas", bib_todos_tipos: "Todos os tipos", bib_todos_anos: "Todos os anos", bib_sem_ano: "s/d",
+    bib_obra: "obra", bib_obras: "obras", bib_resumo: "Resumo", bib_sem_link: "sem link disponível",
+    bib_meta: (n, d) => `${n} obras. Lista atualizada em ${d}.`, bib_vazio: "Nenhuma obra encontrada com esses filtros.",
     busca: "Buscar no monitor", mais_filtros: "Mais filtros", mostrar_mais: "Mostrar mais",
     periodos: [["7", "Últimos 7 dias"], ["30", "Últimos 30 dias"], ["90", "Últimos 90 dias"], ["365", "Últimos 12 meses"], ["", "Todo o período"]],
     todos_temas: "Todos os temas", todos_grupos: "Todos os tipos de fonte",
@@ -31,7 +37,13 @@ const L = {
   en: {
     titulo: "ECA Digital Monitor",
     subtitulo: "Court decisions, ANPD guidance, bills, studies and news on Brazil's Digital Statute for Children and Adolescents (Law 15.211/2025) and child online safety.",
-    v_monitor: "Monitor", v_sobre: "About & data",
+    v_monitor: "Monitor", v_sobre: "About & data", v_biblioteca: "Library",
+    bib_titulo: "Library",
+    bib_intro: "A bibliography on ECA Digital and the protection of children and adolescents online: legislation, institutional documents, academic research and reference materials, newest first. Titles and summaries are shown in their original language.",
+    bib_busca: "Search title, author or summary", bib_json: "Download the list (JSON)",
+    bib_todas: "All", bib_todos_tipos: "All types", bib_todos_anos: "All years", bib_sem_ano: "n.d.",
+    bib_obra: "work", bib_obras: "works", bib_resumo: "Summary (in Portuguese)", bib_sem_link: "no link available",
+    bib_meta: (n, d) => `${n} works. List updated ${d}.`, bib_vazio: "No works match these filters.",
     busca: "Search the monitor", mais_filtros: "More filters", mostrar_mais: "Show more",
     periodos: [["7", "Last 7 days"], ["30", "Last 30 days"], ["90", "Last 90 days"], ["365", "Last 12 months"], ["", "All time"]],
     todos_temas: "All topics", todos_grupos: "All source types",
@@ -318,6 +330,57 @@ function setTab(key, { focus } = {}) {
   if (focus) $(`tab-${TAB}`)?.focus();
 }
 
+// ───────────────────────── biblioteca ─────────────────────────
+
+const BIB_EN = {
+  "Normativo": "Legislation and regulation", "Acadêmico": "Academic", "Institucional": "Institutional", "Mídia": "Media", "Outros": "Other",
+  "Lei": "Law", "Decreto": "Decree", "Resolução": "Resolution", "Nota técnica": "Technical note", "Despacho decisório": "Board decision",
+  "Diretriz": "Guideline", "Artigo científico": "Journal article", "Livro": "Book", "Capítulo de Livro": "Book chapter", "Tese": "PhD thesis",
+  "Dissertação": "Master's thesis", "Monografia/TCC": "Undergraduate thesis", "Trabalho em evento": "Conference paper",
+  "Working Paper": "Working paper", "Documento Institucional": "Institutional document", "Relatório de Pesquisa": "Research report",
+  "Relatório Técnico": "Technical report", "Policy Paper": "Policy paper", "Guia/Cartilha": "Guide", "Parecer": "Legal opinion",
+  "Artigo de jornal/opinião": "News or opinion article", "Vídeo": "Video", "Website": "Website", "Apresentação": "Presentation",
+};
+const bibT = (s) => (LANG === "en" ? BIB_EN[s] || s : s);
+let BIB = { obras: [] }, BIB_CAT = "", bibShown = PAGE;
+
+function bibCats() {
+  const cats = {};
+  for (const o of BIB.obras) { cats[o.categoria] = cats[o.categoria] || { n: 0, ordem: o.cat_ordem }; cats[o.categoria].n += 1; }
+  return Object.entries(cats).sort((a, b) => a[1].ordem.localeCompare(b[1].ordem, undefined, { numeric: true }));
+}
+
+function buildBibFilters() {
+  const subs = {};
+  for (const o of BIB.obras) if (o.subcategoria && (!BIB_CAT || o.categoria === BIB_CAT)) subs[o.subcategoria] = o.sub_ordem;
+  const subAtual = $("b-sub").value, anoAtual = $("b-ano").value;
+  fillSelect($("b-sub"), T("bib_todos_tipos"), Object.entries(subs)
+    .sort((a, b) => a[1].localeCompare(b[1], undefined, { numeric: true })).map(([s]) => [s, bibT(s)]));
+  const anos = [...new Set(BIB.obras.map((o) => o.ano).filter(Boolean))].sort((a, b) => b - a);
+  fillSelect($("b-ano"), T("bib_todos_anos"), [...anos.map((a) => [String(a), String(a)]), ["sd", T("bib_sem_ano")]]);
+  if ([...$("b-sub").options].some((op) => op.value === subAtual)) $("b-sub").value = subAtual;
+  $("b-ano").value = anoAtual;
+}
+
+function renderBib() {
+  $("lib-cats").innerHTML = [["", { n: BIB.obras.length }], ...bibCats()].map(([c, info]) =>
+    `<button type="button" class="tab${c === BIB_CAT ? "" : ""}" aria-selected="${c === BIB_CAT}" data-cat="${esc(c)}" style="--c: var(--c-estudos); --cs: var(--s-estudos)">
+      <span class="n">${info.n}</span><span class="lbl">${esc(c ? bibT(c) : T("bib_todas"))}</span></button>`).join("");
+  const q = fold($("b-q").value.trim()), sub = $("b-sub").value, ano = $("b-ano").value;
+  const list = BIB.obras.filter((o) => (!BIB_CAT || o.categoria === BIB_CAT) && (!sub || o.subcategoria === sub)
+    && (!ano || (ano === "sd" ? !o.ano : String(o.ano) === ano))
+    && (!q || fold(`${o.titulo} ${o.autoria} ${o.resumo}`).includes(q)));
+  $("lib-count").textContent = `${list.length} ${list.length === 1 ? T("bib_obra") : T("bib_obras")}`;
+  $("lib-items").innerHTML = list.length ? list.slice(0, bibShown).map((o) => `<li class="entry lib-entry" style="--c: var(--c-estudos); --cs: var(--s-estudos)">
+      <div class="kind"><b>${esc(bibT(o.subcategoria || o.categoria))}</b></div>
+      <h3>${o.link ? `<a href="${esc(o.link)}" target="_blank" rel="noopener">${esc(o.titulo)}</a>` : esc(o.titulo)}</h3>
+      <div class="src">${esc(o.autoria || "–")}, ${o.ano || esc(T("bib_sem_ano"))}${o.link ? "" : ` <span class="mt">${esc(T("bib_sem_link"))}</span>`}</div>
+      ${o.resumo ? `<details class="lib-sum"><summary>${esc(T("bib_resumo"))}</summary><p class="sum">${esc(o.resumo)}</p></details>` : ""}
+    </li>`).join("") : `<li class="empty">${esc(T("bib_vazio"))}</li>`;
+  $("lib-more").hidden = list.length <= bibShown;
+  $("lib-meta").textContent = BIB.atualizado_em ? T("bib_meta")(BIB.obras.length, fmtDate(BIB.atualizado_em + "T12:00:00")) : "";
+}
+
 // ───────────────────────── sobre ─────────────────────────
 
 function renderStatus() {
@@ -343,8 +406,8 @@ function renderStatus() {
 
 function route() {
   const [view, sub] = location.hash.slice(1).split("/");
-  const v = ["monitor", "sobre"].includes(view) ? view : "monitor";
-  for (const name of ["monitor", "sobre"]) $(`view-${name}`).hidden = name !== v;
+  const v = ["monitor", "biblioteca", "sobre"].includes(view) ? view : "monitor";
+  for (const name of ["monitor", "biblioteca", "sobre"]) $(`view-${name}`).hidden = name !== v;
   document.querySelectorAll(".views a").forEach((a) => {
     if (a.dataset.view === v) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   });
@@ -352,6 +415,8 @@ function route() {
     if (sub && TABS.some((t) => t.key === sub) && sub !== TAB) { TAB = sub; shown = PAGE; }
     render();
   }
+  if (v === "biblioteca") renderBib();
+  $("mt-note").hidden = !T("aviso_mt") || v === "biblioteca";  // a biblioteca não é traduzida
 }
 
 function applyLang(lang, { save } = {}) {
@@ -369,6 +434,7 @@ function applyLang(lang, { save } = {}) {
   if (LANG === "en") url.searchParams.set("lang", "en"); else url.searchParams.delete("lang");
   history.replaceState(null, "", url);
   buildFilters();
+  buildBibFilters();
   renderStatus();
   route();
 }
@@ -387,7 +453,9 @@ async function init() {
   const formula = `=IMPORTDATA("${new URL("data/eca_digital.csv", location.href.split(/[?#]/)[0]).href}")`;
   document.querySelectorAll(".sheets-formula").forEach((el) => { el.textContent = formula; });
 
-  const [items, status] = await Promise.all([getJSON("data/itens.json", []), getJSON("data/status.json", null)]);
+  const [items, status, bib] = await Promise.all([getJSON("data/itens.json", []), getJSON("data/status.json", null),
+    getJSON("data/biblioteca.json", { obras: [] })]);
+  BIB = bib;
   ITEMS = items.sort((a, b) => dateOf(b).localeCompare(dateOf(a)));
   BY_ID = Object.fromEntries(ITEMS.map((it) => [it.id, it]));
   STATUS = status;
@@ -414,6 +482,13 @@ async function init() {
       shown = PAGE; render();
     }
     if (e.target.id === "widen") { $("f-periodo").value = ""; shown = PAGE; render(); }
+  });
+  $("lib-filters").addEventListener("input", () => { bibShown = PAGE; renderBib(); });
+  $("lib-more").addEventListener("click", () => { bibShown += PAGE; renderBib(); });
+  $("lib-cats").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-cat]");
+    if (!b) return;
+    BIB_CAT = b.dataset.cat; bibShown = PAGE; $("b-sub").value = ""; buildBibFilters(); renderBib();
   });
   window.addEventListener("hashchange", route);
 }

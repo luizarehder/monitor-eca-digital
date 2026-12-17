@@ -1,0 +1,79 @@
+"""Converte o levantamento bibliográfico (planilha .xlsx) na Biblioteca do site (docs/data/biblioteca.json).
+
+Uso: python -m monitor.biblioteca caminho/da/planilha.xlsx
+
+A planilha segue o modelo do levantamento: colunas ID, Title, Categoria, Subcategoria, Autoria, Ano,
+Link e Resumo, com o cabeçalho na linha 4. Categorias e subcategorias vêm numeradas ("2.1. Artigo
+científico"); a numeração é usada só para ordenar.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SAIDA = ROOT / "docs" / "data" / "biblioteca.json"
+COLUNAS = {"id": "id", "title": "titulo", "titulo": "titulo", "título": "titulo", "categoria": "categoria",
+           "subcategoria": "subcategoria", "autoria": "autoria", "ano": "ano", "link": "link", "resumo": "resumo"}
+
+
+def _limpo(v) -> str:
+    return re.sub(r"\s+", " ", str(v)).strip() if v is not None else ""
+
+
+def _rotulo(v: str) -> tuple[str, str]:
+    """'2.1. Artigo científico' -> ('2.1', 'Artigo científico')."""
+    m = re.match(r"^\s*([\d.]+?)\.?\s+(.*)$", v or "")
+    return (m.group(1), m.group(2).strip()) if m else ("9", (v or "").strip())
+
+
+def ler(path: Path) -> list[dict]:
+    import openpyxl
+    ws = openpyxl.load_workbook(path, read_only=True, data_only=True).active
+    linhas = list(ws.iter_rows(values_only=True))
+    cab_i = next(i for i, r in enumerate(linhas) if r and any(_limpo(c).lower() == "title" for c in r))
+    cab = {j: COLUNAS[_limpo(c).lower()] for j, c in enumerate(linhas[cab_i]) if _limpo(c).lower() in COLUNAS}
+    obras = []
+    for r in linhas[cab_i + 1:]:
+        d = {campo: r[j] if j < len(r) else None for j, campo in cab.items()}
+        titulo = _limpo(d.get("titulo"))
+        if not titulo:
+            continue
+        cat_n, cat = _rotulo(_limpo(d.get("categoria")))
+        sub_n, sub = _rotulo(_limpo(d.get("subcategoria")))
+        ano = d.get("ano")
+        ano = int(ano) if isinstance(ano, (int, float)) and ano > 1900 else None
+        link = _limpo(d.get("link"))
+        obras.append({
+            "id": _limpo(d.get("id")),
+            "titulo": titulo,
+            "autoria": _limpo(d.get("autoria")).rstrip(";"),
+            "ano": ano,
+            "categoria": cat or "Outros", "cat_ordem": cat_n,
+            "subcategoria": sub or "", "sub_ordem": sub_n,
+            "link": link if link.startswith("http") else "",
+            "resumo": _limpo(d.get("resumo")),
+        })
+    # mais recentes primeiro; sem ano no fim
+    obras.sort(key=lambda o: (-(o["ano"] or 0), o["titulo"].lower()))
+    return obras
+
+
+def main(argv: list[str] | None = None) -> int:
+    argv = sys.argv[1:] if argv is None else argv
+    if not argv:
+        print(__doc__)
+        return 1
+    obras = ler(Path(argv[0]))
+    SAIDA.parent.mkdir(parents=True, exist_ok=True)
+    SAIDA.write_text(json.dumps({"atualizado_em": datetime.now(timezone.utc).date().isoformat(), "obras": obras},
+                                ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{len(obras)} obras gravadas em {SAIDA.relative_to(ROOT)}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

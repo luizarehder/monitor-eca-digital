@@ -303,3 +303,23 @@ html.pastel .sheet-title { color: var(--ink); }
   .about:not([hidden]) { display: block; }
   .about-side { position: static; margin-top: 24px; }
 }
+
+/* ───────── Biblioteca ───────── */
+.library { padding-top: 6px; }
+.lib-head h2 { font: 600 1.6rem/1.2 var(--serif); margin: 0 0 6px; }
+.lib-head .sheet-intro { max-width: 80ch; margin: 0 0 16px; }
+.lib-cats { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+.lib-layout {
+  background: var(--sheet); border: 1px solid var(--line); border-radius: 8px; padding: 20px 24px 26px;
+  border-top: 8px solid var(--s-estudos);
+  display: grid; grid-template-columns: minmax(0, 1fr) 290px; column-gap: 44px; align-items: start;
+}
+.lib-layout .side { grid-row: 1; }
+.lib-layout .main-col { grid-row: 1; }
+.lib-entry .src { margin-bottom: 4px; }
+.lib-sum summary { cursor: pointer; font-size: 0.85rem; font-weight: 600; color: var(--c); margin-top: 4px; }
+.lib-sum .sum { margin-top: 6px; }
+@media (max-width: 900px) {
+  .lib-layout { display: block; padding: 16px 14px 20px; }
+  .lib-layout .side-box { display: none; }
+}

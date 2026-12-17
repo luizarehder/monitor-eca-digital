@@ -162,3 +162,8 @@ monitor/__main__.py        orquestração
 docs/                      site (GitHub Pages) e dados publicados
 .github/workflows/         varredura semanal e curadoria
 ```
+
+## Histórico e Biblioteca
+
+- **Histórico:** os marcos do ECA Digital desde o PL 2.628/2022 ficam em `config/historico.yaml`. Cada entrada vira um item marcado como "Histórico" e aparece na aba **Linha do tempo**, em ordem cronológica. Para incluir um marco, acrescente uma entrada no arquivo; a varredura seguinte aplica a mudança (ou rode `python -m monitor.historico`).
+- **Biblioteca:** o levantamento bibliográfico aparece na seção **Biblioteca** do site, a partir de `docs/data/biblioteca.json`. Para atualizar com uma nova versão da planilha: `pip install openpyxl` e `python -m monitor.biblioteca caminho/da/planilha.xlsx`.

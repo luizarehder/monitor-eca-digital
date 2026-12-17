@@ -27,6 +27,7 @@
       </div>
       <nav class="views" aria-label="Seções">
         <a href="#monitor" data-view="monitor" data-i18n="v_monitor">Monitor</a>
+        <a href="#biblioteca" data-view="biblioteca" data-i18n="v_biblioteca">Biblioteca</a>
         <a href="#sobre" data-view="sobre" data-i18n="v_sobre">Sobre e dados</a>
       </nav>
     </div>
@@ -78,6 +79,33 @@
             <ol class="entries" id="items"></ol>
             <button class="more" id="more" type="button" hidden data-i18n="mostrar_mais">Mostrar mais</button>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Biblioteca ───────── -->
+    <section id="view-biblioteca" class="library" hidden>
+      <div class="lib-head">
+        <h2 data-i18n="bib_titulo">Biblioteca</h2>
+        <p class="sheet-intro" data-i18n="bib_intro"></p>
+      </div>
+      <div class="lib-cats" id="lib-cats" role="group" aria-label="Categoria"></div>
+      <div class="lib-layout">
+        <aside class="side">
+          <form class="filters" id="lib-filters" onsubmit="return false">
+            <input type="search" id="b-q" data-i18n-ph="bib_busca" aria-label="Buscar">
+            <select id="b-sub" aria-label="Tipo"></select>
+            <select id="b-ano" aria-label="Ano"></select>
+          </form>
+          <div class="side-box">
+            <p class="side-meta" id="lib-meta"></p>
+            <p class="side-links"><a href="data/biblioteca.json" data-i18n="bib_json">Baixar a lista (JSON)</a></p>
+          </div>
+        </aside>
+        <div class="main-col">
+          <p class="count" id="lib-count" aria-live="polite"></p>
+          <ol class="entries lib-list" id="lib-items"></ol>
+          <button class="more" id="lib-more" type="button" hidden data-i18n="mostrar_mais">Mostrar mais</button>
         </div>
       </div>
     </section>
