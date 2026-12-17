@@ -205,3 +205,37 @@ def write_overview(client: anthropic.Anthropic, items: list[dict], periodo: str)
         except (anthropic.APIStatusError, anthropic.APIConnectionError, RuntimeError) as exc:
             log.warning("Panorama não gerado com %s: %s", modelo, exc)
     return ""
+
+
+AGRUPAMENTO_SCHEMA = {
+    "type": "object",
+    "properties": {"grupos": {"type": "array", "items": {
+        "type": "object", "properties": {"ids": {"type": "array", "items": {"type": "string"}}},
+        "required": ["ids"], "additionalProperties": False}}},
+    "required": ["grupos"],
+    "additionalProperties": False,
+}
+
+
+def agrupar_repetidos(client: anthropic.Anthropic, items: list[dict]) -> list[list[str]]:
+    """Grupos de itens que noticiam o MESMO fato (ex.: o mesmo guia da ANPD em cinco veículos)."""
+    if len(items) < 2:
+        return []
+    listing = "\n".join(json.dumps({"id": i["id"], "titulo": i["titulo"], "veiculo": i["veiculo"],
+                                    "resumo": (i.get("ia") or {}).get("resumo", "")}, ensure_ascii=False)
+                         for i in items)
+    system = "Você organiza um relatório de monitoramento e precisa evitar notícias repetidas."
+    user = ("Agrupe os itens abaixo que tratam do MESMO fato ou ato (a mesma decisão, o mesmo guia, o mesmo "
+            "projeto, a mesma multa), ainda que noticiados por veículos diferentes e com títulos diferentes. "
+            "Fatos apenas parecidos ou do mesmo tema, mas distintos, ficam separados. Devolva só os grupos "
+            "com 2 ou mais ids.\n\n" + listing)
+    for modelo in dict.fromkeys([MODELO_RELATORIO, MODEL]):
+        try:
+            texto = _call(client, system=system, user=user, schema=AGRUPAMENTO_SCHEMA, max_tokens=4000, model=modelo)
+            validos = {i["id"] for i in items}
+            return [[x for x in g["ids"] if x in validos] for g in json.loads(texto)["grupos"]
+                    if len([x for x in g["ids"] if x in validos]) > 1]
+        except (anthropic.APIStatusError, anthropic.APIConnectionError, RuntimeError, ValueError, KeyError,
+                TypeError) as exc:
+            log.warning("Agrupamento não feito com %s: %s", modelo, exc)
+    return []

@@ -47,7 +47,7 @@ TXT = {
             "debate_publico": "Notícias e debate",
         },
         "destaques": "Destaques da semana", "internacional": "Panorama internacional",
-        "outros": "Também nesta semana", "impacto": "Impacto prático:", "curadoria": "curadoria",
+        "outros": "Também nesta semana", "impacto": "Impacto prático:", "curadoria": "curadoria", "tambem": "também noticiado por",
         "vazio": "Nenhum item com impacto prático relevante nesta semana.",
         "aviso": ("Resumos gerados por IA a partir de títulos e trechos das fontes, com revisão humana. "
                   "Confira sempre a fonte original antes de citar."),
@@ -64,7 +64,7 @@ TXT = {
             "debate_publico": "News and debate",
         },
         "destaques": "This week's highlights", "internacional": "International outlook",
-        "outros": "Also this week", "impacto": "Practical impact:", "curadoria": "curated",
+        "outros": "Also this week", "impacto": "Practical impact:", "curadoria": "curated", "tambem": "also reported by",
         "vazio": "No items with significant practical impact this week.",
         "aviso": ("AI-generated summaries based on source titles and excerpts, reviewed by a human editor, and "
                   "machine-translated from Portuguese. Always check the original source before citing."),
@@ -108,6 +108,24 @@ def selecionar(items: list[dict], inicio: datetime, fim: datetime) -> dict:
     return {"destaques": destaques, "internacional": internacional, "outros": outros}
 
 
+def juntar_repetidos(sel: dict, grupos: list[list[str]]) -> tuple[dict, dict]:
+    """Mantém um item por fato e anota os outros veículos em "também noticiado por"."""
+    todos = {i["id"]: i for v in sel.values() for i in v}
+    prioridade = lambda i: (0 if i.get("manual") else 1, 0 if i.get("grupo") == "oficial" else 1, -_rel(i),
+                            i.get("publicado_em") or "")
+    fora, tambem = set(), {}
+    for grupo in grupos:
+        itens = sorted((todos[x] for x in grupo if x in todos and x not in fora), key=prioridade)
+        if len(itens) < 2:
+            continue
+        principal, resto = itens[0], itens[1:]
+        veiculos = [v for v in dict.fromkeys(i["veiculo"] for i in resto) if v != principal["veiculo"]]
+        if veiculos:
+            tambem[principal["id"]] = veiculos
+        fora |= {i["id"] for i in resto}
+    return {k: [i for i in v if i["id"] not in fora] for k, v in sel.items()}, tambem
+
+
 def periodo_texto(inicio: str, fim: str, lang: str) -> str:
     a, b = datetime.fromisoformat(inicio).astimezone(TZ), datetime.fromisoformat(fim).astimezone(TZ)
     a = a + timedelta(seconds=1)  # o início é exclusivo
@@ -148,12 +166,14 @@ def gerar(items: list[dict], client, agora: datetime, meta: Path) -> dict | None
         log.info("Relatório: nenhum item relevante no período; não gerado.")
         return None
     periodo = periodo_texto(inicio.isoformat(), agora.isoformat(), "pt")
-    panorama = ""
+    panorama, tambem = "", {}
     if client is not None:
+        from .classify import agrupar_repetidos
+        sel, tambem = juntar_repetidos(sel, agrupar_repetidos(client, [i for v in sel.values() for i in v]))
         panorama = write_overview(client, [i for i in sel["destaques"] + sel["internacional"] if i.get("ia")], periodo)
     rel = {
         "data": data_label, "inicio": inicio.isoformat(), "fim": agora.isoformat(), "panorama": panorama,
-        "itens": sum(len(v) for v in sel.values()),
+        "itens": sum(len(v) for v in sel.values()), "tambem": tambem,
         **{k: [i["id"] for i in v] for k, v in sel.items()},
     }
     salvar(meta, registros + [rel])
@@ -191,6 +211,18 @@ def _data_curta(item: dict, lang: str) -> str:
         return ""
     d = datetime.fromisoformat(quando).astimezone(TZ)
     return f"{TXT['en']['meses'][d.month - 1][:3]} {d.day}" if lang == "en" else f"{d.day:02d}/{d.month:02d}"
+
+
+def _meta(rel: dict, item: dict, lang: str) -> str:
+    """Linha de fonte: veículo, data, curadoria e outros veículos que noticiaram o mesmo fato."""
+    t = TXT[lang]
+    partes = [f"{item['veiculo']}, {_data_curta(item, lang)}"]
+    if item.get("manual"):
+        partes.append(t["curadoria"])
+    outros = (rel.get("tambem") or {}).get(item["id"]) or []
+    if outros:
+        partes.append(f"{t['tambem']} {', '.join(outros)}")
+    return " · ".join(partes)
 
 
 def _secoes(rel: dict, por_id: dict, lang: str) -> list[tuple[str, str, list[dict]]]:
@@ -235,9 +267,8 @@ def markdown(rel: dict, por_id: dict, lang: str) -> str:
         linhas += [f"## {titulo}", ""]
         for i in itens:
             tx = _txt(i, lang)
-            extra = f" · {t['curadoria']}" if i.get("manual") else ""
             linhas.append(f"**[{tx['titulo']}]({i['url']})**  ")
-            linhas.append(f"{i['veiculo']}, {_data_curta(i, lang)}{extra}")
+            linhas.append(_meta(rel, i, lang))
             linhas.append("")
             if tx["resumo"]:
                 linhas += [tx["resumo"], ""]
@@ -275,12 +306,11 @@ def html(rel: dict, por_id: dict, lang: str) -> str:
                  f'border-bottom:2px solid {CORES[cor]};padding-bottom:4px;margin:26px 0 12px">{escape(titulo)}</h2>')
         for i in itens:
             tx = _txt(i, lang)
-            extra = f' · {escape(t["curadoria"])}' if i.get("manual") else ""
             p.append(f'<div style="margin:0 0 16px;padding-left:12px;border-left:3px solid {CORES[cor]}">')
             p.append(f'<a href="{escape(i["url"])}" style="font-family:Fraunces,Georgia,serif;font-size:17px;'
                      f'font-weight:bold;color:#1b2430;text-decoration:none">{escape(tx["titulo"])}</a>')
             p.append(f'<div style="font-family:Arial,sans-serif;font-size:12px;color:#5a6472;margin:2px 0 6px">'
-                     f'{escape(i["veiculo"])}, {escape(_data_curta(i, lang))}{extra}</div>')
+                     f'{escape(_meta(rel, i, lang))}</div>')
             if tx["resumo"]:
                 p.append(f'<div style="font-size:15px">{escape(tx["resumo"])}</div>')
             if tx["impacto"]:
@@ -303,8 +333,11 @@ def html(rel: dict, por_id: dict, lang: str) -> str:
 # ───────────────────────── PDF ─────────────────────────
 
 def _limpo(texto: str) -> str:
-    """Normaliza caracteres que a fonte do PDF não tem (ex.: letras "negrito" matemáticas de redes sociais)."""
-    texto = unicodedata.normalize("NFKC", texto or "")
+    """Troca letras estilizadas de redes sociais pelas comuns e tira símbolos que a fonte do PDF não tem.
+
+    Não usa NFKC no texto todo, que transformaria "nº" em "no" e "1º" em "1o"."""
+    from .fetch import plain_letters
+    texto = plain_letters(texto or "")
     return "".join(c if ord(c) < 0x2500 or c in "€" else " " for c in texto)
 
 
@@ -359,14 +392,13 @@ def pdf(rel: dict, por_id: dict, lang: str, destino: Path) -> None:
         corpo.append(P(t["vazio"], "corpo"))
     for cor, titulo, itens in secoes:
         c = colors.HexColor(CORES[cor])
-        corpo += [Spacer(1, 8), Paragraph(escape(titulo), ParagraphStyle(
+        cabecalho = [Spacer(1, 8), Paragraph(escape(titulo), ParagraphStyle(
             "sec", fontName="Fraunces", fontSize=14, leading=18, textColor=c)),
             HRFlowable(width="100%", thickness=1.5, color=c, spaceBefore=2, spaceAfter=8)]
-        for i in itens:
+        for n, i in enumerate(itens):
             tx = _txt(i, lang)
-            extra = f" · {t['curadoria']}" if i.get("manual") else ""
             bloco = [Paragraph(f'<link href="{escape(i["url"])}">{escape(_limpo(tx["titulo"]))}</link>', est["item"]),
-                     P(f"{i['veiculo']}, {_data_curta(i, lang)}{extra}", "meta")]
+                     P(_meta(rel, i, lang), "meta")]
             if tx["resumo"]:
                 bloco.append(P(tx["resumo"], "resumo"))
             if tx["impacto"]:
@@ -376,7 +408,8 @@ def pdf(rel: dict, por_id: dict, lang: str, destino: Path) -> None:
                 ("LINEBEFORE", (0, 0), (0, 0), 2.5, c), ("LEFTPADDING", (0, 0), (-1, -1), 9),
                 ("TOPPADDING", (0, 0), (-1, -1), 1), ("BOTTOMPADDING", (0, 0), (-1, -1), 1),
             ]))
-            corpo += [KeepTogether([tabela]), Spacer(1, 9)]
+            # o título da seção nunca fica sozinho no pé da página: vai junto com o primeiro item
+            corpo += [KeepTogether((cabecalho if n == 0 else []) + [tabela]), Spacer(1, 9)]
     outros = _outros(rel, por_id)
     if outros:
         corpo += [Spacer(1, 6), Paragraph(escape(t["outros"]), ParagraphStyle(

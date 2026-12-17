@@ -384,3 +384,23 @@ class RelatorioPrivadoTest(unittest.TestCase):
         self.assertTrue(msg["Subject"].startswith("Relatório semanal ECA Digital"))
         nomes = sorted(p.get_filename() for p in msg.iter_attachments())
         self.assertEqual([n.split("-", 3)[-1] for n in nomes], ["en.html", "en.md", "en.pdf", "pt.html", "pt.md", "pt.pdf"])
+
+
+class RepetidosTest(unittest.TestCase):
+    def test_junta_mesmo_fato_e_prefere_fonte_oficial(self):
+        from monitor import relatorio
+        a = item("a", "ANPD dá prazo até março de 2027"); a["veiculo"] = "Espaço do Povo"
+        b = item("b", "ANPD publica guia de aferição de idade"); b["veiculo"] = "Governo Federal"; b["grupo"] = "oficial"
+        c = item("c", "Plataformas terão até março de 2027"); c["veiculo"] = "THMais"
+        d = item("d", "Outro fato")
+        for x in (a, b, c, d):
+            x["ia"] = {"relevancia": 5, "categoria": "regulamentacao", "jurisdicao": "brasil"}
+        sel = {"destaques": [a, b, c, d], "internacional": [], "outros": []}
+        novo, tambem = relatorio.juntar_repetidos(sel, [["a", "b", "c"]])
+        self.assertEqual([i["id"] for i in novo["destaques"]], ["b", "d"])
+        self.assertEqual(tambem, {"b": ["Espaço do Povo", "THMais"]})
+        md = relatorio.markdown({"data": "2026-12-18", "inicio": "2026-12-11T10:00:00+00:00",
+                                 "fim": "2026-12-18T10:00:00+00:00", "destaques": ["b", "d"], "tambem": tambem},
+                                {"b": b, "d": d}, "pt")
+        self.assertIn("também noticiado por Espaço do Povo, THMais", md)
+        self.assertIn("Lei nº", relatorio._limpo("Lei nº 15.211, 1º semestre"))
