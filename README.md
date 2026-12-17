@@ -95,7 +95,7 @@ Crie os *secrets* abaixo. Com Gmail, use uma [senha de app](https://myaccount.go
   News aceita `site:`, `OR` e aspas. Para pausar uma fonte, use `ativo: false`.
 - **A aba "Sobre e dados"** do site mostra quais fontes falharam na última execução.
 - **Variáveis opcionais** (Settings → Variables): `CLAUDE_MODEL` (padrão `claude-haiku-5-5`, o modelo mais
-  barato; para classificação mais refinada, use `claude-sonnet-5-5` ou `claude-opus-5-5`), `MIN_RELEVANCIA` (padrão `2`; o feed RSS traz impacto 3+), `MIN_RELEVANCIA_RELATORIO` (padrão `4`, corte do relatório) e `MAX_CLASSIFICAR` (padrão `250` itens por execução).
+  barato; para classificação mais refinada, use `claude-sonnet-5-5` ou `claude-opus-5-5`), `MIN_RELEVANCIA` (padrão `2`; o feed RSS traz impacto 3+), `MIN_RELEVANCIA_RELATORIO` (padrão `4`, corte do relatório) e `MAX_CLASSIFICAR` (padrão `500` itens por execução).
 
 ## Custos
 
