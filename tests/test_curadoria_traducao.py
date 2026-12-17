@@ -266,6 +266,7 @@ class CuradoriaTest(unittest.TestCase):
                 mock.patch.object(main_mod, "DOCS", docs), mock.patch.object(main_mod, "DATA", docs / "data"),
                 mock.patch.object(main_mod, "ITEMS_PATH", docs / "data" / "itens.json"),
                 mock.patch.object(main_mod, "OCULTOS_PATH", oc),
+                mock.patch.object(main_mod, "RELATORIOS_META", Path(tmp) / "relatorios.json"),
                 mock.patch.object(fetch.requests, "get", side_effect=fake_get),
                 mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "", "DEEPL_API_KEY": ""}),
             ]
@@ -331,3 +332,55 @@ class RelatorioTest(unittest.TestCase):
             self.assertTrue(primeiro.startswith(b"%PDF"))
             relatorio.pdf(rel, {"k": x}, "pt", destino)
             self.assertEqual(primeiro, destino.read_bytes())  # determinístico: não gera commits à toa
+
+
+class RelatorioPrivadoTest(unittest.TestCase):
+    def _rodar(self, tmp, extra, env):
+        from tests.test_pipeline import CONFIG, fake_get
+        from monitor import fetch
+        docs, cfg = Path(tmp) / "docs", Path(tmp) / "s.yaml"
+        cfg.write_text(json.dumps(CONFIG))
+        with mock.patch.object(main_mod, "DOCS", docs), mock.patch.object(main_mod, "DATA", docs / "data"), \
+             mock.patch.object(main_mod, "ITEMS_PATH", docs / "data" / "itens.json"), \
+             mock.patch.object(main_mod, "OCULTOS_PATH", Path(tmp) / "oc.json"), \
+             mock.patch.object(main_mod, "RELATORIOS_META", Path(tmp) / "rel.json"), \
+             mock.patch.object(main_mod, "SAIDA", Path(tmp) / "saida" / "relatorios"), \
+             mock.patch.object(fetch.requests, "get", side_effect=fake_get), \
+             mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "", "DEEPL_API_KEY": "", **env}, clear=False):
+            main_mod.main(["--config", str(cfg), *extra])
+        return Path(tmp)
+
+    def test_sem_email_configurado_nao_gera_e_alerta(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = self._rodar(tmp, ["--relatorio"], {"SMTP_HOST": "", "RELATORIO_PARA": "", "BOLETIM_PARA": ""})
+            self.assertIn("e-mail não configurado", (base / "saida" / "ALERTA.txt").read_text())
+            self.assertFalse((base / "rel.json").exists())
+            self.assertTrue((base / "docs" / "data" / "itens.json").exists())  # a coleta foi salva
+
+    def test_envia_com_anexos(self):
+        enviados = []
+
+        class FakeSMTP:
+            def __init__(self, host, port, timeout=None): self.host = host
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+            def starttls(self): pass
+            def login(self, u, p): self.user = u
+            def send_message(self, msg): enviados.append(msg)
+
+        with tempfile.TemporaryDirectory() as tmp, mock.patch("smtplib.SMTP", FakeSMTP):
+            env = {"SMTP_HOST": "smtp.exemplo.com", "SMTP_USER": "monitor@exemplo.com", "SMTP_PASSWORD": "x",
+                   "RELATORIO_PARA": "luiza@exemplo.com; parceiro@fgv.br"}
+            # sem IA, entram só itens da curadoria: cria um item manual na base antes de rodar
+            docs = Path(tmp) / "docs" / "data"
+            docs.mkdir(parents=True)
+            m, _ = curadoria.item_manual(curadoria.ler_formulario(FORM_NOVO), datetime.now(timezone.utc))
+            (docs / "itens.json").write_text(json.dumps([m]))
+            base = self._rodar(tmp, ["--relatorio"], env)
+            self.assertFalse((base / "saida" / "ALERTA.txt").exists())
+        self.assertEqual(len(enviados), 1)
+        msg = enviados[0]
+        self.assertEqual(msg["Bcc"], "luiza@exemplo.com, parceiro@fgv.br")
+        self.assertTrue(msg["Subject"].startswith("Relatório semanal ECA Digital"))
+        nomes = sorted(p.get_filename() for p in msg.iter_attachments())
+        self.assertEqual([n.split("-", 3)[-1] for n in nomes], ["en.html", "en.md", "en.pdf", "pt.html", "pt.md", "pt.pdf"])

@@ -45,8 +45,8 @@ jobs:
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
-          BOLETIM_DE: ${{ secrets.BOLETIM_DE }}
-          BOLETIM_PARA: ${{ secrets.BOLETIM_PARA }}
+          RELATORIO_DE: ${{ secrets.RELATORIO_DE }}
+          RELATORIO_PARA: ${{ secrets.RELATORIO_PARA }}
           CLAUDE_MODEL_RELATORIO: ${{ vars.CLAUDE_MODEL_RELATORIO }}
           GERAR_RELATORIO: ${{ github.event_name == 'schedule' || inputs.relatorio }}
         run: |
@@ -67,4 +67,12 @@ jobs:
             git commit -m "Varredura $(TZ=America/Sao_Paulo date +'%Y-%m-%d %H:%M')"
             git pull --rebase origin main
             git push origin HEAD:main
+          fi
+
+      - name: Conferir o envio do relatório
+        if: always()
+        run: |
+          if [ -f saida/ALERTA.txt ]; then
+            echo "::error::$(cat saida/ALERTA.txt)"
+            exit 1
           fi

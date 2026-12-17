@@ -6,7 +6,7 @@ const L = {
   pt: {
     titulo: "Monitor ECA Digital",
     subtitulo: "Decisões, atos da ANPD, projetos de lei, estudos e notícias sobre a Lei nº 15.211/2025 e a proteção de crianças e adolescentes no ambiente digital.",
-    v_monitor: "Monitor", v_relatorios: "Relatórios", v_sobre: "Sobre e dados",
+    v_monitor: "Monitor", v_sobre: "Sobre e dados",
     busca: "Buscar por palavra, órgão, empresa ou tribunal", mais_filtros: "Mais filtros", mostrar_mais: "Mostrar mais",
     periodos: [["7", "Últimos 7 dias"], ["30", "Últimos 30 dias"], ["90", "Últimos 90 dias"], ["365", "Últimos 12 meses"], ["", "Todo o período"]],
     todos_temas: "Todos os temas", todos_grupos: "Todos os tipos de fonte",
@@ -15,27 +15,17 @@ const L = {
     vazio: (aba) => `Nada em “${aba}” neste período.`, ampliar: "Ver todo o período",
     impacto: "Impacto prático:", impacto_n: (n) => `Impacto ${n} de 5`, curadoria: "Curadoria da equipe",
     traducao_auto: "tradução automática",
-    teaser: "Relatório da semana", teaser_ler: "Ler o relatório",
-    relatorio: "Relatório semanal", baixar_pdf: "Baixar PDF", copiar: "Copiar para newsletter",
-    markdown: "Markdown", copiado: "Relatório copiado. Cole no editor da newsletter.",
-    copiado_texto: "Relatório copiado como texto (Markdown).", falha_copia: "Não deu para copiar. Use o botão Markdown.",
-    outros_rel: "Também nesta semana",
-    sem_relatorio: "O primeiro relatório sai na próxima varredura de sexta-feira.",
-    sem_panorama: "Panorama indisponível nesta semana.",
-    anteriores: "Relatórios anteriores",
-    aviso_rel: "Resumos gerados por IA a partir de títulos e trechos das fontes, com revisão da equipe. Confira sempre a fonte original antes de citar.",
     col_fonte: "Fonte", col_situacao: "Situação", col_coletados: "Coletados", col_mantidos: "Mantidos", erro: "erro",
     status: (d, total) => `Última varredura em ${d}. ${total} itens na base.`,
-    rodape: "Projeto de pesquisa do CEPI FGV Direito SP. Atualização semanal.",
+    rodape: "Projeto de pesquisa (FGV). Atualização semanal.",
     botao_lang: "English", aviso_mt: "",
     meses: ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"],
-    mesesLongos: ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"],
     html_lang: "pt-BR",
   },
   en: {
     titulo: "ECA Digital Monitor",
     subtitulo: "Court decisions, ANPD guidance, bills, studies and news on Brazil's Digital Statute for Children and Adolescents (Law 15.211/2025) and child online safety.",
-    v_monitor: "Monitor", v_relatorios: "Reports", v_sobre: "About & data",
+    v_monitor: "Monitor", v_sobre: "About & data",
     busca: "Search by keyword, agency, company or court", mais_filtros: "More filters", mostrar_mais: "Show more",
     periodos: [["7", "Last 7 days"], ["30", "Last 30 days"], ["90", "Last 90 days"], ["365", "Last 12 months"], ["", "All time"]],
     todos_temas: "All topics", todos_grupos: "All source types",
@@ -44,22 +34,12 @@ const L = {
     vazio: (aba) => `Nothing in “${aba}” for this period.`, ampliar: "See all time",
     impacto: "Practical impact:", impacto_n: (n) => `Impact ${n} of 5`, curadoria: "Team pick",
     traducao_auto: "machine translation",
-    teaser: "This week's report", teaser_ler: "Read the report",
-    relatorio: "Weekly report", baixar_pdf: "Download PDF", copiar: "Copy for newsletter",
-    markdown: "Markdown", copiado: "Report copied. Paste it into your newsletter editor.",
-    copiado_texto: "Report copied as text (Markdown).", falha_copia: "Couldn't copy. Use the Markdown button.",
-    outros_rel: "Also this week",
-    sem_relatorio: "The first report comes out with the next Friday scan.",
-    sem_panorama: "No overview this week.",
-    anteriores: "Earlier reports",
-    aviso_rel: "AI-generated summaries based on source titles and excerpts, reviewed by the team, and machine-translated from Portuguese. Always check the original source before citing.",
     col_fonte: "Source", col_situacao: "Status", col_coletados: "Collected", col_mantidos: "Kept", erro: "error",
     status: (d, total) => `Latest scan on ${d}. ${total} items in the dataset.`,
-    rodape: "A research project of CEPI, FGV Law School (São Paulo). Updated weekly.",
+    rodape: "Research project (FGV, Brazil). Updated weekly.",
     botao_lang: "Português",
     aviso_mt: "Titles and summaries on this page are machine-translated from Portuguese and may contain inaccuracies.",
     meses: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
-    mesesLongos: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
     html_lang: "en",
   },
 };
@@ -131,7 +111,7 @@ const JURIS = {
 
 const PAGE = 30;
 const $ = (id) => document.getElementById(id);
-let ITEMS = [], REPORTS = [], STATUS = null, BY_ID = {};
+let ITEMS = [], STATUS = null, BY_ID = {};
 let LANG = "pt", TAB = "destaques", shown = PAGE, filtersReady = false, HAS_IA = false;
 const T = (k) => L[LANG][k];
 
@@ -151,18 +131,9 @@ function fmtDate(iso) {
   const p = partes(iso), mes = T("meses")[p.month - 1];
   return LANG === "en" ? `${mes} ${p.day}, ${p.year}` : `${p.day} ${mes} ${p.year}`;
 }
-function periodo(ini, fim) {
-  const a = partes(new Date(new Date(ini).getTime() + 1000).toISOString()), b = partes(fim), m = T("mesesLongos");
-  if (LANG === "en") return a.month === b.month ? `${m[b.month - 1]} ${a.day}–${b.day}, ${b.year}` : `${m[a.month - 1]} ${a.day} – ${m[b.month - 1]} ${b.day}, ${b.year}`;
-  return a.month === b.month ? `${a.day} a ${b.day} de ${m[b.month - 1]} de ${b.year}` : `${a.day} de ${m[a.month - 1]} a ${b.day} de ${m[b.month - 1]} de ${b.year}`;
-}
 function rel(it) { return it.ia ? it.ia.relevancia : (it.manual ? 5 : 3); }
 function storageGet(k) { try { return localStorage.getItem(k); } catch { return null; } }
 function storageSet(k, v) { try { localStorage.setItem(k, v); } catch { /* sem armazenamento */ } }
-function toast(msg) {
-  const el = $("toast"); el.textContent = msg; el.hidden = false;
-  clearTimeout(toast.t); toast.t = setTimeout(() => { el.hidden = true; }, 3500);
-}
 
 // Categoria e jurisdição: da IA ou, sem classificação, deduzidas da fonte.
 function cat(it) {
@@ -292,74 +263,6 @@ function setTab(key, { focus } = {}) {
   if (focus) $(`tab-${TAB}`)?.focus();
 }
 
-function renderTeaser() {
-  const r = REPORTS[0], el = $("teaser");
-  el.hidden = !r;
-  if (!r) return;
-  el.href = `#relatorios/${r.data}`;
-  el.innerHTML = `<strong>${esc(T("teaser"))}</strong><span>${esc(periodo(r.inicio, r.fim))}</span><em>${esc(T("teaser_ler"))}</em>`;
-}
-
-// ───────────────────────── relatórios ─────────────────────────
-
-const ORDEM = ["jurisprudencia", "regulamentacao", "fiscalizacao", "legislacao", "implementacao", "sociedade_civil_academia", "debate_publico"];
-
-function renderReport(data) {
-  const r = REPORTS.find((x) => x.data === data) || REPORTS[0];
-  if (!r) {
-    $("report").innerHTML = `<div class="report"><p class="empty">${esc(T("sem_relatorio"))}</p></div>`;
-    $("archive").innerHTML = ""; $("archive-title").hidden = true;
-    return;
-  }
-  const arq = `relatorios/${r.data}-${LANG}`;
-  const panorama = (LANG === "en" ? (r.panorama_en || "") : (r.panorama || "")).split("\n").filter((p) => p.trim());
-  const destaques = (r.destaques || []).map((id) => BY_ID[id]).filter(Boolean);
-  const secoes = ORDEM.map((c) => [TAB_DE_CAT[c], destaques.filter((it) => cat(it) === c)]).filter(([, l]) => l.length);
-  const inter = (r.internacional || []).map((id) => BY_ID[id]).filter(Boolean);
-  if (inter.length) secoes.push([TAB_INTER, inter]);
-  const outros = (r.outros || []).map((id) => BY_ID[id]).filter(Boolean);
-
-  $("report").innerHTML = `<article class="report">
-    <div class="report-head">
-      <div><h2>${esc(T("relatorio"))}</h2><p class="period">${esc(periodo(r.inicio, r.fim))}</p></div>
-      <div class="actions">
-        <a class="btn primary" href="${arq}.pdf" download>${esc(T("baixar_pdf"))}</a>
-        <button class="btn" type="button" id="copy" data-arq="${arq}">${esc(T("copiar"))}</button>
-        <a class="btn" href="${arq}.md" download>${esc(T("markdown"))}</a>
-      </div>
-    </div>
-    <div class="overview">${panorama.length ? panorama.map((p) => `<p>${esc(p)}</p>`).join("") : `<p class="caveat">${esc(T("sem_panorama"))}</p>`}</div>
-    ${secoes.map(([tab, lista]) => `<section class="report-section" style="--c: var(--c-${tab.cor})">
-      <h3>${esc(tab[LANG][0])}</h3><ol class="entries">${lista.map((it) => entry(it, { showKind: tab === TAB_INTER })).join("")}</ol></section>`).join("")}
-    ${outros.length ? `<section class="report-section" style="--c: var(--c-todos)"><h3>${esc(T("outros_rel"))}</h3>
-      <ul class="also">${outros.map((it) => `<li><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(texto(it).titulo)}</a> <span class="src">(${esc(it.veiculo)})</span></li>`).join("")}</ul></section>` : ""}
-    <p class="caveat report-caveat">${esc(T("aviso_rel"))}</p>
-  </article>`;
-
-  const anteriores = REPORTS.filter((x) => x.data !== r.data);
-  $("archive-title").hidden = !anteriores.length;
-  $("archive").innerHTML = anteriores.map((x) => `<li>
-    <a class="open" href="#relatorios/${x.data}">${esc(periodo(x.inicio, x.fim))}</a>
-    <span>${(x.destaques || []).length} ${esc(T("itens"))}</span>
-    <a href="relatorios/${x.data}-${LANG}.pdf" download>PDF</a></li>`).join("");
-}
-
-async function copyReport(arq) {
-  try {
-    const [htmlTxt, md] = await Promise.all([fetch(`${arq}.html`).then((r) => r.text()), fetch(`${arq}.md`).then((r) => r.text())]);
-    if (window.ClipboardItem && navigator.clipboard?.write) {
-      await navigator.clipboard.write([new ClipboardItem({
-        "text/html": new Blob([htmlTxt], { type: "text/html" }),
-        "text/plain": new Blob([md], { type: "text/plain" }),
-      })]);
-      toast(T("copiado"));
-    } else {
-      await navigator.clipboard.writeText(md);
-      toast(T("copiado_texto"));
-    }
-  } catch { toast(T("falha_copia")); }
-}
-
 // ───────────────────────── sobre ─────────────────────────
 
 function renderStatus() {
@@ -375,16 +278,14 @@ function renderStatus() {
 
 function route() {
   const [view, sub] = location.hash.slice(1).split("/");
-  const v = ["monitor", "relatorios", "sobre"].includes(view) ? view : "monitor";
-  for (const name of ["monitor", "relatorios", "sobre"]) $(`view-${name}`).hidden = name !== v;
+  const v = ["monitor", "sobre"].includes(view) ? view : "monitor";
+  for (const name of ["monitor", "sobre"]) $(`view-${name}`).hidden = name !== v;
   document.querySelectorAll(".views a").forEach((a) => {
     if (a.dataset.view === v) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   });
   if (v === "monitor") {
     if (sub && TABS.some((t) => t.key === sub) && sub !== TAB) { TAB = sub; shown = PAGE; }
     render();
-  } else if (v === "relatorios") {
-    renderReport(sub);
   }
 }
 
@@ -403,7 +304,6 @@ function applyLang(lang, { save } = {}) {
   if (LANG === "en") url.searchParams.set("lang", "en"); else url.searchParams.delete("lang");
   history.replaceState(null, "", url);
   buildFilters();
-  renderTeaser();
   renderStatus();
   route();
 }
@@ -422,12 +322,9 @@ async function init() {
   const formula = `=IMPORTDATA("${new URL("data/eca_digital.csv", location.href.split(/[?#]/)[0]).href}")`;
   document.querySelectorAll(".sheets-formula").forEach((el) => { el.textContent = formula; });
 
-  const [items, reports, status] = await Promise.all([
-    getJSON("data/itens.json", []), getJSON("data/relatorios.json", []), getJSON("data/status.json", null),
-  ]);
+  const [items, status] = await Promise.all([getJSON("data/itens.json", []), getJSON("data/status.json", null)]);
   ITEMS = items.sort((a, b) => dateOf(b).localeCompare(dateOf(a)));
   BY_ID = Object.fromEntries(ITEMS.map((it) => [it.id, it]));
-  REPORTS = reports.sort((a, b) => b.data.localeCompare(a.data));
   STATUS = status;
   HAS_IA = ITEMS.some((it) => it.ia && !it.manual);
   if (!HAS_IA) TAB = "todos";  // sem IA não há destaques automáticos; começa por todos os itens
@@ -449,10 +346,9 @@ async function init() {
     if (tema) {
       $("f-tema").value = tema.dataset.tema;
       document.querySelector(".more-filters").open = true;
-      if ($("view-monitor").hidden) location.hash = `monitor/${TAB}`; else { shown = PAGE; render(); }
+      shown = PAGE; render();
     }
     if (e.target.id === "widen") { $("f-periodo").value = ""; shown = PAGE; render(); }
-    if (e.target.id === "copy") copyReport(e.target.dataset.arq);
   });
   window.addEventListener("hashchange", route);
 }

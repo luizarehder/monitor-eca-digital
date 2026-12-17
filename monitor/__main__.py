@@ -28,6 +28,8 @@ DOCS = ROOT / "docs"
 DATA = DOCS / "data"
 ITEMS_PATH = DATA / "itens.json"
 OCULTOS_PATH = ROOT / "config" / "ocultos.json"
+RELATORIOS_META = ROOT / "config" / "relatorios.json"   # só as datas dos relatórios (o conteúdo é privado)
+SAIDA = ROOT / "saida" / "relatorios"                    # pasta temporária, ignorada pelo Git
 
 # Limite de itens enviados à IA por execução (controle de custo).
 MAX_CLASSIFICAR = int(os.environ.get("MAX_CLASSIFICAR") or "500")
@@ -54,8 +56,7 @@ def save_ocultos(ocultos: list[dict], path: Path | None = None) -> None:
 
 def traduzir(items: list[dict], data_dir: Path) -> str:
     """Traduz itens e panoramas pendentes. Retorna uma frase de situação para o status.json."""
-    from .translate import TraducaoIndisponivel, Tradutor, pendentes, traduzir_boletins, traduzir_itens
-    from .relatorio import carregar, salvar
+    from .translate import TraducaoIndisponivel, Tradutor, pendentes, traduzir_itens
 
     try:
         tradutor = Tradutor()
@@ -64,9 +65,6 @@ def traduzir(items: list[dict], data_dir: Path) -> str:
         return f"indisponível: {exc}"
     try:
         n = traduzir_itens(items, tradutor)
-        relatorios = carregar(data_dir)
-        if traduzir_boletins(relatorios, tradutor):  # panorama dos relatórios
-            salvar(data_dir, relatorios)
     except TraducaoIndisponivel as exc:
         log.warning("Tradução interrompida: %s", exc)
         return f"interrompida: {exc}"
@@ -91,10 +89,16 @@ def publicar(items: list[dict], docs: Path, status: dict) -> None:
     atual.update(status)
     atual["total"] = len(items)
     status_path.write_text(json.dumps(atual, ensure_ascii=False, indent=1), encoding="utf-8")
-    relatorio.renderizar(items, docs)
 
 
 # ───────────────────────── execução ─────────────────────────
+
+def _alerta(texto: str) -> None:
+    """Registra um problema que deve deixar a execução vermelha no GitHub (depois de salvar a coleta)."""
+    SAIDA.parent.mkdir(parents=True, exist_ok=True)
+    with (SAIDA.parent / "ALERTA.txt").open("a", encoding="utf-8") as fh:
+        fh.write(texto + "\n")
+
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(description="Monitor ECA Digital")
@@ -151,8 +155,15 @@ def main(argv: list[str] | None = None) -> None:
             log.warning("IA indisponível: %s", exc)
             client = None
 
-    # 3. Relatório semanal (destaques por impacto prático + panorama escrito pela IA)
-    registro = relatorio.gerar(items, client, now, DATA) if args.relatorio else None
+    # 3. Relatório semanal (destaques por impacto prático + panorama escrito pela IA). Privado: vai por e-mail.
+    registro, relatorio_status = None, "não solicitado"
+    if args.relatorio and not args.sem_email and not relatorio.email_configurado():
+        relatorio_status = "não gerado: e-mail não configurado (SMTP_HOST e RELATORIO_PARA)"
+        log.warning("Relatório %s", relatorio_status)
+        _alerta(relatorio_status)
+    elif args.relatorio:
+        registro = relatorio.gerar(items, client, now, RELATORIOS_META)
+        relatorio_status = "sem itens no período" if registro is None else "gerado"
 
     # 4. Tradução (depois da IA, para traduzir também os resumos)
     traducao_status = "desativada" if args.sem_traducao else traduzir(items, DATA)
@@ -161,17 +172,21 @@ def main(argv: list[str] | None = None) -> None:
     publicar(items, DOCS, {
         "atualizado_em": now.isoformat(),
         "novos": len(new_items),
-        "relatorio": registro["data"] if registro else None,
+        "relatorio": relatorio_status,
         "ia": ia_status,
         "traducao": traducao_status,
         "fontes": report,
     })
 
-    if registro and not args.sem_email:
-        try:
-            relatorio.enviar_email(registro, items)
-        except Exception as exc:  # noqa: BLE001 — falha de e-mail não deve perder a coleta
-            log.error("Falha ao enviar e-mail: %s", exc)
+    if registro:
+        relatorio.traduzir_panorama(registro)
+        arquivos = relatorio.gerar_arquivos(registro, items, SAIDA)
+        if not args.sem_email:
+            try:
+                relatorio.enviar_email(registro, items, arquivos)
+            except Exception as exc:  # noqa: BLE001 — a coleta segue; o alerta deixa a execução vermelha no fim
+                log.error("Falha ao enviar o relatório por e-mail: %s", exc)
+                _alerta(f"falha ao enviar o relatório por e-mail: {exc}")
 
     # 6. Issue de revisão da varredura
     if args.abrir_issue and new_items:

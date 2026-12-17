@@ -95,6 +95,9 @@ class PipelineTest(unittest.TestCase):
         with mock.patch.object(main_mod, "DOCS", docs), \
              mock.patch.object(main_mod, "DATA", docs / "data"), \
              mock.patch.object(main_mod, "ITEMS_PATH", docs / "data" / "itens.json"), \
+             mock.patch.object(main_mod, "OCULTOS_PATH", docs.parent / "config" / "ocultos.json"), \
+             mock.patch.object(main_mod, "RELATORIOS_META", docs.parent / "config" / "relatorios.json"), \
+             mock.patch.object(main_mod, "SAIDA", docs.parent / "saida" / "relatorios"), \
              mock.patch.object(fetch.requests, "get", side_effect=fake_get), \
              mock.patch.object(classify, "make_client", return_value=client), \
              mock.patch.dict("os.environ", {"SITE_URL": "https://exemplo.github.io/monitor"}):
@@ -127,18 +130,22 @@ class PipelineTest(unittest.TestCase):
             self.assertEqual({s["fonte"]: s["status"] for s in status["fontes"]},
                              {"GN": "ok", "ANPD RSS": "ok", "Câmara": "ok", "Quebrada": "erro"})
 
-            relatorios = json.loads((docs / "data" / "relatorios.json").read_text())
-            self.assertEqual(relatorios[0]["panorama"], "Panorama de teste.")
-            self.assertEqual(len(relatorios[0]["destaques"]), 4)  # impacto 4 => destaque
+            # Relatório: gerado fora de docs/ (privado); no repositório ficam só as datas
+            meta = json.loads((docs.parent / "config" / "relatorios.json").read_text())
+            self.assertEqual(set(meta[0]), {"data", "inicio", "fim", "itens"})
             self.assertEqual(calls[-1]["model"], "claude-sonnet-5-5")  # panorama usa o modelo do relatório
-            base = docs / "relatorios" / relatorios[0]["data"]
+            base = docs.parent / "saida" / "relatorios" / meta[0]["data"]
             md = Path(f"{base}-pt.md").read_text()
+            self.assertIn("Panorama de teste.", md)
             self.assertIn("## ANPD e regulamentação", md)
             self.assertIn("Impacto prático:", md)
             self.assertIn("## ANPD and regulation", Path(f"{base}-en.md").read_text())
             for lang in ("pt", "en"):
                 self.assertTrue(Path(f"{base}-{lang}.pdf").read_bytes().startswith(b"%PDF"))
                 self.assertIn("border-left", Path(f"{base}-{lang}.html").read_text())
+            publicos = [f for f in docs.rglob("*") if f.is_file()] + [docs.parent / "config" / "relatorios.json"]
+            for f in publicos:
+                self.assertNotIn("Panorama de teste", f.read_text(errors="ignore"), f)
 
             csv_text = (docs / "data" / "eca_digital.csv").read_text(encoding="utf-8-sig")
             self.assertIn("verificacao_idade", csv_text)

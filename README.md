@@ -17,8 +17,10 @@ Monitor bilíngue (português e inglês) de notícias, normas, decisões e mater
    (0 a 5), jurisdição, temas, resumo e "impacto prático". Decisões judiciais, guias e resoluções da ANPD e
    sanções recebem 5; consultas públicas, PLs aprovados e abertura de fiscalização, 4.
 4. **Traduz** títulos e resumos para o inglês com o DeepL (plano gratuito), e os títulos estrangeiros para o português.
-5. **Gera o relatório semanal**: os itens de impacto 4 e 5 da semana (mais os adicionados pela equipe), agrupados
-   por tipo, com um panorama escrito pela IA, em PT e EN: página no site, PDF e texto pronto para newsletter.
+5. **Gera o relatório semanal, que é privado**: os itens de impacto 4 e 5 da semana (mais os adicionados pela
+   equipe), agrupados por tipo, com um panorama escrito pela IA, em PT e EN. Ele **não vai para o site nem para o
+   repositório** (que são públicos): é enviado por e-mail, com PDF, Markdown e HTML anexados, só para os endereços
+   cadastrados no secret `RELATORIO_PARA`. No repositório fica apenas o registro das datas (`config/relatorios.json`).
 6. **Publica** o site, a planilha CSV, o JSON e os feeds RSS (português e inglês).
 7. **Abre uma issue de revisão** listando os itens novos. Você recebe um aviso do GitHub por e-mail.
 
@@ -77,17 +79,26 @@ crie a variável `SITE_URL` em **Settings → Secrets and variables → Actions 
 `.github/workflows/atualizar.yml` (o horário é em UTC: 10:17 UTC = 07:17 em Brasília; o último número é o
 dia da semana, 5 = sexta).
 
-### 5. (Opcional) Boletim por e-mail
-Crie os *secrets* abaixo. Com Gmail, use uma [senha de app](https://myaccount.google.com/apppasswords).
+### 5. E-mail do relatório semanal (necessário para receber o relatório)
+O relatório sai por e-mail a partir de uma conta Gmail. O ideal é uma conta só para isso (por exemplo,
+`monitor.ecadigital@gmail.com`), com verificação em duas etapas ativada.
 
-| Secret | Exemplo |
+1. Na conta Gmail, crie uma **senha de app** em <https://myaccount.google.com/apppasswords> (é uma senha de 16
+   letras, diferente da senha normal; ela só aparece com a verificação em duas etapas ligada).
+2. Crie estes *secrets* no repositório (o mesmo lugar das chaves do DeepL e do Claude):
+
+| Secret | O que colocar |
 |---|---|
 | `SMTP_HOST` | `smtp.gmail.com` |
 | `SMTP_PORT` | `587` |
-| `SMTP_USER` | `monitor.eca@gmail.com` |
-| `SMTP_PASSWORD` | senha de app |
-| `BOLETIM_PARA` | `pessoa1@fgv.br, pessoa2@exemplo.org` (vão em cópia oculta) |
-| `BOLETIM_DE` | opcional; padrão = `SMTP_USER` |
+| `SMTP_USER` | o endereço Gmail que envia |
+| `SMTP_PASSWORD` | a senha de app |
+| `RELATORIO_PARA` | quem recebe, separados por vírgula (vão em cópia oculta). Ex.: `seu@email.com, pessoa@fgv.br` |
+| `RELATORIO_DE` | opcional; padrão = `SMTP_USER` |
+
+Para incluir ou tirar alguém da lista, edite o secret `RELATORIO_PARA` (Settings → Secrets and variables →
+Actions → lápis). Se o e-mail não estiver configurado ou falhar, a coleta é salva normalmente, mas a execução
+fica **vermelha** na aba Actions, com a explicação.
 
 ## Ajustes do dia a dia
 
@@ -133,7 +144,7 @@ monitor/classify.py        classificação e resumos com Claude
 monitor/outputs.py         CSV, RSS, boletins e e-mail
 monitor/translate.py       tradução com DeepL
 monitor/curadoria.py       formulários e revisão por issues do GitHub
-monitor/relatorio.py       relatório semanal (Markdown, HTML e PDF, PT e EN)
+monitor/relatorio.py       relatório semanal privado (Markdown, HTML e PDF, PT e EN, por e-mail)
 config/ocultos.json        itens removidos pela equipe
 .github/ISSUE_TEMPLATE/    formulários Adicionar e Remover
 monitor/__main__.py        orquestração

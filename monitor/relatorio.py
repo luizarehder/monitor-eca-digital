@@ -1,14 +1,15 @@
 """Relatório semanal: os itens de maior impacto prático na aplicação do ECA Digital, com panorama.
 
-Cada relatório fica registrado em docs/data/relatorios.json (período, panorama e ids dos itens) e é
-renderizado em seis arquivos, em docs/relatorios/:
+O relatório é PRIVADO: como o repositório e o site são públicos, ele nunca é gravado em docs/ nem salvo
+no Git. É gerado no servidor do GitHub Actions, numa pasta temporária (saida/, ignorada pelo Git), e
+enviado por e-mail com os arquivos anexados:
 
+    AAAA-MM-DD-pt.pdf  AAAA-MM-DD-en.pdf    PDF para enviar e arquivar
     AAAA-MM-DD-pt.md   AAAA-MM-DD-en.md     texto pronto para newsletter (Markdown)
-    AAAA-MM-DD-pt.html AAAA-MM-DD-en.html   HTML com estilos embutidos (para colar ou enviar por e-mail)
-    AAAA-MM-DD-pt.pdf  AAAA-MM-DD-en.pdf    PDF para baixar e arquivar
+    AAAA-MM-DD-pt.html AAAA-MM-DD-en.html   HTML com estilos embutidos (o PT vai também no corpo do e-mail)
 
-Os arquivos são refeitos a cada publicação a partir do registro. Assim, um item removido pela equipe
-sai também dos relatórios, e as traduções entram assim que ficam prontas.
+No repositório fica só o registro das datas de cada relatório (config/relatorios.json), para que o
+seguinte comece onde o anterior terminou.
 """
 
 from __future__ import annotations
@@ -122,23 +123,25 @@ def periodo_texto(inicio: str, fim: str, lang: str) -> str:
 
 # ───────────────────────── geração ─────────────────────────
 
-def carregar(data_dir: Path) -> list[dict]:
-    path = data_dir / "relatorios.json"
-    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+def carregar(meta: Path) -> list[dict]:
+    return json.loads(meta.read_text(encoding="utf-8")) if meta.exists() else []
 
 
-def salvar(data_dir: Path, relatorios: list[dict]) -> None:
-    relatorios.sort(key=lambda r: r["data"], reverse=True)
-    (data_dir / "relatorios.json").write_text(json.dumps(relatorios, ensure_ascii=False, indent=1), encoding="utf-8")
+def salvar(meta: Path, registros: list[dict]) -> None:
+    """Grava só datas e contagens: nada do conteúdo do relatório vai para o repositório público."""
+    publicos = [{k: r[k] for k in ("data", "inicio", "fim", "itens") if k in r} for r in registros]
+    publicos.sort(key=lambda r: r["data"], reverse=True)
+    meta.parent.mkdir(parents=True, exist_ok=True)
+    meta.write_text(json.dumps(publicos, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def gerar(items: list[dict], client, agora: datetime, data_dir: Path) -> dict | None:
-    """Cria (ou refaz, se já houver um no mesmo dia) o relatório da semana. Retorna o registro."""
+def gerar(items: list[dict], client, agora: datetime, meta: Path) -> dict | None:
+    """Monta o relatório da semana (em memória) e registra suas datas. Retorna o relatório completo."""
     from .classify import write_overview
 
     data_label = agora.astimezone(TZ).date().isoformat()
-    relatorios = [r for r in carregar(data_dir) if r["data"] != data_label]
-    anteriores = sorted(relatorios, key=lambda r: r["fim"], reverse=True)
+    registros = [r for r in carregar(meta) if r["data"] != data_label]  # refazer no mesmo dia substitui
+    anteriores = sorted(registros, key=lambda r: r["fim"], reverse=True)
     inicio = datetime.fromisoformat(anteriores[0]["fim"]) if anteriores else agora - timedelta(days=7)
     sel = selecionar(items, inicio, agora)
     if not any(sel.values()):
@@ -148,15 +151,26 @@ def gerar(items: list[dict], client, agora: datetime, data_dir: Path) -> dict | 
     panorama = ""
     if client is not None:
         panorama = write_overview(client, [i for i in sel["destaques"] + sel["internacional"] if i.get("ia")], periodo)
-    registro = {
+    rel = {
         "data": data_label, "inicio": inicio.isoformat(), "fim": agora.isoformat(), "panorama": panorama,
+        "itens": sum(len(v) for v in sel.values()),
         **{k: [i["id"] for i in v] for k, v in sel.items()},
     }
-    relatorios.append(registro)
-    salvar(data_dir, relatorios)
+    salvar(meta, registros + [rel])
     log.info("Relatório %s: %d destaques, %d internacionais.", data_label, len(sel["destaques"]),
              len(sel["internacional"]))
-    return registro
+    return rel
+
+
+def traduzir_panorama(rel: dict) -> None:
+    """Versão em inglês do panorama (DeepL). Sem tradução, o relatório em inglês sai sem panorama."""
+    from .translate import TraducaoIndisponivel, Tradutor, traduzir_boletins
+    try:
+        traduzir_boletins([rel], Tradutor())
+    except TraducaoIndisponivel as exc:
+        log.warning("Panorama não traduzido: %s", exc)
+    except Exception as exc:  # noqa: BLE001
+        log.error("Falha ao traduzir o panorama: %s", exc)
 
 
 # ───────────────────────── textos do item ─────────────────────────
@@ -390,49 +404,59 @@ def pdf(rel: dict, por_id: dict, lang: str, destino: Path) -> None:
     doc.build(corpo, onFirstPage=rodape, onLaterPages=rodape)
 
 
-# ───────────────────────── publicação ─────────────────────────
+# ───────────────────────── arquivos e envio ─────────────────────────
 
-def renderizar(items: list[dict], docs: Path) -> int:
-    """Refaz os arquivos de todos os relatórios registrados. Retorna quantos."""
-    relatorios = carregar(docs / "data")
-    if not relatorios:
-        return 0
+def gerar_arquivos(rel: dict, items: list[dict], pasta: Path) -> list[Path]:
+    """Escreve os seis arquivos do relatório em `pasta` (fora do repositório). Retorna os caminhos."""
     por_id = {i["id"]: i for i in items}
-    pasta = docs / "relatorios"
     pasta.mkdir(parents=True, exist_ok=True)
-    for rel in relatorios:
-        for lang in ("pt", "en"):
-            base = pasta / f"{rel['data']}-{lang}"
-            base.with_suffix(".md").write_text(markdown(rel, por_id, lang), encoding="utf-8")
-            base.with_suffix(".html").write_text(html(rel, por_id, lang), encoding="utf-8")
-            try:
-                pdf(rel, por_id, lang, base.with_suffix(".pdf"))
-            except Exception as exc:  # noqa: BLE001 — um PDF com problema não deve impedir o resto
-                log.error("PDF %s não gerado: %s", base.name, exc)
-    return len(relatorios)
+    arquivos = []
+    for lang in ("pt", "en"):
+        base = pasta / f"{rel['data']}-{lang}"
+        try:
+            pdf(rel, por_id, lang, base.with_suffix(".pdf"))
+            arquivos.append(base.with_suffix(".pdf"))
+        except Exception as exc:  # noqa: BLE001 — um PDF com problema não deve impedir o resto
+            log.error("PDF %s não gerado: %s", base.name, exc)
+        base.with_suffix(".md").write_text(markdown(rel, por_id, lang), encoding="utf-8")
+        base.with_suffix(".html").write_text(html(rel, por_id, lang), encoding="utf-8")
+        arquivos += [base.with_suffix(".md"), base.with_suffix(".html")]
+    return arquivos
 
 
-def enviar_email(rel: dict, items: list[dict]) -> bool:
-    """Envia o relatório por SMTP, se configurado (opcional)."""
+def destinatarios() -> list[str]:
+    bruto = os.environ.get("RELATORIO_PARA") or os.environ.get("BOLETIM_PARA") or ""
+    return [a.strip() for a in bruto.replace(";", ",").split(",") if a.strip()]
+
+
+def email_configurado() -> bool:
+    return bool(os.environ.get("SMTP_HOST") and destinatarios())
+
+
+def enviar_email(rel: dict, items: list[dict], arquivos: list[Path]) -> int:
+    """Envia o relatório (HTML em português no corpo, PDFs e textos anexados). Retorna nº de destinatários."""
     import smtplib
     from email.message import EmailMessage
     from email.utils import format_datetime
 
-    host, to = os.environ.get("SMTP_HOST"), os.environ.get("BOLETIM_PARA")
-    if not host or not to:
-        return False
+    para = destinatarios()
     por_id = {i["id"]: i for i in items}
     msg = EmailMessage()
     msg["Subject"] = f"Relatório semanal ECA Digital · {periodo_texto(rel['inicio'], rel['fim'], 'pt')}"
-    msg["From"] = os.environ.get("BOLETIM_DE") or os.environ.get("SMTP_USER", "")
+    msg["From"] = os.environ.get("RELATORIO_DE") or os.environ.get("BOLETIM_DE") or os.environ.get("SMTP_USER", "")
     msg["To"] = msg["From"]
-    msg["Bcc"] = ", ".join(a.strip() for a in to.split(",") if a.strip())
+    msg["Bcc"] = ", ".join(para)  # cada destinatário vê só o próprio endereço
     msg["Date"] = format_datetime(datetime.now(TZ))
     msg.set_content(markdown(rel, por_id, "pt"))
     msg.add_alternative(html(rel, por_id, "pt"), subtype="html")
-    with smtplib.SMTP(host, int(os.environ.get("SMTP_PORT") or "587"), timeout=60) as smtp:
+    tipos = {".pdf": ("application", "pdf"), ".md": ("text", "markdown"), ".html": ("text", "html")}
+    for arq in arquivos:
+        principal, sub = tipos[arq.suffix]
+        msg.add_attachment(arq.read_bytes(), maintype=principal, subtype=sub, filename=arq.name)
+    with smtplib.SMTP(os.environ["SMTP_HOST"], int(os.environ.get("SMTP_PORT") or "587"), timeout=60) as smtp:
         smtp.starttls()
         if os.environ.get("SMTP_USER"):
             smtp.login(os.environ["SMTP_USER"], os.environ.get("SMTP_PASSWORD", ""))
         smtp.send_message(msg)
-    return True
+    log.info("Relatório enviado para %d destinatário(s).", len(para))
+    return len(para)

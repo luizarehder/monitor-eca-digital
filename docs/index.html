@@ -26,7 +26,6 @@
       </div>
       <nav class="views" aria-label="Seções">
         <a href="#monitor" data-view="monitor" data-i18n="v_monitor">Monitor</a>
-        <a href="#relatorios" data-view="relatorios" data-i18n="v_relatorios">Relatórios</a>
         <a href="#sobre" data-view="sobre" data-i18n="v_sobre">Sobre e dados</a>
       </nav>
     </div>
@@ -37,8 +36,6 @@
 
     <!-- ───────── Monitor ───────── -->
     <section id="view-monitor">
-      <a class="report-teaser" id="teaser" href="#relatorios" hidden></a>
-
       <div class="binder">
         <div class="binder-tabs" role="tablist" id="tabs" aria-label="Tipo de conteúdo"></div>
         <div class="binder-sheet" id="sheet">
@@ -62,19 +59,12 @@
       </div>
     </section>
 
-    <!-- ───────── Relatórios ───────── -->
-    <section id="view-relatorios" hidden>
-      <div id="report"></div>
-      <h2 class="archive-title" id="archive-title" data-i18n="anteriores" hidden>Relatórios anteriores</h2>
-      <ul class="archive" id="archive"></ul>
-    </section>
-
     <!-- ───────── Sobre e dados ───────── -->
     <section id="view-sobre" class="about" hidden>
       <div data-lang="pt">
         <h2>Como funciona</h2>
         <p>Toda sexta-feira, uma rotina automática coleta notícias e documentos de cerca de 20 fontes (Google News, gov.br, Câmara e Senado, tribunais, sociedade civil e fontes internacionais) e remove duplicatas. Uma IA classifica cada item por tipo e pelo <strong>impacto prático na aplicação do ECA Digital</strong>, numa escala de 0 a 5: decisões judiciais, guias e resoluções da ANPD e sanções ficam no topo. A equipe revisa a varredura, retira falsos positivos e acrescenta decisões, normas e materiais que a busca automática não encontra (marcados como <em>curadoria da equipe</em>).</p>
-        <p>O relatório semanal reúne os itens de impacto 4 ou 5 da semana, com um panorama escrito pela IA, e sai em PDF e em texto pronto para newsletter. Títulos e resumos são traduzidos automaticamente para o inglês (DeepL).</p>
+        <p>Títulos e resumos são traduzidos automaticamente para o inglês (DeepL). A equipe também prepara um relatório semanal com os destaques e um panorama analítico, distribuído separadamente.</p>
         <p class="caveat">Resumos e traduções automáticos podem conter imprecisões. Confira sempre a fonte original antes de citar.</p>
         <h2>Baixar os dados</h2>
         <ul class="downloads">
@@ -88,7 +78,7 @@
       <div data-lang="en" hidden>
         <h2>How it works</h2>
         <p>Every Friday, an automated routine collects news and documents from about 20 sources (Google News, Brazilian government sites, Congress, courts, civil society and international sources) and removes duplicates. An AI model classifies each item by type and by its <strong>practical impact on how Brazil's Digital Statute for Children and Adolescents (ECA Digital, Law 15.211/2025) is applied</strong>, on a 0–5 scale: court decisions, guidance and resolutions from the National Data Protection Agency (ANPD) and sanctions rank highest. The team reviews each scan, removes false positives and adds decisions, rules and materials that automated search misses (marked <em>team pick</em>).</p>
-        <p>The weekly report brings together the week's items with impact 4 or 5, with an AI-written overview, as a PDF and as newsletter-ready text. Titles and summaries are machine-translated from Portuguese (DeepL).</p>
+        <p>Titles and summaries are machine-translated from Portuguese (DeepL). The team also prepares a weekly report with the highlights and an analytical overview, distributed separately.</p>
         <p class="caveat">Automated summaries and translations may contain inaccuracies. Always check the original source before citing.</p>
         <h2>Download the data</h2>
         <ul class="downloads">
@@ -105,7 +95,6 @@
   </main>
 
   <footer class="wrap foot" data-i18n="rodape"></footer>
-  <div class="toast" id="toast" role="status" hidden></div>
-  <script src="app.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
