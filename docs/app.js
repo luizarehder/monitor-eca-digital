@@ -13,7 +13,7 @@ const L = {
     rels: [["2", "Impacto 2 ou mais"], ["4", "Só impacto alto (4 e 5)"], ["0", "Tudo, inclusive fora do tema"]],
     item: "item", itens: "itens",
     vazio: (aba) => `Nada em “${aba}” neste período.`, ampliar: "Ver todo o período",
-    impacto: "Impacto prático:", impacto_n: (n) => `Impacto ${n} de 5`, curadoria: "Curadoria da equipe",
+    impacto: "Impacto prático:", impacto_n: (n) => `Impacto ${n} de 5`, curadoria: "Curadoria",
     traducao_auto: "tradução automática",
     col_fonte: "Fonte", col_situacao: "Situação", col_coletados: "Coletados", col_mantidos: "Mantidos", erro: "erro",
     status: (d, total) => `Última varredura em ${d}. ${total} itens na base.`,
@@ -32,7 +32,7 @@ const L = {
     rels: [["2", "Impact 2 or higher"], ["4", "High impact only (4 and 5)"], ["0", "Everything, including off-topic"]],
     item: "item", itens: "items",
     vazio: (aba) => `Nothing in “${aba}” for this period.`, ampliar: "See all time",
-    impacto: "Practical impact:", impacto_n: (n) => `Impact ${n} of 5`, curadoria: "Team pick",
+    impacto: "Practical impact:", impacto_n: (n) => `Impact ${n} of 5`, curadoria: "Curated",
     traducao_auto: "machine translation",
     col_fonte: "Source", col_situacao: "Status", col_coletados: "Collected", col_mantidos: "Kept", erro: "error",
     status: (d, total) => `Latest scan on ${d}. ${total} items in the dataset.`,
@@ -48,8 +48,8 @@ const L = {
 const BR = (it) => jur(it) === "brasil";
 const TABS = [
   { key: "destaques", cor: "destaques", test: (it) => it.manual || rel(it) >= 4,
-    pt: ["Destaques", "O que tem impacto prático na aplicação do ECA Digital: decisões, atos da ANPD, sanções e passos concretos (impacto 4 e 5), além dos itens escolhidos pela equipe."],
-    en: ["Highlights", "What has practical impact on how ECA Digital is applied: court decisions, ANPD acts, sanctions and concrete steps (impact 4 and 5), plus team picks."] },
+    pt: ["Destaques", "O que tem impacto prático na aplicação do ECA Digital: decisões, atos da ANPD, sanções e passos concretos (impacto 4 e 5), além dos itens da curadoria."],
+    en: ["Highlights", "What has practical impact on how ECA Digital is applied: court decisions, ANPD acts, sanctions and concrete steps (impact 4 and 5), plus curated items."] },
   { key: "decisoes", cor: "decisoes", cat: "jurisprudencia",
     pt: ["Decisões judiciais", "Liminares, sentenças e acórdãos de tribunais brasileiros sobre o ECA Digital e a proteção de crianças online."],
     en: ["Court decisions", "Injunctions, rulings and appellate decisions by Brazilian courts on ECA Digital and child online safety."] },
@@ -101,8 +101,8 @@ const TEMAS = {
   },
 };
 const GRUPOS = {
-  pt: { curadoria: "Curadoria da equipe", oficial: "Fontes oficiais", nacional: "Imprensa nacional", sociedade_civil: "Sociedade civil e academia", internacional: "Fontes internacionais" },
-  en: { curadoria: "Team picks", oficial: "Official sources", nacional: "Brazilian press", sociedade_civil: "Civil society and academia", internacional: "International sources" },
+  pt: { curadoria: "Curadoria", oficial: "Fontes oficiais", nacional: "Imprensa nacional", sociedade_civil: "Sociedade civil e academia", internacional: "Fontes internacionais" },
+  en: { curadoria: "Curated items", oficial: "Official sources", nacional: "Brazilian press", sociedade_civil: "Civil society and academia", internacional: "International sources" },
 };
 const JURIS = {
   pt: { brasil: "Brasil", uniao_europeia: "União Europeia", reino_unido: "Reino Unido", estados_unidos: "Estados Unidos", australia: "Austrália", america_latina: "América Latina", global_multilateral: "Global", outra: "Outro país" },
