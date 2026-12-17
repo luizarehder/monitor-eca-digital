@@ -275,7 +275,7 @@ def markdown(rel: dict, por_id: dict, lang: str) -> str:
             if tx["resumo"]:
                 linhas += [tx["resumo"], ""]
             if tx["impacto"]:
-                linhas += [f"*{t['impacto']}* {tx['impacto']}", ""]
+                linhas += [f"> **{t['impacto']}** {tx['impacto']}", ""]
     outros = _outros(rel, por_id)
     if outros:
         linhas += [f"## {t['outros']}", ""]
@@ -316,8 +316,9 @@ def html(rel: dict, por_id: dict, lang: str) -> str:
             if tx["resumo"]:
                 p.append(f'<div style="font-size:15px">{escape(tx["resumo"])}</div>')
             if tx["impacto"]:
-                p.append(f'<div style="font-size:14px;margin-top:6px"><strong>{escape(t["impacto"])}</strong> '
-                         f'{escape(tx["impacto"])}</div>')
+                p.append(f'<div style="font-size:14px;margin-top:8px;padding:8px 11px;border-radius:6px;'
+                         f'background:{_clara(CORES[cor])}"><strong style="color:{CORES[cor]}">'
+                         f'{escape(t["impacto"])}</strong> {escape(tx["impacto"])}</div>')
             p.append("</div>")
     outros = _outros(rel, por_id)
     if outros:
@@ -333,6 +334,12 @@ def html(rel: dict, por_id: dict, lang: str) -> str:
 
 
 # ───────────────────────── PDF ─────────────────────────
+
+def _clara(hex_cor: str, forca: float = 0.13) -> str:
+    """Versão clarinha (pastel) de uma cor, misturada com branco: fundo da caixa "Por que importa"."""
+    h = hex_cor.lstrip("#")
+    return "#" + "".join(f"{round(255 - (255 - int(h[i:i + 2], 16)) * forca):02x}" for i in (0, 2, 4))
+
 
 def _limpo(texto: str) -> str:
     """Troca letras estilizadas de redes sociais pelas comuns e tira símbolos que a fonte do PDF não tem.
@@ -375,7 +382,7 @@ def pdf(rel: dict, por_id: dict, lang: str, destino: Path) -> None:
         "item": ParagraphStyle("item", fontName="Fraunces", fontSize=11.5, leading=15, textColor=tinta),
         "meta": ParagraphStyle("meta", fontName="PublicSans", fontSize=8, leading=11, textColor=cinza, spaceAfter=3),
         "resumo": ParagraphStyle("resumo", fontName="PublicSans", fontSize=9.5, leading=13.5, textColor=tinta),
-        "impacto": ParagraphStyle("impacto", fontName="PublicSans", fontSize=9, leading=13, textColor=tinta, spaceBefore=3),
+        "impacto": ParagraphStyle("impacto", fontName="PublicSans", fontSize=9, leading=13, textColor=tinta),
         "lista": ParagraphStyle("lista", fontName="PublicSans", fontSize=9, leading=13, textColor=tinta, leftIndent=8,
                                 spaceAfter=2),
         "aviso": ParagraphStyle("aviso", fontName="PublicSans", fontSize=8, leading=11, textColor=cinza),
@@ -404,7 +411,16 @@ def pdf(rel: dict, por_id: dict, lang: str, destino: Path) -> None:
             if tx["resumo"]:
                 bloco.append(P(tx["resumo"], "resumo"))
             if tx["impacto"]:
-                bloco.append(Paragraph(f"<b>{escape(t['impacto'])}</b> {escape(_limpo(tx['impacto']))}", est["impacto"]))
+                # "Por que importa" numa caixinha na cor clara da seção, com o rótulo em negrito na cor da seção
+                caixa = Table([[Paragraph(f'<font name="PublicSans-Bold" color="{CORES[cor]}">{escape(t["impacto"])}</font> '
+                                          f'{escape(_limpo(tx["impacto"]))}', est["impacto"])]],
+                              colWidths=[170 * mm - 15])  # mesma largura do texto do item
+                caixa.setStyle(TableStyle([
+                    ("BACKGROUND", (0, 0), (-1, -1), colors.HexColor(_clara(CORES[cor]))),
+                    ("LEFTPADDING", (0, 0), (-1, -1), 7), ("RIGHTPADDING", (0, 0), (-1, -1), 7),
+                    ("TOPPADDING", (0, 0), (-1, -1), 4), ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
+                ]))
+                bloco += [Spacer(1, 5), caixa]
             tabela = Table([[bloco]], colWidths=[170 * mm])
             tabela.setStyle(TableStyle([
                 ("LINEBEFORE", (0, 0), (0, 0), 2.5, c), ("LEFTPADDING", (0, 0), (-1, -1), 9),
