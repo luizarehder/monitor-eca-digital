@@ -78,6 +78,13 @@ def traduzir(items: list[dict], data_dir: Path) -> str:
             log.warning("%s; continuando com o Claude.", exc)
             tradutor = TradutorClaude()
             n = traduzir_itens(items, tradutor)
+        except Exception as exc:  # noqa: BLE001 — Claude falhou: tenta o DeepL, se houver chave
+            if not isinstance(tradutor, TradutorClaude) or not os.environ.get("DEEPL_API_KEY"):
+                raise
+            from .translate import Tradutor
+            log.warning("Tradução com o Claude falhou (%s); usando o DeepL.", exc)
+            tradutor = Tradutor()
+            n = traduzir_itens(items, tradutor)
     except TraducaoIndisponivel as exc:
         log.warning("Tradução interrompida: %s", exc)
         return f"interrompida: {exc}"

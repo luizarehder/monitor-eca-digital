@@ -1,4 +1,4 @@
-"""Tradução automática com a API do DeepL (o plano gratuito traduz 500 mil caracteres por mês).
+"""Tradução automática: Claude Haiku por padrão; DeepL como alternativa (variável TRADUTOR=deepl).
 
 Cada item recebe:
     item["en"] = {"titulo": ..., "resumo": ..., "por_que_importa": ...}   versão em inglês
@@ -149,7 +149,11 @@ class TradutorClaude:
 
 
 def criar_tradutor():
-    """DeepL se houver chave com crédito; senão, Claude (se houver chave da Anthropic)."""
+    """Claude Haiku por padrão; DeepL como reserva (ou como padrão, com a variável TRADUTOR=deepl)."""
+    preferido = (os.environ.get("TRADUTOR") or "claude").strip().lower()
+    tem_claude = bool(os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN"))
+    if preferido != "deepl" and tem_claude:
+        return TradutorClaude()
     try:
         tradutor = Tradutor()
         uso = tradutor.uso()
@@ -157,7 +161,7 @@ def criar_tradutor():
             raise TraducaoIndisponivel("crédito do DeepL esgotado")
         return tradutor
     except TraducaoIndisponivel as exc:
-        if os.environ.get("ANTHROPIC_API_KEY"):
+        if tem_claude:
             log.info("DeepL indisponível (%s); traduzindo com o Claude.", exc)
             return TradutorClaude()
         raise

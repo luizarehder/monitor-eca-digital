@@ -20,7 +20,7 @@ Monitor bilíngue (português e inglês) de notícias, normas, decisões e mater
    o texto e refaz o resumo de forma mais objetiva). Notícias com paywall ganham a etiqueta "requer assinatura" e
    mantêm o link. O texto lido não é salvo nem publicado; limite de 150 leituras por execução (`MAX_LEITURAS`).
    Para marcar outro veículo como pago, inclua o domínio em `DOMINIOS_ASSINATURA`, em `monitor/leitura.py`.
-4. **Traduz** títulos e resumos para o inglês com o DeepL (plano gratuito), e os títulos estrangeiros para o português.
+4. **Traduz** títulos e resumos para o inglês com o Claude Haiku (DeepL como reserva), e os títulos estrangeiros para o português.
 5. **Gera o relatório semanal, que é privado**: os itens de impacto 4 e 5 da semana (mais os adicionados pela
    equipe), agrupados por tipo, com um panorama escrito pela IA, em PT e EN. Ele **não vai para o site nem para o
    repositório** (que são públicos): é enviado por e-mail, com PDF, Markdown e HTML anexados, só para os endereços
@@ -51,7 +51,14 @@ Crie um repositório no GitHub (por exemplo, `monitor-eca-digital`) e envie este
 **Repositório público**: o GitHub Pages é gratuito para repositórios públicos. Em contas gratuitas, um
 repositório privado não pode publicar o site.
 
-### 2. Tradução para o inglês (DeepL, gratuito)
+### 2. Tradução para o inglês
+A tradução usa o **Claude Haiku** (a mesma chave da IA, item 2b), por uns centavos de dólar por mês. O DeepL
+continua disponível como reserva: se o Claude falhar, a rotina usa o DeepL quando houver o secret `DEEPL_API_KEY`.
+Para voltar a usar o DeepL como padrão, crie a variável `TRADUTOR` = `deepl` (Settings → Secrets and variables →
+Actions → aba Variables). Observação: o plano gratuito atual do DeepL (API Developer) tem 1 milhão de caracteres
+no total, sem renovação mensal.
+
+#### Configurar o DeepL (opcional, reserva)
 1. Crie uma conta no plano **DeepL API Free** em <https://www.deepl.com/pro-api> (o cadastro pode pedir um
    cartão para verificação; o plano gratuito não cobra) e copie a **chave de autenticação**, que termina em `:fx`.
 2. No repositório: **Settings → Secrets and variables → Actions → New repository secret**
@@ -115,7 +122,7 @@ fica **vermelha** na aba Actions, com a explicação.
 ## Custos
 
 - **Hospedagem, varredura e curadoria:** grátis (GitHub Pages e GitHub Actions em repositório público).
-- **Tradução:** grátis (DeepL API Free, até 500 mil caracteres por mês).
+- **Tradução:** Claude Haiku, centavos de dólar por mês (DeepL como reserva).
 - **IA:** a classificação e os resumos usam o **Claude Haiku 5.5** (US$ 0,10 por milhão de tokens de entrada e
   US$ 0,50 de saída), menos de US$ 0,001 por item: algumas centenas de itens por semana ficam **abaixo de US$ 1 por
   mês**. O panorama do relatório, uma chamada por semana, usa o **Claude Sonnet 5.5** e custa alguns centavos.

@@ -83,7 +83,7 @@ class TraducaoTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             itens = [item("a", "Título")]
             fake = FakeDeepL(status=456)
-            with mock.patch.dict("os.environ", {"DEEPL_API_KEY": "k:fx"}), \
+            with mock.patch.dict("os.environ", {"DEEPL_API_KEY": "k:fx", "TRADUTOR": "deepl"}), \
                  mock.patch.object(translate.requests, "Session", return_value=fake):
                 status = main_mod.traduzir(itens, Path(tmp))
             self.assertIn("cota", status)
@@ -529,5 +529,11 @@ class TradutorClaudeTest(unittest.TestCase):
         deepl = SimpleNamespace(uso=lambda: (1_000_000, 1_000_000))
         with mock.patch.object(translate, "Tradutor", return_value=deepl), \
              mock.patch.object(translate, "TradutorClaude", return_value="claude"), \
-             mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "k"}):
+             mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "k", "TRADUTOR": "deepl"}):
+            self.assertEqual(translate.criar_tradutor(), "claude")
+
+    def test_padrao_e_claude(self):
+        from monitor import translate
+        with mock.patch.object(translate, "TradutorClaude", return_value="claude"), \
+             mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "k", "DEEPL_API_KEY": "x:fx", "TRADUTOR": ""}):
             self.assertEqual(translate.criar_tradutor(), "claude")
