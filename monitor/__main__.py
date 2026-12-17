@@ -148,6 +148,10 @@ def main(argv: list[str] | None = None) -> None:
 
     # 1. Coleta
     items = outputs.load_items(ITEMS_PATH)
+    from .historico import itens_historicos, mesclar
+    historico_path = Path(args.config).parent / "historico.yaml"  # marcos históricos (fonte da verdade)
+    if historico_path.exists():
+        items = mesclar(items, itens_historicos(historico_path))
     for item in items:  # corrige itens antigos com letras estilizadas
         item["titulo"] = plain_letters(item["titulo"])
     antes = len(items)  # veículos fora da lista de confiança saem também da base já existente

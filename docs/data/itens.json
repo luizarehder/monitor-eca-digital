@@ -4586,6 +4586,41 @@
   "oficial": false
  },
  {
+  "id": "h332d4cb727b648a",
+  "titulo": "Conselho Diretor da ANPD rejeita recurso do Discord e mantém a suspensão das lives",
+  "url": "https://tecnoblog.net/noticias/anpd-nega-recurso-do-discord-e-mantem-lives-suspensas-no-brasil/",
+  "veiculo": "Tecnoblog",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-11-18T12:00:00-03:00",
+  "coletado_em": "2026-11-18T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 5,
+   "categoria": "fiscalizacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "conteudo_nocivo_moderacao",
+    "exploracao_abuso_sexual",
+    "governanca_autoridade"
+   ],
+   "resumo": "Por unanimidade, o Conselho Diretor da ANPD negou o recurso administrativo do Discord e manteve a suspensão do Go Live e do compartilhamento de vídeo um-para-muitos no Brasil. Voz, texto e chamadas individuais continuam disponíveis.",
+   "por_que_importa": "Confirmou na instância máxima da ANPD a primeira medida preventiva do ECA Digital, reforçando o poder cautelar da agência.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "ANPD Board rejects Discord's appeal and keeps live streams suspended",
+   "resumo": "The ANPD Board unanimously rejected Discord's administrative appeal and kept the suspension of Go Live and one-to-many video sharing in Brazil. Voice, text and one-to-one calls remain available.",
+   "por_que_importa": "It confirmed, at the ANPD's highest level, the first preventive measure under ECA Digital, reinforcing the agency's power to act on a precautionary basis."
+  },
+  "trad_hash": "fb88c11e0627",
+  "oficial": false
+ },
+ {
   "id": "9ec01f2913a2c90b",
   "titulo": "Nota Técnica nº 1/2026/CGF/SFI/ANPD: medida preventiva cautelar contra o Discord sobre transmissões ao vivo (Go Live)",
   "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/nota_tecnica_1_versao_publica_discord-inc.pdf/@@display-file/file",
@@ -4618,6 +4653,720 @@
    "por_que_importa": "This may result in a precautionary suspension of a live-streaming feature, setting a precedent on end-to-end encryption and prevention duties under art. 6."
   },
   "trad_hash": "0eb6cec3c830",
+  "oficial": true
+ },
+ {
+  "id": "hd05677148853ab4",
+  "titulo": "Em medida preventiva, ANPD determina que o Discord suspenda as transmissões ao vivo no Brasil",
+  "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/em-medida-preventiva-anpd-determina-que-discord-suspenda-transmissoes-ao-vivo-no-brasil",
+  "veiculo": "ANPD",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-08-12T12:00:00-03:00",
+  "coletado_em": "2026-08-12T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 5,
+   "categoria": "fiscalizacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "conteudo_nocivo_moderacao",
+    "exploracao_abuso_sexual"
+   ],
+   "resumo": "A Superintendência de Fiscalização da ANPD determinou ao Discord a suspensão, em 3 dias úteis, do Go Live e de recursos equivalentes no Brasil, com base no art. 6º, II e III, do ECA Digital. A suspensão vale até a empresa comprovar medidas de proteção e obter autorização da ANPD. O Discord não foi bloqueado.",
+   "por_que_importa": "Primeira medida preventiva contra uma plataforma sob o ECA Digital; o processo também apura os arts. 10, 17, 28 e 29.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "In a preventive measure, the ANPD orders Discord to suspend live streaming in Brazil",
+   "resumo": "The ANPD's Enforcement Superintendence ordered Discord to suspend Go Live and equivalent features in Brazil within 3 business days, under Article 6(II) and (III) of ECA Digital. The suspension lasts until the company shows protective measures and gets ANPD authorization. Discord was not blocked.",
+   "por_que_importa": "The first preventive measure against a platform under ECA Digital; the proceeding also covers Articles 10, 17, 28 and 29."
+  },
+  "trad_hash": "b2a4d3c60fe9",
+  "oficial": true
+ },
+ {
+  "id": "h76d3a1c2b1932a1",
+  "titulo": "ANPD fixa prazo de 17 de setembro para os primeiros relatórios semestrais de transparência do ECA Digital",
+  "url": "https://agenciagov.ebc.com.br/noticias/202608/plataformas-acessadas-por-criancas-e-adolescentes-precisam-publicar-relatorio-de-transparencia-ate-17-09",
+  "veiculo": "Agência Gov",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-08-11T12:00:00-03:00",
+  "coletado_em": "2026-08-11T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 5,
+   "categoria": "regulamentacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "governanca_autoridade"
+   ],
+   "resumo": "O Despacho Decisório CD/ANPD nº 122/2026 determinou que plataformas com mais de um milhão de usuários menores de 18 anos publiquem até 17 de setembro o relatório semestral do art. 31, cobrindo 1º de janeiro a 30 de junho de 2026 (ou a partir de 17 de março, se faltarem dados).",
+   "por_que_importa": "Inaugurou a prestação de contas pública das plataformas sob o ECA Digital.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "ANPD sets a September 17 deadline for the first ECA Digital semiannual transparency reports",
+   "resumo": "ANPD Board Decision 122/2026 required platforms with more than one million users under 18 to publish by September 17 the semiannual report under Article 31, covering January 1 to June 30, 2026 (or from March 17 if earlier data is missing).",
+   "por_que_importa": "It launched platforms' public accountability under ECA Digital."
+  },
+  "trad_hash": "189b8127048f",
+  "oficial": true
+ },
+ {
+  "id": "hb05c10e20b2bfcb",
+  "titulo": "Partido Missão questiona no STF regras do ECA Digital sobre verificação de idade e loot boxes (ADI 7999)",
+  "url": "https://noticias.stf.jus.br/?p=164980",
+  "veiculo": "STF",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-08-06T12:00:00-03:00",
+  "coletado_em": "2026-08-06T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 4,
+   "categoria": "jurisprudencia",
+   "jurisdicao": "brasil",
+   "temas": [
+    "verificacao_idade",
+    "jogos_loot_boxes",
+    "dados_pessoais_criancas"
+   ],
+   "resumo": "O partido Missão ajuizou a ADI 7999, relatada pelo ministro Luiz Fux, contra regras de verificação de idade, que segundo o partido permitiriam a coleta de dados biométricos, e contra a proibição total de loot boxes para menores.",
+   "por_que_importa": "É a primeira ação no STF contra o ECA Digital; uma liminar poderia suspender regras de aferição de idade e de jogos.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "Missão party challenges ECA Digital age verification and loot box rules at the Supreme Court (ADI 7999)",
+   "resumo": "The Missão party filed ADI 7999, assigned to Justice Luiz Fux, against age verification rules that, it argues, would allow biometric data collection, and against the full ban on loot boxes for minors.",
+   "por_que_importa": "It is the first Supreme Court challenge to ECA Digital; an injunction could suspend age assurance and gaming rules."
+  },
+  "trad_hash": "df4bf8ba5532",
+  "oficial": true
+ },
+ {
+  "id": "hedabdd04c566453",
+  "titulo": "ANPD passa a monitorar 18 sites de pornografia e de acompanhantes quanto à verificação de idade",
+  "url": "https://teletime.com.br/19/06/2026/anpd-sites-adultos-verificacao-idade/",
+  "veiculo": "TELETIME",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-06-19T12:00:00-03:00",
+  "coletado_em": "2026-06-19T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 4,
+   "categoria": "fiscalizacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "verificacao_idade"
+   ],
+   "resumo": "A ANPD iniciou o monitoramento de 18 sites de conteúdo pornográfico e de serviços de acompanhantes, que somam cerca de 98% do tráfego adulto no Brasil, entre eles Xvideos, OnlyFans, Pornhub e Privacy. O objetivo é verificar se usam aferição de idade no lugar da autodeclaração.",
+   "por_que_importa": "Estendeu a fiscalização da aferição de idade além das lojas de aplicativos, num setor em que o ECA Digital veda a autodeclaração.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "ANPD starts monitoring 18 pornography and escort websites for age verification",
+   "resumo": "The ANPD began monitoring 18 pornography and escort-service websites, about 98% of adult traffic in Brazil, including Xvideos, OnlyFans, Pornhub and Privacy. The aim is to check whether they use age assurance instead of self-declaration.",
+   "por_que_importa": "It extended age assurance oversight beyond app stores, in a sector where ECA Digital bans self-declaration."
+  },
+  "trad_hash": "2c5671e6ffb7",
+  "oficial": false
+ },
+ {
+  "id": "h70ec66fb1a6c753",
+  "titulo": "Justiça do DF condena Apple, Google e empresas de games a pagar R$ 298 milhões por loot boxes",
+  "url": "https://canaltech.com.br/mercado/justica-do-brasil-multa-apple-google-e-gigantes-dos-games-em-r-298-milhoes/",
+  "veiculo": "Canaltech",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-06-09T12:00:00-03:00",
+  "coletado_em": "2026-06-09T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 5,
+   "categoria": "jurisprudencia",
+   "jurisdicao": "brasil",
+   "temas": [
+    "jogos_loot_boxes",
+    "verificacao_idade",
+    "lojas_aplicativos"
+   ],
+   "resumo": "Em ações civis públicas da ANCED, a 1ª Vara da Infância e da Juventude do DF condenou Apple, Google, Microsoft, Sony, Nintendo, Tencent e desenvolvedoras a pagar R$ 298 milhões por danos morais coletivos. As empresas devem informar as probabilidades das caixas de recompensa, verificar idade e reembolsar compras de menores. Cabe recurso.",
+   "por_que_importa": "A juíza entendeu que as loot boxes já eram ilícitas antes do ECA Digital, com base na proibição de publicidade abusiva do ECA de 1990.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "Federal District court orders Apple, Google and game companies to pay R$298 million over loot boxes",
+   "resumo": "In public civil actions brought by ANCED, the Federal District's 1st Childhood and Youth Court ordered Apple, Google, Microsoft, Sony, Nintendo, Tencent and game developers to pay R$298 million in collective moral damages. They must disclose loot box odds, verify age and refund purchases by minors. The rulings can be appealed.",
+   "por_que_importa": "The judge held that loot boxes were already unlawful before ECA Digital, under the 1990 Statute's ban on abusive advertising to children."
+  },
+  "trad_hash": "1b77ae40e0ff",
+  "oficial": false
+ },
+ {
+  "id": "h65187ad79c75cc8",
+  "titulo": "Decreto nº 12.975/2026 regulamenta o Marco Civil e cria dever de cuidado das plataformas",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12975.htm",
+  "veiculo": "Planalto",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-05-20T12:00:00-03:00",
+  "coletado_em": "2026-05-20T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 4,
+   "categoria": "regulamentacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "conteudo_nocivo_moderacao",
+    "exploracao_abuso_sexual",
+    "governanca_autoridade"
+   ],
+   "resumo": "O decreto, publicado em 21 de maio, obriga as plataformas a remover após notificação conteúdos criminosos, como crimes sexuais contra crianças e adolescentes, e a manter canal de denúncias. A fiscalização cabe à ANPD, e as regras valem 60 dias após a publicação.",
+   "por_que_importa": "Complementa o ECA Digital com deveres gerais de moderação e com os relatórios anuais de transparência das grandes plataformas.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "Decree 12,975/2026 regulates the Marco Civil da Internet and creates a duty of care for platforms",
+   "resumo": "The decree, published on May 21, requires platforms to remove criminal content after notice, including sexual crimes against children and adolescents, and to keep a reporting channel. The ANPD enforces it, and the rules apply 60 days after publication.",
+   "por_que_importa": "It complements ECA Digital with general moderation duties and annual transparency reports for large platforms."
+  },
+  "trad_hash": "4ee39c7d4eb7",
+  "oficial": true
+ },
+ {
+  "id": "hc17f73ef5571554",
+  "titulo": "ANPD publica orientações preliminares sobre aferição de idade e o cronograma de monitoramento",
+  "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-orientacoes-preliminares-e-cronograma-para-afericao-de-idade-no-ambiente-digital",
+  "veiculo": "ANPD",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-03-20T12:00:00-03:00",
+  "coletado_em": "2026-03-20T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 5,
+   "categoria": "regulamentacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "verificacao_idade",
+    "lojas_aplicativos"
+   ],
+   "resumo": "A ANPD publicou orientações preliminares sobre mecanismos confiáveis de aferição de idade, válidas até o guia definitivo. O cronograma começou pelo monitoramento de lojas de aplicativos e sistemas operacionais (Apple, Google e Microsoft), com ampliação prevista para agosto de 2026.",
+   "por_que_importa": "Foi a primeira referência oficial sobre como verificar idade sob o ECA Digital, até o guia definitivo de dezembro de 2026.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "ANPD publishes preliminary age assurance guidance and its monitoring schedule",
+   "resumo": "The ANPD published preliminary guidance on reliable age assurance mechanisms, valid until final guidance is issued. Its schedule started with monitoring app stores and operating systems (Apple, Google and Microsoft), with expansion planned for August 2026.",
+   "por_que_importa": "It was the first official benchmark on how to verify age under ECA Digital, until the final guidance of December 2026."
+  },
+  "trad_hash": "0e9b49adee14",
+  "oficial": true
+ },
+ {
+  "id": "hbd1a4076fce66db",
+  "titulo": "Decreto nº 12.880/2026 regulamenta o ECA Digital e cria a Política Nacional para o ambiente digital",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm",
+  "veiculo": "Planalto",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-03-18T12:00:00-03:00",
+  "coletado_em": "2026-03-18T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 5,
+   "categoria": "regulamentacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "verificacao_idade",
+    "supervisao_parental",
+    "governanca_autoridade"
+   ],
+   "resumo": "O decreto detalha as obrigações da Lei nº 15.211/2025 e institui a Política Nacional de Promoção e Proteção dos Direitos da Criança e do Adolescente no Ambiente Digital. No mesmo dia, o Decreto nº 12.881/2026 reorganizou a estrutura da ANPD.",
+   "por_que_importa": "É o principal regulamento do ECA Digital; serve de base para os guias da ANPD e para medidas como a exigência de alvará para perfis monetizados com crianças.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "Decree 12,880/2026 regulates ECA Digital and creates a national policy for the digital environment",
+   "resumo": "The decree details the obligations of Law 15,211/2025 and establishes the National Policy for the Promotion and Protection of the Rights of Children and Adolescents in the Digital Environment. The same day, Decree 12,881/2026 restructured the ANPD.",
+   "por_que_importa": "It is ECA Digital's main implementing regulation and the basis for ANPD guidance and for measures such as the court-authorization requirement for monetized profiles featuring children."
+  },
+  "trad_hash": "7d72b2fadb2c",
+  "oficial": true
+ },
+ {
+  "id": "hd010178b7ad90e4",
+  "titulo": "ECA Digital entra em vigor",
+  "url": "https://www12.senado.leg.br/noticias/materias/2026/03/17/eca-digital-para-protecao-on-line-de-criancas-e-adolescentes-entra-em-vigor",
+  "veiculo": "Agência Senado",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-03-17T12:00:00-03:00",
+  "coletado_em": "2026-03-17T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 5,
+   "categoria": "implementacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "verificacao_idade",
+    "supervisao_parental",
+    "jogos_loot_boxes"
+   ],
+   "resumo": "A Lei nº 15.211/2025 passou a valer. Desde então, a autodeclaração de idade deixa de ser aceita em serviços restritos a maiores de 18 anos, e redes sociais, lojas de aplicativos, jogos, marketplaces, plataformas de apostas e sites de pornografia passam a ter deveres específicos.",
+   "por_que_importa": "Marca o início das obrigações e da fiscalização pela ANPD.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "ECA Digital enters into force",
+   "resumo": "Law 15,211/2025 took effect. From then on, age self-declaration is no longer accepted for services restricted to adults, and social networks, app stores, games, marketplaces, betting platforms and pornography sites have specific duties.",
+   "por_que_importa": "It marks the start of the obligations and of ANPD enforcement."
+  },
+  "trad_hash": "d637d36660da",
+  "oficial": true
+ },
+ {
+  "id": "h319405b72995cb6",
+  "titulo": "Lei nº 15.352/2026 transforma a ANPD em agência reguladora e fixa o início do ECA Digital",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15352.htm",
+  "veiculo": "Planalto",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-02-25T12:00:00-03:00",
+  "coletado_em": "2026-02-25T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 5,
+   "categoria": "legislacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "governanca_autoridade"
+   ],
+   "resumo": "Sancionada em 25 de fevereiro, a lei transforma a ANPD em agência reguladora, cria a carreira de Regulação e Fiscalização de Proteção de Dados, com 200 vagas, e fixa em 17 de março de 2026 o início da vigência do ECA Digital.",
+   "por_que_importa": "Deu à ANPD estrutura de agência para fiscalizar o ECA Digital e encerrou a dúvida sobre a data de início da lei.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "Law 15,352/2026 turns the ANPD into a regulatory agency and sets ECA Digital's start date",
+   "resumo": "Signed on February 25, the law turns the ANPD into a regulatory agency, creates a data protection regulation and enforcement career with 200 positions, and sets March 17, 2026 as the date ECA Digital enters into force.",
+   "por_que_importa": "It gave the ANPD agency status to enforce ECA Digital and settled when the law would start to apply."
+  },
+  "trad_hash": "b6469f674ef7",
+  "oficial": true
+ },
+ {
+  "id": "h8f00888b218c56d",
+  "titulo": "ANPD inclui a proteção de crianças online entre as prioridades de fiscalização de 2026–2027",
+  "url": "https://www.bakermckenzie.com/en/insight/publications/alerts/2025/12/brazil-anpd-sets-oversight-priorities",
+  "veiculo": "Baker McKenzie",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2025-12-23T12:00:00-03:00",
+  "coletado_em": "2025-12-23T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 4,
+   "categoria": "regulamentacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "governanca_autoridade"
+   ],
+   "resumo": "A Resolução CD/ANPD nº 30/2025 aprovou o Mapa de Temas Prioritários para 2026–2027, que inclui a proteção de crianças e adolescentes no ambiente digital entre as prioridades de fiscalização e regulação.",
+   "por_que_importa": "Sinalizou que o ECA Digital teria lugar central na agenda de fiscalização da ANPD a partir de 2026.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "ANPD lists child online protection among its 2026–2027 enforcement priorities",
+   "resumo": "ANPD Board Resolution 30/2025 approved the Map of Priority Issues for 2026–2027, which lists the protection of children and adolescents online among the agency's enforcement and regulatory priorities.",
+   "por_que_importa": "It signaled that ECA Digital would be central to the ANPD's enforcement agenda from 2026."
+  },
+  "trad_hash": "5ac944112f89",
+  "oficial": false
+ },
+ {
+  "id": "hbac1c3c3fe7abfe",
+  "titulo": "Sancionada a Lei nº 15.211/2025, o ECA Digital",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm",
+  "veiculo": "Planalto",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2025-09-17T12:00:00-03:00",
+  "coletado_em": "2025-09-17T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 5,
+   "categoria": "legislacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "verificacao_idade",
+    "supervisao_parental",
+    "governanca_autoridade"
+   ],
+   "resumo": "O presidente Lula sancionou, com vetos parciais (VET 32/2025), a Lei nº 15.211/2025, o Estatuto Digital da Criança e do Adolescente. A lei impõe deveres de prevenção, proteção e informação a fornecedores de produtos e serviços de tecnologia usados por crianças e adolescentes.",
+   "por_que_importa": "É a lei que o monitor acompanha: cria as obrigações para plataformas, lojas de aplicativos, jogos e serviços digitais no Brasil.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "Law 15,211/2025, ECA Digital, is signed into law",
+   "resumo": "President Lula signed Law 15,211/2025, the Digital Statute of the Child and Adolescent, with partial vetoes (VET 32/2025). The law imposes prevention, protection and information duties on providers of technology products and services used by children and adolescents.",
+   "por_que_importa": "This is the law the monitor tracks: it creates the obligations for platforms, app stores, games and digital services in Brazil."
+  },
+  "trad_hash": "d2c03fa06713",
+  "oficial": true
+ },
+ {
+  "id": "hdbb00ddeb36860f",
+  "titulo": "Decreto nº 12.622/2025 designa a ANPD como autoridade do ECA Digital",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12622.htm",
+  "veiculo": "Planalto",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2025-09-17T12:00:00-03:00",
+  "coletado_em": "2025-09-17T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 5,
+   "categoria": "regulamentacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "governanca_autoridade"
+   ],
+   "resumo": "No mesmo dia da sanção, o Decreto nº 12.622/2025 designou a ANPD como autoridade administrativa autônoma responsável por zelar pelos direitos de crianças e adolescentes no ambiente digital e fiscalizar o cumprimento do ECA Digital.",
+   "por_que_importa": "Definiu quem regula e fiscaliza o ECA Digital: desde então, guias, monitoramentos e sanções saem da ANPD.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "Decree 12,622/2025 designates the ANPD as the ECA Digital authority",
+   "resumo": "On the day the law was signed, Decree 12,622/2025 designated the National Data Protection Agency (ANPD) as the autonomous administrative authority responsible for children's and adolescents' rights online and for enforcing ECA Digital.",
+   "por_que_importa": "It settled who regulates and enforces ECA Digital: since then, guidance, monitoring and sanctions come from the ANPD."
+  },
+  "trad_hash": "7a1a24ccfa43",
+  "oficial": true
+ },
+ {
+  "id": "h8dbba35349e3271",
+  "titulo": "Medida Provisória nº 1.319/2025 dá seis meses para as plataformas se adaptarem",
+  "url": "https://www2.camara.leg.br/legin/fed/medpro/2025/medidaprovisoria-1319-17-setembro-2025-797989-norma-pe.html",
+  "veiculo": "Câmara dos Deputados",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2025-09-17T12:00:00-03:00",
+  "coletado_em": "2025-09-17T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 4,
+   "categoria": "legislacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "governanca_autoridade"
+   ],
+   "resumo": "Editada junto com a sanção, a MP nº 1.319/2025 reduziu para seis meses o prazo para a entrada em vigor do ECA Digital.",
+   "por_que_importa": "Antecipou o início das obrigações para março de 2026, data depois confirmada pela Lei nº 15.352/2026.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "Provisional Measure 1,319/2025 gives platforms six months to adapt",
+   "resumo": "Issued together with the law, Provisional Measure 1,319/2025 shortened to six months the period before ECA Digital entered into force.",
+   "por_que_importa": "It brought the obligations forward to March 2026, a date later confirmed by Law 15,352/2026."
+  },
+  "trad_hash": "7be36ba87d34",
+  "oficial": true
+ },
+ {
+  "id": "h0822a7e0076f164",
+  "titulo": "Senado aprova a versão final do PL 2.628/2022, que segue para sanção",
+  "url": "https://www12.senado.leg.br/noticias/materias/2025/08/27/adultizacao-senado-aprova-projeto-para-proteger-criancas-em-ambientes-digitais",
+  "veiculo": "Agência Senado",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2025-08-27T12:00:00-03:00",
+  "coletado_em": "2025-08-27T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 4,
+   "categoria": "legislacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "verificacao_idade",
+    "supervisao_parental",
+    "jogos_loot_boxes"
+   ],
+   "resumo": "O Senado aprovou o texto final, com relatoria de Flávio Arns. Entre as regras: fim da autodeclaração de idade, contas de menores de 16 anos vinculadas a um responsável, proibição de loot boxes e de perfilamento para publicidade, e multas de até 10% do faturamento no Brasil ou R$ 50 milhões por infração.",
+   "por_que_importa": "Fechou o texto da lei. O Senado restabeleceu a proibição de loot boxes para menores, que a Câmara havia alterado.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "Senate approves the final version of Bill 2,628/2022, which goes to presidential sanction",
+   "resumo": "The Senate approved the final text, with Flávio Arns as rapporteur. Its rules include an end to age self-declaration, linking accounts of under-16s to a guardian, bans on loot boxes and on profiling for advertising, and fines of up to 10% of Brazilian revenue or R$50 million per violation.",
+   "por_que_importa": "It closed the text of the law. The Senate restored the ban on loot boxes for minors that the Chamber had changed."
+  },
+  "trad_hash": "f5631a72d84a",
+  "oficial": true
+ },
+ {
+  "id": "h701bc40fbbf69d7",
+  "titulo": "Câmara aprova o PL 2.628/2022 com alterações, e o texto volta ao Senado",
+  "url": "https://agenciagov.ebc.com.br/noticias/202508/governo-celebra-aprovacao-na-camara-de-pl-que-protege-criancas-e-adolescentes-nos-ambientes-digitais",
+  "veiculo": "Agência Gov",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2025-08-20T12:00:00-03:00",
+  "coletado_em": "2025-08-20T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 4,
+   "categoria": "legislacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "verificacao_idade",
+    "supervisao_parental",
+    "publicidade_perfilamento"
+   ],
+   "resumo": "O Plenário da Câmara aprovou um substitutivo ao PL 2.628/2022. Como o texto foi alterado, voltou ao Senado para a análise final.",
+   "por_que_importa": "Definiu a versão que o Senado votaria uma semana depois, inclusive o modelo de autoridade e as sanções.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "Chamber of Deputies approves Bill 2,628/2022 with amendments and returns it to the Senate",
+   "resumo": "The Chamber of Deputies approved a substitute text of Bill 2,628/2022. Because the text was amended, it went back to the Senate for a final vote.",
+   "por_que_importa": "It set the version the Senate would vote on a week later, including the enforcement authority model and sanctions."
+  },
+  "trad_hash": "c2ff8d16bef4",
+  "oficial": true
+ },
+ {
+  "id": "h618d41aee2061e9",
+  "titulo": "Vídeo “Adultização”, do youtuber Felca, leva o tema ao centro do debate nacional",
+  "url": "https://olhardigital.com.br/2025/08/11/internet-e-redes-sociais/video-de-felca-coloca-adultizacao-na-pauta-da-camara/",
+  "veiculo": "Olhar Digital",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2025-08-06T12:00:00-03:00",
+  "coletado_em": "2025-08-06T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 3,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "exploracao_abuso_sexual",
+    "conteudo_nocivo_moderacao"
+   ],
+   "resumo": "O youtuber Felca (Felipe Bressanim) publicou um vídeo denunciando a exposição e a sexualização de crianças e adolescentes nas redes, que passou de 20 milhões de visualizações em menos de quatro dias. Na sequência, a Câmara colocou o PL 2.628/2022 na pauta.",
+   "por_que_importa": "A repercussão destravou a votação do projeto, que estava parado na Câmara desde dezembro de 2024.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "YouTuber Felca's “Adultização” video puts the issue at the center of national debate",
+   "resumo": "YouTuber Felca (Felipe Bressanim) posted a video exposing the sexualization of children and adolescents on social media, which passed 20 million views in under four days. The Chamber of Deputies then put Bill 2,628/2022 on its agenda.",
+   "por_que_importa": "The public reaction unlocked the vote on the bill, which had stalled in the Chamber since December 2024."
+  },
+  "trad_hash": "6ff5a660315b",
+  "oficial": false
+ },
+ {
+  "id": "hfe2383259fdd82a",
+  "titulo": "Senado aprova o PL 2.628/2022 em caráter terminativo e envia o texto à Câmara",
+  "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/154901#ccdd-2024",
+  "veiculo": "Senado Federal",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2024-11-27T12:00:00-03:00",
+  "coletado_em": "2024-11-27T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 4,
+   "categoria": "legislacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "verificacao_idade",
+    "supervisao_parental",
+    "jogos_loot_boxes"
+   ],
+   "resumo": "A Comissão de Comunicação e Direito Digital aprovou um substitutivo ao PL 2.628/2022 em caráter terminativo. Sem recurso ao Plenário até 5 de dezembro, o texto foi enviado à Câmara dos Deputados em 6 de dezembro de 2024.",
+   "por_que_importa": "Encerrou a primeira fase no Senado; o texto que chegou à Câmara já trazia a base das regras de verificação de idade e supervisão parental.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "Senate approves Bill 2,628/2022 in committee and sends it to the Chamber of Deputies",
+   "resumo": "The Communication and Digital Law Committee approved a substitute text of Bill 2,628/2022 as a final committee decision. With no appeal to the floor by December 5, the bill was sent to the Chamber of Deputies on December 6, 2024.",
+   "por_que_importa": "It closed the first Senate stage; the text sent to the Chamber already contained the core of the age assurance and parental supervision rules."
+  },
+  "trad_hash": "55f5d9fcced4",
+  "oficial": true
+ },
+ {
+  "id": "h775dbfd710eebab",
+  "titulo": "CCJ do Senado aprova o PL 2.628/2022 com urgência",
+  "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/154901#ccj-2024",
+  "veiculo": "Senado Federal",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2024-02-21T12:00:00-03:00",
+  "coletado_em": "2024-02-21T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 3,
+   "categoria": "legislacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "governanca_autoridade"
+   ],
+   "resumo": "A CCJ aprovou o relatório favorável do senador Jorge Kajuru e um requerimento de urgência. No dia seguinte, o projeto foi redistribuído à Comissão de Comunicação e Direito Digital (CCDD), em caráter terminativo.",
+   "por_que_importa": "A decisão terminativa na CCDD permitiu que o texto seguisse à Câmara sem votação no Plenário do Senado.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "Senate Constitution and Justice Committee approves Bill 2,628/2022 with urgency",
+   "resumo": "The Constitution and Justice Committee approved Senator Jorge Kajuru's favorable report and an urgency request. The next day the bill was referred to the Communication and Digital Law Committee (CCDD) for a final committee decision.",
+   "por_que_importa": "The final committee decision in the CCDD let the bill go to the Chamber of Deputies without a Senate floor vote."
+  },
+  "trad_hash": "91b7c1346e6f",
+  "oficial": true
+ },
+ {
+  "id": "h679dfc1083a4550",
+  "titulo": "Comissão de Direitos Humanos do Senado aprova o PL 2.628/2022",
+  "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/154901#cdh-2023",
+  "veiculo": "Senado Federal",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2023-06-14T12:00:00-03:00",
+  "coletado_em": "2023-06-14T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 3,
+   "categoria": "legislacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "governanca_autoridade"
+   ],
+   "resumo": "A CDH do Senado aprovou o relatório favorável do senador Flávio Arns ao PL 2.628/2022, primeira etapa da tramitação nas comissões.",
+   "por_que_importa": "Flávio Arns seguiria como relator do projeto até a votação final no Senado, em 2025.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "Senate Human Rights Committee approves Bill 2,628/2022",
+   "resumo": "The Senate Human Rights Committee approved Senator Flávio Arns's favorable report on Bill 2,628/2022, the first committee step.",
+   "por_que_importa": "Flávio Arns remained the bill's rapporteur through the final Senate vote in 2025."
+  },
+  "trad_hash": "540eefe16f0c",
+  "oficial": true
+ },
+ {
+  "id": "hc68367b1ff9e00b",
+  "titulo": "Senador Alessandro Vieira apresenta o PL 2.628/2022, origem do ECA Digital",
+  "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/154901",
+  "veiculo": "Senado Federal",
+  "fonte": "Histórico (curadoria)",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2022-10-18T12:00:00-03:00",
+  "coletado_em": "2022-10-18T12:00:00-03:00",
+  "manual": true,
+  "historico": true,
+  "ia": {
+   "relevancia": 3,
+   "categoria": "legislacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "governanca_autoridade"
+   ],
+   "resumo": "O senador Alessandro Vieira apresentou no Senado o PL 2.628/2022, que dispõe sobre a proteção de crianças e adolescentes em ambientes digitais. O texto foi distribuído às comissões de Direitos Humanos (CDH), Constituição e Justiça (CCJ) e Ciência e Tecnologia.",
+   "por_que_importa": "É o projeto que, três anos depois, se tornaria a Lei nº 15.211/2025, o ECA Digital.",
+   "entidades": [],
+   "modelo": "curadoria"
+  },
+  "en": {
+   "titulo": "Senator Alessandro Vieira introduces Bill 2,628/2022, the origin of ECA Digital",
+   "resumo": "Senator Alessandro Vieira introduced Bill 2,628/2022 in the Senate, on the protection of children and adolescents in digital environments. It was referred to the Human Rights (CDH), Constitution and Justice (CCJ) and Science and Technology committees.",
+   "por_que_importa": "This is the bill that, three years later, became Law 15,211/2025, ECA Digital."
+  },
+  "trad_hash": "3cd3dea8f8db",
   "oficial": true
  }
 ]

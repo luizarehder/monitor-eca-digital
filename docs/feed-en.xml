@@ -2,7 +2,7 @@
 <rss version="2.0">
   <channel>
     <title>ECA Digital Monitor (Brazil)</title>
-    <link>https://luizarehder.github.io/monitor-eca-digital/?lang=en</link>
+    <link>https://github.com</link>
     <description>News, rules and decisions on Brazil's Digital Statute for Children and Adolescents (ECA Digital, Law 15.211/2025) and child online safety. Machine-translated from Portuguese.</description>
     <language>en</language>
     <item>
@@ -335,11 +335,165 @@
       <pubDate>Tue, 24 Nov 2026 15:40:00 +0000</pubDate>
     </item>
     <item>
+      <title>ANPD Board rejects Discord's appeal and keeps live streams suspended</title>
+      <link>https://tecnoblog.net/noticias/anpd-nega-recurso-do-discord-e-mantem-lives-suspensas-no-brasil/</link>
+      <guid isPermaLink="false">h332d4cb727b648a</guid>
+      <description>Tecnoblog — The ANPD Board unanimously rejected Discord's administrative appeal and kept the suspension of Go Live and one-to-many video sharing in Brazil. Voice, text and one-to-one calls remain available.</description>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
       <title>Technical Note No. 1/2026/CGF/SFI/ANPD: precautionary injunctive measure against Discord regarding live streams (Go Live)</title>
       <link>https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/nota_tecnica_1_versao_publica_discord-inc.pdf/@@display-file/file</link>
       <guid isPermaLink="false">9ec01f2913a2c90b</guid>
       <description>ANPD — ANPD proposes that the Superintendent of Enforcement order Discord to suspend, within three business days, Go Live live streams and equivalent features for users in the national territory, until compliance with the measures under art. 6, II and III, of the ECA Digital is demonstrated. It further proposes forwarding the matter to the Board of Directors in case of non-compliance, with possible daily fines.</description>
       <pubDate>Wed, 12 Aug 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>In a preventive measure, the ANPD orders Discord to suspend live streaming in Brazil</title>
+      <link>https://www.gov.br/anpd/pt-br/assuntos/noticias/em-medida-preventiva-anpd-determina-que-discord-suspenda-transmissoes-ao-vivo-no-brasil</link>
+      <guid isPermaLink="false">hd05677148853ab4</guid>
+      <description>ANPD — The ANPD's Enforcement Superintendence ordered Discord to suspend Go Live and equivalent features in Brazil within 3 business days, under Article 6(II) and (III) of ECA Digital. The suspension lasts until the company shows protective measures and gets ANPD authorization. Discord was not blocked.</description>
+      <pubDate>Wed, 12 Aug 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>ANPD sets a September 17 deadline for the first ECA Digital semiannual transparency reports</title>
+      <link>https://agenciagov.ebc.com.br/noticias/202608/plataformas-acessadas-por-criancas-e-adolescentes-precisam-publicar-relatorio-de-transparencia-ate-17-09</link>
+      <guid isPermaLink="false">h76d3a1c2b1932a1</guid>
+      <description>Agência Gov — ANPD Board Decision 122/2026 required platforms with more than one million users under 18 to publish by September 17 the semiannual report under Article 31, covering January 1 to June 30, 2026 (or from March 17 if earlier data is missing).</description>
+      <pubDate>Tue, 11 Aug 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Missão party challenges ECA Digital age verification and loot box rules at the Supreme Court (ADI 7999)</title>
+      <link>https://noticias.stf.jus.br/?p=164980</link>
+      <guid isPermaLink="false">hb05c10e20b2bfcb</guid>
+      <description>STF — The Missão party filed ADI 7999, assigned to Justice Luiz Fux, against age verification rules that, it argues, would allow biometric data collection, and against the full ban on loot boxes for minors.</description>
+      <pubDate>Thu, 06 Aug 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>ANPD starts monitoring 18 pornography and escort websites for age verification</title>
+      <link>https://teletime.com.br/19/06/2026/anpd-sites-adultos-verificacao-idade/</link>
+      <guid isPermaLink="false">hedabdd04c566453</guid>
+      <description>TELETIME — The ANPD began monitoring 18 pornography and escort-service websites, about 98% of adult traffic in Brazil, including Xvideos, OnlyFans, Pornhub and Privacy. The aim is to check whether they use age assurance instead of self-declaration.</description>
+      <pubDate>Fri, 19 Jun 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Federal District court orders Apple, Google and game companies to pay R$298 million over loot boxes</title>
+      <link>https://canaltech.com.br/mercado/justica-do-brasil-multa-apple-google-e-gigantes-dos-games-em-r-298-milhoes/</link>
+      <guid isPermaLink="false">h70ec66fb1a6c753</guid>
+      <description>Canaltech — In public civil actions brought by ANCED, the Federal District's 1st Childhood and Youth Court ordered Apple, Google, Microsoft, Sony, Nintendo, Tencent and game developers to pay R$298 million in collective moral damages. They must disclose loot box odds, verify age and refund purchases by minors. The rulings can be appealed.</description>
+      <pubDate>Tue, 09 Jun 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Decree 12,975/2026 regulates the Marco Civil da Internet and creates a duty of care for platforms</title>
+      <link>https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12975.htm</link>
+      <guid isPermaLink="false">h65187ad79c75cc8</guid>
+      <description>Planalto — The decree, published on May 21, requires platforms to remove criminal content after notice, including sexual crimes against children and adolescents, and to keep a reporting channel. The ANPD enforces it, and the rules apply 60 days after publication.</description>
+      <pubDate>Wed, 20 May 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>ANPD publishes preliminary age assurance guidance and its monitoring schedule</title>
+      <link>https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-orientacoes-preliminares-e-cronograma-para-afericao-de-idade-no-ambiente-digital</link>
+      <guid isPermaLink="false">hc17f73ef5571554</guid>
+      <description>ANPD — The ANPD published preliminary guidance on reliable age assurance mechanisms, valid until final guidance is issued. Its schedule started with monitoring app stores and operating systems (Apple, Google and Microsoft), with expansion planned for August 2026.</description>
+      <pubDate>Fri, 20 Mar 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Decree 12,880/2026 regulates ECA Digital and creates a national policy for the digital environment</title>
+      <link>https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm</link>
+      <guid isPermaLink="false">hbd1a4076fce66db</guid>
+      <description>Planalto — The decree details the obligations of Law 15,211/2025 and establishes the National Policy for the Promotion and Protection of the Rights of Children and Adolescents in the Digital Environment. The same day, Decree 12,881/2026 restructured the ANPD.</description>
+      <pubDate>Wed, 18 Mar 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>ECA Digital enters into force</title>
+      <link>https://www12.senado.leg.br/noticias/materias/2026/03/17/eca-digital-para-protecao-on-line-de-criancas-e-adolescentes-entra-em-vigor</link>
+      <guid isPermaLink="false">hd010178b7ad90e4</guid>
+      <description>Agência Senado — Law 15,211/2025 took effect. From then on, age self-declaration is no longer accepted for services restricted to adults, and social networks, app stores, games, marketplaces, betting platforms and pornography sites have specific duties.</description>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Law 15,352/2026 turns the ANPD into a regulatory agency and sets ECA Digital's start date</title>
+      <link>https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15352.htm</link>
+      <guid isPermaLink="false">h319405b72995cb6</guid>
+      <description>Planalto — Signed on February 25, the law turns the ANPD into a regulatory agency, creates a data protection regulation and enforcement career with 200 positions, and sets March 17, 2026 as the date ECA Digital enters into force.</description>
+      <pubDate>Wed, 25 Feb 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>ANPD lists child online protection among its 2026–2027 enforcement priorities</title>
+      <link>https://www.bakermckenzie.com/en/insight/publications/alerts/2025/12/brazil-anpd-sets-oversight-priorities</link>
+      <guid isPermaLink="false">h8f00888b218c56d</guid>
+      <description>Baker McKenzie — ANPD Board Resolution 30/2025 approved the Map of Priority Issues for 2026–2027, which lists the protection of children and adolescents online among the agency's enforcement and regulatory priorities.</description>
+      <pubDate>Tue, 23 Dec 2025 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Law 15,211/2025, ECA Digital, is signed into law</title>
+      <link>https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm</link>
+      <guid isPermaLink="false">hbac1c3c3fe7abfe</guid>
+      <description>Planalto — President Lula signed Law 15,211/2025, the Digital Statute of the Child and Adolescent, with partial vetoes (VET 32/2025). The law imposes prevention, protection and information duties on providers of technology products and services used by children and adolescents.</description>
+      <pubDate>Wed, 17 Sep 2025 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Decree 12,622/2025 designates the ANPD as the ECA Digital authority</title>
+      <link>https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12622.htm</link>
+      <guid isPermaLink="false">hdbb00ddeb36860f</guid>
+      <description>Planalto — On the day the law was signed, Decree 12,622/2025 designated the National Data Protection Agency (ANPD) as the autonomous administrative authority responsible for children's and adolescents' rights online and for enforcing ECA Digital.</description>
+      <pubDate>Wed, 17 Sep 2025 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Provisional Measure 1,319/2025 gives platforms six months to adapt</title>
+      <link>https://www2.camara.leg.br/legin/fed/medpro/2025/medidaprovisoria-1319-17-setembro-2025-797989-norma-pe.html</link>
+      <guid isPermaLink="false">h8dbba35349e3271</guid>
+      <description>Câmara dos Deputados — Issued together with the law, Provisional Measure 1,319/2025 shortened to six months the period before ECA Digital entered into force.</description>
+      <pubDate>Wed, 17 Sep 2025 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Senate approves the final version of Bill 2,628/2022, which goes to presidential sanction</title>
+      <link>https://www12.senado.leg.br/noticias/materias/2025/08/27/adultizacao-senado-aprova-projeto-para-proteger-criancas-em-ambientes-digitais</link>
+      <guid isPermaLink="false">h0822a7e0076f164</guid>
+      <description>Agência Senado — The Senate approved the final text, with Flávio Arns as rapporteur. Its rules include an end to age self-declaration, linking accounts of under-16s to a guardian, bans on loot boxes and on profiling for advertising, and fines of up to 10% of Brazilian revenue or R$50 million per violation.</description>
+      <pubDate>Wed, 27 Aug 2025 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Chamber of Deputies approves Bill 2,628/2022 with amendments and returns it to the Senate</title>
+      <link>https://agenciagov.ebc.com.br/noticias/202508/governo-celebra-aprovacao-na-camara-de-pl-que-protege-criancas-e-adolescentes-nos-ambientes-digitais</link>
+      <guid isPermaLink="false">h701bc40fbbf69d7</guid>
+      <description>Agência Gov — The Chamber of Deputies approved a substitute text of Bill 2,628/2022. Because the text was amended, it went back to the Senate for a final vote.</description>
+      <pubDate>Wed, 20 Aug 2025 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>YouTuber Felca's “Adultização” video puts the issue at the center of national debate</title>
+      <link>https://olhardigital.com.br/2025/08/11/internet-e-redes-sociais/video-de-felca-coloca-adultizacao-na-pauta-da-camara/</link>
+      <guid isPermaLink="false">h618d41aee2061e9</guid>
+      <description>Olhar Digital — YouTuber Felca (Felipe Bressanim) posted a video exposing the sexualization of children and adolescents on social media, which passed 20 million views in under four days. The Chamber of Deputies then put Bill 2,628/2022 on its agenda.</description>
+      <pubDate>Wed, 06 Aug 2025 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Senate approves Bill 2,628/2022 in committee and sends it to the Chamber of Deputies</title>
+      <link>https://www25.senado.leg.br/web/atividade/materias/-/materia/154901#ccdd-2024</link>
+      <guid isPermaLink="false">hfe2383259fdd82a</guid>
+      <description>Senado Federal — The Communication and Digital Law Committee approved a substitute text of Bill 2,628/2022 as a final committee decision. With no appeal to the floor by December 5, the bill was sent to the Chamber of Deputies on December 6, 2024.</description>
+      <pubDate>Wed, 27 Nov 2024 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Senate Constitution and Justice Committee approves Bill 2,628/2022 with urgency</title>
+      <link>https://www25.senado.leg.br/web/atividade/materias/-/materia/154901#ccj-2024</link>
+      <guid isPermaLink="false">h775dbfd710eebab</guid>
+      <description>Senado Federal — The Constitution and Justice Committee approved Senator Jorge Kajuru's favorable report and an urgency request. The next day the bill was referred to the Communication and Digital Law Committee (CCDD) for a final committee decision.</description>
+      <pubDate>Wed, 21 Feb 2024 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Senate Human Rights Committee approves Bill 2,628/2022</title>
+      <link>https://www25.senado.leg.br/web/atividade/materias/-/materia/154901#cdh-2023</link>
+      <guid isPermaLink="false">h679dfc1083a4550</guid>
+      <description>Senado Federal — The Senate Human Rights Committee approved Senator Flávio Arns's favorable report on Bill 2,628/2022, the first committee step.</description>
+      <pubDate>Wed, 14 Jun 2023 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Senator Alessandro Vieira introduces Bill 2,628/2022, the origin of ECA Digital</title>
+      <link>https://www25.senado.leg.br/web/atividade/materias/-/materia/154901</link>
+      <guid isPermaLink="false">hc68367b1ff9e00b</guid>
+      <description>Senado Federal — Senator Alessandro Vieira introduced Bill 2,628/2022 in the Senate, on the protection of children and adolescents in digital environments. It was referred to the Human Rights (CDH), Constitution and Justice (CCJ) and Science and Technology committees.</description>
+      <pubDate>Tue, 18 Oct 2022 12:00:00 -0300</pubDate>
     </item>
   </channel>
 </rss>

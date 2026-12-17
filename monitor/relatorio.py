@@ -95,6 +95,8 @@ def _brasil(item: dict) -> bool:
 def selecionar(items: list[dict], inicio: datetime, fim: datetime) -> dict:
     """Escolhe os itens coletados (ou adicionados pela equipe) no período."""
     def no_periodo(i):
+        if i.get("historico"):  # marcos históricos não são novidade da semana
+            return False
         quando = i.get("coletado_em") or i.get("publicado_em")
         return bool(quando) and inicio < datetime.fromisoformat(quando) <= fim
 

@@ -2,7 +2,7 @@
 <rss version="2.0">
   <channel>
     <title>Monitor ECA Digital</title>
-    <link>https://luizarehder.github.io/monitor-eca-digital</link>
+    <link>https://github.com</link>
     <description>Notícias, normas e decisões sobre o ECA Digital e a proteção de crianças e adolescentes no ambiente digital.</description>
     <language>pt-br</language>
     <item>
@@ -382,12 +382,188 @@
       <pubDate>Tue, 24 Nov 2026 15:40:00 +0000</pubDate>
     </item>
     <item>
+      <title>Conselho Diretor da ANPD rejeita recurso do Discord e mantém a suspensão das lives</title>
+      <link>https://tecnoblog.net/noticias/anpd-nega-recurso-do-discord-e-mantem-lives-suspensas-no-brasil/</link>
+      <guid isPermaLink="false">h332d4cb727b648a</guid>
+      <description>Tecnoblog — Por unanimidade, o Conselho Diretor da ANPD negou o recurso administrativo do Discord e manteve a suspensão do Go Live e do compartilhamento de vídeo um-para-muitos no Brasil. Voz, texto e chamadas individuais continuam disponíveis.</description>
+      <category>Fiscalização e sanções</category>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
       <title>Nota Técnica nº 1/2026/CGF/SFI/ANPD: medida preventiva cautelar contra o Discord sobre transmissões ao vivo (Go Live)</title>
       <link>https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/nota_tecnica_1_versao_publica_discord-inc.pdf/@@display-file/file</link>
       <guid isPermaLink="false">9ec01f2913a2c90b</guid>
       <description>ANPD — A ANPD propõe ao Superintendente de Fiscalização determinar ao Discord suspensão, em até três dias úteis, das transmissões Go Live e recursos equivalentes para usuários no território nacional, até comprovação de medidas do art. 6º, II e III, do ECA Digital. Propõe também encaminhar ao Conselho Diretor em caso de descumprimento, com possível multa diária.</description>
       <category>Fiscalização e sanções</category>
       <pubDate>Wed, 12 Aug 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Em medida preventiva, ANPD determina que o Discord suspenda as transmissões ao vivo no Brasil</title>
+      <link>https://www.gov.br/anpd/pt-br/assuntos/noticias/em-medida-preventiva-anpd-determina-que-discord-suspenda-transmissoes-ao-vivo-no-brasil</link>
+      <guid isPermaLink="false">hd05677148853ab4</guid>
+      <description>ANPD — A Superintendência de Fiscalização da ANPD determinou ao Discord a suspensão, em 3 dias úteis, do Go Live e de recursos equivalentes no Brasil, com base no art. 6º, II e III, do ECA Digital. A suspensão vale até a empresa comprovar medidas de proteção e obter autorização da ANPD. O Discord não foi bloqueado.</description>
+      <category>Fiscalização e sanções</category>
+      <pubDate>Wed, 12 Aug 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>ANPD fixa prazo de 17 de setembro para os primeiros relatórios semestrais de transparência do ECA Digital</title>
+      <link>https://agenciagov.ebc.com.br/noticias/202608/plataformas-acessadas-por-criancas-e-adolescentes-precisam-publicar-relatorio-de-transparencia-ate-17-09</link>
+      <guid isPermaLink="false">h76d3a1c2b1932a1</guid>
+      <description>Agência Gov — O Despacho Decisório CD/ANPD nº 122/2026 determinou que plataformas com mais de um milhão de usuários menores de 18 anos publiquem até 17 de setembro o relatório semestral do art. 31, cobrindo 1º de janeiro a 30 de junho de 2026 (ou a partir de 17 de março, se faltarem dados).</description>
+      <category>Regulamentação</category>
+      <pubDate>Tue, 11 Aug 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Partido Missão questiona no STF regras do ECA Digital sobre verificação de idade e loot boxes (ADI 7999)</title>
+      <link>https://noticias.stf.jus.br/?p=164980</link>
+      <guid isPermaLink="false">hb05c10e20b2bfcb</guid>
+      <description>STF — O partido Missão ajuizou a ADI 7999, relatada pelo ministro Luiz Fux, contra regras de verificação de idade, que segundo o partido permitiriam a coleta de dados biométricos, e contra a proibição total de loot boxes para menores.</description>
+      <category>Tribunais</category>
+      <pubDate>Thu, 06 Aug 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>ANPD passa a monitorar 18 sites de pornografia e de acompanhantes quanto à verificação de idade</title>
+      <link>https://teletime.com.br/19/06/2026/anpd-sites-adultos-verificacao-idade/</link>
+      <guid isPermaLink="false">hedabdd04c566453</guid>
+      <description>TELETIME — A ANPD iniciou o monitoramento de 18 sites de conteúdo pornográfico e de serviços de acompanhantes, que somam cerca de 98% do tráfego adulto no Brasil, entre eles Xvideos, OnlyFans, Pornhub e Privacy. O objetivo é verificar se usam aferição de idade no lugar da autodeclaração.</description>
+      <category>Fiscalização e sanções</category>
+      <pubDate>Fri, 19 Jun 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Justiça do DF condena Apple, Google e empresas de games a pagar R$ 298 milhões por loot boxes</title>
+      <link>https://canaltech.com.br/mercado/justica-do-brasil-multa-apple-google-e-gigantes-dos-games-em-r-298-milhoes/</link>
+      <guid isPermaLink="false">h70ec66fb1a6c753</guid>
+      <description>Canaltech — Em ações civis públicas da ANCED, a 1ª Vara da Infância e da Juventude do DF condenou Apple, Google, Microsoft, Sony, Nintendo, Tencent e desenvolvedoras a pagar R$ 298 milhões por danos morais coletivos. As empresas devem informar as probabilidades das caixas de recompensa, verificar idade e reembolsar compras de menores. Cabe recurso.</description>
+      <category>Tribunais</category>
+      <pubDate>Tue, 09 Jun 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Decreto nº 12.975/2026 regulamenta o Marco Civil e cria dever de cuidado das plataformas</title>
+      <link>https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12975.htm</link>
+      <guid isPermaLink="false">h65187ad79c75cc8</guid>
+      <description>Planalto — O decreto, publicado em 21 de maio, obriga as plataformas a remover após notificação conteúdos criminosos, como crimes sexuais contra crianças e adolescentes, e a manter canal de denúncias. A fiscalização cabe à ANPD, e as regras valem 60 dias após a publicação.</description>
+      <category>Regulamentação</category>
+      <pubDate>Wed, 20 May 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>ANPD publica orientações preliminares sobre aferição de idade e o cronograma de monitoramento</title>
+      <link>https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-orientacoes-preliminares-e-cronograma-para-afericao-de-idade-no-ambiente-digital</link>
+      <guid isPermaLink="false">hc17f73ef5571554</guid>
+      <description>ANPD — A ANPD publicou orientações preliminares sobre mecanismos confiáveis de aferição de idade, válidas até o guia definitivo. O cronograma começou pelo monitoramento de lojas de aplicativos e sistemas operacionais (Apple, Google e Microsoft), com ampliação prevista para agosto de 2026.</description>
+      <category>Regulamentação</category>
+      <pubDate>Fri, 20 Mar 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Decreto nº 12.880/2026 regulamenta o ECA Digital e cria a Política Nacional para o ambiente digital</title>
+      <link>https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm</link>
+      <guid isPermaLink="false">hbd1a4076fce66db</guid>
+      <description>Planalto — O decreto detalha as obrigações da Lei nº 15.211/2025 e institui a Política Nacional de Promoção e Proteção dos Direitos da Criança e do Adolescente no Ambiente Digital. No mesmo dia, o Decreto nº 12.881/2026 reorganizou a estrutura da ANPD.</description>
+      <category>Regulamentação</category>
+      <pubDate>Wed, 18 Mar 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>ECA Digital entra em vigor</title>
+      <link>https://www12.senado.leg.br/noticias/materias/2026/03/17/eca-digital-para-protecao-on-line-de-criancas-e-adolescentes-entra-em-vigor</link>
+      <guid isPermaLink="false">hd010178b7ad90e4</guid>
+      <description>Agência Senado — A Lei nº 15.211/2025 passou a valer. Desde então, a autodeclaração de idade deixa de ser aceita em serviços restritos a maiores de 18 anos, e redes sociais, lojas de aplicativos, jogos, marketplaces, plataformas de apostas e sites de pornografia passam a ter deveres específicos.</description>
+      <category>Implementação pelas plataformas</category>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Lei nº 15.352/2026 transforma a ANPD em agência reguladora e fixa o início do ECA Digital</title>
+      <link>https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15352.htm</link>
+      <guid isPermaLink="false">h319405b72995cb6</guid>
+      <description>Planalto — Sancionada em 25 de fevereiro, a lei transforma a ANPD em agência reguladora, cria a carreira de Regulação e Fiscalização de Proteção de Dados, com 200 vagas, e fixa em 17 de março de 2026 o início da vigência do ECA Digital.</description>
+      <category>Legislativo</category>
+      <pubDate>Wed, 25 Feb 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>ANPD inclui a proteção de crianças online entre as prioridades de fiscalização de 2026–2027</title>
+      <link>https://www.bakermckenzie.com/en/insight/publications/alerts/2025/12/brazil-anpd-sets-oversight-priorities</link>
+      <guid isPermaLink="false">h8f00888b218c56d</guid>
+      <description>Baker McKenzie — A Resolução CD/ANPD nº 30/2025 aprovou o Mapa de Temas Prioritários para 2026–2027, que inclui a proteção de crianças e adolescentes no ambiente digital entre as prioridades de fiscalização e regulação.</description>
+      <category>Regulamentação</category>
+      <pubDate>Tue, 23 Dec 2025 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Sancionada a Lei nº 15.211/2025, o ECA Digital</title>
+      <link>https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm</link>
+      <guid isPermaLink="false">hbac1c3c3fe7abfe</guid>
+      <description>Planalto — O presidente Lula sancionou, com vetos parciais (VET 32/2025), a Lei nº 15.211/2025, o Estatuto Digital da Criança e do Adolescente. A lei impõe deveres de prevenção, proteção e informação a fornecedores de produtos e serviços de tecnologia usados por crianças e adolescentes.</description>
+      <category>Legislativo</category>
+      <pubDate>Wed, 17 Sep 2025 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Decreto nº 12.622/2025 designa a ANPD como autoridade do ECA Digital</title>
+      <link>https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12622.htm</link>
+      <guid isPermaLink="false">hdbb00ddeb36860f</guid>
+      <description>Planalto — No mesmo dia da sanção, o Decreto nº 12.622/2025 designou a ANPD como autoridade administrativa autônoma responsável por zelar pelos direitos de crianças e adolescentes no ambiente digital e fiscalizar o cumprimento do ECA Digital.</description>
+      <category>Regulamentação</category>
+      <pubDate>Wed, 17 Sep 2025 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Medida Provisória nº 1.319/2025 dá seis meses para as plataformas se adaptarem</title>
+      <link>https://www2.camara.leg.br/legin/fed/medpro/2025/medidaprovisoria-1319-17-setembro-2025-797989-norma-pe.html</link>
+      <guid isPermaLink="false">h8dbba35349e3271</guid>
+      <description>Câmara dos Deputados — Editada junto com a sanção, a MP nº 1.319/2025 reduziu para seis meses o prazo para a entrada em vigor do ECA Digital.</description>
+      <category>Legislativo</category>
+      <pubDate>Wed, 17 Sep 2025 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Senado aprova a versão final do PL 2.628/2022, que segue para sanção</title>
+      <link>https://www12.senado.leg.br/noticias/materias/2025/08/27/adultizacao-senado-aprova-projeto-para-proteger-criancas-em-ambientes-digitais</link>
+      <guid isPermaLink="false">h0822a7e0076f164</guid>
+      <description>Agência Senado — O Senado aprovou o texto final, com relatoria de Flávio Arns. Entre as regras: fim da autodeclaração de idade, contas de menores de 16 anos vinculadas a um responsável, proibição de loot boxes e de perfilamento para publicidade, e multas de até 10% do faturamento no Brasil ou R$ 50 milhões por infração.</description>
+      <category>Legislativo</category>
+      <pubDate>Wed, 27 Aug 2025 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Câmara aprova o PL 2.628/2022 com alterações, e o texto volta ao Senado</title>
+      <link>https://agenciagov.ebc.com.br/noticias/202508/governo-celebra-aprovacao-na-camara-de-pl-que-protege-criancas-e-adolescentes-nos-ambientes-digitais</link>
+      <guid isPermaLink="false">h701bc40fbbf69d7</guid>
+      <description>Agência Gov — O Plenário da Câmara aprovou um substitutivo ao PL 2.628/2022. Como o texto foi alterado, voltou ao Senado para a análise final.</description>
+      <category>Legislativo</category>
+      <pubDate>Wed, 20 Aug 2025 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Vídeo “Adultização”, do youtuber Felca, leva o tema ao centro do debate nacional</title>
+      <link>https://olhardigital.com.br/2025/08/11/internet-e-redes-sociais/video-de-felca-coloca-adultizacao-na-pauta-da-camara/</link>
+      <guid isPermaLink="false">h618d41aee2061e9</guid>
+      <description>Olhar Digital — O youtuber Felca (Felipe Bressanim) publicou um vídeo denunciando a exposição e a sexualização de crianças e adolescentes nas redes, que passou de 20 milhões de visualizações em menos de quatro dias. Na sequência, a Câmara colocou o PL 2.628/2022 na pauta.</description>
+      <category>Debate público</category>
+      <pubDate>Wed, 06 Aug 2025 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Senado aprova o PL 2.628/2022 em caráter terminativo e envia o texto à Câmara</title>
+      <link>https://www25.senado.leg.br/web/atividade/materias/-/materia/154901#ccdd-2024</link>
+      <guid isPermaLink="false">hfe2383259fdd82a</guid>
+      <description>Senado Federal — A Comissão de Comunicação e Direito Digital aprovou um substitutivo ao PL 2.628/2022 em caráter terminativo. Sem recurso ao Plenário até 5 de dezembro, o texto foi enviado à Câmara dos Deputados em 6 de dezembro de 2024.</description>
+      <category>Legislativo</category>
+      <pubDate>Wed, 27 Nov 2024 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>CCJ do Senado aprova o PL 2.628/2022 com urgência</title>
+      <link>https://www25.senado.leg.br/web/atividade/materias/-/materia/154901#ccj-2024</link>
+      <guid isPermaLink="false">h775dbfd710eebab</guid>
+      <description>Senado Federal — A CCJ aprovou o relatório favorável do senador Jorge Kajuru e um requerimento de urgência. No dia seguinte, o projeto foi redistribuído à Comissão de Comunicação e Direito Digital (CCDD), em caráter terminativo.</description>
+      <category>Legislativo</category>
+      <pubDate>Wed, 21 Feb 2024 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Comissão de Direitos Humanos do Senado aprova o PL 2.628/2022</title>
+      <link>https://www25.senado.leg.br/web/atividade/materias/-/materia/154901#cdh-2023</link>
+      <guid isPermaLink="false">h679dfc1083a4550</guid>
+      <description>Senado Federal — A CDH do Senado aprovou o relatório favorável do senador Flávio Arns ao PL 2.628/2022, primeira etapa da tramitação nas comissões.</description>
+      <category>Legislativo</category>
+      <pubDate>Wed, 14 Jun 2023 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Senador Alessandro Vieira apresenta o PL 2.628/2022, origem do ECA Digital</title>
+      <link>https://www25.senado.leg.br/web/atividade/materias/-/materia/154901</link>
+      <guid isPermaLink="false">hc68367b1ff9e00b</guid>
+      <description>Senado Federal — O senador Alessandro Vieira apresentou no Senado o PL 2.628/2022, que dispõe sobre a proteção de crianças e adolescentes em ambientes digitais. O texto foi distribuído às comissões de Direitos Humanos (CDH), Constituição e Justiça (CCJ) e Ciência e Tecnologia.</description>
+      <category>Legislativo</category>
+      <pubDate>Tue, 18 Oct 2022 12:00:00 -0300</pubDate>
     </item>
   </channel>
 </rss>
