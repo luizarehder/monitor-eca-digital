@@ -44,10 +44,10 @@
    "ano": 2026,
    "categoria": "Acadêmico",
    "cat_ordem": "2",
-   "subcategoria": "Artigo científico",
-   "sub_ordem": "2.1",
+   "subcategoria": "Dissertação",
+   "sub_ordem": "2.5",
    "link": "https://repositorio.ufmg.br/items/537b5f64-3814-4062-92e9-f9db4395ae61",
-   "resumo": "Artigo que analisa a proteção de adolescentes no Instagram à luz do Estatuto Digital da Criança e do Adolescente (Lei nº 15.211/2025)."
+   "resumo": "Dissertação de mestrado (UFMG) que analisa a proteção de adolescentes no Instagram à luz do ECA Digital (Lei nº 15.211/2025), tendo como referencial o melhor interesse da criança no ambiente digital. Examina o modelo de negócio das plataformas e as vulnerabilidades dos adolescentes, a formação do marco legal brasileiro e as medidas adotadas pelo Instagram, apontando suas insuficiências diante da nova lei."
   },
   {
    "id": "68",
@@ -100,14 +100,14 @@
   {
    "id": "189",
    "titulo": "Artificial Intelligence and Children's Rights: A Narrative Review of the Evidence",
-   "autoria": "Jayadeva, S.; Livingstone, Sonia",
+   "autoria": "Jayadeva, Smera; Livingstone, Sonia",
    "ano": 2026,
    "categoria": "Institucional",
    "cat_ordem": "3",
    "subcategoria": "Relatório de Pesquisa",
    "sub_ordem": "3.2",
    "link": "https://www.digital-futures-for-children.net/our-work/ai-and-childrens-rights-narrative-review-of-evidence",
-   "resumo": ""
+   "resumo": "Relatório do centro Digital Futures for Children (LSE e 5Rights Foundation) que revisa a pesquisa internacional recente sobre crianças e inteligência artificial, organizada pelos onze temas da Declaração Conjunta sobre IA e Direitos da Criança (2025). Mapeia evidências de danos, como vieses, nudificação, uso de dados infantis e chatbots de companhia, além de boas práticas emergentes e lacunas de evidência e de implementação."
   },
   {
    "id": "136",
@@ -755,7 +755,7 @@
    "subcategoria": "Artigo científico",
    "sub_ordem": "2.1",
    "link": "https://journals.sagepub.com/doi/10.1177/21522715261456835",
-   "resumo": ""
+   "resumo": "Editorial que discute o design viciante das redes sociais e a evolução do conceito de transtorno de uso da internet, partindo da derrota da Meta e do YouTube no julgamento sobre vício em redes sociais de 2026. Retoma estudos sobre a vulnerabilidade do cérebro adolescente e o alerta de saúde da Associação Americana de Psicologia sobre o uso de redes por adolescentes."
   },
   {
    "id": "169",
