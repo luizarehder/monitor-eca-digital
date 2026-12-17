@@ -17,6 +17,7 @@ const L = {
     traducao_auto: "tradução automática", assinatura: "requer assinatura",
     col_fonte: "Fonte", col_situacao: "Situação", col_coletados: "Coletados", col_mantidos: "Mantidos", erro: "erro",
     status: (d, total) => `Última varredura em ${d}. ${total} itens na base.`,
+    atualizado: (d, h) => `Atualizado em ${d}, às ${h} (horário de Brasília)`,
     como_ler: "Como ler", curadoria_rot: "Curadoria", assinatura_rot: "requer assinatura",
     leg_impacto: "Impacto prático na aplicação do ECA Digital, de 0 a 5. Decisões judiciais e atos da ANPD ficam no topo.",
     leg_curadoria: "incluído manualmente na revisão.", leg_assinatura: "o link continua disponível.",
@@ -40,6 +41,7 @@ const L = {
     traducao_auto: "machine translation", assinatura: "subscription required",
     col_fonte: "Source", col_situacao: "Status", col_coletados: "Collected", col_mantidos: "Kept", erro: "error",
     status: (d, total) => `Latest scan on ${d}. ${total} items in the dataset.`,
+    atualizado: (d, h) => `Updated ${d}, ${h} (Brasília time)`,
     como_ler: "How to read", curadoria_rot: "Curated", assinatura_rot: "subscription required",
     leg_impacto: "Practical impact on how ECA Digital is applied, from 0 to 5. Court decisions and ANPD acts rank highest.",
     leg_curadoria: "added by hand during review.", leg_assinatura: "the link is still provided.",
@@ -138,6 +140,13 @@ function fmtDate(iso) {
   if (!iso) return "";
   const p = partes(iso), mes = T("meses")[p.month - 1];
   return LANG === "en" ? `${mes} ${p.day}, ${p.year}` : `${p.day} ${mes} ${p.year}`;
+}
+function fmtTime(iso) {
+  const o = { timeZone: "America/Sao_Paulo", hour: "numeric", minute: "2-digit" };
+  if (LANG === "en") return new Intl.DateTimeFormat("en-US", o).format(new Date(iso));
+  const p = Object.fromEntries(new Intl.DateTimeFormat("pt-BR", { ...o, hour: "2-digit", hourCycle: "h23" })
+    .formatToParts(new Date(iso)).map((x) => [x.type, x.value]));
+  return `${p.hour}h${p.minute}`;
 }
 function rel(it) { return it.ia ? it.ia.relevancia : (it.manual ? 5 : 3); }
 function storageGet(k) { try { return localStorage.getItem(k); } catch { return null; } }
@@ -280,6 +289,12 @@ function renderStatus() {
   const st = STATUS;
   $("status").textContent = st ? T("status")(fmtDate(st.atualizado_em), st.total) : "";
   $("side-status").textContent = $("status").textContent;
+  const up = st?.atualizado_em;
+  $("updated").hidden = !up;
+  if (up) {
+    $("updated-time").dateTime = up;
+    $("updated-time").textContent = T("atualizado")(fmtDate(up), fmtTime(up));
+  }
   $("side-rss").href = LANG === "en" ? "feed-en.xml" : "feed.xml";
   $("sources").innerHTML = (st?.fontes || []).map((s) => `<tr>
     <td>${esc(s.fonte)}</td>

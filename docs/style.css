@@ -76,6 +76,8 @@ a { color: var(--link); }
   line-height: 1.05; letter-spacing: -0.015em; margin: 0;
 }
 .tagline { margin: 8px 0 0; color: var(--muted); max-width: 70ch; font-size: 0.98rem; }
+.updated { display: flex; align-items: flex-start; gap: 8px; margin: 10px 0 0; font-size: 0.85rem; font-weight: 600; color: var(--c-legislativo, var(--muted)); }
+.updated .pulse { width: 8px; height: 8px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 3px var(--s-legislativo, transparent); flex: none; margin-top: 0.42em; }
 .lang {
   flex: none; font: 600 0.85rem var(--sans); color: var(--link); background: transparent; cursor: pointer;
   border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px;
