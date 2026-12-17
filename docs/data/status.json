@@ -1,38 +1,38 @@
 {
- "atualizado_em": "2026-12-16T19:55:05.825399+00:00",
- "novos": 16,
+ "atualizado_em": "2026-12-17T14:41:55.553213+00:00",
+ "novos": 11,
  "no_boletim": 0,
- "total": 249,
+ "total": 260,
  "ia": "indisponível: ANTHROPIC_API_KEY não definida",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 33
+   "mantidos": 32
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 46,
+   "coletados": 45,
    "mantidos": 0
   },
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 98,
-   "mantidos": 5
+   "coletados": 97,
+   "mantidos": 6
   },
   {
    "fonte": "Google News · Proteção de crianças online",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 10
+   "mantidos": 8
   },
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 51,
+   "coletados": 50,
    "mantidos": 0
   },
   {
@@ -45,13 +45,13 @@
    "fonte": "Agência Câmara",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 5
+   "mantidos": 7
   },
   {
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 9
+   "mantidos": 11
   },
   {
    "fonte": "Câmara · Proposições (API)",
@@ -62,7 +62,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 79,
+   "coletados": 78,
    "mantidos": 0
   },
   {
@@ -93,13 +93,13 @@
    "fonte": "UK · Online Safety Act",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 6
+   "mantidos": 7
   },
   {
    "fonte": "UE · DSA e menores",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1
+   "mantidos": 2
   },
   {
    "fonte": "EUA · KOSA / COPPA",
@@ -111,25 +111,26 @@
    "fonte": "Austrália · idade mínima redes",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 22
+   "mantidos": 19
   },
   {
    "fonte": "Global · age verification laws",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2
+   "mantidos": 3
   },
   {
    "fonte": "Global · organizações internacionais",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0
+   "mantidos": 1
   },
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 69,
+   "coletados": 63,
    "mantidos": 0
   }
- ]
+ ],
+ "traducao": "ok (260 traduzidos)"
 }
