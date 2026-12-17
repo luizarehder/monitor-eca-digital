@@ -67,6 +67,16 @@ class Tradutor:
         self.sessao = sessao or requests.Session()
         self.caracteres = 0
 
+    def uso(self) -> tuple[int, int] | None:
+        """(caracteres usados no mês, limite do plano), segundo o DeepL."""
+        try:
+            url = _endpoint(self.chave).replace("/translate", "/usage")
+            resp = self.sessao.get(url, headers={"Authorization": f"DeepL-Auth-Key {self.chave}"}, timeout=20)
+            dados = resp.json()
+            return int(dados["character_count"]), int(dados["character_limit"])
+        except Exception:  # noqa: BLE001 — a consulta é só informativa
+            return None
+
     def traduzir(self, textos: list[str], destino: str) -> list[str]:
         """Traduz uma lista de textos para `destino` ("EN-US" ou "PT-BR"), detectando o idioma de origem."""
         saida: list[str] = []
@@ -100,13 +110,18 @@ class Tradutor:
         return saida
 
 
+# Itens com impacto até este valor (fora do tema, escondidos por padrão no site) têm só o título traduzido.
+SO_TITULO_ATE = int(os.environ.get("TRADUZIR_SO_TITULO_ATE") or "1")
+
+
 def _origem(item: dict) -> dict:
     """Textos de origem de um item que precisam de versão em inglês."""
     ia = item.get("ia") or {}
+    so_titulo = "relevancia" in ia and ia["relevancia"] <= SO_TITULO_ATE and not item.get("manual")
     return {
         "titulo": item.get("titulo", ""),
-        "resumo": ia.get("resumo", ""),
-        "por_que_importa": ia.get("por_que_importa", ""),
+        "resumo": "" if so_titulo else ia.get("resumo", ""),
+        "por_que_importa": "" if so_titulo else ia.get("por_que_importa", ""),
     }
 
 

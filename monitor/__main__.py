@@ -65,6 +65,10 @@ def traduzir(items: list[dict], data_dir: Path) -> str:
     except TraducaoIndisponivel as exc:
         log.warning("Tradução indisponível: %s", exc)
         return f"indisponível: {exc}"
+    uso = tradutor.uso()
+    if uso and uso[1] and uso[0] > 0.85 * uso[1]:
+        log.warning("Cota do DeepL acima de 85%%: só itens de impacto 3+ serão traduzidos nesta execução.")
+        items = [i for i in items if i.get("manual") or (i.get("ia") or {}).get("relevancia", 0) >= 3]
     try:
         n = traduzir_itens(items, tradutor)
     except TraducaoIndisponivel as exc:
@@ -75,7 +79,10 @@ def traduzir(items: list[dict], data_dir: Path) -> str:
         return f"falhou: {str(exc)[:120]}"
     faltam = len(pendentes(items))
     log.info("Traduzidos %d itens (%d caracteres); faltam %d.", n, tradutor.caracteres, faltam)
-    return f"ok ({n} traduzidos" + (f", {faltam} na fila)" if faltam else ")")
+    uso = tradutor.uso()
+    cota = f"; {uso[0]:,} de {uso[1]:,} caracteres usados no mês".replace(",", ".") if uso else ""
+    return f"ok ({n} traduzidos, {tradutor.caracteres:,} caracteres".replace(",", ".") + \
+        (f", {faltam} na fila" if faltam else "") + f"){cota}"
 
 
 def publicar(items: list[dict], docs: Path, status: dict) -> None:

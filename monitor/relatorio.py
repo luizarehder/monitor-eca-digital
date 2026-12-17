@@ -47,7 +47,7 @@ TXT = {
             "debate_publico": "Notícias e debate",
         },
         "destaques": "Destaques da semana", "internacional": "Panorama internacional",
-        "outros": "Também nesta semana", "impacto": "Impacto prático:", "curadoria": "curadoria", "tambem": "também noticiado por", "assinatura": "requer assinatura",
+        "outros": "Também nesta semana", "impacto": "Por que importa:", "curadoria": "curadoria", "tambem": "também noticiado por", "assinatura": "requer assinatura",
         "vazio": "Nenhum item com impacto prático relevante nesta semana.",
         "aviso": ("Resumos gerados por IA a partir de títulos e trechos das fontes, com revisão humana. "
                   "Confira sempre a fonte original antes de citar."),
@@ -64,7 +64,7 @@ TXT = {
             "debate_publico": "News and debate",
         },
         "destaques": "This week's highlights", "internacional": "International outlook",
-        "outros": "Also this week", "impacto": "Practical impact:", "curadoria": "curated", "tambem": "also reported by", "assinatura": "subscription required",
+        "outros": "Also this week", "impacto": "Why it matters:", "curadoria": "curated", "tambem": "also reported by", "assinatura": "subscription required",
         "vazio": "No items with significant practical impact this week.",
         "aviso": ("AI-generated summaries based on source titles and excerpts, reviewed by a human editor, and "
                   "machine-translated from Portuguese. Always check the original source before citing."),

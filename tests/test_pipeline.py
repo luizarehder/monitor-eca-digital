@@ -138,7 +138,7 @@ class PipelineTest(unittest.TestCase):
             md = Path(f"{base}-pt.md").read_text()
             self.assertIn("Panorama de teste.", md)
             self.assertIn("## ANPD e regulamentação", md)
-            self.assertIn("Impacto prático:", md)
+            self.assertIn("Por que importa:", md)
             self.assertIn("## ANPD and regulation", Path(f"{base}-en.md").read_text())
             for lang in ("pt", "en"):
                 self.assertTrue(Path(f"{base}-{lang}.pdf").read_bytes().startswith(b"%PDF"))
