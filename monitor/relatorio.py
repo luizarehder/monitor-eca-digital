@@ -261,7 +261,7 @@ def html(rel: dict, por_id: dict, lang: str) -> str:
     t = TXT[lang]
     p = ['<div style="font-family:Georgia,\'Times New Roman\',serif;max-width:640px;color:#1b2430;line-height:1.55">',
          f'<p style="font-family:Arial,sans-serif;font-size:13px;color:#5a6472;margin:0">{escape(t["titulo"])}</p>',
-         f'<h1 style="font-family:Arial,sans-serif;font-size:24px;margin:4px 0 2px">{escape(t["relatorio"])}</h1>',
+         f'<h1 style="font-family:Fraunces,Georgia,serif;font-size:26px;margin:4px 0 2px">{escape(t["relatorio"])}</h1>',
          f'<p style="font-family:Arial,sans-serif;font-size:14px;color:#5a6472;margin:0 0 18px">'
          f'{escape(periodo_texto(rel["inicio"], rel["fim"], lang))}</p>']
     for par in _panorama(rel, lang).split("\n"):
@@ -271,13 +271,13 @@ def html(rel: dict, por_id: dict, lang: str) -> str:
     if not secoes:
         p.append(f'<p style="color:#5a6472"><em>{escape(t["vazio"])}</em></p>')
     for cor, titulo, itens in secoes:
-        p.append(f'<h2 style="font-family:Arial,sans-serif;font-size:17px;color:{CORES[cor]};'
+        p.append(f'<h2 style="font-family:Fraunces,Georgia,serif;font-size:18px;color:{CORES[cor]};'
                  f'border-bottom:2px solid {CORES[cor]};padding-bottom:4px;margin:26px 0 12px">{escape(titulo)}</h2>')
         for i in itens:
             tx = _txt(i, lang)
             extra = f' · {escape(t["curadoria"])}' if i.get("manual") else ""
             p.append(f'<div style="margin:0 0 16px;padding-left:12px;border-left:3px solid {CORES[cor]}">')
-            p.append(f'<a href="{escape(i["url"])}" style="font-family:Arial,sans-serif;font-size:16px;'
+            p.append(f'<a href="{escape(i["url"])}" style="font-family:Fraunces,Georgia,serif;font-size:17px;'
                      f'font-weight:bold;color:#1b2430;text-decoration:none">{escape(tx["titulo"])}</a>')
             p.append(f'<div style="font-family:Arial,sans-serif;font-size:12px;color:#5a6472;margin:2px 0 6px">'
                      f'{escape(i["veiculo"])}, {escape(_data_curta(i, lang))}{extra}</div>')
@@ -311,7 +311,6 @@ def _limpo(texto: str) -> str:
 def pdf(rel: dict, por_id: dict, lang: str, destino: Path) -> None:
     from reportlab import rl_config
     rl_config.invariant = 1  # PDF idêntico para o mesmo conteúdo (sem data de criação variável)
-    import reportlab
     from reportlab.lib import colors
     from reportlab.lib.enums import TA_LEFT
     from reportlab.lib.pagesizes import A4
@@ -321,29 +320,30 @@ def pdf(rel: dict, por_id: dict, lang: str, destino: Path) -> None:
     from reportlab.pdfbase.ttfonts import TTFont
     from reportlab.platypus import HRFlowable, KeepTogether, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
-    pasta = Path(reportlab.__file__).parent / "fonts"
-    for nome, arq in [("Vera", "Vera.ttf"), ("Vera-Bold", "VeraBd.ttf"), ("Vera-Italic", "VeraIt.ttf"),
-                      ("Vera-BoldItalic", "VeraBI.ttf")]:
+    # Fraunces nos títulos e Public Sans no texto, as mesmas fontes do site (licença OFL, em monitor/fonts).
+    fontes = Path(__file__).parent / "fonts"
+    for nome, arq in [("Fraunces", "Fraunces-SemiBold.ttf"), ("PublicSans", "PublicSans-Regular.ttf"),
+                      ("PublicSans-Bold", "PublicSans-SemiBold.ttf")]:
         if nome not in pdfmetrics.getRegisteredFontNames():
-            pdfmetrics.registerFont(TTFont(nome, str(pasta / arq)))
-    pdfmetrics.registerFontFamily("Vera", normal="Vera", bold="Vera-Bold", italic="Vera-Italic",
-                                  boldItalic="Vera-BoldItalic")
+            pdfmetrics.registerFont(TTFont(nome, str(fontes / arq)))
+    pdfmetrics.registerFontFamily("PublicSans", normal="PublicSans", bold="PublicSans-Bold",
+                                  italic="PublicSans", boldItalic="PublicSans-Bold")
 
     t = TXT[lang]
     tinta, cinza = colors.HexColor("#1b2430"), colors.HexColor("#5a6472")
     est = {
-        "marca": ParagraphStyle("marca", fontName="Vera", fontSize=9, textColor=cinza, leading=12),
-        "h1": ParagraphStyle("h1", fontName="Vera-Bold", fontSize=20, leading=24, textColor=tinta, spaceAfter=2),
-        "periodo": ParagraphStyle("periodo", fontName="Vera", fontSize=11, textColor=cinza, leading=14, spaceAfter=12),
-        "corpo": ParagraphStyle("corpo", fontName="Vera", fontSize=10, leading=15, textColor=tinta, spaceAfter=7,
+        "marca": ParagraphStyle("marca", fontName="PublicSans", fontSize=9, textColor=cinza, leading=12),
+        "h1": ParagraphStyle("h1", fontName="Fraunces", fontSize=24, leading=28, textColor=tinta, spaceAfter=2),
+        "periodo": ParagraphStyle("periodo", fontName="PublicSans", fontSize=11, textColor=cinza, leading=14, spaceAfter=12),
+        "corpo": ParagraphStyle("corpo", fontName="PublicSans", fontSize=10, leading=15.5, textColor=tinta, spaceAfter=7,
                                 alignment=TA_LEFT),
-        "item": ParagraphStyle("item", fontName="Vera-Bold", fontSize=10.5, leading=14, textColor=tinta),
-        "meta": ParagraphStyle("meta", fontName="Vera", fontSize=8, leading=11, textColor=cinza, spaceAfter=3),
-        "resumo": ParagraphStyle("resumo", fontName="Vera", fontSize=9.5, leading=13.5, textColor=tinta),
-        "impacto": ParagraphStyle("impacto", fontName="Vera", fontSize=9, leading=13, textColor=tinta, spaceBefore=3),
-        "lista": ParagraphStyle("lista", fontName="Vera", fontSize=9, leading=13, textColor=tinta, leftIndent=8,
+        "item": ParagraphStyle("item", fontName="Fraunces", fontSize=11.5, leading=15, textColor=tinta),
+        "meta": ParagraphStyle("meta", fontName="PublicSans", fontSize=8, leading=11, textColor=cinza, spaceAfter=3),
+        "resumo": ParagraphStyle("resumo", fontName="PublicSans", fontSize=9.5, leading=13.5, textColor=tinta),
+        "impacto": ParagraphStyle("impacto", fontName="PublicSans", fontSize=9, leading=13, textColor=tinta, spaceBefore=3),
+        "lista": ParagraphStyle("lista", fontName="PublicSans", fontSize=9, leading=13, textColor=tinta, leftIndent=8,
                                 spaceAfter=2),
-        "aviso": ParagraphStyle("aviso", fontName="Vera-Italic", fontSize=8, leading=11, textColor=cinza),
+        "aviso": ParagraphStyle("aviso", fontName="PublicSans", fontSize=8, leading=11, textColor=cinza),
     }
 
     def P(texto, estilo):
@@ -360,7 +360,7 @@ def pdf(rel: dict, por_id: dict, lang: str, destino: Path) -> None:
     for cor, titulo, itens in secoes:
         c = colors.HexColor(CORES[cor])
         corpo += [Spacer(1, 8), Paragraph(escape(titulo), ParagraphStyle(
-            "sec", fontName="Vera-Bold", fontSize=12.5, leading=16, textColor=c)),
+            "sec", fontName="Fraunces", fontSize=14, leading=18, textColor=c)),
             HRFlowable(width="100%", thickness=1.5, color=c, spaceBefore=2, spaceAfter=8)]
         for i in itens:
             tx = _txt(i, lang)
@@ -380,7 +380,7 @@ def pdf(rel: dict, por_id: dict, lang: str, destino: Path) -> None:
     outros = _outros(rel, por_id)
     if outros:
         corpo += [Spacer(1, 6), Paragraph(escape(t["outros"]), ParagraphStyle(
-            "sec2", fontName="Vera-Bold", fontSize=11, leading=15, textColor=tinta, spaceAfter=4))]
+            "sec2", fontName="Fraunces", fontSize=12.5, leading=15, textColor=tinta, spaceAfter=4))]
         corpo += [Paragraph(f'• <link href="{escape(i["url"])}">{escape(_limpo(_txt(i, lang)["titulo"]))}</link> '
                             f'({escape(_limpo(i["veiculo"]))})', est["lista"]) for i in outros]
     corpo += [Spacer(1, 14), HRFlowable(width="100%", thickness=0.5, color=colors.HexColor("#d5dbe2"), spaceAfter=6),
@@ -390,7 +390,7 @@ def pdf(rel: dict, por_id: dict, lang: str, destino: Path) -> None:
 
     def rodape(canvas, doc):
         canvas.saveState()
-        canvas.setFont("Vera", 7.5)
+        canvas.setFont("PublicSans", 7.5)
         canvas.setFillColor(cinza)
         canvas.drawString(20 * mm, 12 * mm, _limpo(f"{t['titulo']} · {site}" if site else t["titulo"]))
         canvas.drawRightString(190 * mm, 12 * mm, f"{t['pagina']} {doc.page}")
