@@ -23,7 +23,7 @@ const L = {
     impacto: "Por que importa:", niveis: { alta: "relevância alta", media: "relevância média", baixa: "relevância baixa" }, rel_min: "Relevância mínima", curadoria: "Curadoria",
     traducao_auto: "tradução automática", assinatura: "requer assinatura",
     col_fonte: "Fonte", col_situacao: "Situação", col_coletados: "Coletados", col_mantidos: "Mantidos", erro: "erro",
-    status: (d, total) => `Última varredura em ${d}. ${total} itens na base.`,
+    status: (d, total) => `Última varredura em ${d}. ${total} itens na base, somando todos os períodos.`,
     atualizado: (d, h) => `Atualizado em ${d}, às ${h} (horário de Brasília)`,
     como_ler: "Legenda", curadoria_rot: "Curadoria", assinatura_rot: "requer assinatura",
     leg_impacto: "A relevância mede o impacto prático na aplicação do ECA Digital.",
@@ -55,7 +55,7 @@ const L = {
     impacto: "Why it matters:", niveis: { alta: "high relevance", media: "medium relevance", baixa: "low relevance" }, rel_min: "Minimum relevance", curadoria: "Curated",
     traducao_auto: "machine translation", assinatura: "subscription required",
     col_fonte: "Source", col_situacao: "Status", col_coletados: "Collected", col_mantidos: "Kept", erro: "error",
-    status: (d, total) => `Latest scan on ${d}. ${total} items in the dataset.`,
+    status: (d, total) => `Latest scan on ${d}. ${total} items in the dataset, across all periods.`,
     atualizado: (d, h) => `Updated ${d}, ${h} (Brasília time)`,
     como_ler: "Legend", curadoria_rot: "Curated", assinatura_rot: "subscription required",
     leg_impacto: "Relevance measures practical impact on how ECA Digital is applied.",
@@ -390,7 +390,7 @@ function renderBib() {
 
 function renderStatus() {
   const st = STATUS;
-  $("status").textContent = st ? T("status")(fmtDate(st.atualizado_em), st.total) : "";
+  $("status").textContent = st ? T("status")(fmtDateNum(st.atualizado_em), st.total) : "";
   $("side-status").textContent = $("status").textContent;
   $("leg-niveis").innerHTML = ["alta", "media", "baixa"].map((nv) => `<span>${relevBadge(nv)} <span class="leg-desc">${esc(T("leg_niveis")[nv])}</span></span>`).join("");
   $("f-rel").setAttribute("aria-label", T("rel_min"));
