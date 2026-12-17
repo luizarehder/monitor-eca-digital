@@ -4548,5 +4548,40 @@
    "modelo": "claude-haiku-5-5"
   },
   "oficial": false
+ },
+ {
+  "id": "9ec01f2913a2c90b",
+  "titulo": "Nota Técnica nº 1/2026/CGF/SFI/ANPD: medida preventiva cautelar contra o Discord sobre transmissões ao vivo (Go Live)",
+  "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/nota_tecnica_1_versao_publica_discord-inc.pdf/@@display-file/file",
+  "veiculo": "ANPD",
+  "fonte": "Curadoria manual",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-08-12T12:00:00-03:00",
+  "coletado_em": "2026-12-17T17:17:23.011562+00:00",
+  "manual": true,
+  "ia": {
+   "relevancia": 5,
+   "categoria": "fiscalizacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "conteudo_nocivo_moderacao",
+    "exploracao_abuso_sexual",
+    "governanca_autoridade"
+   ],
+   "resumo": "A ANPD propõe ao Superintendente de Fiscalização determinar ao Discord suspensão, em até três dias úteis, das transmissões Go Live e recursos equivalentes para usuários no território nacional, até comprovação de medidas do art. 6º, II e III, do ECA Digital. Propõe também encaminhar ao Conselho Diretor em caso de descumprimento, com possível multa diária.",
+   "por_que_importa": "Pode resultar em suspensão cautelar de funcionalidade de transmissão ao vivo, estabelecendo precedente sobre criptografia ponta a ponta e deveres de prevenção do art. 6º.",
+   "entidades": [],
+   "modelo": "agente-curadoria"
+  },
+  "issue": 4,
+  "en": {
+   "titulo": "Technical Note No. 1/2026/CGF/SFI/ANPD: precautionary injunctive measure against Discord regarding live streams (Go Live)",
+   "resumo": "ANPD proposes that the Superintendent of Enforcement order Discord to suspend, within three business days, Go Live live streams and equivalent features for users in the national territory, until compliance with the measures under art. 6, II and III, of the ECA Digital is demonstrated. It further proposes forwarding the matter to the Board of Directors in case of non-compliance, with possible daily fines.",
+   "por_que_importa": "This may result in a precautionary suspension of a live-streaming feature, setting a precedent on end-to-end encryption and prevention duties under art. 6."
+  },
+  "trad_hash": "0eb6cec3c830",
+  "oficial": true
  }
 ]
