@@ -1,6 +1,11 @@
-"""Converte o levantamento bibliográfico (planilha .xlsx) na Biblioteca do site (docs/data/biblioteca.json).
+"""Converte o levantamento bibliográfico na Biblioteca do site (docs/data/biblioteca.json).
 
-Uso: python -m monitor.biblioteca caminho/da/planilha.xlsx
+Uso: python -m monitor.biblioteca ORIGEM
+
+ORIGEM pode ser uma planilha .xlsx, um arquivo .csv ou o endereço CSV da planilha publicada no Google
+Planilhas (Arquivo > Compartilhar > Publicar na web > CSV). A rotina "Atualizar biblioteca" usa o endereço
+publicado, guardado em config/biblioteca.txt. Obras sem link (ou com link [TBD]) ficam fora do site.
+Se a leitura falhar ou não trouxer nenhuma obra, o arquivo do site não é alterado.
 
 A planilha segue o modelo do levantamento: colunas ID, Title (ou Título), Categoria, Subcategoria, Autoria, Ano,
 Link e Resumo, com o cabeçalho na linha 4. Células marcadas com [TBD] (pendentes de conferência) entram no site
@@ -35,10 +40,32 @@ def _rotulo(v: str) -> tuple[str, str]:
     return (m.group(1), m.group(2).strip()) if m else ("9", (v or "").strip())
 
 
-def ler(path: Path) -> list[dict]:
+def _linhas(origem: str) -> list[tuple]:
+    """Linhas da planilha, venha ela de um .xlsx, de um .csv ou do endereço CSV publicado."""
+    import csv
+    import io
+    if origem.startswith("http"):
+        from urllib.request import Request, urlopen
+        with urlopen(Request(origem, headers={"User-Agent": "monitor-eca-digital"}), timeout=60) as r:
+            texto = r.read().decode("utf-8-sig")
+        return [tuple(l) for l in csv.reader(io.StringIO(texto))]
+    if origem.lower().endswith(".csv"):
+        return [tuple(l) for l in csv.reader(io.StringIO(Path(origem).read_text(encoding="utf-8-sig")))]
     import openpyxl
-    ws = openpyxl.load_workbook(path, read_only=True, data_only=True).active
-    linhas = list(ws.iter_rows(values_only=True))
+    ws = openpyxl.load_workbook(origem, read_only=True, data_only=True).active
+    return list(ws.iter_rows(values_only=True))
+
+
+def _ano(v) -> int | None:
+    try:
+        n = int(float(str(v).strip()))
+    except (TypeError, ValueError):
+        return None
+    return n if n > 1900 else None
+
+
+def ler(path) -> list[dict]:
+    linhas = _linhas(str(path))
     cab_i = next(i for i, r in enumerate(linhas) if r and any(_limpo(c).lower() in ("title", "título", "titulo") for c in r))
     cab = {j: COLUNAS[_limpo(c).lower()] for j, c in enumerate(linhas[cab_i]) if _limpo(c).lower() in COLUNAS}
     obras = []
@@ -49,8 +76,7 @@ def ler(path: Path) -> list[dict]:
             continue
         cat_n, cat = _rotulo(_limpo(d.get("categoria")))
         sub_n, sub = _rotulo(_limpo(d.get("subcategoria")))
-        ano = d.get("ano")
-        ano = int(ano) if isinstance(ano, (int, float)) and ano > 1900 else None
+        ano = _ano(d.get("ano"))
         link = _limpo(d.get("link"))
         if not link.startswith("http"):
             # sem link válido a obra fica só na planilha, fora do site
@@ -93,9 +119,22 @@ def main(argv: list[str] | None = None) -> int:
     if not argv:
         print(__doc__)
         return 1
-    for id_, texto, destino in links_divergentes(Path(argv[0])):
-        print(f"Aviso: obra {id_}: o texto do link é {texto}, mas o hyperlink leva a {destino}")
-    obras = ler(Path(argv[0]))
+    origem = argv[0]
+    if origem.lower().endswith((".xlsx", ".xlsm")):
+        for id_, texto, destino in links_divergentes(Path(origem)):
+            print(f"Aviso: obra {id_}: o texto do link é {texto}, mas o hyperlink leva a {destino}")
+    try:
+        obras = ler(origem)
+    except Exception as e:  # planilha fora do ar ou fora do modelo: o site fica como está
+        print(f"Biblioteca não atualizada: não foi possível ler a planilha ({e}).")
+        return 1
+    if not obras:
+        print("Biblioteca não atualizada: a planilha não trouxe nenhuma obra.")
+        return 1
+    anterior = json.loads(SAIDA.read_text(encoding="utf-8")) if SAIDA.exists() else {}
+    if anterior.get("obras") == obras:
+        print(f"Biblioteca sem mudanças ({len(obras)} obras).")
+        return 0
     SAIDA.parent.mkdir(parents=True, exist_ok=True)
     SAIDA.write_text(json.dumps({"atualizado_em": datetime.now(timezone.utc).date().isoformat(), "obras": obras},
                                 ensure_ascii=False, indent=1), encoding="utf-8")
