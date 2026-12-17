@@ -23,7 +23,10 @@
           <p class="tagline" data-i18n="subtitulo"></p>
           <p class="updated" id="updated" hidden><span class="pulse" aria-hidden="true"></span><time id="updated-time"></time></p>
         </div>
-        <button class="lang" id="lang" type="button" aria-label="Mudar idioma / Change language">English</button>
+        <div class="lang" id="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" data-idioma="pt" lang="pt-BR" aria-pressed="true"><span class="l-long">Português</span><span class="l-short" aria-hidden="true">PT</span></button>
+          <button type="button" data-idioma="en" lang="en" aria-pressed="false"><span class="l-long">English</span><span class="l-short" aria-hidden="true">EN</span></button>
+        </div>
       </div>
       <nav class="views" aria-label="Seções">
         <a href="#monitor" data-view="monitor" data-i18n="v_monitor">Monitor</a>
@@ -49,6 +52,7 @@
             <form class="filters" id="filters" onsubmit="return false">
               <input type="search" id="f-q" data-i18n-ph="busca" aria-label="Buscar">
               <select id="f-periodo" aria-label="Período"></select>
+              <select id="f-ordem" aria-label="Ordem / Order"></select>
               <details class="more-filters">
                 <summary data-i18n="mais_filtros">Mais filtros</summary>
                 <div class="more-grid">
@@ -63,7 +67,6 @@
               <p class="legend"><span data-i18n="leg_impacto">A relevância mede o impacto prático na aplicação do ECA Digital.</span></p>
               <p class="legend legend-niveis" id="leg-niveis"></p>
               <p class="legend"><span class="pick" data-i18n="curadoria_rot">Curadoria</span> <span data-i18n="leg_curadoria">incluído manualmente na revisão.</span></p>
-              <p class="legend"><span class="pick hist" data-i18n="historico_rot">Histórico</span> <span data-i18n="leg_historico">marco anterior ao monitor, incluído para contexto.</span></p>
               <p class="legend"><span class="paywall" data-i18n="assinatura_rot">requer assinatura</span> <span data-i18n="leg_assinatura">o link continua disponível.</span></p>
             </div>
             <div class="side-box side-data">
@@ -96,6 +99,7 @@
             <input type="search" id="b-q" data-i18n-ph="bib_busca" aria-label="Buscar">
             <select id="b-sub" aria-label="Tipo"></select>
             <select id="b-ano" aria-label="Ano"></select>
+            <select id="b-ordem" aria-label="Ordem / Order"></select>
           </form>
           <div class="side-box">
             <p class="side-meta" id="lib-meta"></p>

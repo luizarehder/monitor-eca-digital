@@ -15,11 +15,12 @@ const L = {
     bib_meta: (n, d) => `${n} obras. Lista atualizada em ${d}.`, bib_vazio: "Nenhuma obra encontrada com esses filtros.",
     busca: "Buscar no monitor", mais_filtros: "Mais filtros", mostrar_mais: "Mostrar mais",
     periodos: [["7", "Últimos 7 dias"], ["30", "Últimos 30 dias"], ["90", "Últimos 90 dias"], ["365", "Últimos 12 meses"], ["", "Todo o período"]],
+    ordens: [["desc", "Mais recentes primeiro"], ["asc", "Mais antigos primeiro"]],
     todos_temas: "Todos os temas", todos_grupos: "Todos os tipos de fonte",
     rels: [["2", "Relevância alta, média e baixa"], ["3", "Relevância alta e média"], ["4", "Só relevância alta"], ["0", "Tudo, inclusive fora do tema"]],
     item: "item", itens: "itens",
     vazio: (aba) => `Nada em “${aba}” neste período.`, ampliar: "Ver todo o período",
-    impacto: "Por que importa:", niveis: { alta: "relevância alta", media: "relevância média", baixa: "relevância baixa" }, rel_min: "Relevância mínima", curadoria: "Curadoria", historico: "Histórico",
+    impacto: "Por que importa:", niveis: { alta: "relevância alta", media: "relevância média", baixa: "relevância baixa" }, rel_min: "Relevância mínima", curadoria: "Curadoria",
     traducao_auto: "tradução automática", assinatura: "requer assinatura",
     col_fonte: "Fonte", col_situacao: "Situação", col_coletados: "Coletados", col_mantidos: "Mantidos", erro: "erro",
     status: (d, total) => `Última varredura em ${d}. ${total} itens na base.`,
@@ -27,7 +28,7 @@ const L = {
     como_ler: "Como ler", curadoria_rot: "Curadoria", assinatura_rot: "requer assinatura",
     leg_impacto: "A relevância mede o impacto prático na aplicação do ECA Digital.",
     leg_niveis: { alta: "decisões, atos da ANPD, sanções e passos concretos", media: "informações úteis e exemplos estrangeiros", baixa: "menções e contexto" },
-    leg_curadoria: "incluído manualmente na revisão.", historico_rot: "Histórico", leg_historico: "marco anterior ao monitor, incluído para contexto.", leg_assinatura: "o link continua disponível.",
+    leg_curadoria: "incluído manualmente na revisão.", leg_assinatura: "o link continua disponível.",
     baixar_csv: "Baixar planilha (CSV)", assinar_rss: "Assinar o feed RSS", titulo_fontes: "Situação das fontes na última varredura",
     rodape: "Monitor ECA Digital, por Luiza Rehder. Atualização semanal.",
     botao_lang: "English", aviso_mt: "",
@@ -46,11 +47,12 @@ const L = {
     bib_meta: (n, d) => `${n} works. List updated ${d}.`, bib_vazio: "No works match these filters.",
     busca: "Search the monitor", mais_filtros: "More filters", mostrar_mais: "Show more",
     periodos: [["7", "Last 7 days"], ["30", "Last 30 days"], ["90", "Last 90 days"], ["365", "Last 12 months"], ["", "All time"]],
+    ordens: [["desc", "Newest first"], ["asc", "Oldest first"]],
     todos_temas: "All topics", todos_grupos: "All source types",
     rels: [["2", "High, medium and low relevance"], ["3", "High and medium relevance"], ["4", "High relevance only"], ["0", "Everything, including off-topic"]],
     item: "item", itens: "items",
     vazio: (aba) => `Nothing in “${aba}” for this period.`, ampliar: "See all time",
-    impacto: "Why it matters:", niveis: { alta: "high relevance", media: "medium relevance", baixa: "low relevance" }, rel_min: "Minimum relevance", curadoria: "Curated", historico: "Background",
+    impacto: "Why it matters:", niveis: { alta: "high relevance", media: "medium relevance", baixa: "low relevance" }, rel_min: "Minimum relevance", curadoria: "Curated",
     traducao_auto: "machine translation", assinatura: "subscription required",
     col_fonte: "Source", col_situacao: "Status", col_coletados: "Collected", col_mantidos: "Kept", erro: "error",
     status: (d, total) => `Latest scan on ${d}. ${total} items in the dataset.`,
@@ -58,7 +60,7 @@ const L = {
     como_ler: "How to read", curadoria_rot: "Curated", assinatura_rot: "subscription required",
     leg_impacto: "Relevance measures practical impact on how ECA Digital is applied.",
     leg_niveis: { alta: "court decisions, ANPD acts, sanctions and concrete steps", media: "useful information and foreign examples", baixa: "mentions and background" },
-    leg_curadoria: "added by hand during review.", historico_rot: "Background", leg_historico: "milestone from before the monitor, added for context.", leg_assinatura: "the link is still provided.",
+    leg_curadoria: "added by hand during review.", leg_assinatura: "the link is still provided.",
     baixar_csv: "Download spreadsheet (CSV)", assinar_rss: "Subscribe to the RSS feed", titulo_fontes: "Source status in the latest scan",
     rodape: "ECA Digital Monitor, by Luiza Rehder. Updated weekly.",
     botao_lang: "Português",
@@ -74,10 +76,6 @@ const TABS = [
   { key: "destaques", cor: "destaques", test: (it) => it.manual || rel(it) >= 4,
     pt: ["Destaques", "Destaques", "O que tem impacto prático na aplicação do ECA Digital: decisões, atos da ANPD, sanções e passos concretos (relevância alta), além dos itens da curadoria."],
     en: ["Highlights", "Highlights", "What has practical impact on how ECA Digital is applied: court decisions, ANPD acts, sanctions and concrete steps (high relevance), plus curated items."] },
-  { key: "linha", cor: "linha", todoPeriodo: true, asc: true,
-    test: (it) => it.historico || (BR(it) && rel(it) >= 5 && (it.manual || oficial(it))),
-    pt: ["Linha do tempo", "Linha do tempo do ECA Digital", "Os marcos do ECA Digital em ordem cronológica, desde a apresentação do PL 2.628/2022 no Senado: tramitação, sanção, regulamentação, fiscalização e decisões. Mostra sempre todo o período."],
-    en: ["Timeline", "ECA Digital timeline", "ECA Digital milestones in chronological order, from the introduction of Bill 2,628/2022 in the Senate: legislative process, enactment, regulation, enforcement and rulings. Always shows the full period."] },
   { key: "decisoes", cor: "decisoes", cat: "jurisprudencia",
     pt: ["Decisões", "Decisões judiciais", "Liminares, sentenças e acórdãos sobre o ECA Digital e a proteção de crianças online, só de canais oficiais (STF, STJ, CNJ, tribunais, ANPD, Ministério Público) e da curadoria. A cobertura da imprensa sobre decisões fica em Notícias."],
     en: ["Courts", "Court decisions", "Injunctions, rulings and appellate decisions on ECA Digital and child online safety, from official channels only (STF, STJ, CNJ, courts, ANPD, prosecutors) and curated items. Press coverage of rulings is under News."] },
@@ -227,6 +225,8 @@ function fillSelect(sel, first, entries) {
 
 function buildFilters() {
   fillSelect($("f-periodo"), null, T("periodos"));
+  fillSelect($("f-ordem"), null, T("ordens"));
+  fillSelect($("b-ordem"), null, T("ordens"));
   fillSelect($("f-tema"), T("todos_temas"), Object.entries(TEMAS[LANG]));
   fillSelect($("f-grupo"), T("todos_grupos"), Object.entries(GRUPOS[LANG]));
   fillSelect($("f-rel"), null, T("rels"));
@@ -276,8 +276,7 @@ function entry(it, { showKind = true } = {}) {
   const temas = (ia.temas || []).filter((t) => t !== "outro")
     .map((t) => `<button class="tag" type="button" data-tema="${esc(t)}">${esc(TEMAS[LANG][t] || t)}</button>`).join("");
   const kind = [showKind ? `<b>${esc(kindLabel)}</b>` : "", impactDots(it),
-    it.historico ? `<span class="pick hist">${esc(T("historico"))}</span>`
-      : (it.manual ? `<span class="pick">${esc(T("curadoria"))}</span>` : "")].join("");
+    it.manual && !it.historico ? `<span class="pick">${esc(T("curadoria"))}</span>` : ""].join("");
   return `<li class="entry" style="--c: var(--c-${tab.cor}); --cs: var(--s-${tab.cor})">
     ${kind ? `<div class="kind">${kind}</div>` : ""}
     <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(tx.titulo)}</a>${marca}</h3>
@@ -288,7 +287,6 @@ function entry(it, { showKind = true } = {}) {
   </li>`;
 }
 
-// A linha do tempo ignora o filtro de período: mostra sempre todo o histórico.
 function filtrosDa(tab, f) { return tab.todoPeriodo ? { ...f, periodo: "" } : f; }
 
 function renderTabs(f) {
@@ -313,7 +311,7 @@ function render() {
   $("sheet-intro").textContent = tab[LANG][2];
   const ft = filtrosDa(tab, f);
   const list = ITEMS.filter((it) => inTab(it, tab) && passes(it, ft));
-  if (tab.asc) list.reverse();  // linha do tempo: do mais antigo para o mais recente
+  if ($("f-ordem").value === "asc") list.reverse();
   $("count").textContent = `${list.length} ${list.length === 1 ? T("item") : T("itens")}`;
   const showKind = !tab.cat;
   $("items").innerHTML = list.length
@@ -370,6 +368,7 @@ function renderBib() {
   const list = BIB.obras.filter((o) => (!BIB_CAT || o.categoria === BIB_CAT) && (!sub || o.subcategoria === sub)
     && (!ano || (ano === "sd" ? !o.ano : String(o.ano) === ano))
     && (!q || fold(`${o.titulo} ${o.autoria} ${o.resumo}`).includes(q)));
+  if ($("b-ordem").value === "asc") list.sort((a, b) => (a.ano || 9999) - (b.ano || 9999));
   $("lib-count").textContent = `${list.length} ${list.length === 1 ? T("bib_obra") : T("bib_obras")}`;
   $("lib-items").innerHTML = list.length ? list.slice(0, bibShown).map((o) => `<li class="entry lib-entry" style="--c: var(--c-estudos); --cs: var(--s-estudos)">
       <div class="kind"><b>${esc(bibT(o.subcategoria || o.categoria))}</b></div>
@@ -427,7 +426,7 @@ function applyLang(lang, { save } = {}) {
   document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = T(el.dataset.i18n); });
   document.querySelectorAll("[data-i18n-ph]").forEach((el) => { el.placeholder = T(el.dataset.i18nPh); });
   document.querySelectorAll("[data-lang]").forEach((el) => { el.hidden = el.dataset.lang !== LANG; });
-  $("lang").textContent = T("botao_lang");
+  document.querySelectorAll("#lang button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.idioma === LANG)));
   $("mt-note").textContent = T("aviso_mt");
   $("mt-note").hidden = !T("aviso_mt");
   const url = new URL(location.href);
@@ -466,7 +465,10 @@ async function init() {
 
   $("filters").addEventListener("input", () => { shown = PAGE; render(); });
   $("more").addEventListener("click", () => { shown += PAGE; render(); });
-  $("lang").addEventListener("click", () => applyLang(LANG === "pt" ? "en" : "pt", { save: true }));
+  $("lang").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-idioma]");
+    if (b && b.dataset.idioma !== LANG) applyLang(b.dataset.idioma, { save: true });
+  });
   $("tabs").addEventListener("click", (e) => { const b = e.target.closest(".tab"); if (b) setTab(b.dataset.tab); });
   $("tabs").addEventListener("keydown", (e) => {
     if (!["ArrowRight", "ArrowLeft"].includes(e.key)) return;

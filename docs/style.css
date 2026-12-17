@@ -20,7 +20,6 @@
   --c-noticias: #8a4b2a;      --s-noticias: #fbe3d3;
   --c-internacional: #4a5568; --s-internacional: #e3e8ef;
   --c-todos: #555b6e;         --s-todos: #e9e9ef;
-  --c-linha: #8a3f86;         --s-linha: #f6dcf3;
 
   --serif: "Fraunces", Georgia, "Times New Roman", serif;
   --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -43,7 +42,6 @@
     --c-noticias: #a9b3bf;
     --c-internacional: #b4bfcc;
     --c-todos: #9ba6b2;
-    --c-linha: #e0a3dc;
     --s-destaques: color-mix(in srgb, var(--c-destaques) 24%, #1d242c);
     --s-decisoes: color-mix(in srgb, var(--c-decisoes) 24%, #1d242c);
     --s-anpd: color-mix(in srgb, var(--c-anpd) 24%, #1d242c);
@@ -54,7 +52,6 @@
     --s-noticias: color-mix(in srgb, var(--c-noticias) 24%, #1d242c);
     --s-internacional: color-mix(in srgb, var(--c-internacional) 24%, #1d242c);
     --s-todos: color-mix(in srgb, var(--c-todos) 24%, #1d242c);
-    --s-linha: color-mix(in srgb, var(--c-linha) 24%, #1d242c);
   }
 }
 
@@ -81,11 +78,13 @@ a { color: var(--link); }
 .tagline { margin: 8px 0 0; color: var(--muted); max-width: 70ch; font-size: 0.98rem; }
 .updated { display: flex; align-items: flex-start; gap: 8px; margin: 10px 0 0; font-size: 0.85rem; font-weight: 600; color: var(--c-legislativo, var(--muted)); }
 .updated .pulse { width: 8px; height: 8px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 3px var(--s-legislativo, transparent); flex: none; margin-top: 0.42em; }
-.lang {
-  flex: none; font: 600 0.85rem var(--sans); color: var(--link); background: transparent; cursor: pointer;
-  border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px;
+.lang { flex: none; display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--sheet); }
+.lang button {
+  font: 600 0.85rem var(--sans); color: var(--muted); background: transparent; cursor: pointer;
+  border: 0; border-radius: 999px; padding: 6px 13px;
 }
-.lang:hover { border-color: var(--link); }
+.lang button:hover { color: var(--link); }
+.lang button[aria-pressed="true"] { color: var(--link); background: color-mix(in srgb, var(--link) 13%, var(--sheet)); box-shadow: inset 0 0 0 1px var(--link); cursor: default; }
 .views { display: flex; gap: 26px; margin-top: 20px; }
 .views a {
   color: var(--muted); text-decoration: none; font-weight: 600; padding: 10px 0 12px;
@@ -161,7 +160,6 @@ main.wrap { padding-top: 22px; padding-bottom: 48px; }
 .kind { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 0.8rem; color: var(--muted); }
 .kind b { color: var(--c); font-weight: 700; }
 .pick { color: var(--c-legislativo); font-weight: 600; }
-.pick.hist { color: var(--c-linha); }
 .relev { display: inline-flex; align-items: center; gap: 5px; font-weight: 600; color: var(--c, var(--muted)); white-space: nowrap; }
 .relev.baixa { color: var(--muted); font-weight: 500; }
 .relev .bars { display: inline-flex; align-items: flex-end; gap: 2px; height: 10px; }
@@ -323,3 +321,5 @@ html.pastel .sheet-title { color: var(--ink); }
   .lib-layout { display: block; padding: 16px 14px 20px; }
   .lib-layout .side-box { display: none; }
 }
+.lang .l-short { display: none; }
+@media (max-width: 600px) { .lang .l-long { display: none; } .lang .l-short { display: inline; } }
