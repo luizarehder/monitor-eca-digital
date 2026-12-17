@@ -32,10 +32,10 @@ MAX_OUTROS = 12
 
 ORDEM = ["jurisprudencia", "regulamentacao", "fiscalizacao", "legislacao", "implementacao",
          "sociedade_civil_academia", "debate_publico"]
-CORES = {  # as mesmas do site
-    "jurisprudencia": "#7A2048", "regulamentacao": "#1D4F91", "fiscalizacao": "#8A5A00",
-    "legislacao": "#1E6B4A", "implementacao": "#4B3FA8", "sociedade_civil_academia": "#0E6E78",
-    "debate_publico": "#55606E", "internacional": "#3D4A5C",
+CORES = {  # texto escuro da paleta "Algodão-doce" do site
+    "jurisprudencia": "#9B2C5A", "regulamentacao": "#24578F", "fiscalizacao": "#7D5200",
+    "legislacao": "#2C6E4F", "implementacao": "#5B44A8", "sociedade_civil_academia": "#0F6B74",
+    "debate_publico": "#8A4B2A", "internacional": "#4A5568",
 }
 TXT = {
     "pt": {
@@ -47,7 +47,7 @@ TXT = {
             "debate_publico": "Notícias e debate",
         },
         "destaques": "Destaques da semana", "internacional": "Panorama internacional",
-        "outros": "Também nesta semana", "impacto": "Impacto prático:", "curadoria": "curadoria", "tambem": "também noticiado por",
+        "outros": "Também nesta semana", "impacto": "Impacto prático:", "curadoria": "curadoria", "tambem": "também noticiado por", "assinatura": "requer assinatura",
         "vazio": "Nenhum item com impacto prático relevante nesta semana.",
         "aviso": ("Resumos gerados por IA a partir de títulos e trechos das fontes, com revisão humana. "
                   "Confira sempre a fonte original antes de citar."),
@@ -64,7 +64,7 @@ TXT = {
             "debate_publico": "News and debate",
         },
         "destaques": "This week's highlights", "internacional": "International outlook",
-        "outros": "Also this week", "impacto": "Practical impact:", "curadoria": "curated", "tambem": "also reported by",
+        "outros": "Also this week", "impacto": "Practical impact:", "curadoria": "curated", "tambem": "also reported by", "assinatura": "subscription required",
         "vazio": "No items with significant practical impact this week.",
         "aviso": ("AI-generated summaries based on source titles and excerpts, reviewed by a human editor, and "
                   "machine-translated from Portuguese. Always check the original source before citing."),
@@ -219,6 +219,8 @@ def _meta(rel: dict, item: dict, lang: str) -> str:
     partes = [f"{item['veiculo']}, {_data_curta(item, lang)}"]
     if item.get("manual"):
         partes.append(t["curadoria"])
+    if item.get("assinatura"):
+        partes.append(t["assinatura"])
     outros = (rel.get("tambem") or {}).get(item["id"]) or []
     if outros:
         partes.append(f"{t['tambem']} {', '.join(outros)}")

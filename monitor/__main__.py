@@ -33,6 +33,8 @@ SAIDA = ROOT / "saida" / "relatorios"                    # pasta temporária, ig
 
 # Limite de itens enviados à IA por execução (controle de custo).
 MAX_CLASSIFICAR = int(os.environ.get("MAX_CLASSIFICAR") or "500")
+# Notícias completas lidas por execução (itens de impacto 3+ ainda não lidos).
+MAX_LEITURAS = int(os.environ.get("MAX_LEITURAS") or "150")
 # Relevância mínima (0–5) para entrar no feed RSS (o feed usa MIN_RELEVANCIA + 1).
 MIN_RELEVANCIA = int(os.environ.get("MIN_RELEVANCIA") or "2")
 
@@ -105,6 +107,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--sem-ia", action="store_true", help="não chama a API do Claude")
     parser.add_argument("--sem-email", action="store_true", help="não envia o boletim por e-mail")
     parser.add_argument("--sem-traducao", action="store_true", help="não chama o DeepL")
+    parser.add_argument("--sem-leitura", action="store_true", help="não lê as notícias completas")
     parser.add_argument("--abrir-issue", action="store_true", help="abre a issue de revisão no GitHub")
     parser.add_argument("--relatorio", action="store_true", help="gera o relatório semanal")
     parser.add_argument("--config", default=str(ROOT / "config" / "sources.yaml"))
@@ -157,6 +160,25 @@ def main(argv: list[str] | None = None) -> None:
             log.warning("IA indisponível: %s", exc)
             client = None
 
+    # 2b. Leitura das notícias completas (impacto 3+) e novo resumo, mais objetivo, a partir do texto
+    leitura_status = "desativada"
+    if client is not None and not args.sem_leitura:
+        from .classify import classify_items
+        from .leitura import ler_itens
+        alvo = [i for i in items if not i.get("manual") and not i.get("leitura")
+                and (i.get("ia") or {}).get("relevancia", 0) >= 3][:MAX_LEITURAS]
+        if alvo:
+            contagem = ler_itens(alvo)
+            com_texto = [i for i in alvo if i.get("_texto")]
+            n = classify_items(client, com_texto, campo_texto="_texto", max_texto=7000, lote=3)
+            for i in alvo:
+                i.pop("_texto", None)
+            leitura_status = (f"ok ({contagem['ok']} lidas, {contagem['assinatura']} com assinatura, "
+                              f"{contagem['sem_texto'] + contagem['falha']} sem texto; {n} resumos refeitos)")
+        else:
+            leitura_status = "nada a ler"
+        log.info("Leitura: %s", leitura_status)
+
     # 3. Relatório semanal (destaques por impacto prático + panorama escrito pela IA). Privado: vai por e-mail.
     registro, relatorio_status = None, "não solicitado"
     if args.relatorio and not args.sem_email and not relatorio.email_configurado():
@@ -176,6 +198,7 @@ def main(argv: list[str] | None = None) -> None:
         "novos": len(new_items),
         "relatorio": relatorio_status,
         "ia": ia_status,
+        "leitura": leitura_status,
         "traducao": traducao_status,
         "fontes": report,
     })

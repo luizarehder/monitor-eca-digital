@@ -26,7 +26,7 @@ CATEGORIA_LABEL = {
 CSV_FIELDS = [
     "id", "publicado_em", "coletado_em", "titulo", "veiculo", "url", "fonte", "grupo", "idioma",
     "relevancia", "categoria", "jurisdicao", "temas", "resumo", "por_que_importa", "entidades", "trecho",
-    "curadoria_manual", "titulo_en", "resumo_en", "por_que_importa_en", "titulo_pt",
+    "curadoria_manual", "requer_assinatura", "titulo_en", "resumo_en", "por_que_importa_en", "titulo_pt",
 ]
 
 
@@ -68,6 +68,7 @@ def write_csv(path: Path, items: list[dict]) -> None:
                 "por_que_importa": ia.get("por_que_importa", ""),
                 "entidades": "; ".join(ia.get("entidades", [])),
                 "curadoria_manual": "sim" if item.get("manual") else "",
+                "requer_assinatura": "sim" if item.get("assinatura") else "",
                 "titulo_en": (item.get("en") or {}).get("titulo", ""),
                 "resumo_en": (item.get("en") or {}).get("resumo", ""),
                 "por_que_importa_en": (item.get("en") or {}).get("por_que_importa", ""),

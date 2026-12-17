@@ -404,3 +404,78 @@ class RepetidosTest(unittest.TestCase):
                                 {"b": b, "d": d}, "pt")
         self.assertIn("também noticiado por Espaço do Povo, THMais", md)
         self.assertIn("Lei nº", relatorio._limpo("Lei nº 15.211, 1º semestre"))
+
+
+class LeituraTest(unittest.TestCase):
+    PARAGRAFO = ("A Agência Nacional de Proteção de Dados publicou nesta terça-feira um guia com orientações "
+                 "sobre mecanismos de aferição de idade para plataformas digitais, com prazo de adaptação. ")
+
+    def _pagina(self, corpo):
+        html = f"<html><head><title>t</title></head><body><article><h1>Título</h1>{corpo}</article></body></html>"
+        return SimpleNamespace(status_code=200, text=html)
+
+    def test_decodifica_le_e_detecta_assinatura(self):
+        from monitor import leitura
+        itens = [item("a", "Guia da ANPD"), item("b", "Matéria da Folha"), item("c", "Aviso de assinante"),
+                 item("d", "Sem decodificar")]
+        for x in itens:
+            x["url"] = f"https://news.google.com/rss/articles/{x['id']}"
+        reais = {"https://news.google.com/rss/articles/a": "https://www.gov.br/anpd/noticia",
+                 "https://news.google.com/rss/articles/b": "https://www1.folha.uol.com.br/cotidiano/x.shtml",
+                 "https://news.google.com/rss/articles/c": "https://jornal.exemplo.com/materia"}
+        longo = "".join(f"<p>Parágrafo {n}: {self.PARAGRAFO}Detalhe específico número {n * 7}.</p>" for n in range(8))
+        paginas = {
+            "https://www.gov.br/anpd/noticia": self._pagina(longo),
+            "https://www1.folha.uol.com.br/cotidiano/x.shtml": self._pagina(longo),
+            "https://jornal.exemplo.com/materia": self._pagina(
+                "<p>Primeiro parágrafo curto da matéria.</p><p>Conteúdo exclusivo para assinantes. "
+                "Já é assinante? Faça login.</p>"),
+        }
+        sessao = SimpleNamespace(get=lambda url, **kw: paginas[url])
+        with mock.patch.object(leitura, "decodificar", return_value=reais), \
+             mock.patch.object(leitura, "PAUSA", 0):
+            contagem = leitura.ler_itens(itens, sessao)
+        a, b, c, d = itens
+        self.assertEqual(a["url"], "https://www.gov.br/anpd/noticia")
+        self.assertEqual(a["url_google"], "https://news.google.com/rss/articles/a")
+        self.assertEqual(a["leitura"]["status"], "ok")
+        self.assertIn("aferição de idade", a["_texto"])
+        self.assertNotIn("assinatura", a)
+        self.assertTrue(b["assinatura"])  # domínio com paywall
+        self.assertTrue(c["assinatura"])  # aviso de assinante na página
+        self.assertEqual(d["leitura"]["status"], "falha")
+        self.assertTrue(d["url"].startswith("https://news.google.com"))
+        self.assertEqual(contagem, {"ok": 1, "assinatura": 2, "sem_texto": 0, "falha": 1})
+
+    def test_pipeline_rele_com_texto_completo(self):
+        """Itens de impacto 3+ são lidos e reclassificados com o texto completo; o texto não é salvo."""
+        from tests.test_pipeline import CONFIG, FakeMessages, fake_get
+        from monitor import classify, fetch, leitura
+
+        def falso_ler(itens, sessao=None):
+            for i in itens:
+                i["_texto"] = "TEXTO COMPLETO DA NOTÍCIA " * 20
+                i["leitura"] = {"status": "ok", "em": "agora"}
+            return {"ok": len(itens), "assinatura": 0, "sem_texto": 0, "falha": 0}
+
+        with tempfile.TemporaryDirectory() as tmp:
+            docs, cfg = Path(tmp) / "docs", Path(tmp) / "s.yaml"
+            cfg.write_text(json.dumps(CONFIG))
+            fake = FakeMessages()
+            client = SimpleNamespace(messages=fake, beta=SimpleNamespace(messages=fake))
+            with mock.patch.object(main_mod, "DOCS", docs), mock.patch.object(main_mod, "DATA", docs / "data"), \
+                 mock.patch.object(main_mod, "ITEMS_PATH", docs / "data" / "itens.json"), \
+                 mock.patch.object(main_mod, "OCULTOS_PATH", Path(tmp) / "oc.json"), \
+                 mock.patch.object(fetch.requests, "get", side_effect=fake_get), \
+                 mock.patch.object(classify, "make_client", return_value=client), \
+                 mock.patch.object(leitura, "ler_itens", side_effect=falso_ler), \
+                 mock.patch.dict("os.environ", {"DEEPL_API_KEY": ""}):
+                main_mod.main(["--config", str(cfg), "--sem-email"])
+            salvos = json.loads((docs / "data" / "itens.json").read_text())
+            self.assertTrue(all(i["leitura"]["status"] == "ok" for i in salvos))
+            self.assertFalse(any("_texto" in i for i in salvos))
+            textos = [c["messages"][0]["content"] for c in fake.calls if "texto_da_noticia" in c["messages"][0]["content"]]
+            self.assertTrue(textos and "TEXTO COMPLETO" in textos[0])
+            self.assertNotIn("TEXTO COMPLETO", (docs / "data" / "itens.json").read_text())
+            status = json.loads((docs / "data" / "status.json").read_text())
+            self.assertIn("lidas", status["leitura"])

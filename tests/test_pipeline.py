@@ -101,7 +101,7 @@ class PipelineTest(unittest.TestCase):
              mock.patch.object(fetch.requests, "get", side_effect=fake_get), \
              mock.patch.object(classify, "make_client", return_value=client), \
              mock.patch.dict("os.environ", {"SITE_URL": "https://exemplo.github.io/monitor"}):
-            main_mod.main(["--config", str(cfg), "--sem-email", *extra])
+            main_mod.main(["--config", str(cfg), "--sem-email", "--sem-leitura", *extra])
         return json.loads((docs / "data" / "itens.json").read_text())
 
     def test_full_run_and_rerun(self):

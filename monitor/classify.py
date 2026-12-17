@@ -59,13 +59,14 @@ crianças sem relação com o ambiente digital, esportes, promoções). Seja rig
 2. categoria: uma de {json.dumps(CATEGORIAS, ensure_ascii=False)}
 3. jurisdicao: a jurisdição principal tratada.
 4. temas: de 1 a 3 temas da lista permitida.
-5. resumo: 2 ou 3 frases em português, factuais, dizendo o que aconteceu, quem são os atores e qual o estágio \
-(ex.: proposta, aprovado, em consulta, decidido). Mesmo se o item estiver em inglês ou espanhol, escreva em português. \
-Use apenas o que está no título e no trecho; não invente datas, números ou desdobramentos. Se a informação for \
-insuficiente, diga isso brevemente.
-6. por_que_importa: 1 frase sobre o impacto prático: o que muda na aplicação do ECA Digital (obrigações, \
-prazos, interpretação, fiscalização) ou, para itens estrangeiros, o que serve de referência para o Brasil. \
-String vazia se relevancia <= 2.
+5. resumo: em português, OBJETIVO: 1 ou 2 frases, no máximo 45 palavras, dizendo o que aconteceu, quem fez \
+e em que estágio está (proposta, aprovado, em consulta, decidido, em vigor), com datas e números quando houver. \
+Sem adjetivos, sem opinião e sem frases genéricas. Mesmo se o item estiver em inglês ou espanhol, escreva em \
+português. Use só o que está no material recebido; não invente. Se houver só o título, resuma o título em uma \
+frase, sem comentar que falta informação.
+6. por_que_importa: 1 frase curta (no máximo 25 palavras) e direta sobre o efeito prático: o que muda na \
+aplicação do ECA Digital (obrigações, prazos, interpretação, fiscalização) ou, para itens estrangeiros, por que \
+serve de referência ao Brasil. String vazia se relevancia <= 2.
 7. entidades: órgãos, empresas, tribunais, normas e pessoas centrais citadas (no máximo 6).
 
 Devolva um objeto para cada id recebido, mantendo o id exatamente igual."""
@@ -132,7 +133,7 @@ def _call(client: anthropic.Anthropic, *, system: str, user: str, schema: dict |
     return next(b.text for b in response.content if b.type == "text")
 
 
-def _format_batch(batch: list[dict]) -> str:
+def _format_batch(batch: list[dict], campo_texto: str = "trecho", max_texto: int = 600) -> str:
     lines = []
     for item in batch:
         lines.append(json.dumps({
@@ -141,28 +142,32 @@ def _format_batch(batch: list[dict]) -> str:
             "veiculo": item["veiculo"],
             "fonte_monitorada": item["fonte"],
             "idioma": item["idioma"],
-            "trecho": item.get("trecho", "")[:600],
+            ("texto_da_noticia" if campo_texto != "trecho" else "trecho"):
+                (item.get(campo_texto) or item.get("trecho", ""))[:max_texto],
         }, ensure_ascii=False))
     return "Itens para classificar (um JSON por linha):\n" + "\n".join(lines)
 
 
-def classify_items(client: anthropic.Anthropic, items: list[dict]) -> int:
+def classify_items(client: anthropic.Anthropic, items: list[dict], campo_texto: str = "trecho",
+                   max_texto: int = 600, lote: int = BATCH_SIZE) -> int:
     """Preenche o campo `ia` de cada item (in place). Retorna quantos foram classificados.
+
+    Com `campo_texto="_texto"`, usa o texto completo da notícia (ver leitura.py), em lotes menores.
 
     Itens de um lote que falhar ficam sem classificação e são tentados de novo na próxima execução.
     """
     done = 0
-    for start in range(0, len(items), BATCH_SIZE):
-        batch = items[start:start + BATCH_SIZE]
+    for start in range(0, len(items), lote):
+        batch = items[start:start + lote]
         try:
-            text = _call(client, system=SYSTEM_PROMPT, user=_format_batch(batch),
+            text = _call(client, system=SYSTEM_PROMPT, user=_format_batch(batch, campo_texto, max_texto),
                          schema=OUTPUT_SCHEMA, max_tokens=16000)
         except (anthropic.AuthenticationError, anthropic.PermissionDeniedError) as exc:
             raise ClassificationUnavailable(str(exc)) from exc
         except anthropic.NotFoundError as exc:
             raise ClassificationUnavailable(f"modelo não encontrado: {MODEL}") from exc
         except (anthropic.APIStatusError, anthropic.APIConnectionError, RuntimeError) as exc:
-            log.warning("Lote %d não classificado: %s", start // BATCH_SIZE, exc)
+            log.warning("Lote %d não classificado: %s", start // lote, exc)
             continue
 
         by_id = {r["id"]: r for r in json.loads(text)["itens"]}

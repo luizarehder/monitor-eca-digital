@@ -2,23 +2,24 @@
    e a cor acompanha os itens daquela aba. Fora isso, tudo é contido: papel frio, tinta azul-escura. */
 
 :root {
-  --paper: #eef1ef;
+  /* paleta "Algodão-doce": tons pastel por tipo (--s-*) com texto escuro do mesmo tom (--c-*) */
+  --paper: #f8f6fb;
   --sheet: #ffffff;
-  --ink: #1b2430;
-  --muted: #5a6472;
-  --line: #d5dbe2;
-  --link: #1d4f91;
+  --ink: #2d2a3e;
+  --muted: #5d5a6e;
+  --line: #e2dfea;
+  --link: #5b44a8;
 
-  --c-destaques: #1b2430;
-  --c-decisoes: #7a2048;
-  --c-anpd: #1d4f91;
-  --c-fiscalizacao: #8a5a00;
-  --c-legislativo: #1e6b4a;
-  --c-plataformas: #4b3fa8;
-  --c-estudos: #0e6e78;
-  --c-noticias: #55606e;
-  --c-internacional: #3d4a5c;
-  --c-todos: #5a6472;
+  --c-destaques: #3b3f5c;     --s-destaques: #e4e6f5;
+  --c-decisoes: #9b2c5a;      --s-decisoes: #fadbe8;
+  --c-anpd: #24578f;          --s-anpd: #d6e8fb;
+  --c-fiscalizacao: #7d5200;  --s-fiscalizacao: #fdeec2;
+  --c-legislativo: #2c6e4f;   --s-legislativo: #d4f1e2;
+  --c-plataformas: #5b44a8;   --s-plataformas: #e6defb;
+  --c-estudos: #0f6b74;       --s-estudos: #d0f0f2;
+  --c-noticias: #8a4b2a;      --s-noticias: #fbe3d3;
+  --c-internacional: #4a5568; --s-internacional: #e3e8ef;
+  --c-todos: #555b6e;         --s-todos: #e9e9ef;
 
   --serif: "Fraunces", Georgia, "Times New Roman", serif;
   --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -41,6 +42,16 @@
     --c-noticias: #a9b3bf;
     --c-internacional: #b4bfcc;
     --c-todos: #9ba6b2;
+    --s-destaques: color-mix(in srgb, var(--c-destaques) 24%, #1d242c);
+    --s-decisoes: color-mix(in srgb, var(--c-decisoes) 24%, #1d242c);
+    --s-anpd: color-mix(in srgb, var(--c-anpd) 24%, #1d242c);
+    --s-fiscalizacao: color-mix(in srgb, var(--c-fiscalizacao) 24%, #1d242c);
+    --s-legislativo: color-mix(in srgb, var(--c-legislativo) 24%, #1d242c);
+    --s-plataformas: color-mix(in srgb, var(--c-plataformas) 24%, #1d242c);
+    --s-estudos: color-mix(in srgb, var(--c-estudos) 24%, #1d242c);
+    --s-noticias: color-mix(in srgb, var(--c-noticias) 24%, #1d242c);
+    --s-internacional: color-mix(in srgb, var(--c-internacional) 24%, #1d242c);
+    --s-todos: color-mix(in srgb, var(--c-todos) 24%, #1d242c);
   }
 }
 
@@ -153,6 +164,11 @@ main.wrap { padding-top: 22px; padding-bottom: 48px; }
 .entry h3 a:hover { text-decoration: underline; text-decoration-color: var(--c); text-underline-offset: 3px; }
 .mt { font: 500 0.68rem var(--sans); color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; margin-left: 6px; vertical-align: 2px; cursor: help; white-space: nowrap; }
 .src { font-size: 0.82rem; color: var(--muted); }
+.paywall {
+  display: inline-block; margin-left: 6px; padding: 0 7px; border-radius: 999px; font-size: 0.72rem; font-weight: 600;
+  color: var(--c-fiscalizacao); background: var(--s-fiscalizacao); vertical-align: 1px;
+}
+.paywall::before { content: "🔒 "; font-size: 0.65rem; }
 .sum { margin: 8px 0 0; max-width: 72ch; font-size: 0.95rem; }
 .why {
   margin: 8px 0 0; max-width: 72ch; font-size: 0.9rem;
@@ -231,3 +247,14 @@ code { background: color-mix(in srgb, var(--link) 9%, var(--sheet)); padding: 1p
   .masthead nav, .lang, .binder-tabs, .filters, .more, .actions { display: none !important; }
 }
 .report-caveat { margin-top: 26px; }
+
+/* ───────── modo pastel (html.pastel): fundos claros por tipo, texto escuro do mesmo tom ───────── */
+html.pastel .tab { background: color-mix(in srgb, var(--cs) 45%, var(--sheet)); border-color: color-mix(in srgb, var(--cs) 80%, var(--line)); }
+html.pastel .tab .n { background: var(--sheet); color: var(--c); }
+html.pastel .tab[aria-selected="true"] { background: var(--cs); border-color: var(--c); color: var(--c); box-shadow: inset 0 0 0 1px var(--c); }
+html.pastel .tab[aria-selected="true"]::before { background: var(--c); }
+html.pastel .tab[aria-selected="true"] .n { background: var(--sheet); color: var(--c); }
+html.pastel .binder-sheet::before { background: var(--active-s); height: 8px; }
+html.pastel .entry::before { background: var(--cs); width: 5px; }
+html.pastel .why { background: color-mix(in srgb, var(--cs) 50%, var(--sheet)); }
+html.pastel .sheet-title { color: var(--ink); }

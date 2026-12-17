@@ -16,6 +16,10 @@ Monitor bilíngue (português e inglês) de notícias, normas, decisões e mater
 3. **Classifica com IA** (Claude, pago por uso): tipo de conteúdo, **impacto prático na aplicação do ECA Digital**
    (0 a 5), jurisdição, temas, resumo e "impacto prático". Decisões judiciais, guias e resoluções da ANPD e
    sanções recebem 5; consultas públicas, PLs aprovados e abertura de fiscalização, 4.
+3b. **Lê as notícias completas** dos itens de impacto 3 a 5 (troca o link do Google News pelo endereço real, extrai
+   o texto e refaz o resumo de forma mais objetiva). Notícias com paywall ganham a etiqueta "requer assinatura" e
+   mantêm o link. O texto lido não é salvo nem publicado; limite de 150 leituras por execução (`MAX_LEITURAS`).
+   Para marcar outro veículo como pago, inclua o domínio em `DOMINIOS_ASSINATURA`, em `monitor/leitura.py`.
 4. **Traduz** títulos e resumos para o inglês com o DeepL (plano gratuito), e os títulos estrangeiros para o português.
 5. **Gera o relatório semanal, que é privado**: os itens de impacto 4 e 5 da semana (mais os adicionados pela
    equipe), agrupados por tipo, com um panorama escrito pela IA, em PT e EN. Ele **não vai para o site nem para o

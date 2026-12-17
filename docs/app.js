@@ -14,7 +14,7 @@ const L = {
     item: "item", itens: "itens",
     vazio: (aba) => `Nada em “${aba}” neste período.`, ampliar: "Ver todo o período",
     impacto: "Impacto prático:", impacto_n: (n) => `Impacto ${n} de 5`, curadoria: "Curadoria",
-    traducao_auto: "tradução automática",
+    traducao_auto: "tradução automática", assinatura: "requer assinatura",
     col_fonte: "Fonte", col_situacao: "Situação", col_coletados: "Coletados", col_mantidos: "Mantidos", erro: "erro",
     status: (d, total) => `Última varredura em ${d}. ${total} itens na base.`,
     rodape: "Monitor ECA Digital, por Luiza Rehder. Atualização semanal.",
@@ -33,7 +33,7 @@ const L = {
     item: "item", itens: "items",
     vazio: (aba) => `Nothing in “${aba}” for this period.`, ampliar: "See all time",
     impacto: "Practical impact:", impacto_n: (n) => `Impact ${n} of 5`, curadoria: "Curated",
-    traducao_auto: "machine translation",
+    traducao_auto: "machine translation", assinatura: "subscription required",
     col_fonte: "Source", col_situacao: "Status", col_coletados: "Collected", col_mantidos: "Kept", erro: "error",
     status: (d, total) => `Latest scan on ${d}. ${total} items in the dataset.`,
     rodape: "ECA Digital Monitor, by Luiza Rehder. Updated weekly.",
@@ -219,10 +219,10 @@ function entry(it, { showKind = true } = {}) {
     .map((t) => `<button class="tag" type="button" data-tema="${esc(t)}">${esc(TEMAS[LANG][t] || t)}</button>`).join("");
   const kind = [showKind ? `<b>${esc(kindLabel)}</b>` : "", impactDots(it),
     it.manual ? `<span class="pick">${esc(T("curadoria"))}</span>` : ""].join("");
-  return `<li class="entry" style="--c: var(--c-${tab.cor})">
+  return `<li class="entry" style="--c: var(--c-${tab.cor}); --cs: var(--s-${tab.cor})">
     ${kind ? `<div class="kind">${kind}</div>` : ""}
     <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(tx.titulo)}</a>${marca}</h3>
-    <div class="src">${esc(it.veiculo)}, ${esc(fmtDate(dateOf(it)))}</div>
+    <div class="src">${esc(it.veiculo)}, ${esc(fmtDate(dateOf(it)))}${it.assinatura ? ` <span class="paywall" title="${esc(T("assinatura"))}">${esc(T("assinatura"))}</span>` : ""}</div>
     ${tx.resumo ? `<p class="sum">${esc(tx.resumo)}</p>` : ""}
     ${tx.impacto ? `<p class="why"><b>${esc(T("impacto"))}</b> ${esc(tx.impacto)}</p>` : ""}
     ${temas ? `<div class="tags">${temas}</div>` : ""}
@@ -234,7 +234,7 @@ function renderTabs(f) {
     const n = ITEMS.filter((it) => inTab(it, t) && passes(it, f)).length;
     const sel = t.key === TAB;
     return `<button class="tab${n ? "" : " zero"}" role="tab" type="button" id="tab-${t.key}" data-tab="${t.key}"
-      aria-selected="${sel}" tabindex="${sel ? 0 : -1}" aria-controls="sheet" title="${esc(t[LANG][1])}" style="--c: var(--c-${t.cor})">
+      aria-selected="${sel}" tabindex="${sel ? 0 : -1}" aria-controls="sheet" title="${esc(t[LANG][1])}" style="--c: var(--c-${t.cor}); --cs: var(--s-${t.cor})">
       <span class="n">${n}</span><span class="lbl">${esc(t[LANG][0])}</span></button>`;
   }).join("");
 }
@@ -244,6 +244,8 @@ function render() {
   const tab = TABS.find((t) => t.key === TAB);
   renderTabs(f);
   $("sheet").style.setProperty("--active", `var(--c-${tab.cor})`);
+  $("sheet").style.setProperty("--active-s", `var(--s-${tab.cor})`);
+  document.body.dataset.tipo = tab.cor;
   $("sheet").setAttribute("aria-labelledby", `tab-${tab.key}`);
   $("sheet-title").textContent = tab[LANG][1];
   $("sheet-intro").textContent = tab[LANG][2];
