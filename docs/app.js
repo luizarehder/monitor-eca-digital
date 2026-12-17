@@ -30,7 +30,7 @@ const L = {
     leg_niveis: { alta: "decisões, atos da ANPD, sanções e passos concretos", media: "informações úteis e exemplos estrangeiros", baixa: "menções e contexto" },
     leg_curadoria: "incluído manualmente na revisão.", leg_assinatura: "o link continua disponível.",
     baixar_csv: "Baixar planilha (CSV)", assinar_rss: "Assinar o feed RSS", titulo_fontes: "Situação das fontes na última varredura",
-    rodape: "Monitor ECA Digital, por Luiza Rehder. Atualização semanal.",
+    rodape: "Monitor ECA Digital, por Luiza Rehder. Atualização diária.", topo: "Voltar ao topo",
     botao_lang: "English", aviso_mt: "",
     meses: ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"],
     html_lang: "pt-BR",
@@ -62,7 +62,7 @@ const L = {
     leg_niveis: { alta: "court decisions, ANPD acts, sanctions and concrete steps", media: "useful information and foreign examples", baixa: "mentions and background" },
     leg_curadoria: "added by hand during review.", leg_assinatura: "the link is still provided.",
     baixar_csv: "Download spreadsheet (CSV)", assinar_rss: "Subscribe to the RSS feed", titulo_fontes: "Source status in the latest scan",
-    rodape: "ECA Digital Monitor, by Luiza Rehder. Updated weekly.",
+    rodape: "ECA Digital Monitor, by Luiza Rehder. Updated daily.", topo: "Back to top",
     botao_lang: "Português",
     aviso_mt: "Titles and summaries on this page are machine-translated from Portuguese and may contain inaccuracies.",
     meses: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
@@ -427,6 +427,7 @@ function applyLang(lang, { save } = {}) {
   document.querySelectorAll("[data-i18n-ph]").forEach((el) => { el.placeholder = T(el.dataset.i18nPh); });
   document.querySelectorAll("[data-lang]").forEach((el) => { el.hidden = el.dataset.lang !== LANG; });
   document.querySelectorAll("#lang button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.idioma === LANG)));
+  $("to-top").setAttribute("aria-label", T("topo"));
   $("mt-note").textContent = T("aviso_mt");
   $("mt-note").hidden = !T("aviso_mt");
   const url = new URL(location.href);
@@ -493,6 +494,16 @@ async function init() {
     BIB_CAT = b.dataset.cat; bibShown = PAGE; $("b-sub").value = ""; buildBibFilters(); renderBib();
   });
   window.addEventListener("hashchange", route);
+  // botão "voltar ao topo": aparece depois de rolar mais de uma tela
+  const topo = $("to-top");
+  const mostrarTopo = () => { topo.hidden = window.scrollY < window.innerHeight * 0.9; };
+  window.addEventListener("scroll", mostrarTopo, { passive: true });
+  topo.addEventListener("click", () => {
+    const suave = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: suave ? "smooth" : "auto" });
+    document.querySelector(".brand")?.focus?.({ preventScroll: true });
+  });
+  mostrarTopo();
 }
 
 init();

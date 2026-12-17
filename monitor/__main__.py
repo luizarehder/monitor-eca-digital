@@ -14,7 +14,7 @@ import argparse
 import json
 import logging
 import os
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -135,6 +135,8 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--sem-traducao", action="store_true", help="não chama o DeepL")
     parser.add_argument("--sem-leitura", action="store_true", help="não lê as notícias completas")
     parser.add_argument("--abrir-issue", action="store_true", help="abre a issue de revisão no GitHub")
+    parser.add_argument("--revisao-semanal", action="store_true",
+                        help="com --abrir-issue: a issue lista os itens coletados nos últimos 7 dias, não só os desta execução")
     parser.add_argument("--relatorio", action="store_true", help="gera o relatório semanal")
     parser.add_argument("--config", default=str(ROOT / "config" / "sources.yaml"))
     args = parser.parse_args(argv)
@@ -258,6 +260,10 @@ def main(argv: list[str] | None = None) -> None:
                 _alerta(f"falha ao enviar o relatório por e-mail: {exc}")
 
     # 6. Issue de revisão da varredura
+    if args.abrir_issue and args.revisao_semanal:  # varredura diária, revisão uma vez por semana
+        desde = now - timedelta(days=7)
+        new_items = [i for i in items if not i.get("manual") and i.get("coletado_em")
+                     and datetime.fromisoformat(i["coletado_em"]) > desde]
     if args.abrir_issue and new_items:
         from .curadoria import GitHub, abrir_issue_varredura
         try:

@@ -7,7 +7,7 @@ Monitor bilíngue (português e inglês) de notícias, normas, decisões e mater
 
 ## Como funciona
 
-**Toda sexta-feira (07:17, horário de Brasília)**, uma rotina no GitHub Actions:
+**Todos os dias (07:17, horário de Brasília)**, uma rotina no GitHub Actions coleta, classifica, traduz e publica. **Na sexta**, a mesma rotina também gera o relatório semanal e abre a issue de revisão com tudo o que entrou nos últimos 7 dias. Passo a passo:
 
 1. **Coleta** itens de cerca de 20 fontes: buscas temáticas no Google News (imprensa, gov.br, Agência
    Câmara e Agência Senado, tribunais, MP, Senacon, sociedade civil), a API de Dados Abertos da Câmara e
@@ -160,7 +160,7 @@ config/ocultos.json        itens removidos pela equipe
 .github/ISSUE_TEMPLATE/    formulários Adicionar e Remover
 monitor/__main__.py        orquestração
 docs/                      site (GitHub Pages) e dados publicados
-.github/workflows/         varredura semanal e curadoria
+.github/workflows/         varredura diária (relatório e revisão às sextas) e curadoria
 ```
 
 ## Histórico e Biblioteca

@@ -2,7 +2,7 @@ name: Atualizar monitor
 
 on:
   schedule:
-    - cron: "17 10 * * 5"   # toda sexta-feira às 07:17 (horário de Brasília)
+    - cron: "17 10 * * *"   # todos os dias às 07:17 (horário de Brasília); relatório e revisão só na sexta
   push:                       # alterar o arquivo .github/executar também dispara a rotina
     branches: [main]
     paths: [".github/executar"]
@@ -52,16 +52,26 @@ jobs:
           RELATORIO_DE: ${{ secrets.RELATORIO_DE }}
           RELATORIO_PARA: ${{ secrets.RELATORIO_PARA }}
           CLAUDE_MODEL_RELATORIO: ${{ vars.CLAUDE_MODEL_RELATORIO }}
-          GERAR_RELATORIO: ${{ github.event_name == 'schedule' || inputs.relatorio }}
+          GERAR_RELATORIO: ${{ inputs.relatorio || false }}
         run: |
+          # varredura agendada: todo dia; na sexta também gera o relatório e abre a issue de revisão da semana
+          SEXTA=false
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=America/Sao_Paulo date +%u)" = "5" ]; then
+            SEXTA=true
+            GERAR_RELATORIO=true
+          fi
           # disparo pelo arquivo .github/executar: gera o relatório se o arquivo contiver a palavra "relatorio"
           if [ "${{ github.event_name }}" = "push" ] && grep -qi "^relatorio" .github/executar; then
             GERAR_RELATORIO=true
           fi
-          if [ "$GERAR_RELATORIO" = "true" ]; then
-            python -m monitor --abrir-issue --relatorio
+          ARGS=""
+          if [ "$GERAR_RELATORIO" = "true" ]; then ARGS="--relatorio"; fi
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            python -m monitor --abrir-issue $ARGS            # execução manual: revisão dos itens desta execução
+          elif [ "$SEXTA" = "true" ]; then
+            python -m monitor --abrir-issue --revisao-semanal $ARGS
           else
-            python -m monitor --abrir-issue
+            python -m monitor                                 # dias de semana: só coleta e publica
           fi
 
       - name: Salvar resultados no repositório
