@@ -48,34 +48,34 @@ const L = {
 const BR = (it) => jur(it) === "brasil";
 const TABS = [
   { key: "destaques", cor: "destaques", test: (it) => it.manual || rel(it) >= 4,
-    pt: ["Destaques", "O que tem impacto prático na aplicação do ECA Digital: decisões, atos da ANPD, sanções e passos concretos (impacto 4 e 5), além dos itens da curadoria."],
-    en: ["Highlights", "What has practical impact on how ECA Digital is applied: court decisions, ANPD acts, sanctions and concrete steps (impact 4 and 5), plus curated items."] },
+    pt: ["Destaques", "Destaques", "O que tem impacto prático na aplicação do ECA Digital: decisões, atos da ANPD, sanções e passos concretos (impacto 4 e 5), além dos itens da curadoria."],
+    en: ["Highlights", "Highlights", "What has practical impact on how ECA Digital is applied: court decisions, ANPD acts, sanctions and concrete steps (impact 4 and 5), plus curated items."] },
   { key: "decisoes", cor: "decisoes", cat: "jurisprudencia",
-    pt: ["Decisões judiciais", "Liminares, sentenças e acórdãos de tribunais brasileiros sobre o ECA Digital e a proteção de crianças online."],
-    en: ["Court decisions", "Injunctions, rulings and appellate decisions by Brazilian courts on ECA Digital and child online safety."] },
+    pt: ["Decisões", "Decisões judiciais", "Liminares, sentenças e acórdãos de tribunais brasileiros sobre o ECA Digital e a proteção de crianças online."],
+    en: ["Courts", "Court decisions", "Injunctions, rulings and appellate decisions by Brazilian courts on ECA Digital and child online safety."] },
   { key: "anpd", cor: "anpd", cat: "regulamentacao",
-    pt: ["ANPD e regulamentação", "Guias, resoluções, notas técnicas, consultas públicas e decretos da ANPD e de outros órgãos."],
-    en: ["ANPD and regulation", "Guidance, resolutions, technical notes, public consultations and decrees from the ANPD and other agencies."] },
+    pt: ["ANPD", "ANPD e regulamentação", "Guias, resoluções, notas técnicas, consultas públicas e decretos da ANPD e de outros órgãos."],
+    en: ["ANPD", "ANPD and regulation", "Guidance, resolutions, technical notes, public consultations and decrees from the ANPD and other agencies."] },
   { key: "fiscalizacao", cor: "fiscalizacao", cat: "fiscalizacao",
-    pt: ["Fiscalização", "Processos, monitoramentos, notificações e sanções de ANPD, Senacon, Procons e Ministério Público."],
-    en: ["Enforcement", "Proceedings, monitoring, notices and sanctions by the ANPD, consumer authorities and prosecutors."] },
+    pt: ["Fiscalização", "Fiscalização e sanções", "Processos, monitoramentos, notificações e sanções de ANPD, Senacon, Procons e Ministério Público."],
+    en: ["Enforcement", "Enforcement and sanctions", "Proceedings, monitoring, notices and sanctions by the ANPD, consumer authorities and prosecutors."] },
   { key: "legislativo", cor: "legislativo", cat: "legislacao",
-    pt: ["Legislativo", "Projetos de lei, audiências e votações na Câmara e no Senado."],
-    en: ["Legislation", "Bills, hearings and votes in the Chamber of Deputies and the Senate."] },
+    pt: ["Legislativo", "Legislativo", "Projetos de lei, audiências e votações na Câmara e no Senado."],
+    en: ["Legislation", "Legislation", "Bills, hearings and votes in the Chamber of Deputies and the Senate."] },
   { key: "plataformas", cor: "plataformas", cat: "implementacao",
-    pt: ["Plataformas", "Como empresas e plataformas estão se adequando: verificação de idade, controles parentais, mudanças de produto."],
-    en: ["Platforms", "How companies and platforms are complying: age assurance, parental controls, product changes."] },
+    pt: ["Plataformas", "Plataformas", "Como empresas e plataformas estão se adequando: verificação de idade, controles parentais, mudanças de produto."],
+    en: ["Platforms", "Platforms", "How companies and platforms are complying: age assurance, parental controls, product changes."] },
   { key: "estudos", cor: "estudos", cat: "sociedade_civil_academia",
-    pt: ["Estudos e materiais", "Pesquisas, notas técnicas, posicionamentos e materiais da sociedade civil e da academia."],
-    en: ["Studies and resources", "Research, policy papers, statements and resources from civil society and academia."] },
+    pt: ["Estudos", "Estudos e materiais", "Pesquisas, notas técnicas, posicionamentos e materiais da sociedade civil e da academia."],
+    en: ["Studies", "Studies and resources", "Research, policy papers, statements and resources from civil society and academia."] },
   { key: "noticias", cor: "noticias", cat: "debate_publico",
-    pt: ["Notícias e debate", "Reportagens gerais e artigos de opinião sobre o tema."],
-    en: ["News and debate", "General coverage and opinion pieces."] },
+    pt: ["Notícias", "Notícias e debate", "Reportagens gerais e artigos de opinião sobre o tema."],
+    en: ["News", "News and debate", "General coverage and opinion pieces."] },
   { key: "internacional", cor: "internacional", test: (it) => !BR(it),
-    pt: ["Internacional", "Leis, decisões e regulação de outros países e organismos internacionais, para comparação."],
-    en: ["International", "Laws, decisions and regulation from other countries and international bodies, for comparison."] },
+    pt: ["Internacional", "Internacional", "Leis, decisões e regulação de outros países e organismos internacionais, para comparação."],
+    en: ["International", "International", "Laws, decisions and regulation from other countries and international bodies, for comparison."] },
   { key: "todos", cor: "todos", test: () => true,
-    pt: ["Todos", "Todos os itens do monitor."], en: ["All", "Every item in the monitor."] },
+    pt: ["Todos", "Todos os itens", "Todos os itens do monitor."], en: ["All", "All items", "Every item in the monitor."] },
 ];
 const TAB_DE_CAT = Object.fromEntries(TABS.filter((t) => t.cat).map((t) => [t.cat, t]));
 const TAB_INTER = TABS.find((t) => t.key === "internacional");
@@ -105,8 +105,8 @@ const GRUPOS = {
   en: { curadoria: "Curated items", oficial: "Official sources", nacional: "Brazilian press", sociedade_civil: "Civil society and academia", internacional: "International sources" },
 };
 const JURIS = {
-  pt: { brasil: "Brasil", uniao_europeia: "União Europeia", reino_unido: "Reino Unido", estados_unidos: "Estados Unidos", australia: "Austrália", america_latina: "América Latina", global_multilateral: "Global", outra: "Outro país" },
-  en: { brasil: "Brazil", uniao_europeia: "European Union", reino_unido: "United Kingdom", estados_unidos: "United States", australia: "Australia", america_latina: "Latin America", global_multilateral: "Global", outra: "Other country" },
+  pt: { brasil: "Brasil", uniao_europeia: "União Europeia", reino_unido: "Reino Unido", estados_unidos: "Estados Unidos", australia: "Austrália", america_latina: "América Latina", global_multilateral: "Global", outra: "Internacional" },
+  en: { brasil: "Brazil", uniao_europeia: "European Union", reino_unido: "United Kingdom", estados_unidos: "United States", australia: "Australia", america_latina: "Latin America", global_multilateral: "Global", outra: "International" },
 };
 
 const PAGE = 30;
@@ -212,7 +212,7 @@ function impactDots(it) {
 
 function entry(it, { showKind = true } = {}) {
   const tab = tabOf(it), tx = texto(it), ia = it.ia || {};
-  const kindLabel = tab === TAB_INTER ? (JURIS[LANG][jur(it)] || tab[LANG][0]) : tab[LANG][0];
+  const kindLabel = tab === TAB_INTER ? (JURIS[LANG][jur(it)] || tab[LANG][1]) : tab[LANG][1];
   const marca = tx.traduzido ? `<span class="mt" title="${esc(tx.original)}">${esc(T("traducao_auto"))}</span>`
     : (tx.semTraducao ? `<span class="mt">PT</span>` : "");
   const temas = (ia.temas || []).filter((t) => t !== "outro")
@@ -234,8 +234,8 @@ function renderTabs(f) {
     const n = ITEMS.filter((it) => inTab(it, t) && passes(it, f)).length;
     const sel = t.key === TAB;
     return `<button class="tab${n ? "" : " zero"}" role="tab" type="button" id="tab-${t.key}" data-tab="${t.key}"
-      aria-selected="${sel}" tabindex="${sel ? 0 : -1}" aria-controls="sheet" style="--c: var(--c-${t.cor})">
-      <span class="n">${n}</span><span>${esc(t[LANG][0])}</span></button>`;
+      aria-selected="${sel}" tabindex="${sel ? 0 : -1}" aria-controls="sheet" title="${esc(t[LANG][1])}" style="--c: var(--c-${t.cor})">
+      <span class="n">${n}</span><span class="lbl">${esc(t[LANG][0])}</span></button>`;
   }).join("");
 }
 
@@ -245,13 +245,14 @@ function render() {
   renderTabs(f);
   $("sheet").style.setProperty("--active", `var(--c-${tab.cor})`);
   $("sheet").setAttribute("aria-labelledby", `tab-${tab.key}`);
-  $("sheet-intro").textContent = tab[LANG][1];
+  $("sheet-title").textContent = tab[LANG][1];
+  $("sheet-intro").textContent = tab[LANG][2];
   const list = ITEMS.filter((it) => inTab(it, tab) && passes(it, f));
   $("count").textContent = `${list.length} ${list.length === 1 ? T("item") : T("itens")}`;
   const showKind = !tab.cat;
   $("items").innerHTML = list.length
     ? list.slice(0, shown).map((it) => entry(it, { showKind })).join("")
-    : `<li class="empty">${esc(T("vazio")(tab[LANG][0]))}${f.periodo ? ` <button type="button" id="widen">${esc(T("ampliar"))}</button>` : ""}</li>`;
+    : `<li class="empty">${esc(T("vazio")(tab[LANG][1]))}${f.periodo ? ` <button type="button" id="widen">${esc(T("ampliar"))}</button>` : ""}</li>`;
   $("more").hidden = list.length <= shown;
 }
 

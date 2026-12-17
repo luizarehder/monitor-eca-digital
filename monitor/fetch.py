@@ -34,9 +34,17 @@ def normalize(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
 
 
+_ESTILIZADAS = re.compile("[\U0001D400-\U0001D7FF]")  # "letras negrito/itálico" usadas em redes sociais
+
+
+def plain_letters(text: str) -> str:
+    """Troca letras estilizadas (𝐒𝐨𝐧𝐢𝐚) pelas comuns (Sonia), sem mexer em º, ª etc."""
+    return _ESTILIZADAS.sub(lambda m: unicodedata.normalize("NFKC", m.group(0)), text or "")
+
+
 def strip_html(text: str) -> str:
     text = re.sub(r"<[^>]+>", " ", text or "")
-    return re.sub(r"\s+", " ", html.unescape(text)).strip()
+    return plain_letters(re.sub(r"\s+", " ", html.unescape(text)).strip())
 
 
 def make_id(url: str, title: str) -> str:

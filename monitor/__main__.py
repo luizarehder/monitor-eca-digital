@@ -21,7 +21,7 @@ from zoneinfo import ZoneInfo
 import yaml
 
 from . import outputs, relatorio
-from .fetch import collect, title_key
+from .fetch import collect, plain_letters, title_key
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -119,6 +119,8 @@ def main(argv: list[str] | None = None) -> None:
 
     # 1. Coleta
     items = outputs.load_items(ITEMS_PATH)
+    for item in items:  # corrige itens antigos com letras estilizadas
+        item["titulo"] = plain_letters(item["titulo"])
     ocultos = load_ocultos()
     known_ids = {i["id"] for i in items} | {o["id"] for o in ocultos if o.get("id")}
     known_titles = {title_key(i["titulo"]) for i in items} | {
