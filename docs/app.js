@@ -157,9 +157,18 @@ function storageSet(k, v) { try { localStorage.setItem(k, v); } catch { /* sem a
 // Categoria e jurisdição: da IA ou, sem classificação, deduzidas da fonte.
 // "Decisões" só aceita canais oficiais (tribunais, órgãos) e a curadoria; cobertura da imprensa sobre
 // decisões vai para "Notícias".
+// Itens gravados antes da marca `oficial` (feita na publicação) são avaliados aqui pelo domínio ou pelo nome.
+const DOM_OFICIAL = /(^|\.)(gov\.br|leg\.br|jus\.br|mp\.br|def\.br)$/;
+const NOME_OFICIAL = /^(supremo tribunal|superior tribunal|stf\b|stj\b|tribunal|conselho nacional de justica|cnj\b|anpd\b|agencia nacional de protecao de dados|ministerio publico|defensoria|senado|agencia senado|camara dos deputados|agencia camara|portal da camara|governo federal|gov\.br|www\.gov\.br)/;
+function oficial(it) {
+  if (typeof it.oficial === "boolean") return it.oficial;
+  let dom = it.dominio || "";
+  if (!dom && it.url && !it.url.includes("news.google.com")) { try { dom = new URL(it.url).hostname; } catch { /* url inválida */ } }
+  return DOM_OFICIAL.test(dom) || NOME_OFICIAL.test(fold(it.veiculo));
+}
 function cat(it) {
   const c = catBase(it);
-  return c === "jurisprudencia" && !(it.oficial || it.manual) ? "debate_publico" : c;
+  return c === "jurisprudencia" && !(it.manual || oficial(it)) ? "debate_publico" : c;
 }
 function catBase(it) {
   if (it.ia?.categoria) return it.ia.categoria;

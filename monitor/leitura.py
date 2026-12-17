@@ -62,7 +62,8 @@ def exige_assinatura(url: str, texto: str = "", status_http: int = 200) -> bool:
 def decodificar(urls: list[str]) -> dict[str, str]:
     """Links do Google News -> endereço real. Falhas ficam de fora do resultado."""
     alvo = [u for u in urls if "news.google.com" in u]
-    if not alvo:
+    from .fetch import BLOQUEADOS
+    if not alvo or "news.google.com" in BLOQUEADOS:  # Google bloqueou a coleta: não insiste na decodificação
         return {}
     try:
         from googlenewsdecoder import gnewsdecoder

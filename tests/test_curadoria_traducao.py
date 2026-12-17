@@ -514,7 +514,7 @@ class TribunaisTest(unittest.TestCase):
         from datetime import datetime, timezone
         from monitor import fetch
         config = yaml.safe_load((main_mod.ROOT / "config" / "sources.yaml").read_text(encoding="utf-8"))
-        stj = next(f for f in config["fontes"] if f["nome"].startswith("STJ · Notícias (feed"))
+        stj = dict(next(f for f in config["fontes"] if f["nome"].startswith("STJ · Notícias (feed")), ativo=True)
         agora = datetime.now(timezone.utc).isoformat()
         def item(titulo):
             return {"id": titulo, "titulo": titulo, "trecho": "", "url": "https://www.stj.jus.br/x/" + str(len(titulo)),

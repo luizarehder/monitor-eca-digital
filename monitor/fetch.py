@@ -9,7 +9,7 @@ import re
 import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
-from urllib.parse import quote_plus
+from urllib.parse import quote_plus, urlparse
 
 import feedparser
 import requests
@@ -105,14 +105,30 @@ def title_key(title: str, publisher: str = "") -> str:
 PAUSA_ENTRE_REQUISICOES = 2.0  # segundos; evita bloqueio por excesso de acessos (HTTP 429)
 
 
+# Sites que recusaram acesso (HTTP 429/503 mesmo após novas tentativas) nesta execução. As demais fontes do
+# mesmo site são puladas na hora, em vez de esperar de novo: sem isso, um bloqueio temporário do Google News
+# fazia cada uma das ~20 buscas esperar ~2 minutos e a rotina estourava o limite de 30 minutos.
+BLOQUEADOS: set[str] = set()
+
+
+class SiteBloqueado(RuntimeError):
+    pass
+
+
 def _http_get(url: str, **kwargs) -> requests.Response:
     """GET com pausa entre requisições e até 2 novas tentativas se o servidor pedir para esperar."""
+    host = urlparse(url).hostname or ""
+    if host in BLOQUEADOS:
+        raise SiteBloqueado(f"{host} recusou acessos nesta execução; fonte pulada")
     for tentativa in range(3):
         time.sleep(PAUSA_ENTRE_REQUISICOES)
         resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT, **kwargs)
-        if resp.status_code in (429, 503) and tentativa < 2:
-            time.sleep(30 * (tentativa + 1))
-            continue
+        if resp.status_code in (429, 503):
+            if tentativa < 2:
+                time.sleep(15 * (tentativa + 1))
+                continue
+            BLOQUEADOS.add(host)
+            log.warning("%s recusou acessos (HTTP %s); as demais fontes desse site serão puladas.", host, resp.status_code)
         resp.raise_for_status()
         return resp
 
