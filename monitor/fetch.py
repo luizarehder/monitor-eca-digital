@@ -53,21 +53,36 @@ def dominio_de(url: str) -> str:
     return host[4:] if host.startswith("www.") else host
 
 
+def _dominio_item(item: dict) -> str:
+    return item.get("dominio") or ("" if "news.google.com" in item.get("url", "") else dominio_de(item.get("url", "")))
+
+
+def _casa_dominio(dominio: str, sufixo: str) -> bool:
+    sufixo = (sufixo or "").lower().lstrip(".")
+    return bool(dominio) and bool(sufixo) and (dominio == sufixo or dominio.endswith("." + sufixo))
+
+
+def eh_oficial(item: dict, regras: dict | None) -> bool:
+    """True se o item vem do canal de um órgão oficial (tribunal, ANPD, Congresso, governo...)."""
+    if not regras:
+        return False
+    dominio, nome = _dominio_item(item), normalize(item.get("veiculo", ""))
+    if any(_casa_dominio(dominio, d) for d in regras.get("oficiais_dominios", [])):
+        return True
+    return any(nome.startswith(normalize(n)) for n in regras.get("oficiais_nomes", []) if normalize(n))
+
+
 def veiculo_aprovado(item: dict, regras: dict | None) -> bool:
     """True se o item vem de órgão oficial ou de veículo da lista `veiculos` de config/sources.yaml."""
     if not regras or not regras.get("restringir") or item.get("manual"):
         return True
-    dominio = item.get("dominio") or ("" if "news.google.com" in item.get("url", "") else dominio_de(item.get("url", "")))
-    nome = normalize(item.get("veiculo", ""))
+    if eh_oficial(item, regras):
+        return True
+    dominio, nome = _dominio_item(item), normalize(item.get("veiculo", ""))
 
     def casa_dominio(sufixo: str) -> bool:
-        sufixo = sufixo.lower().lstrip(".")
-        return bool(dominio) and (dominio == sufixo or dominio.endswith("." + sufixo))
+        return _casa_dominio(dominio, sufixo)
 
-    if any(casa_dominio(d) for d in regras.get("oficiais_dominios", [])):
-        return True
-    if any(nome.startswith(normalize(n)) for n in regras.get("oficiais_nomes", []) if normalize(n)):
-        return True
     for v in regras.get("confiaveis", []):
         if casa_dominio(v.get("dominio", "")) or (nome and nome == normalize(v.get("nome", ""))):
             return True

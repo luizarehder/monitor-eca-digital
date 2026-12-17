@@ -499,6 +499,12 @@ class VeiculosTest(unittest.TestCase):
         self.assertFalse(veiculo_aprovado(it("Crypto Briefing", dominio="cryptobriefing.com"), regras))
         self.assertFalse(veiculo_aprovado(it("Folha BV", dominio="folhabv.com.br"), regras))   # não confunde com a Folha
         self.assertTrue(veiculo_aprovado({"veiculo": "Blog", "manual": True, "url": "https://blog.x"}, regras))
+        from monitor.fetch import eh_oficial
+        self.assertTrue(eh_oficial(it("x", "https://noticias.stf.jus.br/postsnoticias/a"), regras))
+        self.assertTrue(eh_oficial(it("Superior Tribunal de Justiça"), regras))
+        self.assertTrue(eh_oficial(it("x", dominio="www.gov.br"), regras))                # ANPD em gov.br
+        self.assertFalse(eh_oficial(it("Migalhas", dominio="migalhas.com.br"), regras))
+        self.assertFalse(eh_oficial(it("Folha de S.Paulo"), regras))
 
 
 class TribunaisTest(unittest.TestCase):

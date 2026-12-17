@@ -10,16 +10,17 @@ const L = {
     busca: "Buscar no monitor", mais_filtros: "Mais filtros", mostrar_mais: "Mostrar mais",
     periodos: [["7", "Últimos 7 dias"], ["30", "Últimos 30 dias"], ["90", "Últimos 90 dias"], ["365", "Últimos 12 meses"], ["", "Todo o período"]],
     todos_temas: "Todos os temas", todos_grupos: "Todos os tipos de fonte",
-    rels: [["2", "Impacto 2 ou mais"], ["4", "Só impacto alto (4 e 5)"], ["0", "Tudo, inclusive fora do tema"]],
+    rels: [["2", "Relevância alta, média e baixa"], ["3", "Relevância alta e média"], ["4", "Só relevância alta"], ["0", "Tudo, inclusive fora do tema"]],
     item: "item", itens: "itens",
     vazio: (aba) => `Nada em “${aba}” neste período.`, ampliar: "Ver todo o período",
-    impacto: "Por que importa:", impacto_n: (n) => `Impacto ${n} de 5`, curadoria: "Curadoria",
+    impacto: "Por que importa:", niveis: { alta: "relevância alta", media: "relevância média", baixa: "relevância baixa" }, rel_min: "Relevância mínima", curadoria: "Curadoria",
     traducao_auto: "tradução automática", assinatura: "requer assinatura",
     col_fonte: "Fonte", col_situacao: "Situação", col_coletados: "Coletados", col_mantidos: "Mantidos", erro: "erro",
     status: (d, total) => `Última varredura em ${d}. ${total} itens na base.`,
     atualizado: (d, h) => `Atualizado em ${d}, às ${h} (horário de Brasília)`,
     como_ler: "Como ler", curadoria_rot: "Curadoria", assinatura_rot: "requer assinatura",
-    leg_impacto: "Impacto prático na aplicação do ECA Digital, de 0 a 5. Decisões judiciais e atos da ANPD ficam no topo.",
+    leg_impacto: "A relevância mede o impacto prático na aplicação do ECA Digital.",
+    leg_niveis: { alta: "decisões, atos da ANPD, sanções e passos concretos", media: "informações úteis e exemplos estrangeiros", baixa: "menções e contexto" },
     leg_curadoria: "incluído manualmente na revisão.", leg_assinatura: "o link continua disponível.",
     baixar_csv: "Baixar planilha (CSV)", assinar_rss: "Assinar o feed RSS", titulo_fontes: "Situação das fontes na última varredura",
     rodape: "Monitor ECA Digital, por Luiza Rehder. Atualização semanal.",
@@ -34,16 +35,17 @@ const L = {
     busca: "Search the monitor", mais_filtros: "More filters", mostrar_mais: "Show more",
     periodos: [["7", "Last 7 days"], ["30", "Last 30 days"], ["90", "Last 90 days"], ["365", "Last 12 months"], ["", "All time"]],
     todos_temas: "All topics", todos_grupos: "All source types",
-    rels: [["2", "Impact 2 or higher"], ["4", "High impact only (4 and 5)"], ["0", "Everything, including off-topic"]],
+    rels: [["2", "High, medium and low relevance"], ["3", "High and medium relevance"], ["4", "High relevance only"], ["0", "Everything, including off-topic"]],
     item: "item", itens: "items",
     vazio: (aba) => `Nothing in “${aba}” for this period.`, ampliar: "See all time",
-    impacto: "Why it matters:", impacto_n: (n) => `Impact ${n} of 5`, curadoria: "Curated",
+    impacto: "Why it matters:", niveis: { alta: "high relevance", media: "medium relevance", baixa: "low relevance" }, rel_min: "Minimum relevance", curadoria: "Curated",
     traducao_auto: "machine translation", assinatura: "subscription required",
     col_fonte: "Source", col_situacao: "Status", col_coletados: "Collected", col_mantidos: "Kept", erro: "error",
     status: (d, total) => `Latest scan on ${d}. ${total} items in the dataset.`,
     atualizado: (d, h) => `Updated ${d}, ${h} (Brasília time)`,
     como_ler: "How to read", curadoria_rot: "Curated", assinatura_rot: "subscription required",
-    leg_impacto: "Practical impact on how ECA Digital is applied, from 0 to 5. Court decisions and ANPD acts rank highest.",
+    leg_impacto: "Relevance measures practical impact on how ECA Digital is applied.",
+    leg_niveis: { alta: "court decisions, ANPD acts, sanctions and concrete steps", media: "useful information and foreign examples", baixa: "mentions and background" },
     leg_curadoria: "added by hand during review.", leg_assinatura: "the link is still provided.",
     baixar_csv: "Download spreadsheet (CSV)", assinar_rss: "Subscribe to the RSS feed", titulo_fontes: "Source status in the latest scan",
     rodape: "ECA Digital Monitor, by Luiza Rehder. Updated weekly.",
@@ -58,11 +60,11 @@ const L = {
 const BR = (it) => jur(it) === "brasil";
 const TABS = [
   { key: "destaques", cor: "destaques", test: (it) => it.manual || rel(it) >= 4,
-    pt: ["Destaques", "Destaques", "O que tem impacto prático na aplicação do ECA Digital: decisões, atos da ANPD, sanções e passos concretos (impacto 4 e 5), além dos itens da curadoria."],
-    en: ["Highlights", "Highlights", "What has practical impact on how ECA Digital is applied: court decisions, ANPD acts, sanctions and concrete steps (impact 4 and 5), plus curated items."] },
+    pt: ["Destaques", "Destaques", "O que tem impacto prático na aplicação do ECA Digital: decisões, atos da ANPD, sanções e passos concretos (relevância alta), além dos itens da curadoria."],
+    en: ["Highlights", "Highlights", "What has practical impact on how ECA Digital is applied: court decisions, ANPD acts, sanctions and concrete steps (high relevance), plus curated items."] },
   { key: "decisoes", cor: "decisoes", cat: "jurisprudencia",
-    pt: ["Decisões", "Decisões judiciais", "Liminares, sentenças e acórdãos de tribunais brasileiros sobre o ECA Digital e a proteção de crianças online."],
-    en: ["Courts", "Court decisions", "Injunctions, rulings and appellate decisions by Brazilian courts on ECA Digital and child online safety."] },
+    pt: ["Decisões", "Decisões judiciais", "Liminares, sentenças e acórdãos sobre o ECA Digital e a proteção de crianças online, só de canais oficiais (STF, STJ, CNJ, tribunais, ANPD, Ministério Público) e da curadoria. A cobertura da imprensa sobre decisões fica em Notícias."],
+    en: ["Courts", "Court decisions", "Injunctions, rulings and appellate decisions on ECA Digital and child online safety, from official channels only (STF, STJ, CNJ, courts, ANPD, prosecutors) and curated items. Press coverage of rulings is under News."] },
   { key: "anpd", cor: "anpd", cat: "regulamentacao",
     pt: ["ANPD", "ANPD e regulamentação", "Guias, resoluções, notas técnicas, consultas públicas e decretos da ANPD e de outros órgãos."],
     en: ["ANPD", "ANPD and regulation", "Guidance, resolutions, technical notes, public consultations and decrees from the ANPD and other agencies."] },
@@ -153,7 +155,13 @@ function storageGet(k) { try { return localStorage.getItem(k); } catch { return 
 function storageSet(k, v) { try { localStorage.setItem(k, v); } catch { /* sem armazenamento */ } }
 
 // Categoria e jurisdição: da IA ou, sem classificação, deduzidas da fonte.
+// "Decisões" só aceita canais oficiais (tribunais, órgãos) e a curadoria; cobertura da imprensa sobre
+// decisões vai para "Notícias".
 function cat(it) {
+  const c = catBase(it);
+  return c === "jurisprudencia" && !(it.oficial || it.manual) ? "debate_publico" : c;
+}
+function catBase(it) {
   if (it.ia?.categoria) return it.ia.categoria;
   const f = fold(it.fonte);
   if (f.includes("tribuna")) return "jurisprudencia";
@@ -221,10 +229,15 @@ function passes(it, f) {
   return true;
 }
 
+// Relevância em três níveis: baixa (0 a 2), média (3), alta (4 e 5).
+function nivel(n) { return n >= 4 ? "alta" : n === 3 ? "media" : "baixa"; }
+function relevBadge(nv) {
+  const barras = { alta: 3, media: 2, baixa: 1 }[nv];
+  return `<span class="relev ${nv}"><span class="bars" aria-hidden="true">${[1, 2, 3].map((i) => `<i class="${i <= barras ? "on" : ""}"></i>`).join("")}</span>${esc(T("niveis")[nv])}</span>`;
+}
 function impactDots(it) {
   if (!it.ia || it.manual) return "";
-  const n = it.ia.relevancia, rot = esc(T("impacto_n")(n));
-  return `<span class="impact" title="${rot}" role="img" aria-label="${rot}">${[1, 2, 3, 4, 5].map((i) => `<i class="${i <= n ? "on" : ""}"></i>`).join("")}</span>`;
+  return relevBadge(nivel(it.ia.relevancia));
 }
 
 function entry(it, { showKind = true } = {}) {
@@ -289,6 +302,8 @@ function renderStatus() {
   const st = STATUS;
   $("status").textContent = st ? T("status")(fmtDate(st.atualizado_em), st.total) : "";
   $("side-status").textContent = $("status").textContent;
+  $("leg-niveis").innerHTML = ["alta", "media", "baixa"].map((nv) => `<span>${relevBadge(nv)} <span class="leg-desc">${esc(T("leg_niveis")[nv])}</span></span>`).join("");
+  $("f-rel").setAttribute("aria-label", T("rel_min"));
   const up = st?.atualizado_em;
   $("updated").hidden = !up;
   if (up) {

@@ -158,9 +158,14 @@ main.wrap { padding-top: 22px; padding-bottom: 48px; }
 .kind { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 0.8rem; color: var(--muted); }
 .kind b { color: var(--c); font-weight: 700; }
 .pick { color: var(--c-legislativo); font-weight: 600; }
-.impact { display: inline-flex; gap: 3px; align-items: center; }
-.impact i { width: 7px; height: 7px; border-radius: 50%; border: 1.5px solid var(--c); }
-.impact i.on { background: var(--c); }
+.relev { display: inline-flex; align-items: center; gap: 5px; font-weight: 600; color: var(--c, var(--muted)); white-space: nowrap; }
+.relev.baixa { color: var(--muted); font-weight: 500; }
+.relev .bars { display: inline-flex; align-items: flex-end; gap: 2px; height: 10px; }
+.relev .bars i { width: 3px; border-radius: 1px; background: currentColor; opacity: 0.25; }
+.relev .bars i:nth-child(1) { height: 4px; }
+.relev .bars i:nth-child(2) { height: 7px; }
+.relev .bars i:nth-child(3) { height: 10px; }
+.relev .bars i.on { opacity: 1; }
 .entry h3 { font: 600 1.13rem/1.35 var(--serif); margin: 5px 0 2px; max-width: 72ch; }
 .entry h3 a { color: var(--ink); text-decoration: none; }
 .entry h3 a:hover { text-decoration: underline; text-decoration-color: var(--c); text-underline-offset: 3px; }
@@ -271,7 +276,9 @@ html.pastel .sheet-title { color: var(--ink); }
 .side-box h3 { font: 600 0.95rem var(--serif); margin: 0 0 8px; }
 .legend { font-size: 0.82rem; color: var(--muted); margin: 0 0 8px; line-height: 1.45; }
 .legend:last-child { margin-bottom: 0; }
-.legend .impact { --c: var(--c-anpd); margin-right: 2px; vertical-align: 1px; }
+.legend-niveis { display: grid; gap: 5px; }
+.legend-niveis .leg-desc { color: var(--muted); }
+.legend-niveis .relev { --c: var(--c-anpd); }
 .legend .paywall { margin-left: 0; }
 .side-meta { font-size: 0.8rem; color: var(--muted); margin: 0 0 8px; }
 .side-links { display: grid; gap: 4px; margin: 0; font-size: 0.85rem; font-weight: 600; }

@@ -53,13 +53,14 @@
                 <div class="more-grid">
                   <select id="f-tema" aria-label="Tema"></select>
                   <select id="f-grupo" aria-label="Tipo de fonte"></select>
-                  <select id="f-rel" aria-label="Impacto mínimo"></select>
+                  <select id="f-rel" aria-label="Relevância mínima"></select>
                 </div>
               </details>
             </form>
             <div class="side-box">
               <h3 data-i18n="como_ler">Como ler</h3>
-              <p class="legend"><span class="impact demo" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span> <span data-i18n="leg_impacto">Impacto prático na aplicação do ECA Digital, de 0 a 5. Decisões judiciais e atos da ANPD ficam no topo.</span></p>
+              <p class="legend"><span data-i18n="leg_impacto">A relevância mede o impacto prático na aplicação do ECA Digital.</span></p>
+              <p class="legend legend-niveis" id="leg-niveis"></p>
               <p class="legend"><span class="pick" data-i18n="curadoria_rot">Curadoria</span> <span data-i18n="leg_curadoria">incluído manualmente na revisão.</span></p>
               <p class="legend"><span class="paywall" data-i18n="assinatura_rot">requer assinatura</span> <span data-i18n="leg_assinatura">o link continua disponível.</span></p>
             </div>
@@ -85,13 +86,13 @@
       <div class="about-main">
         <div data-lang="pt">
           <h2>Como funciona</h2>
-          <p>Toda sexta-feira, uma rotina automática coleta notícias e documentos de órgãos oficiais (gov.br, Câmara e Senado, tribunais, Ministério Público) e de uma lista de veículos e organizações de referência, no Brasil e no exterior, e remove duplicatas. Uma IA lê as notícias mais relevantes e classifica cada item por tipo e pelo <strong>impacto prático na aplicação do ECA Digital</strong>, numa escala de 0 a 5: decisões judiciais, guias e resoluções da ANPD e sanções ficam no topo. Cada varredura é revisada: falsos positivos saem e entram decisões, normas e materiais que a busca automática não encontra (marcados como <em>curadoria</em>).</p>
+          <p>Toda sexta-feira, uma rotina automática coleta notícias e documentos de órgãos oficiais (gov.br, Câmara e Senado, tribunais, Ministério Público) e de uma lista de veículos e organizações de referência, no Brasil e no exterior, e remove duplicatas. Uma IA lê as notícias mais relevantes e classifica cada item por tipo e pela <strong>relevância</strong>, isto é, o impacto prático na aplicação do ECA Digital, em três níveis (alta, média e baixa): decisões judiciais, guias e resoluções da ANPD e sanções têm relevância alta. Cada varredura é revisada: falsos positivos saem e entram decisões, normas e materiais que a busca automática não encontra (marcados como <em>curadoria</em>).</p>
           <p>Títulos e resumos são traduzidos automaticamente para o inglês por IA. Um relatório semanal com os destaques e um panorama analítico é distribuído separadamente.</p>
           <p class="caveat">Resumos e traduções automáticos podem conter imprecisões. Confira sempre a fonte original antes de citar.</p>
         </div>
         <div data-lang="en" hidden>
           <h2>How it works</h2>
-          <p>Every Friday, an automated routine collects news and documents from official bodies (Brazilian government, Congress, courts, prosecutors) and from a curated list of reputable outlets and organizations, in Brazil and abroad, and removes duplicates. An AI model reads the most relevant stories and classifies each item by type and by its <strong>practical impact on how Brazil's Digital Statute for Children and Adolescents (ECA Digital, Law 15.211/2025) is applied</strong>, on a 0–5 scale: court decisions, guidance and resolutions from the National Data Protection Agency (ANPD) and sanctions rank highest. Each scan is reviewed: false positives are removed and decisions, rules and materials that automated search misses are added (marked <em>curated</em>).</p>
+          <p>Every Friday, an automated routine collects news and documents from official bodies (Brazilian government, Congress, courts, prosecutors) and from a curated list of reputable outlets and organizations, in Brazil and abroad, and removes duplicates. An AI model reads the most relevant stories and classifies each item by type and by its <strong>practical impact on how Brazil's Digital Statute for Children and Adolescents (ECA Digital, Law 15.211/2025) is applied</strong>, in three relevance levels (high, medium and low): court decisions, guidance and resolutions from the National Data Protection Agency (ANPD) and sanctions are high relevance. Each scan is reviewed: false positives are removed and decisions, rules and materials that automated search misses are added (marked <em>curated</em>).</p>
           <p>Titles and summaries are machine-translated from Portuguese by AI. A weekly report with the highlights and an analytical overview is distributed separately.</p>
           <p class="caveat">Automated summaries and translations may contain inaccuracies. Always check the original source before citing.</p>
         </div>

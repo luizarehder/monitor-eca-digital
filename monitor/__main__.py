@@ -21,7 +21,7 @@ from zoneinfo import ZoneInfo
 import yaml
 
 from . import outputs, relatorio
-from .fetch import collect, plain_letters, title_key, veiculo_aprovado
+from .fetch import collect, eh_oficial, plain_letters, title_key, veiculo_aprovado
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -104,6 +104,10 @@ def publicar(items: list[dict], docs: Path, status: dict) -> None:
     """Grava a base e todos os arquivos derivados do site."""
     data = docs / "data"
     data.mkdir(parents=True, exist_ok=True)
+    # Marca itens de canais oficiais: a aba "Decisões" do site só mostra esses e os da curadoria.
+    regras = (yaml.safe_load((ROOT / "config" / "sources.yaml").read_text(encoding="utf-8")) or {}).get("veiculos")
+    for item in items:
+        item["oficial"] = eh_oficial(item, regras)
     outputs.save_items(data / "itens.json", items)
     outputs.write_csv(data / "eca_digital.csv", items)
     outputs.write_rss(docs / "feed.xml", items, MIN_RELEVANCIA + 1, lang="pt")
