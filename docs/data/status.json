@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-17T14:41:55.553213+00:00",
- "novos": 11,
+ "atualizado_em": "2026-12-17T15:36:20.487116+00:00",
+ "novos": 2,
  "no_boletim": 0,
- "total": 260,
- "ia": "indisponível: ANTHROPIC_API_KEY não definida",
+ "total": 262,
+ "ia": "ok (262 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 32
+   "mantidos": 31
   },
   {
    "fonte": "Google News · PL 2628",
@@ -74,14 +74,14 @@
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 70,
+   "coletados": 71,
    "mantidos": 0
   },
   {
    "fonte": "Sociedade civil",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2
+   "mantidos": 1
   },
   {
    "fonte": "Academia / pesquisa",
@@ -99,19 +99,19 @@
    "fonte": "UE · DSA e menores",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2
+   "mantidos": 3
   },
   {
    "fonte": "EUA · KOSA / COPPA",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 5
+   "mantidos": 6
   },
   {
    "fonte": "Austrália · idade mínima redes",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 19
+   "mantidos": 20
   },
   {
    "fonte": "Global · age verification laws",
@@ -128,9 +128,10 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 63,
+   "coletados": 62,
    "mantidos": 0
   }
  ],
- "traducao": "ok (260 traduzidos)"
+ "traducao": "ok (262 traduzidos)",
+ "relatorio": "não solicitado"
 }
