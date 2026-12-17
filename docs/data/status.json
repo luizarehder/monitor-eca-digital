@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-17T15:36:20.487116+00:00",
- "novos": 2,
+ "atualizado_em": "2026-12-17T16:04:12.302682+00:00",
+ "novos": 0,
  "no_boletim": 0,
  "total": 262,
- "ia": "ok (262 classificados)",
+ "ia": "ok (0 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 31
+   "mantidos": 29
   },
   {
    "fonte": "Google News · PL 2628",
@@ -99,7 +99,7 @@
    "fonte": "UE · DSA e menores",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3
+   "mantidos": 2
   },
   {
    "fonte": "EUA · KOSA / COPPA",
@@ -132,6 +132,7 @@
    "mantidos": 0
   }
  ],
- "traducao": "ok (262 traduzidos)",
- "relatorio": "não solicitado"
+ "traducao": "ok (147 traduzidos. 42.243 caracteres); 137.625 de 1.000.000 caracteres usados no mês",
+ "relatorio": "não solicitado",
+ "leitura": "ok (88 lidas, 4 com assinatura, 30 sem texto; 91 resumos refeitos)"
 }
