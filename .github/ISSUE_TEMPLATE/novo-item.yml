@@ -1,0 +1,103 @@
+name: Adicionar item ao monitor
+description: Inclua uma notícia, decisão, norma ou material no Monitor ECA Digital.
+title: "[Novo item] "
+labels: ["novo-item"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Preencha e clique em **Submit new issue**. Em cerca de 1 minuto o item aparece no site, já traduzido para o inglês.
+        Se usar o mesmo link de um item que já está no monitor, a sua versão substitui a coletada automaticamente.
+  - type: input
+    id: titulo
+    attributes:
+      label: Título
+      description: Como deve aparecer no site, em português (ou no idioma original).
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: data
+    attributes:
+      label: Data de publicação
+      description: AAAA-MM-DD ou DD/MM/AAAA. Se ficar em branco, vale a data de hoje.
+      placeholder: 17/12/2026
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte ou veículo
+      placeholder: "Ex.: ANPD, STF, Folha de S.Paulo, Instituto Alana"
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options:
+        - Regulamentação
+        - Tribunais / decisão judicial
+        - Fiscalização e sanções
+        - Legislativo
+        - Implementação pelas plataformas
+        - Sociedade civil e academia
+        - Debate público
+      default: 0
+    validations:
+      required: true
+  - type: dropdown
+    id: jurisdicao
+    attributes:
+      label: Jurisdição
+      options:
+        - Brasil
+        - União Europeia
+        - Reino Unido
+        - Estados Unidos
+        - Austrália
+        - América Latina
+        - Global / multilateral
+        - Outra
+      default: 0
+    validations:
+      required: true
+  - type: dropdown
+    id: temas
+    attributes:
+      label: Temas
+      multiple: true
+      options:
+        - Verificação de idade
+        - Supervisão parental
+        - Dados pessoais de crianças
+        - Publicidade e perfilamento
+        - Jogos e loot boxes
+        - Conteúdo nocivo e moderação
+        - Exploração e abuso sexual
+        - Design viciante
+        - Idade mínima em redes sociais
+        - Lojas de aplicativos
+        - Inteligência artificial
+        - Educação e escolas
+        - Governança e autoridade reguladora
+  - type: dropdown
+    id: idioma
+    attributes:
+      label: Idioma do título
+      options:
+        - Português
+        - Inglês
+        - Espanhol
+      default: 0
+  - type: textarea
+    id: resumo
+    attributes:
+      label: Resumo
+      description: 2 ou 3 frases, com suas palavras. Será traduzido automaticamente para o inglês.
+  - type: textarea
+    id: porque
+    attributes:
+      label: Por que importa (opcional)

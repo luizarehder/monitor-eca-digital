@@ -1,0 +1,59 @@
+name: Curadoria
+
+# Aplica os formulários "Adicionar item" e "Remover item" e as revisões semanais fechadas.
+on:
+  issues:
+    types: [opened, edited, closed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: monitor-escrita
+  cancel-in-progress: false
+
+jobs:
+  curadoria:
+    # Só roda para issues de curadoria (economiza minutos e evita rodar em issues comuns).
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.action != 'closed' && contains(github.event.issue.labels.*.name, 'novo-item')) ||
+      (github.event.action != 'closed' && contains(github.event.issue.labels.*.name, 'remover')) ||
+      (github.event.action == 'closed' && contains(github.event.issue.labels.*.name, 'varredura')) ||
+      (github.event.action != 'closed' && startsWith(github.event.issue.title, '[Novo item]')) ||
+      (github.event.action != 'closed' && startsWith(github.event.issue.title, '[Remover]'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Aplicar curadoria
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
+        run: python -m monitor.curadoria
+
+      - name: Salvar no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs config
+          if git diff --cached --quiet; then
+            echo "Nada a salvar."
+          else
+            git commit -m "Curadoria $(TZ=America/Sao_Paulo date +'%Y-%m-%d %H:%M')"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

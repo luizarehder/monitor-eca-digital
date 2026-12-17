@@ -2,14 +2,15 @@ name: Atualizar monitor
 
 on:
   schedule:
-    - cron: "17 10 * * *"   # todo dia às 07:17 (horário de Brasília)
+    - cron: "17 10 * * 5"   # toda sexta-feira às 07:17 (horário de Brasília)
   workflow_dispatch:          # permite rodar manualmente pela aba Actions
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
-  group: atualizar-monitor
+  group: monitor-escrita      # mesma fila da curadoria: nunca duas rotinas gravando ao mesmo tempo
   cancel-in-progress: false
 
 jobs:
@@ -18,6 +19,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
 
       - uses: actions/setup-python@v6
         with:
@@ -26,9 +29,11 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Coletar, classificar e publicar
+      - name: Coletar, classificar, traduzir e publicar
         env:
+          GITHUB_TOKEN: ${{ github.token }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
@@ -37,16 +42,17 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           BOLETIM_DE: ${{ secrets.BOLETIM_DE }}
           BOLETIM_PARA: ${{ secrets.BOLETIM_PARA }}
-        run: python -m monitor
+        run: python -m monitor --abrir-issue
 
       - name: Salvar resultados no repositório
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs
+          git add docs config
           if git diff --cached --quiet; then
             echo "Nada novo."
           else
-            git commit -m "Atualização automática $(TZ=America/Sao_Paulo date +'%Y-%m-%d %H:%M')"
-            git push
+            git commit -m "Varredura $(TZ=America/Sao_Paulo date +'%Y-%m-%d %H:%M')"
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi

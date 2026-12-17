@@ -30,6 +30,7 @@ CATEGORIA_ORDEM = list(CATEGORIA_LABEL)
 CSV_FIELDS = [
     "id", "publicado_em", "coletado_em", "titulo", "veiculo", "url", "fonte", "grupo", "idioma",
     "relevancia", "categoria", "jurisdicao", "temas", "resumo", "por_que_importa", "entidades", "trecho",
+    "curadoria_manual", "titulo_en", "resumo_en", "por_que_importa_en", "titulo_pt",
 ]
 
 
@@ -70,31 +71,51 @@ def write_csv(path: Path, items: list[dict]) -> None:
                 "resumo": ia.get("resumo", ""),
                 "por_que_importa": ia.get("por_que_importa", ""),
                 "entidades": "; ".join(ia.get("entidades", [])),
+                "curadoria_manual": "sim" if item.get("manual") else "",
+                "titulo_en": (item.get("en") or {}).get("titulo", ""),
+                "resumo_en": (item.get("en") or {}).get("resumo", ""),
+                "por_que_importa_en": (item.get("en") or {}).get("por_que_importa", ""),
+                "titulo_pt": (item.get("pt") or {}).get("titulo", ""),
             })
             writer.writerow(row)
 
 
 # ───────────────────────── feed RSS ─────────────────────────
 
-def write_rss(path: Path, items: list[dict], min_relevance: int, limit: int = 150) -> None:
+RSS_TEXTOS = {
+    "pt": ("Monitor ECA Digital",
+           "Notícias, normas e decisões sobre o ECA Digital e a proteção de crianças e adolescentes no ambiente digital.",
+           "pt-br"),
+    "en": ("ECA Digital Monitor (Brazil)",
+           "News, rules and decisions on Brazil's Digital Statute for Children and Adolescents (ECA Digital, "
+           "Law 15.211/2025) and child online safety. Machine-translated from Portuguese.",
+           "en"),
+}
+
+
+def write_rss(path: Path, items: list[dict], min_relevance: int, limit: int = 150, lang: str = "pt") -> None:
+    titulo_canal, descricao, idioma = RSS_TEXTOS[lang]
     rss = ET.Element("rss", version="2.0")
     channel = ET.SubElement(rss, "channel")
-    ET.SubElement(channel, "title").text = "Monitor ECA Digital"
-    ET.SubElement(channel, "link").text = _site_url() or "https://github.com"
-    ET.SubElement(channel, "description").text = (
-        "Notícias, normas e decisões sobre o ECA Digital e a proteção de crianças e adolescentes no ambiente digital."
-    )
-    ET.SubElement(channel, "language").text = "pt-br"
+    ET.SubElement(channel, "title").text = titulo_canal
+    site = _site_url() or "https://github.com"
+    ET.SubElement(channel, "link").text = f"{site}/?lang=en" if lang == "en" and _site_url() else site
+    ET.SubElement(channel, "description").text = descricao
+    ET.SubElement(channel, "language").text = idioma
     selected = [i for i in items if _relevance(i) >= min_relevance][:limit]
     for item in selected:
         ia = item.get("ia") or {}
+        versao = item.get(lang) or {}
         entry = ET.SubElement(channel, "item")
-        ET.SubElement(entry, "title").text = item["titulo"]
+        ET.SubElement(entry, "title").text = versao.get("titulo") or item["titulo"]
         ET.SubElement(entry, "link").text = item["url"]
         ET.SubElement(entry, "guid", isPermaLink="false").text = item["id"]
-        desc = ia.get("resumo") or item.get("trecho", "")
-        ET.SubElement(entry, "description").text = f"{item['veiculo']} — {desc}"
-        if ia.get("categoria"):
+        if lang == "en":
+            desc = versao.get("resumo", "")
+        else:
+            desc = ia.get("resumo") or item.get("trecho", "")
+        ET.SubElement(entry, "description").text = f"{item['veiculo']} — {desc}" if desc else item["veiculo"]
+        if ia.get("categoria") and lang == "pt":
             ET.SubElement(entry, "category").text = CATEGORIA_LABEL.get(ia["categoria"], ia["categoria"])
         date = sort_key(item)
         if date:

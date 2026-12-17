@@ -35,6 +35,13 @@ a { color: var(--accent); }
 
 .top { background: var(--surface); border-bottom: 1px solid var(--border); padding-top: 24px; }
 .top h1 { margin: 0; font-size: 1.6rem; letter-spacing: -0.01em; }
+.title-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.lang {
+  font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; white-space: nowrap;
+  padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--accent);
+}
+.lang:hover { background: var(--accent-soft); }
+.mt-note { margin: 8px 0 0; font-size: 0.8rem; color: var(--muted); font-style: italic; }
 .sub { margin: 4px 0 0; color: var(--muted); }
 .meta { margin: 8px 0 0; font-size: 0.85rem; color: var(--muted); }
 .tabs { display: flex; gap: 4px; margin-top: 16px; overflow-x: auto; }
@@ -70,6 +77,13 @@ main.wrap { padding-top: 20px; padding-bottom: 40px; }
   background: var(--accent-soft); color: var(--accent); border: 0; cursor: pointer; font-family: inherit;
 }
 .tag.rel { background: var(--high-soft); color: var(--high); cursor: default; }
+.tag.pick { background: #e8f5ec; color: #1b6b35; font-weight: 600; }
+@media (prefers-color-scheme: dark) { .tag.pick { background: #1d3325; color: #8fd4a5; } }
+.item.manual { border-left: 3px solid #2f9e57; }
+.mt {
+  font-size: 0.68rem; font-weight: 500; color: var(--muted); border: 1px solid var(--border);
+  border-radius: 4px; padding: 0 4px; margin-left: 4px; vertical-align: middle; white-space: nowrap; cursor: help;
+}
 .tag.plain { background: transparent; color: var(--muted); border: 1px solid var(--border); cursor: default; }
 .more {
   display: block; margin: 16px auto 0; padding: 10px 20px; font: inherit; cursor: pointer;

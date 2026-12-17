@@ -1,0 +1,24 @@
+name: Remover item do monitor
+description: Tire do site um ou mais itens (por exemplo, falsos positivos da varredura).
+title: "[Remover] "
+labels: ["remover"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cole o link de cada item, um por linha. No site, clique com o botão direito no título e escolha **Copiar link**.
+        Os itens removidos não voltam nas próximas varreduras.
+  - type: textarea
+    id: links
+    attributes:
+      label: Links ou ids dos itens
+      placeholder: |
+        https://news.google.com/rss/articles/...
+        id:ebc6fb4fe5d43f28
+    validations:
+      required: true
+  - type: input
+    id: motivo
+    attributes:
+      label: Motivo (opcional)
+      placeholder: "Ex.: fora do tema"

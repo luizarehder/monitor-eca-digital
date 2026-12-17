@@ -1,0 +1,292 @@
+"""Testes da tradução (DeepL simulado) e da curadoria por issues (GitHub simulado)."""
+
+import json
+import re
+import tempfile
+import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+from types import SimpleNamespace
+from unittest import mock
+
+from monitor import __main__ as main_mod
+from monitor import curadoria, translate
+
+AGORA = datetime(2026, 12, 18, 10, 17, tzinfo=timezone.utc)
+
+
+# ───────────────────────── DeepL simulado ─────────────────────────
+
+class FakeDeepL:
+    """Devolve "[EN] texto" ou "[PT] texto"; confere o formato da requisição."""
+
+    def __init__(self, status=200):
+        self.calls, self.status = [], status
+
+    def post(self, url, json=None, headers=None, timeout=None):
+        self.calls.append({"url": url, "json": json, "headers": headers})
+        if self.status != 200:
+            return SimpleNamespace(status_code=self.status, raise_for_status=lambda: None)
+        prefixo = "[EN] " if json["target_lang"] == "EN-US" else "[PT] "
+        out = {"translations": [{"text": prefixo + t} for t in json["text"]]}
+        return SimpleNamespace(status_code=200, json=lambda: out, raise_for_status=lambda: None)
+
+
+def item(id_, titulo, idioma="pt", resumo=None, data="2026-12-10T10:00:00+00:00"):
+    it = {"id": id_, "titulo": titulo, "url": f"https://ex.com/{id_}", "veiculo": "Veículo", "fonte": "GN",
+          "grupo": "nacional", "idioma": idioma, "trecho": "", "publicado_em": data}
+    if resumo:
+        it["ia"] = {"relevancia": 4, "categoria": "regulamentacao", "jurisdicao": "brasil", "temas": [],
+                    "resumo": resumo, "por_que_importa": "", "entidades": []}
+    return it
+
+
+class TraducaoTest(unittest.TestCase):
+    def test_traduz_protege_termos_e_nao_repete(self):
+        fake = FakeDeepL()
+        tr = translate.Tradutor("chave:fx", sessao=fake)
+        itens = [
+            item("a", "ANPD publica guia do ECA Digital & regras <novas>", resumo="Resumo em português."),
+            item("b", "Ofcom fines platform under Online Safety Act", idioma="en"),
+            item("c", "Ley de protección de menores avanza", idioma="es"),
+        ]
+        self.assertEqual(translate.traduzir_itens(itens, tr), 3)
+
+        call = fake.calls[0]
+        self.assertTrue(call["url"].startswith("https://api-free.deepl.com"))
+        self.assertEqual(call["headers"]["Authorization"], "DeepL-Auth-Key chave:fx")
+        self.assertEqual(call["json"]["tag_handling"], "xml")
+        self.assertIn("<k>ECA Digital</k>", call["json"]["text"][0])
+        self.assertIn("<k>ANPD</k>", call["json"]["text"][0])
+        self.assertIn("&amp;", call["json"]["text"][0])  # texto escapado como XML
+
+        a, b, c = itens
+        self.assertEqual(a["en"]["titulo"], "[EN] ANPD publica guia do ECA Digital & regras <novas>")
+        self.assertEqual(a["en"]["resumo"], "[EN] Resumo em português.")
+        self.assertNotIn("pt", a)
+        self.assertEqual(b["en"]["titulo"], b["titulo"])  # já está em inglês
+        self.assertEqual(b["pt"]["titulo"], "[PT] Ofcom fines platform under Online Safety Act")
+        self.assertTrue(c["en"]["titulo"].startswith("[EN]") and c["pt"]["titulo"].startswith("[PT]"))
+
+        # Segunda passada: nada a traduzir
+        n = len(fake.calls)
+        self.assertEqual(translate.traduzir_itens(itens, tr), 0)
+        self.assertEqual(len(fake.calls), n)
+
+        # Resumo mudou (ex.: a IA classificou depois): só esse item volta para a fila
+        a["ia"]["resumo"] = "Novo resumo."
+        self.assertEqual(translate.pendentes(itens), [a])
+        translate.traduzir_itens(itens, tr)
+        self.assertEqual(a["en"]["resumo"], "[EN] Novo resumo.")
+
+    def test_cota_esgotada_interrompe_sem_quebrar(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            itens = [item("a", "Título")]
+            fake = FakeDeepL(status=456)
+            with mock.patch.dict("os.environ", {"DEEPL_API_KEY": "k:fx"}), \
+                 mock.patch.object(translate.requests, "Session", return_value=fake):
+                status = main_mod.traduzir(itens, Path(tmp))
+            self.assertIn("cota", status)
+            self.assertNotIn("en", itens[0])
+
+    def test_sem_chave(self):
+        with mock.patch.dict("os.environ", {"DEEPL_API_KEY": ""}):
+            self.assertIn("indisponível", main_mod.traduzir([item("a", "x")], Path("/tmp")))
+
+    def test_panorama_dos_boletins(self):
+        tr = translate.Tradutor("k", sessao=FakeDeepL())
+        boletins = [{"data": "2026-12-18", "panorama": "Semana movimentada.", "ids": []}]
+        self.assertEqual(translate.traduzir_boletins(boletins, tr), 1)
+        self.assertEqual(boletins[0]["panorama_en"], "[EN] Semana movimentada.")
+
+
+# ───────────────────────── GitHub simulado ─────────────────────────
+
+FORM_NOVO = """### Título
+
+STF decide sobre verificação de idade em plataformas
+
+### Link
+
+https://portal.stf.jus.br/noticias/123
+
+### Data de publicação
+
+12/12/2026
+
+### Fonte ou veículo
+
+STF
+
+### Tipo
+
+Tribunais / decisão judicial
+
+### Jurisdição
+
+Brasil
+
+### Temas
+
+Verificação de idade, Lojas de aplicativos
+
+### Idioma do título
+
+Português
+
+### Resumo
+
+O STF julgou ação sobre o tema.
+
+### Por que importa (opcional)
+
+_No response_"""
+
+
+class FakeGitHub(curadoria.GitHub):
+    def __init__(self, issues):
+        self.repo = "luiza/monitor"
+        self._issues = issues
+        self.comentarios, self.fechadas, self.rotulos, self.criadas = [], [], [], []
+
+    def garantir_rotulos(self):
+        pass
+
+    def issues(self, estado):
+        return [i for i in self._issues if i["state"] == estado]
+
+    def comentar(self, numero, texto):
+        self.comentarios.append((numero, texto))
+
+    def fechar(self, numero):
+        self.fechadas.append(numero)
+
+    def rotular(self, numero, rotulos):
+        self.rotulos.append((numero, rotulos))
+
+    def criar_issue(self, titulo, corpo, rotulos):
+        self.criadas.append((titulo, corpo, rotulos))
+        return {"number": 99}
+
+
+def issue(numero, titulo, corpo, rotulos=(), estado="open", assoc="OWNER", autor="luiza"):
+    return {"number": numero, "title": titulo, "body": corpo, "state": estado, "author_association": assoc,
+            "labels": [{"name": r} for r in rotulos], "user": {"login": autor}}
+
+
+class CuradoriaTest(unittest.TestCase):
+    def test_formulario(self):
+        campos = curadoria.ler_formulario(FORM_NOVO)
+        it, problemas = curadoria.item_manual(campos, AGORA)
+        self.assertEqual(problemas, [])
+        self.assertEqual(it["ia"]["categoria"], "jurisprudencia")
+        self.assertEqual(it["ia"]["temas"], ["verificacao_idade", "lojas_aplicativos"])
+        self.assertEqual(it["ia"]["por_que_importa"], "")
+        self.assertEqual(it["publicado_em"][:10], "2026-12-12")
+        self.assertTrue(it["manual"])
+        self.assertEqual(it["grupo"], "curadoria")
+        self.assertEqual(it["veiculo"], "STF")
+
+    def test_formulario_invalido(self):
+        campos = curadoria.ler_formulario(FORM_NOVO.replace("https://portal.stf.jus.br/noticias/123", "portal stf")
+                                          .replace("12/12/2026", "dia 12"))
+        it, problemas = curadoria.item_manual(campos, AGORA)
+        self.assertIsNone(it)
+        self.assertEqual(len(problemas), 2)
+
+    def test_processar_adicionar_remover_e_revisao(self):
+        itens = [item("a1b2", "Comenda de alfabetização infantil"), item("c3d4", "ANPD abre consulta"),
+                 item("e5f6", "Notícia irrelevante")]
+        itens[0]["url"] = "https://news.google.com/rss/articles/XYZ?oc=5"
+        corpo_rev = curadoria.corpo_varredura(itens[1:], "2026-12-18", "luiza")
+        corpo_rev = corpo_rev.replace("- [x] [Notícia irrelevante]", "- [ ] [Notícia irrelevante]")
+        gh = FakeGitHub([
+            issue(1, "[Novo item] STF", FORM_NOVO, ["novo-item"]),
+            issue(2, "[Remover] lixo", "### Links ou ids dos itens\n\nhttps://news.google.com/rss/articles/XYZ?oc=5\n"
+                                       "id:naoexiste\n\n### Motivo (opcional)\n\nfora do tema", ["remover"]),
+            issue(3, "[Novo item] spam", FORM_NOVO.replace("STF decide", "Spam"), ["novo-item"], assoc="NONE",
+                  autor="estranho"),
+            issue(4, "Revisão", corpo_rev, ["varredura"], estado="closed", autor="github-actions[bot]"),
+            issue(5, "Revisão antiga", corpo_rev, ["varredura", "aplicada"], estado="closed",
+                  autor="github-actions[bot]"),
+        ])
+        ocultos = []
+        self.assertTrue(curadoria.processar(gh, itens, ocultos, AGORA, issue_evento=1))
+
+        titulos = {i["titulo"] for i in itens}
+        self.assertIn("STF decide sobre verificação de idade em plataformas", titulos)
+        self.assertNotIn("Spam decide sobre verificação de idade em plataformas", titulos)  # fora da equipe
+        self.assertNotIn("Comenda de alfabetização infantil", titulos)  # removido pelo formulário
+        self.assertNotIn("Notícia irrelevante", titulos)  # desmarcado na revisão
+        self.assertIn("ANPD abre consulta", titulos)  # continuou marcado
+        self.assertEqual({o["id"] for o in ocultos}, {"a1b2", "e5f6"})
+        self.assertEqual(sorted(gh.fechadas), [1, 2])
+        self.assertEqual(gh.rotulos, [(4, ["aplicada"])])
+        self.assertTrue(any("naoexiste" in t for n, t in gh.comentarios if n == 2))
+
+    def test_mesmo_link_substitui_item_automatico(self):
+        itens = [item("auto1", "Título automático ruim")]
+        itens[0]["url"] = "https://www.portal.stf.jus.br/noticias/123/"
+        gh = FakeGitHub([issue(1, "[Novo item] x", FORM_NOVO, ["novo-item"])])
+        curadoria.processar(gh, itens, [], AGORA)
+        self.assertEqual(len(itens), 1)
+        self.assertEqual(itens[0]["id"], "auto1")
+        self.assertTrue(itens[0]["manual"])
+
+    def test_erro_so_comenta_na_issue_do_evento(self):
+        ruim = FORM_NOVO.replace("https://portal.stf.jus.br/noticias/123", "sem link")
+        gh = FakeGitHub([issue(1, "[Novo item] a", ruim), issue(2, "[Novo item] b", ruim)])
+        self.assertFalse(curadoria.processar(gh, [], [], AGORA, issue_evento=2))
+        self.assertEqual([n for n, _ in gh.comentarios], [2])
+        self.assertEqual(gh.fechadas, [])
+
+    def test_issue_semanal(self):
+        itens = [item(f"{i:04x}", f"Item [{i}]") for i in range(3)]
+        itens[0]["grupo"] = "oficial"
+        gh = FakeGitHub([])
+        with mock.patch.dict("os.environ", {"SITE_URL": "https://luiza.github.io/monitor"}):
+            curadoria.abrir_issue_varredura(gh, itens, "2026-12-18")
+        titulo, corpo, rotulos = gh.criadas[0]
+        self.assertEqual(titulo, "Revisão da varredura de 18/12/2026 (3 itens)")
+        self.assertEqual(rotulos, ["varredura"])
+        self.assertTrue(corpo.startswith("@luiza,"))
+        self.assertEqual(len(re.findall(r"^- \[x\] .*<!-- id:[0-9a-f]+ -->$", corpo, flags=re.M)), 3)
+        self.assertLess(corpo.index("### Fontes oficiais"), corpo.index("### Imprensa nacional"))
+        self.assertIn("(1)", corpo)  # colchetes do título não quebram o link
+        self.assertIn("?lang=en", corpo)
+
+    def test_varredura_ignora_ocultos(self):
+        """Um item removido pela equipe não volta na varredura seguinte."""
+        from tests.test_pipeline import CONFIG, fake_get
+        from monitor import fetch
+        with tempfile.TemporaryDirectory() as tmp:
+            docs, cfg, oc = Path(tmp) / "docs", Path(tmp) / "s.yaml", Path(tmp) / "ocultos.json"
+            cfg.write_text(json.dumps(CONFIG))
+            patches = [
+                mock.patch.object(main_mod, "DOCS", docs), mock.patch.object(main_mod, "DATA", docs / "data"),
+                mock.patch.object(main_mod, "ITEMS_PATH", docs / "data" / "itens.json"),
+                mock.patch.object(main_mod, "OCULTOS_PATH", oc),
+                mock.patch.object(fetch.requests, "get", side_effect=fake_get),
+                mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "", "DEEPL_API_KEY": ""}),
+            ]
+            for p in patches:
+                p.start()
+            try:
+                main_mod.main(["--config", str(cfg), "--sem-email"])
+                itens = json.loads((docs / "data" / "itens.json").read_text())
+                alvo = itens[0]
+                itens.remove(alvo)
+                (docs / "data" / "itens.json").write_text(json.dumps(itens))
+                main_mod.save_ocultos([{"id": alvo["id"], "url": alvo["url"], "titulo": alvo["titulo"]}], oc)
+                main_mod.main(["--config", str(cfg), "--sem-email"])
+                depois = json.loads((docs / "data" / "itens.json").read_text())
+                self.assertNotIn(alvo["id"], {i["id"] for i in depois})
+                self.assertEqual(len(depois), len(itens))
+                self.assertTrue((docs / "feed-en.xml").exists())
+            finally:
+                for p in patches:
+                    p.stop()
+
+
+if __name__ == "__main__":
+    unittest.main()
