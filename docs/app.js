@@ -30,7 +30,7 @@ const L = {
     leg_niveis: { alta: "decisões, atos da ANPD, sanções e passos concretos", media: "informações úteis e exemplos estrangeiros", baixa: "menções e contexto" },
     leg_curadoria: "incluído manualmente na revisão.", leg_assinatura: "o link continua disponível.",
     baixar_csv: "Baixar planilha (CSV)", assinar_rss: "Assinar o feed RSS", titulo_fontes: "Situação das fontes na última varredura",
-    rodape: "Monitor ECA Digital, por Luiza Rehder. Atualização diária.", topo: "Voltar ao topo",
+    rodape: "Monitor ECA Digital, por Luiza Rehder. Atualização diária.", topo: "Voltar ao topo", tema_escuro: "Ativar modo escuro", tema_claro: "Ativar modo claro",
     botao_lang: "English", aviso_mt: "",
     meses: ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"],
     html_lang: "pt-BR",
@@ -62,7 +62,7 @@ const L = {
     leg_niveis: { alta: "court decisions, ANPD acts, sanctions and concrete steps", media: "useful information and foreign examples", baixa: "mentions and background" },
     leg_curadoria: "added by hand during review.", leg_assinatura: "the link is still provided.",
     baixar_csv: "Download spreadsheet (CSV)", assinar_rss: "Subscribe to the RSS feed", titulo_fontes: "Source status in the latest scan",
-    rodape: "ECA Digital Monitor, by Luiza Rehder. Updated daily.", topo: "Back to top",
+    rodape: "ECA Digital Monitor, by Luiza Rehder. Updated daily.", topo: "Back to top", tema_escuro: "Switch to dark mode", tema_claro: "Switch to light mode",
     botao_lang: "Português",
     aviso_mt: "Titles and summaries on this page are machine-translated from Portuguese and may contain inaccuracies.",
     meses: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
@@ -434,6 +434,7 @@ function applyLang(lang, { save } = {}) {
   document.querySelectorAll("[data-lang]").forEach((el) => { el.hidden = el.dataset.lang !== LANG; });
   document.querySelectorAll("#lang button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.idioma === LANG)));
   $("to-top").setAttribute("aria-label", T("topo"));
+  renderTema();
   $("mt-note").textContent = T("aviso_mt");
   $("mt-note").hidden = !T("aviso_mt");
   const url = new URL(location.href);
@@ -443,6 +444,25 @@ function applyLang(lang, { save } = {}) {
   buildBibFilters();
   renderStatus();
   route();
+}
+
+// ───────────────────────── tema claro/escuro ─────────────────────────
+const ESCURO_SISTEMA = window.matchMedia("(prefers-color-scheme: dark)");
+function temaAtivo() { return document.documentElement.dataset.tema || (ESCURO_SISTEMA.matches ? "escuro" : "claro"); }
+function renderTema() {
+  const ativo = temaAtivo();
+  document.documentElement.dataset.temaAtivo = ativo;
+  const b = $("tema");
+  b.setAttribute("aria-pressed", String(ativo === "escuro"));
+  b.setAttribute("aria-label", T(ativo === "escuro" ? "tema_claro" : "tema_escuro"));
+  b.title = b.getAttribute("aria-label");
+}
+function alternarTema() {
+  const novo = temaAtivo() === "escuro" ? "claro" : "escuro";
+  // se a escolha coincide com o sistema, volta a seguir o sistema
+  if ((novo === "escuro") === ESCURO_SISTEMA.matches) { delete document.documentElement.dataset.tema; storageSet("monitor-tema", ""); }
+  else { document.documentElement.dataset.tema = novo; storageSet("monitor-tema", novo); }
+  renderTema();
 }
 
 function initialLang() {
@@ -500,6 +520,8 @@ async function init() {
     BIB_CAT = b.dataset.cat; bibShown = PAGE; $("b-sub").value = ""; buildBibFilters(); renderBib();
   });
   window.addEventListener("hashchange", route);
+  $("tema").addEventListener("click", alternarTema);
+  ESCURO_SISTEMA.addEventListener?.("change", renderTema);
   // botão "voltar ao topo": aparece depois de rolar mais de uma tela
   const topo = $("to-top");
   const mostrarTopo = () => { topo.hidden = window.scrollY < window.innerHeight * 0.9; };

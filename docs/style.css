@@ -24,34 +24,65 @@
   --serif: "Fraunces", Georgia, "Times New Roman", serif;
   --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
+/* Modo escuro "Algodão-doce à noite": segue o sistema, ou a escolha do botão (html[data-tema]) */
+:root[data-tema="escuro"] {
+    color-scheme: dark;
+    --paper: #18151f;
+    --sheet: #221e2c;
+    --ink: #ece8f4;
+    --muted: #a9a3b8;
+    --line: #37314a;
+    --link: #c4b5fd;
+    --c-destaques: #e4e1f0;
+    --c-decisoes: #f2a5c4;
+    --c-anpd: #9cc6f0;
+    --c-fiscalizacao: #f2cf74;
+    --c-legislativo: #8fd9b3;
+    --c-plataformas: #c4b5fd;
+    --c-estudos: #86dbe2;
+    --c-noticias: #f4b893;
+    --c-internacional: #bcc5d3;
+    --c-todos: #b3adc3;
+    --s-destaques: color-mix(in srgb, var(--c-destaques) 18%, #221e2c);
+    --s-decisoes: color-mix(in srgb, var(--c-decisoes) 20%, #221e2c);
+    --s-anpd: color-mix(in srgb, var(--c-anpd) 20%, #221e2c);
+    --s-fiscalizacao: color-mix(in srgb, var(--c-fiscalizacao) 20%, #221e2c);
+    --s-legislativo: color-mix(in srgb, var(--c-legislativo) 20%, #221e2c);
+    --s-plataformas: color-mix(in srgb, var(--c-plataformas) 20%, #221e2c);
+    --s-estudos: color-mix(in srgb, var(--c-estudos) 20%, #221e2c);
+    --s-noticias: color-mix(in srgb, var(--c-noticias) 20%, #221e2c);
+    --s-internacional: color-mix(in srgb, var(--c-internacional) 20%, #221e2c);
+    --s-todos: color-mix(in srgb, var(--c-todos) 20%, #221e2c);
+}
 @media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #151a20;
-    --sheet: #1d242c;
-    --ink: #e6eaee;
-    --muted: #9ba6b2;
-    --line: #313b46;
-    --link: #8fb8ec;
-    --c-destaques: #e6eaee;
-    --c-decisoes: #e08aae;
-    --c-anpd: #8fb8ec;
-    --c-fiscalizacao: #e2b35a;
-    --c-legislativo: #7ccaa4;
-    --c-plataformas: #aaa2f0;
-    --c-estudos: #6fcfd8;
-    --c-noticias: #a9b3bf;
-    --c-internacional: #b4bfcc;
-    --c-todos: #9ba6b2;
-    --s-destaques: color-mix(in srgb, var(--c-destaques) 24%, #1d242c);
-    --s-decisoes: color-mix(in srgb, var(--c-decisoes) 24%, #1d242c);
-    --s-anpd: color-mix(in srgb, var(--c-anpd) 24%, #1d242c);
-    --s-fiscalizacao: color-mix(in srgb, var(--c-fiscalizacao) 24%, #1d242c);
-    --s-legislativo: color-mix(in srgb, var(--c-legislativo) 24%, #1d242c);
-    --s-plataformas: color-mix(in srgb, var(--c-plataformas) 24%, #1d242c);
-    --s-estudos: color-mix(in srgb, var(--c-estudos) 24%, #1d242c);
-    --s-noticias: color-mix(in srgb, var(--c-noticias) 24%, #1d242c);
-    --s-internacional: color-mix(in srgb, var(--c-internacional) 24%, #1d242c);
-    --s-todos: color-mix(in srgb, var(--c-todos) 24%, #1d242c);
+  :root:not([data-tema="claro"]) {
+    color-scheme: dark;
+    --paper: #18151f;
+    --sheet: #221e2c;
+    --ink: #ece8f4;
+    --muted: #a9a3b8;
+    --line: #37314a;
+    --link: #c4b5fd;
+    --c-destaques: #e4e1f0;
+    --c-decisoes: #f2a5c4;
+    --c-anpd: #9cc6f0;
+    --c-fiscalizacao: #f2cf74;
+    --c-legislativo: #8fd9b3;
+    --c-plataformas: #c4b5fd;
+    --c-estudos: #86dbe2;
+    --c-noticias: #f4b893;
+    --c-internacional: #bcc5d3;
+    --c-todos: #b3adc3;
+    --s-destaques: color-mix(in srgb, var(--c-destaques) 18%, #221e2c);
+    --s-decisoes: color-mix(in srgb, var(--c-decisoes) 20%, #221e2c);
+    --s-anpd: color-mix(in srgb, var(--c-anpd) 20%, #221e2c);
+    --s-fiscalizacao: color-mix(in srgb, var(--c-fiscalizacao) 20%, #221e2c);
+    --s-legislativo: color-mix(in srgb, var(--c-legislativo) 20%, #221e2c);
+    --s-plataformas: color-mix(in srgb, var(--c-plataformas) 20%, #221e2c);
+    --s-estudos: color-mix(in srgb, var(--c-estudos) 20%, #221e2c);
+    --s-noticias: color-mix(in srgb, var(--c-noticias) 20%, #221e2c);
+    --s-internacional: color-mix(in srgb, var(--c-internacional) 20%, #221e2c);
+    --s-todos: color-mix(in srgb, var(--c-todos) 20%, #221e2c);
   }
 }
 
@@ -335,3 +366,16 @@ html.pastel .sheet-title { color: var(--ink); }
 .to-top[hidden] { display: none; }
 @media (max-width: 600px) { .to-top { right: 14px; bottom: 14px; padding: 10px 13px; } .to-top [data-i18n="topo"] { display: none; } }
 @media print { .to-top { display: none !important; } }
+
+/* ───────── botão de tema (claro/escuro) ───────── */
+.prefs { display: flex; align-items: center; gap: 8px; flex: none; }
+.tema {
+  display: inline-grid; place-items: center; width: 38px; height: 38px; cursor: pointer;
+  color: var(--link); background: var(--sheet); border: 1px solid var(--line); border-radius: 999px; padding: 0;
+}
+.tema:hover { border-color: var(--link); }
+.tema svg { width: 18px; height: 18px; }
+.tema .sol { display: none; }
+:root[data-tema-ativo="escuro"] .tema .sol { display: block; }
+:root[data-tema-ativo="escuro"] .tema .lua { display: none; }
+:root[data-tema-ativo="escuro"] .to-top { box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45); }

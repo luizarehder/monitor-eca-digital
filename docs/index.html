@@ -15,7 +15,15 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <meta name="theme-color" content="#f8f6fb">
+  <meta name="theme-color" content="#f8f6fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#18151f" media="(prefers-color-scheme: dark)">
+  <script>
+    // aplica o tema escolhido antes de desenhar a página (evita piscar)
+    (function () {
+      var t = null; try { t = localStorage.getItem("monitor-tema"); } catch (e) {}
+      if (t === "claro" || t === "escuro") document.documentElement.dataset.tema = t;
+    })();
+  </script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -27,9 +35,15 @@
           <p class="tagline" data-i18n="subtitulo"></p>
           <p class="updated" id="updated" hidden><span class="pulse" aria-hidden="true"></span><time id="updated-time"></time></p>
         </div>
+        <div class="prefs">
+        <button class="tema" id="tema" type="button" aria-pressed="false">
+          <svg class="lua" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1Z"/></svg>
+          <svg class="sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+        </button>
         <div class="lang" id="lang" role="group" aria-label="Idioma / Language">
           <button type="button" data-idioma="pt" lang="pt-BR" aria-pressed="true"><span class="l-long">Português</span><span class="l-short" aria-hidden="true">PT</span></button>
           <button type="button" data-idioma="en" lang="en" aria-pressed="false"><span class="l-long">English</span><span class="l-short" aria-hidden="true">EN</span></button>
+        </div>
         </div>
       </div>
       <nav class="views" aria-label="Seções">
