@@ -83,7 +83,7 @@ def links_divergentes(path: Path) -> list[tuple[str, str, str]]:
     for r in linhas[cab_i + 1:]:
         c = r[cab["link"]]
         texto, destino = _limpo(c.value), (c.hyperlink.target if c.hyperlink else "") or ""
-        if texto.startswith("http") and destino and unquote(destino).strip() != unquote(texto):
+        if texto.startswith("http") and destino and unquote(destino).strip().split("#")[0] != unquote(texto).split("#")[0]:
             erros.append((_limpo(r[cab["id"]].value), texto, destino))
     return erros
 
