@@ -22,7 +22,7 @@
   --c-todos: #555b6e;         --s-todos: #e9e9ef;
 
   --serif: "Fraunces", Georgia, "Times New Roman", serif;
-  --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root {
