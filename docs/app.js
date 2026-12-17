@@ -228,7 +228,10 @@ function passes(it, f) {
   if (!it.manual && rel(it) < f.rel) return false;
   if (f.tema && !(it.ia?.temas || []).includes(f.tema)) return false;
   if (f.grupo && it.grupo !== f.grupo) return false;
-  if (f.periodo && new Date(dateOf(it)).getTime() < Date.now() - Number(f.periodo) * 86400000) return false;
+  // Itens da curadoria contam também pela data em que entraram no monitor: um documento antigo incluído hoje
+  // (ex.: nota técnica de agosto) aparece no filtro "Últimos 30 dias".
+  const quando = Math.max(new Date(dateOf(it)).getTime() || 0, it.manual ? new Date(it.coletado_em || 0).getTime() || 0 : 0);
+  if (f.periodo && quando < Date.now() - Number(f.periodo) * 86400000) return false;
   if (f.q) {
     const ia = it.ia || {}, en = it.en || {}, pt = it.pt || {};
     const hay = fold([it.titulo, pt.titulo, en.titulo, it.veiculo, it.trecho, ia.resumo, en.resumo,
