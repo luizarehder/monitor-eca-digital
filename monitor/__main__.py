@@ -58,10 +58,10 @@ def save_ocultos(ocultos: list[dict], path: Path | None = None) -> None:
 
 def traduzir(items: list[dict], data_dir: Path) -> str:
     """Traduz itens e panoramas pendentes. Retorna uma frase de situação para o status.json."""
-    from .translate import TraducaoIndisponivel, Tradutor, pendentes, traduzir_itens
+    from .translate import TradutorClaude, TraducaoIndisponivel, criar_tradutor, pendentes, traduzir_itens
 
     try:
-        tradutor = Tradutor()
+        tradutor = criar_tradutor()
     except TraducaoIndisponivel as exc:
         log.warning("Tradução indisponível: %s", exc)
         return f"indisponível: {exc}"
@@ -70,7 +70,14 @@ def traduzir(items: list[dict], data_dir: Path) -> str:
         log.warning("Cota do DeepL acima de 85%%: só itens de impacto 3+ serão traduzidos nesta execução.")
         items = [i for i in items if i.get("manual") or (i.get("ia") or {}).get("relevancia", 0) >= 3]
     try:
-        n = traduzir_itens(items, tradutor)
+        try:
+            n = traduzir_itens(items, tradutor)
+        except TraducaoIndisponivel as exc:  # crédito do DeepL acabou no meio: segue com o Claude
+            if isinstance(tradutor, TradutorClaude) or not os.environ.get("ANTHROPIC_API_KEY"):
+                raise
+            log.warning("%s; continuando com o Claude.", exc)
+            tradutor = TradutorClaude()
+            n = traduzir_itens(items, tradutor)
     except TraducaoIndisponivel as exc:
         log.warning("Tradução interrompida: %s", exc)
         return f"interrompida: {exc}"
@@ -81,7 +88,8 @@ def traduzir(items: list[dict], data_dir: Path) -> str:
     log.info("Traduzidos %d itens (%d caracteres); faltam %d.", n, tradutor.caracteres, faltam)
     uso = tradutor.uso()
     cota = f"; DeepL: {uso[0]:,} de {uso[1]:,} caracteres usados no período do plano".replace(",", ".") if uso else ""
-    return f"ok ({n} traduzidos, {tradutor.caracteres:,} caracteres".replace(",", ".") + \
+    motor = "Claude" if isinstance(tradutor, TradutorClaude) else "DeepL"
+    return f"ok, {motor} ({n} traduzidos, {tradutor.caracteres:,} caracteres".replace(",", ".") + \
         (f", {faltam} na fila" if faltam else "") + f"){cota}"
 
 

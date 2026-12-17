@@ -499,3 +499,35 @@ class VeiculosTest(unittest.TestCase):
         self.assertFalse(veiculo_aprovado(it("Crypto Briefing", dominio="cryptobriefing.com"), regras))
         self.assertFalse(veiculo_aprovado(it("Folha BV", dominio="folhabv.com.br"), regras))   # não confunde com a Folha
         self.assertTrue(veiculo_aprovado({"veiculo": "Blog", "manual": True, "url": "https://blog.x"}, regras))
+
+
+class TradutorClaudeTest(unittest.TestCase):
+    def test_sem_deepl_usa_claude(self):
+        from monitor import translate
+        respostas = []
+
+        class Msg:
+            def create(self, **kw):
+                textos = json.loads(kw["messages"][0]["content"])["textos"]
+                respostas.append(kw)
+                out = {"traducoes": [f"[EN-claude] {t}" for t in textos]}
+                return SimpleNamespace(stop_reason="end_turn", stop_details=None,
+                                       content=[SimpleNamespace(type="text", text=json.dumps(out))])
+
+        client = SimpleNamespace(messages=Msg())
+        with mock.patch.dict("os.environ", {"DEEPL_API_KEY": "", "ANTHROPIC_API_KEY": "k"}), \
+             mock.patch("monitor.classify.make_client", return_value=client):
+            tr = translate.criar_tradutor()
+            self.assertIsInstance(tr, translate.TradutorClaude)
+            itens = [item("a", "ANPD publica guia", resumo="Resumo.")]
+            translate.traduzir_itens(itens, tr)
+        self.assertEqual(itens[0]["en"]["titulo"], "[EN-claude] ANPD publica guia")
+        self.assertIn("ECA Digital", respostas[0]["system"])
+
+    def test_deepl_esgotado_troca_para_claude(self):
+        from monitor import translate
+        deepl = SimpleNamespace(uso=lambda: (1_000_000, 1_000_000))
+        with mock.patch.object(translate, "Tradutor", return_value=deepl), \
+             mock.patch.object(translate, "TradutorClaude", return_value="claude"), \
+             mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "k"}):
+            self.assertEqual(translate.criar_tradutor(), "claude")

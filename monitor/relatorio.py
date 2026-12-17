@@ -184,9 +184,9 @@ def gerar(items: list[dict], client, agora: datetime, meta: Path) -> dict | None
 
 def traduzir_panorama(rel: dict) -> None:
     """Versão em inglês do panorama (DeepL). Sem tradução, o relatório em inglês sai sem panorama."""
-    from .translate import TraducaoIndisponivel, Tradutor, traduzir_boletins
+    from .translate import TraducaoIndisponivel, criar_tradutor, traduzir_boletins
     try:
-        traduzir_boletins([rel], Tradutor())
+        traduzir_boletins([rel], criar_tradutor())
     except TraducaoIndisponivel as exc:
         log.warning("Panorama não traduzido: %s", exc)
     except Exception as exc:  # noqa: BLE001

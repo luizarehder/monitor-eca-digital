@@ -114,6 +114,55 @@ class Tradutor:
 SO_TITULO_ATE = int(os.environ.get("TRADUZIR_SO_TITULO_ATE") or "1")
 
 
+class TradutorClaude:
+    """Mesma interface do Tradutor (DeepL), usando o Claude Haiku. Usado quando o DeepL não está disponível
+    (sem chave ou crédito esgotado). Custo: centavos de dólar por mês no volume do monitor."""
+
+    def __init__(self, client=None):
+        from .classify import make_client
+        self.client = client or make_client()
+        self.caracteres = 0
+
+    def uso(self):
+        return None
+
+    def traduzir(self, textos: list[str], destino: str) -> list[str]:
+        import json as _json
+        from .classify import _call
+        idioma = "inglês (EUA)" if destino.upper().startswith("EN") else "português do Brasil"
+        schema = {"type": "object", "properties": {"traducoes": {"type": "array", "items": {"type": "string"}}},
+                  "required": ["traducoes"], "additionalProperties": False}
+        system = ("Você é tradutor jurídico. Traduza cada texto para o " + idioma + ", com fidelidade e no mesmo "
+                  "registro. Mantenha sem traduzir nomes próprios, siglas e estes termos: "
+                  + ", ".join(TERMOS_PROTEGIDOS) + ". Devolva as traduções na mesma ordem e na mesma quantidade.")
+        saida: list[str] = []
+        for inicio in range(0, len(textos), LOTE):
+            lote = textos[inicio:inicio + LOTE]
+            texto = _call(self.client, system=system, user=_json.dumps({"textos": lote}, ensure_ascii=False),
+                          schema=schema, max_tokens=16000)
+            traducoes = _json.loads(texto)["traducoes"]
+            if len(traducoes) != len(lote):
+                raise RuntimeError("tradução com quantidade diferente de textos")
+            saida.extend(traducoes)
+            self.caracteres += sum(len(x) for x in lote)
+        return saida
+
+
+def criar_tradutor():
+    """DeepL se houver chave com crédito; senão, Claude (se houver chave da Anthropic)."""
+    try:
+        tradutor = Tradutor()
+        uso = tradutor.uso()
+        if uso and uso[1] and uso[0] >= uso[1] - 2000:
+            raise TraducaoIndisponivel("crédito do DeepL esgotado")
+        return tradutor
+    except TraducaoIndisponivel as exc:
+        if os.environ.get("ANTHROPIC_API_KEY"):
+            log.info("DeepL indisponível (%s); traduzindo com o Claude.", exc)
+            return TradutorClaude()
+        raise
+
+
 def _origem(item: dict) -> dict:
     """Textos de origem de um item que precisam de versão em inglês."""
     ia = item.get("ia") or {}
