@@ -36,7 +36,7 @@ TEMAS = [
     "governanca_autoridade", "outro",
 ]
 
-SYSTEM_PROMPT = f"""Você apoia uma pesquisadora da FGV que acompanha o ECA Digital (Lei nº 15.211/2025, \
+SYSTEM_PROMPT = f"""Você apoia uma pesquisadora que acompanha o ECA Digital (Lei nº 15.211/2025, \
 Estatuto Digital da Criança e do Adolescente, originado do PL 2.628/2022) e, de forma mais ampla, a \
 regulação da proteção de crianças e adolescentes no ambiente digital, no Brasil e no exterior. A ANPD é a \
 autoridade administrativa central para o ECA Digital.
@@ -191,9 +191,8 @@ def write_overview(client: anthropic.Anthropic, items: list[dict], periodo: str)
         f"{i['titulo']} ({i['veiculo']}): {i['ia']['resumo']} {i['ia'].get('por_que_importa', '')}"
         for i in items
     )
-    system = ("Você redige o relatório semanal de monitoramento do ECA Digital (Lei nº 15.211/2025) para uma "
-              "equipe de pesquisa da FGV e seus parceiros. O público é formado por juristas, pesquisadores e "
-              "organizações da sociedade civil.")
+    system = ("Você redige o relatório semanal de monitoramento do ECA Digital (Lei nº 15.211/2025), lido por "
+              "juristas, pesquisadores e organizações da sociedade civil.")
     user = (f"Itens da semana ({periodo}):\n{listing}\n\n"
             "Escreva um panorama em português com 2 ou 3 parágrafos curtos (no máximo 220 palavras no total). "
             "Comece pelo que tem impacto prático na aplicação do ECA Digital no Brasil: decisões judiciais, atos "

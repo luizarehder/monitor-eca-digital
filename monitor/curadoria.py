@@ -67,7 +67,7 @@ TEMAS = {
 }
 IDIOMAS = {"Português": "pt", "Inglês": "en", "Espanhol": "es"}
 GRUPO_LABEL = {
-    "curadoria": "Curadoria da equipe", "oficial": "Fontes oficiais", "nacional": "Imprensa nacional",
+    "curadoria": "Curadoria", "oficial": "Fontes oficiais", "nacional": "Imprensa nacional",
     "sociedade_civil": "Sociedade civil e academia", "internacional": "Internacional",
 }
 
@@ -181,7 +181,7 @@ def item_manual(campos: dict[str, str], agora: datetime) -> tuple[dict | None, l
         "id": make_id(url, titulo),
         "titulo": titulo.strip(),
         "url": url,
-        "veiculo": _campo(campos, "Fonte", "Veículo").strip() or "Curadoria da equipe",
+        "veiculo": _campo(campos, "Fonte", "Veículo").strip() or "Curadoria",
         "fonte": "Curadoria manual",
         "grupo": "curadoria",
         "idioma": IDIOMAS.get(_campo(campos, "Idioma"), "pt"),
@@ -268,7 +268,7 @@ def processar(gh: GitHub, items: list[dict], ocultos: list[dict], agora: datetim
 
         else:  # remover
             alvos = [l.strip().strip("<>") for l in _campo(campos, "Links", "Link", "Itens").splitlines() if l.strip()]
-            motivo = _campo(campos, "Motivo").strip() or "removido pela equipe"
+            motivo = _campo(campos, "Motivo").strip() or "removido na curadoria"
             removidos, nao_achados = [], []
             for alvo in alvos:
                 item = por_id.get(alvo.removeprefix("id:").strip()) or por_url.get(_norm_url(alvo))

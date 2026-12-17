@@ -47,9 +47,9 @@ TXT = {
             "debate_publico": "Notícias e debate",
         },
         "destaques": "Destaques da semana", "internacional": "Panorama internacional",
-        "outros": "Também nesta semana", "impacto": "Impacto prático:", "curadoria": "curadoria da equipe",
+        "outros": "Também nesta semana", "impacto": "Impacto prático:", "curadoria": "curadoria",
         "vazio": "Nenhum item com impacto prático relevante nesta semana.",
-        "aviso": ("Resumos gerados por IA a partir de títulos e trechos das fontes, com revisão da equipe. "
+        "aviso": ("Resumos gerados por IA a partir de títulos e trechos das fontes, com revisão humana. "
                   "Confira sempre a fonte original antes de citar."),
         "ver_site": "Ver todos os itens no monitor", "pagina": "Página",
         "meses": ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro",
@@ -64,9 +64,9 @@ TXT = {
             "debate_publico": "News and debate",
         },
         "destaques": "This week's highlights", "internacional": "International outlook",
-        "outros": "Also this week", "impacto": "Practical impact:", "curadoria": "team pick",
+        "outros": "Also this week", "impacto": "Practical impact:", "curadoria": "curated",
         "vazio": "No items with significant practical impact this week.",
-        "aviso": ("AI-generated summaries based on source titles and excerpts, reviewed by the team, and "
+        "aviso": ("AI-generated summaries based on source titles and excerpts, reviewed by a human editor, and "
                   "machine-translated from Portuguese. Always check the original source before citing."),
         "ver_site": "See every item in the monitor", "pagina": "Page",
         "meses": ["January", "February", "March", "April", "May", "June", "July", "August", "September",
