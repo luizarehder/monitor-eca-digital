@@ -27,7 +27,8 @@
     "Câmara dos Deputados"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "b2f997254725741c",
@@ -58,7 +59,8 @@
     "Minha Casa, Minha Vida"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "e8c7460a376908ff",
@@ -89,7 +91,8 @@
     "Minha Casa, Minha Vida"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "cb836b6e24cb0c70",
@@ -131,7 +134,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "80297fa8a4dbfb3e",
@@ -163,7 +167,8 @@
     "ECA Digital"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "6bd98118dd59776a",
@@ -209,7 +214,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "ebc6fb4fe5d43f28",
@@ -249,7 +255,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "020d785576340d50",
@@ -279,7 +286,8 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "2d7e360c7f8ac0bb",
@@ -322,7 +330,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "72975d0888074ac0",
@@ -355,7 +364,8 @@
     "ECA Digital"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "98f2c7381e7341aa",
@@ -397,7 +407,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "12e2fd2eb9052f59",
@@ -428,7 +439,8 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "3b09315bdd4f6db4",
@@ -458,7 +470,8 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "ee098ef3f4a84815",
@@ -501,7 +514,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "c6ba3fba070fca94",
@@ -531,7 +545,8 @@
     "ANPD"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "f6495e0593558181",
@@ -561,7 +576,8 @@
     "Comissão Externa da Câmara dos Deputados"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "e9a59ffdbf601666",
@@ -604,7 +620,44 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
+ },
+ {
+  "id": "c909e1de109849cb",
+  "titulo": "Estratégias de engajamento de crianças no Instagram entre anúncios e conteúdos da marca Danoninho",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcS0xYXlpMDZ1cTRoUGRKTjdnM2MxblptZ3BBeF9aT0VweHVRcnFjRGx6NHVPaUxPLU51QmxwZmthMC1NSVV2WVBuRVY2QjY2RVN4NXl5QkQzZzc5SWJMY1lpbS01Y3dFSDZVdVVWdUUxTElrVFItV3F0MktZNjFIYzl4VlA2Zw?oc=5",
+  "veiculo": "Biblioteca Digital do STF",
+  "fonte": "STF · Notícias (Google News)",
+  "grupo": "oficial",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-15T23:41:49+00:00",
+  "dominio": "bibliotecadigital.stf.jus.br",
+  "coletado_em": "2026-12-17T17:04:52.724565+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "publicidade_perfilamento",
+    "dados_pessoais_criancas"
+   ],
+   "resumo": "Publicação da Biblioteca Digital do STF trata de estratégias de engajamento de crianças no Instagram entre anúncios e conteúdos da marca Danoninho.",
+   "por_que_importa": "",
+   "entidades": [
+    "STF",
+    "Instagram",
+    "Danoninho"
+   ],
+   "modelo": "claude-haiku-5-5"
+  },
+  "en": {
+   "titulo": "Engagement strategies targeting children on Instagram between advertisements and Danoninho brand content",
+   "resumo": "Publication from the STF Digital Library addresses engagement strategies targeting children on Instagram between advertisements and Danoninho brand content."
+  },
+  "trad_hash": "281d643771e1",
+  "oficial": true
  },
  {
   "id": "c3daf09dfb85298a",
@@ -645,7 +698,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "2c57907fadde5922",
@@ -676,7 +730,8 @@
     "O POVO"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "480d25a4967f10b6",
@@ -713,7 +768,8 @@
     "Artigo 28 do DSA"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "41068cb2baa0d033",
@@ -744,7 +800,8 @@
     "Câmara dos Deputados"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "8d0b73d1a4f66f17",
@@ -783,7 +840,8 @@
   "leitura": {
    "status": "sem_texto",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "e7f8e4aa1ac14e37",
@@ -819,7 +877,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "a30267f968cc28d6",
@@ -849,7 +908,8 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "b84c789749a7d132",
@@ -892,7 +952,8 @@
   "leitura": {
    "status": "assinatura",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "f2a4a37be111aa57",
@@ -925,7 +986,8 @@
     "ECA Digital"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "8479ee5639292d4a",
@@ -969,7 +1031,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "229fe5e1854fa570",
@@ -1001,7 +1064,8 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "e2a3c37557ca4ed0",
@@ -1032,7 +1096,8 @@
     "Ministério Público do Estado do Maranhão"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "8113ffeaad9dadb7",
@@ -1066,7 +1131,42 @@
     "Polícia Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
+ },
+ {
+  "id": "8197dbad41ecd26c",
+  "titulo": "Prefeitura de Meriti promove capacitação sobre o ECA Digital",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMDUzdTNWellNNW9aN2pVOGZtU0RxT05fMkRlWDJwYlpMYmE5VlU3d1RQZ2dvbXh4Y1JzdTNkM0l6S0VxdDZpUEI3VVR4TVQzRHpidElYUV9sZjQ3TWs1ZnRXUC1ZdDNXNERrcVRPLVFucEd5WlNYZHVGbDQ5LWZZSDIya1A1ZW1XUXFvWUVXUG13cUtwWnNfQg?oc=5",
+  "veiculo": "Prefeitura Municipal de São João de Meriti",
+  "fonte": "Google News · ECA Digital",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-11T13:21:32+00:00",
+  "dominio": "meriti.rj.gov.br",
+  "coletado_em": "2026-12-17T17:04:52.724565+00:00",
+  "ia": {
+   "relevancia": 1,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "educacao_escolas",
+    "governanca_autoridade"
+   ],
+   "resumo": "A Prefeitura de São João de Meriti promove capacitação sobre o ECA Digital.",
+   "por_que_importa": "",
+   "entidades": [
+    "Prefeitura Municipal de São João de Meriti",
+    "ECA Digital"
+   ],
+   "modelo": "claude-haiku-5-5"
+  },
+  "en": {
+   "titulo": "Meriti City Hall promotes training on the ECA Digital"
+  },
+  "trad_hash": "df3d8c1af1df",
+  "oficial": true
  },
  {
   "id": "ea964c0652b2690c",
@@ -1112,7 +1212,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "3d3d133955082b10",
@@ -1144,7 +1245,8 @@
     "Nações Unidas no Brasil"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "67dfc00d89de64a4",
@@ -1175,7 +1277,8 @@
     "Câmara dos Deputados"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "6985ccf890f78481",
@@ -1218,7 +1321,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "f9481622b50eaaec",
@@ -1250,7 +1354,8 @@
     "ECA Digital"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "93fe425d9c793a08",
@@ -1293,7 +1398,8 @@
   "leitura": {
    "status": "assinatura",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "fec91b0ec821250d",
@@ -1339,7 +1445,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "ef22d0c58ab62a41",
@@ -1373,7 +1480,8 @@
     "Herald Sun"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "ca3f90123e610b13",
@@ -1415,7 +1523,8 @@
   "leitura": {
    "status": "sem_texto",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "641d7b8e86a12d1a",
@@ -1454,7 +1563,8 @@
   "leitura": {
    "status": "sem_texto",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "7da2a9e152cfdb92",
@@ -1496,7 +1606,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "97938780b3dd026d",
@@ -1535,7 +1646,8 @@
   "leitura": {
    "status": "sem_texto",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "ff79b9d4d86fa070",
@@ -1565,7 +1677,40 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
+ },
+ {
+  "id": "9b903abb03c058d8",
+  "titulo": "STJ sedia encontro internacional pela proteção de crianças e adolescentes no ambiente digital",
+  "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTS1LZnNScjdsSWNCcDEwV1phWEpXTnN4ZEFHRXh3S2lEUjhQTDdWLWltQzFiamRfWXlkSl9OOFRkdlJibThoZjFqVThETFFKQ2N6VkVOV1h6YUo3VGZlYlpVdFNIMkRPM010SWw0ZVpmbnY5aTA4enJpMkc1RmgwWWhybzNIUkhtZVRCS3FDeTVEN0ZTeEhBWGVQSmNpcm13Wm45UjBEb2RzYTI4UDd0WXI3VFFkTzRUSWhMdTEyWVNEc1k5cVBWa0FyaDlNdzhtMHh1NmFoQWtsUFRDdlF6Y2x6NWlaRVlCTENCbG9jMUNTVjQ5T2pueGlHYkVxZ1dLSldHYXR5Z2tZdw?oc=5",
+  "veiculo": "Superior Tribunal de Justiça",
+  "fonte": "STJ · Notícias (Google News)",
+  "grupo": "oficial",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-09T19:50:00+00:00",
+  "dominio": "stj.jus.br",
+  "coletado_em": "2026-12-17T17:04:52.724565+00:00",
+  "ia": {
+   "relevancia": 1,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "governanca_autoridade"
+   ],
+   "resumo": "O Superior Tribunal de Justiça sedia encontro internacional sobre proteção de crianças e adolescentes no ambiente digital.",
+   "por_que_importa": "",
+   "entidades": [
+    "Superior Tribunal de Justiça"
+   ],
+   "modelo": "claude-haiku-5-5"
+  },
+  "en": {
+   "titulo": "STJ hosts international meeting on the protection of children and adolescents in the digital environment"
+  },
+  "trad_hash": "9d69a6fd7959",
+  "oficial": true
  },
  {
   "id": "7f7e51d7ac264322",
@@ -1596,7 +1741,8 @@
     "CDH"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "a88131d4350020a7",
@@ -1626,7 +1772,8 @@
     "Câmara dos Deputados"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "c1b3c66f07423744",
@@ -1656,7 +1803,8 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "e021f04a0f0442e6",
@@ -1699,7 +1847,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "9a5596dcb2fd6b11",
@@ -1730,7 +1879,8 @@
     "CDH"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "55b73bdda55b58c1",
@@ -1761,7 +1911,8 @@
     "Agência Senado"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "fcc0fc269cba77a6",
@@ -1792,7 +1943,8 @@
     "MPSC em Ação"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "acfbe930276ff03b",
@@ -1835,7 +1987,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "f9ce3f1786a63f13",
@@ -1879,7 +2032,8 @@
   "leitura": {
    "status": "assinatura",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "765b65302bedf5d0",
@@ -1919,7 +2073,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "808839ff57622543",
@@ -1950,7 +2105,8 @@
     "Agência Senado"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "e6d1f3e0dff30906",
@@ -1981,7 +2137,8 @@
     "Estadão"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "ac30c4c2644e3233",
@@ -2021,7 +2178,8 @@
   "leitura": {
    "status": "falha",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "a35cacf92ac020e9",
@@ -2070,7 +2228,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "226fca78e43cbb7d",
@@ -2113,7 +2272,8 @@
   "leitura": {
    "status": "sem_texto",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "cdabe35123f7f4f4",
@@ -2162,7 +2322,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "90cfc4506b934c25",
@@ -2206,7 +2367,56 @@
   "leitura": {
    "status": "assinatura",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
+ },
+ {
+  "id": "340d4f1c884325a3",
+  "titulo": "Redes sociais descumprem regras do ECA Digital contra denúncias abusivas, diz estudo",
+  "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/redes-sociais-descumprem-regras-do-eca-digital-contra-denuncias-abusivas-diz-estudo.shtml",
+  "veiculo": "Folha de S.Paulo",
+  "fonte": "Google News · ECA Digital",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-09T11:00:00+00:00",
+  "dominio": "www1.folha.uol.com.br",
+  "coletado_em": "2026-12-17T17:04:52.724565+00:00",
+  "ia": {
+   "relevancia": 4,
+   "categoria": "sociedade_civil_academia",
+   "jurisdicao": "brasil",
+   "temas": [
+    "conteudo_nocivo_moderacao",
+    "governanca_autoridade"
+   ],
+   "resumo": "O Instituto de Referência em Internet e Sociedade (Iris) divulgou estudo que avalia o cumprimento pelas plataformas YouTube, Instagram, TikTok, Facebook e X das regras do ECA Digital sobre transparência e denúncias abusivas. Apenas 47 de 105 verificações tiveram cumprimento integral.",
+   "por_que_importa": "Mostra descumprimento generalizado dos artigos 31 a 33 do ECA Digital, base para fiscalização sobre transparência e contestação de denúncias.",
+   "entidades": [
+    "Instituto de Referência em Internet e Sociedade (Iris)",
+    "ECA Digital",
+    "YouTube",
+    "Instagram",
+    "TikTok",
+    "Facebook",
+    "X",
+    "Fernanda Rodrigues"
+   ],
+   "modelo": "claude-haiku-5-5"
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYjJicTViN20yTThWTDVJYThveVZsUklzRlE2bS1fRVBiRmtkc0M2NDB0X0VKeUFGc3ZfUU50MW40b0ZkV3RQRF9yNzRSOFYwS2didFRZbDY4X094R0FCVmtyQVhoOWE3aVJUNnhpMy1NNURwanZldmE4WV9KdXUxZFRDckNRMy1ES0RFNUR5Y3E0VXZveWZkRGZZY2lWdEItQ1R3enNoVjhDQXNEckNRczhrQkhhYXZ5R20yQ1JLLXQ2ZDd5cE1JNk8xYWtvSldQMmQ0?oc=5",
+  "assinatura": true,
+  "leitura": {
+   "status": "assinatura",
+   "em": "2026-12-17T17:08:07.154545+00:00"
+  },
+  "en": {
+   "titulo": "Social networks fail to comply with ECA Digital rules against abusive complaints, study says",
+   "resumo": "The Institute for Internet and Society Reference (Iris) released a study assessing whether the platforms YouTube, Instagram, TikTok, Facebook and X comply with ECA Digital rules on transparency and abusive complaints. Only 47 of 105 checks were fully compliant.",
+   "por_que_importa": "Shows widespread non-compliance with Articles 31 to 33 of the ECA Digital, a basis for enforcement regarding transparency and the contestation of complaints."
+  },
+  "trad_hash": "2f229041200b",
+  "oficial": false
  },
  {
   "id": "7c0e295dccff86b5",
@@ -2241,7 +2451,8 @@
     "OCDE"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "192af5660421bc2c",
@@ -2284,7 +2495,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "a118a53005e72902",
@@ -2319,7 +2531,8 @@
     "Online Safety Act"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "675c366fa48d42ff",
@@ -2354,7 +2567,8 @@
     "Unicef"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "28858f9489149b7f",
@@ -2387,7 +2601,8 @@
     "Data Privacy Brasil"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "5c048537b80a4850",
@@ -2418,7 +2633,8 @@
     "Câmara dos Deputados"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "ef1fe3f98dac87bd",
@@ -2458,7 +2674,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "500306d0ec813cbf",
@@ -2492,7 +2709,8 @@
     "CNN Brasil"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "9d87145d6c8e05fc",
@@ -2537,7 +2755,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "278fef0572d32a3c",
@@ -2567,7 +2786,8 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "dbb72d281476c2ea",
@@ -2597,7 +2817,50 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
+ },
+ {
+  "id": "b853e1747541b06e",
+  "titulo": "ECA Digital ganha Guia de Segurança por Design: referência inédita sobre padrões obscuros da arquitetura de redes sociais, jogos e plataformas",
+  "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/eca-digital-ganha-guia-de-seguranca-por-design-referencia-inedita-sobre-padroes-obscuros-da-arquitetura-de-redes-sociais-jogos-e-plataformas",
+  "veiculo": "Governo Federal",
+  "fonte": "Google News · ECA Digital",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-07T19:47:14+00:00",
+  "dominio": "gov.br",
+  "coletado_em": "2026-12-17T17:04:52.724565+00:00",
+  "ia": {
+   "relevancia": 4,
+   "categoria": "regulamentacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "design_viciante",
+    "conteudo_nocivo_moderacao",
+    "governanca_autoridade"
+   ],
+   "resumo": "O Governo Federal lançou um Guia de Segurança por Design para o ECA Digital, com padrões obscuros da arquitetura de redes sociais, jogos e plataformas. O material não traz data no título.",
+   "por_que_importa": "Orienta plataformas sobre padrões de design que podem prejudicar crianças e adolescentes, com efeito prático na adequação ao ECA Digital.",
+   "entidades": [
+    "Governo Federal",
+    "ECA Digital"
+   ],
+   "modelo": "claude-haiku-5-5"
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQclNtbXpzdUpacWwwb1NjbEFmanpkTHZ3Z0F1OFpWRm11XzBULVNlSVV3SEJ3eXIteUV6Wnk3T2FLdGZmNWNYQ2lRSnBGNkp6dXhkRFdfNHV6WFVoQU5qV256ckxvNWpNVXUxamUtYlpBUmlwUWlaai1jMW1FaUp1b3BVSm54dVBBN1p5U0lJYjZNM2tHX3ZKNS1MZ2NmT1BGTlMxTXFMN2Y0bzRMX3N4blJqVWZ3akVMck8tNHBHQUNZU2RzdjBvU3BvU0ZRZXI2eVZxYzlBQTZPaG8yYjFRQ1MtbVZxelJnR25XSTNuaERNVU13V1dLaFAxTklvSjRzNGJMcHNLYlRUWENsYTNTNkJLRU4?oc=5",
+  "leitura": {
+   "status": "falha",
+   "em": "2026-12-17T17:08:07.154545+00:00"
+  },
+  "en": {
+   "titulo": "ECA Digital receives Safety by Design Guide: an unprecedented reference on dark patterns in the architecture of social networks, games and platforms",
+   "resumo": "The Federal Government launched a Safety by Design Guide for the ECA Digital, covering dark patterns in the architecture of social networks, games and platforms. The material does not include a date in the title.",
+   "por_que_importa": "Guides platforms on design patterns that may harm children and adolescents, with practical effect on adapting to the ECA Digital."
+  },
+  "trad_hash": "ec4e698a5f14",
+  "oficial": true
  },
  {
   "id": "1c4873ddb1cacf4f",
@@ -2631,7 +2894,8 @@
     "UNODC"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "75d2adacd2b79251",
@@ -2672,7 +2936,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "db34df53e33f0413",
@@ -2718,7 +2983,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "f3fe6a2ead9dacd2",
@@ -2752,7 +3018,8 @@
     "Grindr"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "068d0d3daa15a2f5",
@@ -2785,7 +3052,8 @@
     "JOTA Info"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "d826ab82ea8f9238",
@@ -2826,7 +3094,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "561150d12173c542",
@@ -2857,7 +3126,8 @@
     "Terra"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "767aaf5db2ce56ec",
@@ -2888,7 +3158,8 @@
     "Comissão de Educação"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "c3d35ef884c99111",
@@ -2929,7 +3200,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "1e480986601dccb3",
@@ -2962,7 +3234,8 @@
     "Ministério da Educação"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "be314929c8b01b26",
@@ -3001,7 +3274,8 @@
   "leitura": {
    "status": "sem_texto",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "0885540afab34033",
@@ -3031,7 +3305,8 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "b4f47a16d599a8a4",
@@ -3075,7 +3350,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "8362d23d6b648b18",
@@ -3105,7 +3381,8 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "1d00a6ffedb76c59",
@@ -3146,7 +3423,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "4d154f255c26af4d",
@@ -3176,7 +3454,8 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "d5be928b55c03c29",
@@ -3218,7 +3497,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "2dcdddfe14ce0a41",
@@ -3248,7 +3528,8 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "dede52ec5d0b224d",
@@ -3283,7 +3564,8 @@
     "FANTASTICO"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "944a6ff1c905e5b7",
@@ -3313,7 +3595,8 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "5933d78d92151a3c",
@@ -3347,7 +3630,8 @@
     "ITU"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "2646116cd93ad3c1",
@@ -3385,7 +3669,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "85ce9e081578dee1",
@@ -3415,7 +3700,8 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "cd7aaab540600115",
@@ -3448,7 +3734,8 @@
     "ECA Digital"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "eadafb428bc4f96e",
@@ -3493,7 +3780,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "aa7e0e442a3c3245",
@@ -3523,7 +3811,8 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "2aafdd627ca6c0e5",
@@ -3571,7 +3860,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "a0c810ba77fbb8e5",
@@ -3603,7 +3893,8 @@
     "JOTA Info"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "6a8ba4b2e365c59d",
@@ -3637,7 +3928,8 @@
     "Online Safety Act"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "bf6b8f298a7d8f0a",
@@ -3673,7 +3965,8 @@
     "Roblox"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "8e44f44d6b560782",
@@ -3704,7 +3997,8 @@
     "ECA"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "ab3cc12e6c54ac07",
@@ -3746,7 +4040,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "f7b72f857e144fd3",
@@ -3776,7 +4071,8 @@
     "Câmara dos Deputados"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "78da0683acf03e70",
@@ -3821,7 +4117,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "976e130dc9239b7a",
@@ -3864,7 +4161,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "a6b68afc9024f9a2",
@@ -3894,7 +4192,8 @@
     "Câmara dos Deputados"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "f0b578f3a8d58002",
@@ -3925,7 +4224,8 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "beabfcb8b5ae1992",
@@ -3958,7 +4258,8 @@
     "ECA Digital"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "58d9dcbedddde52b",
@@ -3999,7 +4300,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "cc0b63b2333d3d7b",
@@ -4039,7 +4341,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "0d09d9ecebbce3c5",
@@ -4071,7 +4374,8 @@
     "ECA Digital"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "ed800d484a1854c9",
@@ -4101,7 +4405,8 @@
     "Senado Federal"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "878b0f0f4b1eec12",
@@ -4131,7 +4436,8 @@
     "Comissão de Direitos Humanos do Senado"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "4e4db7a9e582e286",
@@ -4162,7 +4468,8 @@
     "Voices 2026"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  },
  {
   "id": "abb938087d779a9d",
@@ -4205,7 +4512,8 @@
   "leitura": {
    "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
-  }
+  },
+  "oficial": true
  },
  {
   "id": "33dc5950e15d165e",
@@ -4238,6 +4546,7 @@
     "Diario de Pernambuco"
    ],
    "modelo": "claude-haiku-5-5"
-  }
+  },
+  "oficial": false
  }
 ]

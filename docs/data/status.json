@@ -1,138 +1,200 @@
 {
- "atualizado_em": "2026-12-17T16:04:12.302682+00:00",
- "novos": 0,
+ "atualizado_em": "2026-12-17T17:04:52.724565+00:00",
+ "novos": 5,
  "no_boletim": 0,
- "total": 117,
- "ia": "ok (0 classificados)",
+ "total": 122,
+ "ia": "ok (5 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 29
+   "mantidos": 14,
+   "fora_da_lista": 15
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
    "coletados": 45,
-   "mantidos": 0
+   "mantidos": 0,
+   "fora_da_lista": 0
   },
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
    "coletados": 97,
-   "mantidos": 6
+   "mantidos": 4,
+   "fora_da_lista": 2
   },
   {
    "fonte": "Google News · Proteção de crianças online",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 8
+   "mantidos": 3,
+   "fora_da_lista": 5
   },
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
    "coletados": 50,
-   "mantidos": 0
+   "mantidos": 0,
+   "fora_da_lista": 0
   },
   {
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 12
+   "mantidos": 10,
+   "fora_da_lista": 2
   },
   {
    "fonte": "Agência Câmara",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 7
+   "mantidos": 7,
+   "fora_da_lista": 0
   },
   {
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 11
+   "mantidos": 11,
+   "fora_da_lista": 0
   },
   {
    "fonte": "Câmara · Proposições (API)",
-   "status": "ok",
-   "coletados": 0,
-   "mantidos": 0
+   "status": "erro",
+   "detalhe": "HTTPSConnectionPool(host='dadosabertos.camara.leg.br', port=443): Max retries exceeded with url: /api/v2/proposicoes?keywords=crian%C3%A7as+internet&dataApresentacaoInicio=2026-12-07&ordem=DESC&ordena"
   },
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
    "coletados": 78,
-   "mantidos": 0
+   "mantidos": 0,
+   "fora_da_lista": 0
+  },
+  {
+   "fonte": "STF · Notícias (feed oficial)",
+   "status": "erro",
+   "detalhe": "403 Client Error: Forbidden for url: https://noticias.stf.jus.br/feed/"
+  },
+  {
+   "fonte": "STF · Notícias (Google News)",
+   "status": "ok",
+   "coletados": 100,
+   "mantidos": 1,
+   "fora_da_lista": 0
+  },
+  {
+   "fonte": "STJ · Notícias (feed oficial)",
+   "status": "erro",
+   "detalhe": "HTTPSConnectionPool(host='res.stj.jus.br', port=443): Max retries exceeded with url: /hrestp-c-portalp/RSS.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='res.stj.jus.br', port=443) at 0x75f"
+  },
+  {
+   "fonte": "STJ · Informativo de Jurisprudência",
+   "status": "erro",
+   "detalhe": "403 Client Error: Forbidden for url: https://processo.stj.jus.br/jurisprudencia/externo/InformativoFeed"
+  },
+  {
+   "fonte": "STJ · Notícias (Google News)",
+   "status": "ok",
+   "coletados": 100,
+   "mantidos": 1,
+   "fora_da_lista": 0
+  },
+  {
+   "fonte": "CNJ · Notícias (feed oficial)",
+   "status": "ok",
+   "coletados": 0,
+   "mantidos": 0,
+   "fora_da_lista": 0
+  },
+  {
+   "fonte": "CNJ · Notícias (Google News)",
+   "status": "ok",
+   "coletados": 100,
+   "mantidos": 0,
+   "fora_da_lista": 0
   },
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
    "coletados": 77,
-   "mantidos": 1
+   "mantidos": 1,
+   "fora_da_lista": 0
   },
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
    "coletados": 71,
-   "mantidos": 0
+   "mantidos": 0,
+   "fora_da_lista": 0
   },
   {
    "fonte": "Sociedade civil",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1
+   "mantidos": 1,
+   "fora_da_lista": 0
   },
   {
    "fonte": "Academia / pesquisa",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1
+   "mantidos": 0,
+   "fora_da_lista": 1
   },
   {
    "fonte": "UK · Online Safety Act",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 7
+   "mantidos": 1,
+   "fora_da_lista": 6
   },
   {
    "fonte": "UE · DSA e menores",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2
+   "mantidos": 1,
+   "fora_da_lista": 1
   },
   {
    "fonte": "EUA · KOSA / COPPA",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 6
+   "mantidos": 1,
+   "fora_da_lista": 5
   },
   {
    "fonte": "Austrália · idade mínima redes",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 20
+   "mantidos": 7,
+   "fora_da_lista": 13
   },
   {
    "fonte": "Global · age verification laws",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3
+   "mantidos": 1,
+   "fora_da_lista": 2
   },
   {
    "fonte": "Global · organizações internacionais",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1
+   "mantidos": 0,
+   "fora_da_lista": 1
   },
   {
    "fonte": "América Latina",
    "status": "ok",
    "coletados": 62,
-   "mantidos": 0
+   "mantidos": 0,
+   "fora_da_lista": 0
   }
  ],
- "traducao": "ok (147 traduzidos. 42.243 caracteres); 137.625 de 1.000.000 caracteres usados no mês",
+ "traducao": "ok. Claude (5 traduzidos. 1.372 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "ok (88 lidas, 4 com assinatura, 30 sem texto; 91 resumos refeitos)"
+ "leitura": "ok (0 lidas, 1 com assinatura, 1 sem texto; 1 resumos refeitos)"
 }

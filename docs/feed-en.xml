@@ -2,7 +2,7 @@
 <rss version="2.0">
   <channel>
     <title>ECA Digital Monitor (Brazil)</title>
-    <link>https://github.com</link>
+    <link>https://luizarehder.github.io/monitor-eca-digital/?lang=en</link>
     <description>News, rules and decisions on Brazil's Digital Statute for Children and Adolescents (ECA Digital, Law 15.211/2025) and child online safety. Machine-translated from Portuguese.</description>
     <language>en</language>
     <item>
@@ -195,6 +195,13 @@
       <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Social networks fail to comply with ECA Digital rules against abusive complaints, study says</title>
+      <link>https://www1.folha.uol.com.br/cotidiano/2026/12/redes-sociais-descumprem-regras-do-eca-digital-contra-denuncias-abusivas-diz-estudo.shtml</link>
+      <guid isPermaLink="false">340d4f1c884325a3</guid>
+      <description>Folha de S.Paulo — The Institute for Internet and Society Reference (Iris) released a study assessing whether the platforms YouTube, Instagram, TikTok, Facebook and X comply with ECA Digital rules on transparency and abusive complaints. Only 47 of 105 checks were fully compliant.</description>
+      <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>ANPD Publishes Guide on Age Verification Mechanisms and Extends the Deadline for Platforms to Comply</title>
       <link>https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes</link>
       <guid isPermaLink="false">192af5660421bc2c</guid>
@@ -214,6 +221,13 @@
       <guid isPermaLink="false">9d87145d6c8e05fc</guid>
       <description>Governo Federal — The ANPD held a special edition of its “Technical Studies” series, presenting preliminary results from research conducted with the UNDP on AI, data protection, and children in the digital environment. The publications are scheduled for the first half of 2027.</description>
       <pubDate>Tue, 08 Dec 2026 12:01:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ECA Digital receives Safety by Design Guide: an unprecedented reference on dark patterns in the architecture of social networks, games and platforms</title>
+      <link>https://www.gov.br/mj/pt-br/assuntos/noticias/eca-digital-ganha-guia-de-seguranca-por-design-referencia-inedita-sobre-padroes-obscuros-da-arquitetura-de-redes-sociais-jogos-e-plataformas</link>
+      <guid isPermaLink="false">b853e1747541b06e</guid>
+      <description>Governo Federal — The Federal Government launched a Safety by Design Guide for the ECA Digital, covering dark patterns in the architecture of social networks, games and platforms. The material does not include a date in the title.</description>
+      <pubDate>Mon, 07 Dec 2026 19:47:14 +0000</pubDate>
     </item>
     <item>
       <title>Bill Calls for Facial Biometrics to Protect Children in the Digital Environment</title>

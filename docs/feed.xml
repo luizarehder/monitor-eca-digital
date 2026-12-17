@@ -2,7 +2,7 @@
 <rss version="2.0">
   <channel>
     <title>Monitor ECA Digital</title>
-    <link>https://github.com</link>
+    <link>https://luizarehder.github.io/monitor-eca-digital</link>
     <description>Notícias, normas e decisões sobre o ECA Digital e a proteção de crianças e adolescentes no ambiente digital.</description>
     <language>pt-br</language>
     <item>
@@ -222,6 +222,14 @@
       <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Redes sociais descumprem regras do ECA Digital contra denúncias abusivas, diz estudo</title>
+      <link>https://www1.folha.uol.com.br/cotidiano/2026/12/redes-sociais-descumprem-regras-do-eca-digital-contra-denuncias-abusivas-diz-estudo.shtml</link>
+      <guid isPermaLink="false">340d4f1c884325a3</guid>
+      <description>Folha de S.Paulo — O Instituto de Referência em Internet e Sociedade (Iris) divulgou estudo que avalia o cumprimento pelas plataformas YouTube, Instagram, TikTok, Facebook e X das regras do ECA Digital sobre transparência e denúncias abusivas. Apenas 47 de 105 verificações tiveram cumprimento integral.</description>
+      <category>Sociedade civil e academia</category>
+      <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>ANPD publica Guia sobre Mecanismos de Aferição de Idade e estende prazo para plataformas se adaptarem</title>
       <link>https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes</link>
       <guid isPermaLink="false">192af5660421bc2c</guid>
@@ -244,6 +252,14 @@
       <description>Governo Federal — A ANPD realizou edição especial da série Estudos Técnicos apresentando resultados preliminares de pesquisas com o PNUD sobre IA, proteção de dados e crianças no ambiente digital. As publicações estão previstas para o primeiro semestre de 2027.</description>
       <category>Sociedade civil e academia</category>
       <pubDate>Tue, 08 Dec 2026 12:01:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ECA Digital ganha Guia de Segurança por Design: referência inédita sobre padrões obscuros da arquitetura de redes sociais, jogos e plataformas</title>
+      <link>https://www.gov.br/mj/pt-br/assuntos/noticias/eca-digital-ganha-guia-de-seguranca-por-design-referencia-inedita-sobre-padroes-obscuros-da-arquitetura-de-redes-sociais-jogos-e-plataformas</link>
+      <guid isPermaLink="false">b853e1747541b06e</guid>
+      <description>Governo Federal — O Governo Federal lançou um Guia de Segurança por Design para o ECA Digital, com padrões obscuros da arquitetura de redes sociais, jogos e plataformas. O material não traz data no título.</description>
+      <category>Regulamentação</category>
+      <pubDate>Mon, 07 Dec 2026 19:47:14 +0000</pubDate>
     </item>
     <item>
       <title>Projeto prevê biometria facial para proteção de crianças no ambiente digital</title>
