@@ -21,7 +21,7 @@ from zoneinfo import ZoneInfo
 import yaml
 
 from . import outputs, relatorio
-from .fetch import collect, plain_letters, title_key
+from .fetch import collect, plain_letters, title_key, veiculo_aprovado
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -80,7 +80,7 @@ def traduzir(items: list[dict], data_dir: Path) -> str:
     faltam = len(pendentes(items))
     log.info("Traduzidos %d itens (%d caracteres); faltam %d.", n, tradutor.caracteres, faltam)
     uso = tradutor.uso()
-    cota = f"; {uso[0]:,} de {uso[1]:,} caracteres usados no mês".replace(",", ".") if uso else ""
+    cota = f"; DeepL: {uso[0]:,} de {uso[1]:,} caracteres usados no período do plano".replace(",", ".") if uso else ""
     return f"ok ({n} traduzidos, {tradutor.caracteres:,} caracteres".replace(",", ".") + \
         (f", {faltam} na fila" if faltam else "") + f"){cota}"
 
@@ -131,6 +131,10 @@ def main(argv: list[str] | None = None) -> None:
     items = outputs.load_items(ITEMS_PATH)
     for item in items:  # corrige itens antigos com letras estilizadas
         item["titulo"] = plain_letters(item["titulo"])
+    antes = len(items)  # veículos fora da lista de confiança saem também da base já existente
+    items = [i for i in items if veiculo_aprovado(i, config.get("veiculos"))]
+    if len(items) < antes:
+        log.info("Removidos %d itens de veículos fora da lista.", antes - len(items))
     ocultos = load_ocultos()
     known_ids = {i["id"] for i in items} | {o["id"] for o in ocultos if o.get("id")}
     known_titles = {title_key(i["titulo"]) for i in items} | {

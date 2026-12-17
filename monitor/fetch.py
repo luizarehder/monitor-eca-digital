@@ -47,6 +47,35 @@ def strip_html(text: str) -> str:
     return plain_letters(re.sub(r"\s+", " ", html.unescape(text)).strip())
 
 
+def dominio_de(url: str) -> str:
+    from urllib.parse import urlparse
+    host = (urlparse(url).hostname or "").lower()
+    return host[4:] if host.startswith("www.") else host
+
+
+def veiculo_aprovado(item: dict, regras: dict | None) -> bool:
+    """True se o item vem de órgão oficial ou de veículo da lista `veiculos` de config/sources.yaml."""
+    if not regras or not regras.get("restringir") or item.get("manual"):
+        return True
+    dominio = item.get("dominio") or ("" if "news.google.com" in item.get("url", "") else dominio_de(item.get("url", "")))
+    nome = normalize(item.get("veiculo", ""))
+
+    def casa_dominio(sufixo: str) -> bool:
+        sufixo = sufixo.lower().lstrip(".")
+        return bool(dominio) and (dominio == sufixo or dominio.endswith("." + sufixo))
+
+    if any(casa_dominio(d) for d in regras.get("oficiais_dominios", [])):
+        return True
+    if any(nome.startswith(normalize(n)) for n in regras.get("oficiais_nomes", []) if normalize(n)):
+        return True
+    for v in regras.get("confiaveis", []):
+        if casa_dominio(v.get("dominio", "")) or (nome and nome == normalize(v.get("nome", ""))):
+            return True
+        if nome and nome == normalize(v.get("dominio", "")):  # alguns veículos aparecem com o domínio como nome
+            return True
+    return False
+
+
 def make_id(url: str, title: str) -> str:
     return hashlib.sha1((url or title).encode("utf-8")).hexdigest()[:16]
 
@@ -97,9 +126,12 @@ def parse_feed(content: bytes, source: dict) -> list[dict]:
         url = entry.get("link", "")
         if not title or not url:
             continue
-        publisher = ""
-        if entry.get("source") and entry.source.get("title"):
-            publisher = entry.source.get("title")
+        publisher, dominio = "", ""
+        if entry.get("source"):
+            publisher = entry.source.get("title") or ""
+            dominio = dominio_de(entry.source.get("href") or "")
+        if not dominio and "news.google.com" not in url:
+            dominio = dominio_de(url)
         snippet = strip_html(entry.get("summary", ""))
         if publisher and title.endswith(f" - {publisher}"):
             title = title[: -len(publisher) - 3]
@@ -117,6 +149,7 @@ def parse_feed(content: bytes, source: dict) -> list[dict]:
             "idioma": source.get("idioma", "pt"),
             "trecho": snippet[:800],
             "publicado_em": published.isoformat() if published else None,
+            "dominio": dominio,
         })
     return items
 
@@ -176,6 +209,7 @@ def collect(config: dict) -> tuple[list[dict], list[dict]]:
     max_age = timedelta(days=settings.get("max_idade_dias", 10))
     since = datetime.now(timezone.utc) - max_age
     keywords = settings.get("palavras_chave", [])
+    regras = config.get("veiculos")
 
     all_items, report = [], []
     for source in config.get("fontes", []):
@@ -195,7 +229,7 @@ def collect(config: dict) -> tuple[list[dict], list[dict]]:
             report.append({"fonte": source["nome"], "status": "erro", "detalhe": str(exc)[:200]})
             continue
 
-        kept = []
+        kept, fora = [], 0
         for item in items:
             if item["publicado_em"] and datetime.fromisoformat(item["publicado_em"]) < since:
                 continue
@@ -203,7 +237,11 @@ def collect(config: dict) -> tuple[list[dict], list[dict]]:
                 f"{item['titulo']} {item['trecho']}", keywords
             ):
                 continue
+            if source["tipo"] != "camara" and not source.get("qualquer_veiculo") and not veiculo_aprovado(item, regras):
+                fora += 1
+                continue
             kept.append(item)
-        report.append({"fonte": source["nome"], "status": "ok", "coletados": len(items), "mantidos": len(kept)})
+        report.append({"fonte": source["nome"], "status": "ok", "coletados": len(items), "mantidos": len(kept),
+                       "fora_da_lista": fora})
         all_items.extend(kept)
     return all_items, report

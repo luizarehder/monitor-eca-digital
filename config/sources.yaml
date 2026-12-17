@@ -54,6 +54,161 @@ config:
     - niñas
     - menores
 
+# ───────────── Veículos aceitos ─────────────
+# Com `restringir: true`, só entram no monitor notícias de órgãos oficiais e dos veículos listados abaixo.
+# A comparação é feita pelo domínio do site (ex.: folha.uol.com.br) ou pelo nome do veículo como aparece no
+# Google News (ex.: "Folha de S.Paulo"). Para incluir um veículo, acrescente uma linha no mesmo formato.
+# Itens adicionados pela curadoria nunca são filtrados. Uma fonte com `qualquer_veiculo: true` não é filtrada.
+veiculos:
+  restringir: true
+  # Órgãos oficiais: aceitos sempre (domínios terminados assim ou nomes que começam assim)
+  oficiais_dominios: [gov.br, leg.br, jus.br, mp.br, def.br, mpt.mp.br, nic.br, cetic.br, cgi.br, ebc.com.br,
+    gov, gov.uk, gov.au, govt.nz, gc.ca, europa.eu, parliament.uk, ofcom.org.uk, esafety.gov.au, ico.org.uk,
+    oecd.org, un.org, unicef.org, unesco.org, coe.int, who.int, itu.int, cnil.fr, aepd.es, garanteprivacy.it]
+  oficiais_nomes: [Governo Federal, GOV.BR, www.gov.br, Senado Federal, Agência Senado, Rádio Senado, TV Senado,
+    Portal da Câmara dos Deputados, Câmara dos Deputados, Agência Câmara, Supremo Tribunal Federal, STF,
+    Superior Tribunal de Justiça, STJ, Tribunal, Ministério Público, Defensoria Pública, Conselho Nacional de Justiça,
+    CNJ, ANPD, Agência Nacional de Proteção de Dados, Ministério da Justiça, Agência Brasil, Agência Gov,
+    As Nações Unidas no Brasil, eSafety Commissioner, Ofcom, The House of Commons Library, European Commission,
+    Federal Trade Commission, OECD, UNICEF, Unicef, UNESCO, Council of Europe]
+  confiaveis:
+    # Imprensa nacional
+    - {nome: g1, dominio: g1.globo.com}
+    - {nome: O Globo, dominio: oglobo.globo.com}
+    - {nome: Valor Econômico, dominio: valor.globo.com}
+    - {nome: Época Negócios, dominio: epocanegocios.globo.com}
+    - {nome: Folha de S.Paulo, dominio: folha.uol.com.br}
+    - {nome: UOL, dominio: uol.com.br}
+    - {nome: Estadão, dominio: estadao.com.br}
+    - {nome: CNN Brasil, dominio: cnnbrasil.com.br}
+    - {nome: BBC News Brasil, dominio: bbc.com}
+    - {nome: Poder360, dominio: poder360.com.br}
+    - {nome: Metrópoles, dominio: metropoles.com}
+    - {nome: Correio Braziliense, dominio: correiobraziliense.com.br}
+    - {nome: Exame, dominio: exame.com}
+    - {nome: Veja, dominio: veja.abril.com.br}
+    - {nome: CartaCapital, dominio: cartacapital.com.br}
+    - {nome: Gazeta do Povo, dominio: gazetadopovo.com.br}
+    - {nome: Terra, dominio: terra.com.br}
+    - {nome: R7, dominio: r7.com}
+    - {nome: Band, dominio: band.uol.com.br}
+    - {nome: SBT News, dominio: sbtnews.sbt.com.br}
+    - {nome: IstoÉ, dominio: istoe.com.br}
+    - {nome: IstoÉ Dinheiro, dominio: istoedinheiro.com.br}
+    - {nome: Nexo Jornal, dominio: nexojornal.com.br}
+    - {nome: Agência Pública, dominio: apublica.org}
+    - {nome: The Intercept Brasil, dominio: intercept.com.br}
+    - {nome: Núcleo Jornalismo, dominio: nucleo.jor.br}
+    - {nome: Aos Fatos, dominio: aosfatos.org}
+    - {nome: piauí, dominio: piaui.folha.uol.com.br}
+    - {nome: O POVO, dominio: opovo.com.br}
+    - {nome: Diário do Nordeste, dominio: diariodonordeste.verdesmares.com.br}
+    - {nome: GZH, dominio: gauchazh.clicrbs.com.br}
+    - {nome: NSC Total, dominio: nsctotal.com.br}
+    - {nome: Estado de Minas, dominio: em.com.br}
+    - {nome: O Tempo, dominio: otempo.com.br}
+    - {nome: Diario de Pernambuco, dominio: diariodepernambuco.com.br}
+    - {nome: Jornal do Commercio, dominio: jc.ne10.uol.com.br}
+    - {nome: Meio & Mensagem, dominio: meioemensagem.com.br}
+    # Imprensa jurídica e de tecnologia (Brasil)
+    - {nome: JOTA Info, dominio: jota.info}
+    - {nome: Conjur, dominio: conjur.com.br}
+    - {nome: Migalhas, dominio: migalhas.com.br}
+    - {nome: IBDFAM, dominio: ibdfam.org.br}
+    - {nome: Teletime, dominio: teletime.com.br}
+    - {nome: Convergência Digital, dominio: convergenciadigital.com.br}
+    - {nome: TeleSíntese, dominio: telesintese.com.br}
+    - {nome: Mobile Time, dominio: mobiletime.com.br}
+    - {nome: Tecnoblog, dominio: tecnoblog.net}
+    - {nome: Olhar Digital, dominio: olhardigital.com.br}
+    - {nome: Canaltech, dominio: canaltech.com.br}
+    - {nome: TecMundo, dominio: tecmundo.com.br}
+    # Sociedade civil, academia e entidades
+    - {nome: Data Privacy Brasil, dominio: dataprivacybr.org}
+    - {nome: Data Privacy Brasil, dominio: dataprivacy.com.br}
+    - {nome: InternetLab, dominio: internetlab.org.br}
+    - {nome: ITS Rio, dominio: itsrio.org}
+    - {nome: Idec, dominio: idec.org.br}
+    - {nome: Instituto Alana, dominio: alana.org.br}
+    - {nome: Criança e Consumo, dominio: criancaeconsumo.org.br}
+    - {nome: SaferNet, dominio: safernet.org.br}
+    - {nome: Coalizão Direitos na Rede, dominio: direitosnarede.org.br}
+    - {nome: Lapin, dominio: lapin.org.br}
+    - {nome: Sociedade Brasileira de Pediatria, dominio: sbp.com.br}
+    - {nome: Nova Escola, dominio: novaescola.org.br}
+    - {nome: FGV, dominio: fgv.br}
+    - {nome: USP, dominio: usp.br}
+    # Internacional: imprensa
+    - {nome: Reuters, dominio: reuters.com}
+    - {nome: AP News, dominio: apnews.com}
+    - {nome: AFP, dominio: afp.com}
+    - {nome: BBC, dominio: bbc.co.uk}
+    - {nome: The Guardian, dominio: theguardian.com}
+    - {nome: The New York Times, dominio: nytimes.com}
+    - {nome: The Washington Post, dominio: washingtonpost.com}
+    - {nome: The Wall Street Journal, dominio: wsj.com}
+    - {nome: Financial Times, dominio: ft.com}
+    - {nome: Bloomberg, dominio: bloomberg.com}
+    - {nome: Politico, dominio: politico.com}
+    - {nome: Politico Europe, dominio: politico.eu}
+    - {nome: Axios, dominio: axios.com}
+    - {nome: CNN, dominio: cnn.com}
+    - {nome: NPR, dominio: npr.org}
+    - {nome: Euronews, dominio: euronews.com}
+    - {nome: Euractiv, dominio: euractiv.com}
+    - {nome: DW, dominio: dw.com}
+    - {nome: France 24, dominio: france24.com}
+    - {nome: Le Monde, dominio: lemonde.fr}
+    - {nome: El País, dominio: elpais.com}
+    - {nome: Al Jazeera, dominio: aljazeera.com}
+    - {nome: ABC News (Australia), dominio: abc.net.au}
+    - {nome: ABC News & Headlines – Australian Broadcasting Corporation, dominio: abc.net.au}
+    - {nome: SMH.com.au, dominio: smh.com.au}
+    - {nome: The Age, dominio: theage.com.au}
+    - {nome: AFR, dominio: afr.com}
+    - {nome: The Australian, dominio: theaustralian.com.au}
+    - {nome: news.com.au, dominio: news.com.au}
+    - {nome: Herald Sun, dominio: heraldsun.com.au}
+    - {nome: The Daily Telegraph, dominio: dailytelegraph.com.au}
+    - {nome: RNZ, dominio: rnz.co.nz}
+    - {nome: 1News, dominio: 1news.co.nz}
+    - {nome: CBC, dominio: cbc.ca}
+    - {nome: The Globe and Mail, dominio: theglobeandmail.com}
+    - {nome: The Japan Times, dominio: japantimes.co.jp}
+    - {nome: Japan Wire by Kyodo News, dominio: english.kyodonews.net}
+    - {nome: The Straits Times, dominio: straitstimes.com}
+    - {nome: South China Morning Post, dominio: scmp.com}
+    - {nome: The Times of India, dominio: timesofindia.indiatimes.com}
+    - {nome: Infobae, dominio: infobae.com}
+    - {nome: Clarín, dominio: clarin.com}
+    - {nome: La Nación, dominio: lanacion.com.ar}
+    - {nome: El Universal, dominio: eluniversal.com.mx}
+    - {nome: Milenio, dominio: milenio.com}
+    - {nome: El Tiempo, dominio: eltiempo.com}
+    # Internacional: tecnologia, privacidade e direito
+    - {nome: IAPP, dominio: iapp.org}
+    - {nome: Tech Policy Press, dominio: techpolicy.press}
+    - {nome: TechCrunch, dominio: techcrunch.com}
+    - {nome: The Verge, dominio: theverge.com}
+    - {nome: Wired, dominio: wired.com}
+    - {nome: Ars Technica, dominio: arstechnica.com}
+    - {nome: Engadget, dominio: engadget.com}
+    - {nome: Mashable, dominio: mashable.com}
+    - {nome: The Record, dominio: therecord.media}
+    - {nome: Biometric Update, dominio: biometricupdate.com}
+    - {nome: Digital Watch Observatory, dominio: dig.watch}
+    - {nome: Verfassungsblog, dominio: verfassungsblog.de}
+    - {nome: Lawfare, dominio: lawfaremedia.org}
+    - {nome: EFF, dominio: eff.org}
+    - {nome: EPIC, dominio: epic.org}
+    - {nome: 5Rights Foundation, dominio: 5rightsfoundation.com}
+    - {nome: Common Sense Media, dominio: commonsensemedia.org}
+    - {nome: Legal 500, dominio: legal500.com}
+    - {nome: The National Law Review, dominio: natlawreview.com}
+    - {nome: Lexology, dominio: lexology.com}
+    - {nome: JD Supra, dominio: jdsupra.com}
+    - {nome: Law360, dominio: law360.com}
+
 fontes:
   # ───────────── Núcleo: ECA Digital (imprensa nacional) ─────────────
   - {nome: "Google News · ECA Digital", tipo: google_news, grupo: nacional, idioma: pt,

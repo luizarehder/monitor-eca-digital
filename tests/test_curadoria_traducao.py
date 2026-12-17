@@ -479,3 +479,23 @@ class LeituraTest(unittest.TestCase):
             self.assertNotIn("TEXTO COMPLETO", (docs / "data" / "itens.json").read_text())
             status = json.loads((docs / "data" / "status.json").read_text())
             self.assertIn("lidas", status["leitura"])
+
+
+class VeiculosTest(unittest.TestCase):
+    def test_filtro_por_dominio_nome_e_orgao_oficial(self):
+        import yaml
+        from monitor.fetch import veiculo_aprovado
+        regras = yaml.safe_load((main_mod.ROOT / "config" / "sources.yaml").read_text(encoding="utf-8"))["veiculos"]
+        def it(veiculo, url="https://news.google.com/rss/articles/x", dominio=""):
+            return {"veiculo": veiculo, "url": url, "dominio": dominio}
+        self.assertTrue(veiculo_aprovado(it("g1", dominio="g1.globo.com"), regras))
+        self.assertTrue(veiculo_aprovado(it("Folha de S.Paulo"), regras))                 # pelo nome
+        self.assertTrue(veiculo_aprovado(it("Qualquer", "https://www.iapp.org/news/a"), regras))  # pelo link real
+        self.assertTrue(veiculo_aprovado(it("Senado Federal"), regras))                   # órgão oficial
+        self.assertTrue(veiculo_aprovado(it("Ministério Público do Estado de São Paulo"), regras))
+        self.assertTrue(veiculo_aprovado(it("x", dominio="tjsp.jus.br"), regras))
+        self.assertTrue(veiculo_aprovado(it("x", dominio="esafety.gov.au"), regras))
+        self.assertFalse(veiculo_aprovado(it("Clarim Araxá"), regras))
+        self.assertFalse(veiculo_aprovado(it("Crypto Briefing", dominio="cryptobriefing.com"), regras))
+        self.assertFalse(veiculo_aprovado(it("Folha BV", dominio="folhabv.com.br"), regras))   # não confunde com a Folha
+        self.assertTrue(veiculo_aprovado({"veiculo": "Blog", "manual": True, "url": "https://blog.x"}, regras))
