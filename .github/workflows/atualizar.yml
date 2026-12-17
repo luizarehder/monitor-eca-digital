@@ -3,6 +3,9 @@ name: Atualizar monitor
 on:
   schedule:
     - cron: "17 10 * * 5"   # toda sexta-feira às 07:17 (horário de Brasília)
+  push:                       # alterar o arquivo .github/executar também dispara a rotina
+    branches: [main]
+    paths: [".github/executar"]
   workflow_dispatch:          # permite rodar manualmente pela aba Actions
     inputs:
       relatorio:
@@ -50,6 +53,10 @@ jobs:
           CLAUDE_MODEL_RELATORIO: ${{ vars.CLAUDE_MODEL_RELATORIO }}
           GERAR_RELATORIO: ${{ github.event_name == 'schedule' || inputs.relatorio }}
         run: |
+          # disparo pelo arquivo .github/executar: gera o relatório se o arquivo contiver a palavra "relatorio"
+          if [ "${{ github.event_name }}" = "push" ] && grep -qi "^relatorio" .github/executar; then
+            GERAR_RELATORIO=true
+          fi
           if [ "$GERAR_RELATORIO" = "true" ]; then
             python -m monitor --abrir-issue --relatorio
           else
