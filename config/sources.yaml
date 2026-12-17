@@ -271,6 +271,20 @@ fontes:
   # ───────────── Sociedade civil e academia ─────────────
   - {nome: "Sociedade civil", tipo: google_news, filtrar: true, grupo: sociedade_civil, idioma: pt,
      consulta: '("Instituto Alana" OR SaferNet OR "Data Privacy Brasil" OR InternetLab OR "ITS Rio" OR Idec OR "Coalizão Direitos na Rede" OR "Criança e Consumo") (digital OR plataformas OR "ECA Digital")'}
+  # Organizações acompanhadas de perto: busca restrita ao site de cada uma. CGI.br, ITS Rio e InternetLab
+  # publicam sobre muitos temas, então só entra o que fala de crianças E do ambiente digital.
+  - {nome: "ITS Rio", tipo: google_news, grupo: sociedade_civil, idioma: pt,
+     consulta: 'site:itsrio.org', exigir_todos: [*criancas, *digital]}
+  - {nome: "SaferNet", tipo: google_news, filtrar: true, grupo: sociedade_civil, idioma: pt,
+     consulta: 'site:safernet.org.br OR SaferNet (crianças OR adolescentes OR denúncias)'}
+  - {nome: "CGI.br / NIC.br / Cetic.br", tipo: google_news, grupo: oficial, idioma: pt,
+     consulta: 'site:cgi.br OR site:nic.br OR site:cetic.br', exigir_todos: [*criancas, *digital]}
+  - {nome: "InternetLab", tipo: google_news, grupo: sociedade_civil, idioma: pt,
+     consulta: 'site:internetlab.org.br', exigir_todos: [*criancas, *digital]}
+  - {nome: "Instituto Alana", tipo: google_news, filtrar: true, grupo: sociedade_civil, idioma: pt,
+     consulta: 'site:alana.org.br OR site:criancaeconsumo.org.br OR "Instituto Alana"'}
+  - {nome: "UOL · coluna de Lilian Cintra de Melo", tipo: google_news, grupo: nacional, idioma: pt,
+     consulta: '"Lilian Cintra de Melo" site:uol.com.br'}
   - {nome: "Academia / pesquisa", tipo: google_news, filtrar: true, grupo: sociedade_civil, idioma: pt,
      consulta: '(pesquisa OR estudo OR "TIC Kids Online" OR Cetic) crianças internet'}
 
