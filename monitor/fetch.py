@@ -112,7 +112,7 @@ def _entry_date(entry) -> datetime | None:
 
 def _matches_keywords(text: str, keywords: list[str]) -> bool:
     text_n = f" {normalize(text)} "
-    return any(f" {normalize(k)} " in text_n for k in keywords)
+    return any(f" {normalize(str(k))} " in text_n for k in keywords)
 
 
 # ───────────────────────── coletores ─────────────────────────
@@ -233,9 +233,11 @@ def collect(config: dict) -> tuple[list[dict], list[dict]]:
         for item in items:
             if item["publicado_em"] and datetime.fromisoformat(item["publicado_em"]) < since:
                 continue
-            if source.get("filtrar") and not _matches_keywords(
-                f"{item['titulo']} {item['trecho']}", keywords
-            ):
+            texto = f"{item['titulo']} {item['trecho']}"
+            if source.get("filtrar") and not _matches_keywords(texto, keywords):
+                continue
+            # `exigir_todos`: o item precisa conter ao menos um termo de CADA grupo (ex.: crianças E digital).
+            if any(not _matches_keywords(texto, grupo) for grupo in source.get("exigir_todos", [])):
                 continue
             if source["tipo"] != "camara" and not source.get("qualquer_veiculo") and not veiculo_aprovado(item, regras):
                 fora += 1

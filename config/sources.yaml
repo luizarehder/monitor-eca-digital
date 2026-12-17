@@ -9,7 +9,19 @@
 # Para desativar uma fonte sem apagá-la, use `ativo: false`.
 # `filtrar: true` (em qualquer tipo) mantém só itens cujo título/trecho contém alguma palavra-chave
 # global; útil para buscas amplas, em que o Google News às vezes ignora parte dos termos.
+# `exigir_todos: [*grupo_a, *grupo_b]` é mais rígido: o item precisa ter um termo de cada grupo. Serve para
+# feeds que publicam de tudo, como os dos tribunais (ex.: um termo sobre crianças E um sobre o digital).
 # Evite `site:gov.br` genérico: há páginas de prefeituras/órgãos invadidas com spam de apostas.
+
+# Grupos de termos reaproveitados nas fontes dos tribunais (âncoras YAML)
+grupos:
+  criancas: &criancas [criança, crianças, adolescente, adolescentes, infantil, infantis, infantojuvenil, menor de idade,
+    menores de idade, menores, eca, eca digital, "15.211", estatuto da criança, estatuto digital, parental]
+  digital: &digital [eca digital, "15.211", internet, online, on-line, digital, digitais, redes sociais, rede social,
+    plataforma, plataformas, aplicativo, aplicativos, app, jogos eletrônicos, games, videogame, loot box, provedor,
+    provedores, big tech, big techs, youtube, instagram, tiktok, facebook, google, roblox, discord, whatsapp,
+    influenciador, influenciadores, publicidade infantil, dados pessoais, lgpd, marco civil, verificação de idade,
+    inteligência artificial, pornografia, apostas, bets, cyberbullying, ciberbullying]
 
 config:
   # Itens publicados há mais de N dias são ignorados (evita reprocessar arquivo antigo).
@@ -234,6 +246,22 @@ fontes:
               "crianças plataformas digitais", "publicidade infantil"]}
   - {nome: "Tribunais (STF/STJ/TJs)", tipo: google_news, filtrar: true, grupo: oficial, idioma: pt,
      consulta: '(STF OR STJ OR TJSP OR tribunal OR "decisão judicial") (crianças OR adolescentes) ("redes sociais" OR plataformas OR "ECA Digital")'}
+  # Tribunais superiores e CNJ: feed oficial + busca no Google News restrita ao domínio (reserva, caso o
+  # site bloqueie o acesso automatizado). Itens repetidos entre as duas são unidos pela deduplicação.
+  - {nome: "STF · Notícias (feed oficial)", tipo: rss, grupo: oficial, idioma: pt,
+     url: "https://noticias.stf.jus.br/feed/", exigir_todos: [*criancas, *digital]}
+  - {nome: "STF · Notícias (Google News)", tipo: google_news, grupo: oficial, idioma: pt,
+     consulta: 'site:stf.jus.br (crianças OR adolescentes OR infantil OR "ECA Digital")', exigir_todos: [*criancas, *digital]}
+  - {nome: "STJ · Notícias (feed oficial)", tipo: rss, grupo: oficial, idioma: pt,
+     url: "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml", exigir_todos: [*criancas, *digital]}
+  - {nome: "STJ · Informativo de Jurisprudência", tipo: rss, grupo: oficial, idioma: pt,
+     url: "https://processo.stj.jus.br/jurisprudencia/externo/InformativoFeed", exigir_todos: [*criancas, *digital]}
+  - {nome: "STJ · Notícias (Google News)", tipo: google_news, grupo: oficial, idioma: pt,
+     consulta: 'site:stj.jus.br (crianças OR adolescentes OR infantil OR "ECA Digital")', exigir_todos: [*criancas, *digital]}
+  - {nome: "CNJ · Notícias (feed oficial)", tipo: rss, grupo: oficial, idioma: pt,
+     url: "https://www.cnj.jus.br/feed/", exigir_todos: [*criancas, *digital]}
+  - {nome: "CNJ · Notícias (Google News)", tipo: google_news, grupo: oficial, idioma: pt,
+     consulta: 'site:cnj.jus.br (crianças OR adolescentes OR infantil OR "ECA Digital")', exigir_todos: [*criancas, *digital]}
   - {nome: "MPF / Ministério Público", tipo: google_news, filtrar: true, grupo: oficial, idioma: pt,
      consulta: '("Ministério Público" OR MPF) (crianças OR adolescentes) (plataformas OR "redes sociais" OR jogos online)'}
   - {nome: "Senacon / Procon", tipo: google_news, filtrar: true, grupo: oficial, idioma: pt,

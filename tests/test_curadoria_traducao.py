@@ -501,6 +501,29 @@ class VeiculosTest(unittest.TestCase):
         self.assertTrue(veiculo_aprovado({"veiculo": "Blog", "manual": True, "url": "https://blog.x"}, regras))
 
 
+class TribunaisTest(unittest.TestCase):
+    def test_feed_de_tribunal_exige_crianca_e_digital(self):
+        import yaml
+        from unittest import mock
+        from datetime import datetime, timezone
+        from monitor import fetch
+        config = yaml.safe_load((main_mod.ROOT / "config" / "sources.yaml").read_text(encoding="utf-8"))
+        stj = next(f for f in config["fontes"] if f["nome"].startswith("STJ · Notícias (feed"))
+        agora = datetime.now(timezone.utc).isoformat()
+        def item(titulo):
+            return {"id": titulo, "titulo": titulo, "trecho": "", "url": "https://www.stj.jus.br/x/" + str(len(titulo)),
+                    "veiculo": "STJ", "dominio": "stj.jus.br", "publicado_em": agora}
+        feed = [item("STJ decide sobre pensão alimentícia de crianças"),               # só crianças
+                item("STJ julga responsabilidade de provedores de internet"),          # só digital
+                item("STJ condena plataforma por expor dados de crianças em redes sociais"),
+                item("Corte aplica o ECA Digital a jogo online")]
+        cfg = {"config": config["config"], "veiculos": config["veiculos"], "fontes": [stj]}
+        with mock.patch.object(fetch, "fetch_rss", return_value=feed):
+            itens, rel = fetch.collect(cfg)
+        self.assertEqual([i["titulo"] for i in itens], [feed[2]["titulo"], feed[3]["titulo"]])
+        self.assertEqual(rel[0]["coletados"], 4)
+
+
 class TradutorClaudeTest(unittest.TestCase):
     def test_sem_deepl_usa_claude(self):
         from monitor import translate
