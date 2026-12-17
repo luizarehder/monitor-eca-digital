@@ -52,6 +52,10 @@ def ler(path: Path) -> list[dict]:
         ano = d.get("ano")
         ano = int(ano) if isinstance(ano, (int, float)) and ano > 1900 else None
         link = _limpo(d.get("link"))
+        if not link.startswith("http"):
+            # sem link válido a obra fica só na planilha, fora do site
+            print(f"Fora do site (sem link): obra {_limpo(d.get('id'))}")
+            continue
         obras.append({
             "id": _limpo(d.get("id")),
             "titulo": titulo,
@@ -59,7 +63,7 @@ def ler(path: Path) -> list[dict]:
             "ano": ano,
             "categoria": cat or "Outros", "cat_ordem": cat_n,
             "subcategoria": sub or "", "sub_ordem": sub_n,
-            "link": quote(link, safe=":/?#[]@!$&'()*+,;=%~") if link.startswith("http") else "",
+            "link": quote(link, safe=":/?#[]@!$&'()*+,;=%~"),
             "resumo": _limpo(d.get("resumo")),
         })
     # mais recentes primeiro; sem ano no fim
