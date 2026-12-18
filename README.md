@@ -177,3 +177,5 @@ docs/                      site (GitHub Pages) e dados publicados
 - **Biblioteca:** o levantamento bibliográfico aparece na seção **Biblioteca** do site, a partir de `docs/data/biblioteca.json`. Para atualizar com uma nova versão da planilha: `pip install openpyxl` e `python -m monitor.biblioteca caminho/da/planilha.xlsx`.
 
 > Ao mudar `docs/style.css` ou `docs/app.js`, troque o `?v=` correspondente no `docs/index.html` para os navegadores não usarem a versão antiga em cache.
+>
+> Os textos da aba **Sobre e dados** (português e inglês) ficam no próprio `docs/index.html`, na seção `view-sobre`.
