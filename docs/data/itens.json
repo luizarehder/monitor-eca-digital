@@ -168,6 +168,84 @@
   "oficial": false
  },
  {
+  "id": "2e0f3af875bcd011",
+  "titulo": "The Jarring AI Chatbot Safety PSA That Has Parents Talking",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMVB4Y2VsR0ZrSWx6eWVlYmgxWmhhNFoyV0ZZY2lmUHJqT3BGcXN0U3ZHdTVOMDl2QTlFSlVOVE9Halpidy1zckp3R1BicGFLWEdzcjFYVTQwQzllNFV2ZDNmdWRkVnJ3V3dmX2tWYWtTajVrYjl4LUVZbmV1WnFoTEl2NWRNMlpjY053X2tJakVWY1hpMmY4SVFLby1ydw?oc=5",
+  "veiculo": "The New York Times",
+  "fonte": "Austrália · idade mínima redes",
+  "grupo": "internacional",
+  "idioma": "en",
+  "trecho": "",
+  "publicado_em": "2026-12-17T16:00:00+00:00",
+  "dominio": "nytimes.com",
+  "coletado_em": "2026-12-18T17:44:15.387621+00:00",
+  "ia": {
+   "relevancia": 1,
+   "categoria": "debate_publico",
+   "jurisdicao": "estados_unidos",
+   "temas": [
+    "inteligencia_artificial",
+    "idade_minima_redes_sociais"
+   ],
+   "resumo": "The New York Times publica reportagem sobre uma campanha de segurança sobre chatbots de IA que repercute entre pais.",
+   "por_que_importa": "",
+   "entidades": [
+    "The New York Times"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
+  },
+  "en": {
+   "titulo": "The Jarring AI Chatbot Safety PSA That Has Parents Talking"
+  },
+  "pt": {
+   "titulo": "O comunicado de utilidade pública sobre segurança em chatbots de IA que chocou e está fazendo os pais debaterem"
+  },
+  "trad_hash": "31692f308907",
+  "oficial": false
+ },
+ {
+  "id": "aa25a034aab3fe11",
+  "titulo": "Walking The Talk, Ofcom's Online Safety Act Enforcement",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb0VuZzVaYlFXOHgxVkhJUW5QVFdHMkZqYm93MmVUTnR1LTBhRWpiYk14bTFRNEFGT0Rfck40Sl9CeG9heTlHMUdBZTBhdVkyYzlwRkNzMDJUZElpdVY2d0pPRFZhVXoydmpFMzNUMTVLZEZxcnBXZEdFYXZhTFcwRmROLUZ6WVlndEVJQUE4VThNTDdhTmVoWGUzVWhTWW1CeUZmRXp2cmlJaGF2TWNoV2lKWmtmdw?oc=5",
+  "veiculo": "Legal 500",
+  "fonte": "UK · Online Safety Act",
+  "grupo": "internacional",
+  "idioma": "en",
+  "trecho": "",
+  "publicado_em": "2026-12-17T15:18:05+00:00",
+  "dominio": "legal500.com",
+  "coletado_em": "2026-12-18T17:44:15.387621+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "debate_publico",
+   "jurisdicao": "reino_unido",
+   "temas": [
+    "governanca_autoridade",
+    "conteudo_nocivo_moderacao"
+   ],
+   "resumo": "Legal 500 publica análise sobre a aplicação do Online Safety Act pelo regulador britânico Ofcom.",
+   "por_que_importa": "",
+   "entidades": [
+    "Ofcom",
+    "Legal 500"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
+  },
+  "en": {
+   "titulo": "Walking The Talk, Ofcom's Online Safety Act Enforcement",
+   "resumo": "Legal 500 publishes an analysis of the enforcement of the Online Safety Act by the British regulator Ofcom."
+  },
+  "pt": {
+   "titulo": "Cumprindo o que promete: a fiscalização do Online Safety Act pela Ofcom"
+  },
+  "trad_hash": "15076887a531",
+  "oficial": false
+ },
+ {
   "id": "fc386eea2a428b4a",
   "titulo": "FTC Announces Proposed Revisions To Children's Online Privacy Protection Act Rule",
   "url": "https://www.legal500.com/intelligence/united-states/privacy/ftc-announces-proposed-revisions-to-childrens-online-privacy-protection-act-rule",
@@ -903,51 +981,6 @@
    "em": "2026-12-17T16:05:18.915267+00:00"
   },
   "oficial": true
- },
- {
-  "id": "b84c789749a7d132",
-  "titulo": "ECA Digital: quais empresas precisam cumprir a nova lei?",
-  "url": "https://exame.com/bussola/eca-digital-o-que-diz-o-guia-anpd-sobre-quais-empresas-devem-cumprir-a-lei/",
-  "veiculo": "Exame",
-  "fonte": "Google News · ECA Digital",
-  "grupo": "nacional",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-12T16:01:56+00:00",
-  "coletado_em": "2026-12-13T01:59:46.844923+00:00",
-  "en": {
-   "titulo": "ECA Digital: which companies must comply with the new law?",
-   "resumo": "On October 28, 2026, ANPD published an guidance document on which companies are subject to the ECA Digital (Law No. 15.211/2025), including general-use services with probable access by minors.",
-   "por_que_importa": "Addresses which companies are subject to the ECA Digital, the subject of Art. 1 of Law No. 15.211/2025. The guidance published by ANPD on 11/27/2026 defines the same scope."
-  },
-  "trad_hash": "caa4d61c4d98",
-  "ia": {
-   "relevancia": 5,
-   "categoria": "regulamentacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "governanca_autoridade",
-    "verificacao_idade",
-    "design_viciante"
-   ],
-   "resumo": "A ANPD publicou em 28 de outubro de 2026 guia orientativo sobre quais empresas estão sujeitas ao ECA Digital (Lei nº 15.211/2025), incluindo serviços de uso geral com acesso provável por menores.",
-   "por_que_importa": "Trata de quais empresas estão sujeitas ao ECA Digital, tema do art. 1 da Lei nº 15.211/2025. O guia publicado pela ANPD em 27/11/2026 delimita o mesmo escopo.",
-   "entidades": [
-    "ANPD",
-    "ECA Digital",
-    "Lei nº 15.211/2025",
-    "LGPD"
-   ],
-   "modelo": "claude-haiku-5-5",
-   "contexto_v": 2
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS0w2ZHRFb2tfbnk2UnlpS1ZHdmhYdXZWQ3hKd2ItMmt1Z2wxZEhHUm1RNENkRTNRMzM1RXA1OVlScVE1bjBEQmdqTndVRnJ0dmNETkRSekVJemZZUy1abFlOZ084WFhSekc5YlA3aTBIakk1cmprRVdjY0dzaFhaMEloLXNLa2FNYVlRczFpMEtGY21kcFRLVVpSWTl0OHlrUFBv?oc=5",
-  "assinatura": true,
-  "leitura": {
-   "status": "assinatura",
-   "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": false
  },
  {
   "id": "f2a4a37be111aa57",

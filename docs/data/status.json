@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-18T16:17:18.465656+00:00",
- "novos": 85,
+ "atualizado_em": "2026-12-18T17:44:15.387621+00:00",
+ "novos": 21,
  "no_boletim": 0,
- "total": 114,
- "ia": "ok (85 classificados)",
+ "total": 115,
+ "ia": "ok (21 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 14,
+   "mantidos": 13,
    "fora_da_lista": 19
   },
   {
@@ -43,14 +43,14 @@
   {
    "fonte": "Normas relacionadas · LGPD e dados de crianças",
    "status": "ok",
-   "coletados": 96,
+   "coletados": 97,
    "mantidos": 1,
    "fora_da_lista": 0
   },
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 44,
+   "coletados": 43,
    "mantidos": 0,
    "fora_da_lista": 2
   },
@@ -87,7 +87,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 3
+   "fora_da_lista": 5
   },
   {
    "fonte": "Normas relacionadas · Publicidade infantil",
@@ -101,20 +101,20 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 11,
-   "fora_da_lista": 3
+   "fora_da_lista": 4
   },
   {
    "fonte": "Agência Câmara",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2,
+   "mantidos": 3,
    "fora_da_lista": 0
   },
   {
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 10,
+   "mantidos": 11,
    "fora_da_lista": 0
   },
   {
@@ -218,7 +218,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 81,
+   "coletados": 82,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -241,7 +241,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 3,
-   "fora_da_lista": 10
+   "fora_da_lista": 11
   },
   {
    "fonte": "UE · DSA e menores",
@@ -261,15 +261,15 @@
    "fonte": "Austrália · idade mínima redes",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 7,
-   "fora_da_lista": 15
+   "mantidos": 3,
+   "fora_da_lista": 5
   },
   {
    "fonte": "Global · age verification laws",
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 0
+   "fora_da_lista": 1
   },
   {
    "fonte": "Global · organizações internacionais",
@@ -281,13 +281,13 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 63,
+   "coletados": 62,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (39 traduzidos. 18.665 caracteres)",
+ "traducao": "ok. Claude (2 traduzidos. 209 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "ok (1 lidas, 0 com assinatura, 0 sem texto; 1 resumos refeitos)",
+ "leitura": "nada a ler",
  "curadoria_em": "2026-12-18T01:30:28.075111+00:00"
 }
