@@ -2,9 +2,23 @@
 <rss version="2.0">
   <channel>
     <title>ECA Digital Monitor (Brazil)</title>
-    <link>https://luizarehder.github.io/monitor-eca-digital/?lang=en</link>
+    <link>https://monitorecadigital.com.br/?lang=en</link>
     <description>News, rules and decisions on Brazil's Digital Statute for Children and Adolescents (ECA Digital, Law 15.211/2025) and child online safety. Machine-translated from Portuguese.</description>
     <language>en</language>
+    <item>
+      <title>PL 6158/2026: Amends Law No. 8.069, of July 13, 1990 (Statute of the Child and Adolescent), to prohibit the sale, rental, transfer, and making available to children and adolescents of electronic games classified as not recommended for persons under 18 (eighteen) years of age.</title>
+      <link>https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662686</link>
+      <guid isPermaLink="false">323a837079ab82d6</guid>
+      <description>Câmara dos Deputados — PL 6158/2026 proposes prohibiting the sale, rental, transfer, and making available to children and adolescents of electronic games classified as not recommended for persons under 18 years of age. The bill is awaiting referral by the Speaker of the Chamber of Deputies.</description>
+      <pubDate>Fri, 18 Dec 2026 12:12:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>ECA Digital: ANPD points to gaps in platform transparency reports</title>
+      <link>https://www.mobiletime.com.br/noticias/17/12/2026/anpd-relatorio-transp/</link>
+      <guid isPermaLink="false">aa2e371d4e54d149</guid>
+      <description>Mobile Time — The ANPD presented its first Transparency Report on the ECA Digital, analyzing 19 platform documents in the law's first cycle in force, without a compliance assessment.</description>
+      <pubDate>Fri, 18 Dec 2026 02:02:52 +0000</pubDate>
+    </item>
     <item>
       <title>FTC Finalizes Changes To The Children's Online Privacy Protection Rule</title>
       <link>https://www.legal500.com/intelligence/united-states/privacy/ftc-finalizes-changes-to-the-children's-online-privacy-protection-rule</link>
@@ -137,6 +151,13 @@
       <guid isPermaLink="false">97938780b3dd026d</guid>
       <description>Mobile Time — The ANPD has released a guide on age verification tools. The document provides guidance to platforms on the age verification required by the ECA Digital.</description>
       <pubDate>Wed, 09 Dec 2026 21:14:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hearing discusses the impact of artificial intelligence on sexual violence against children and adolescents</title>
+      <link>https://www.camara.leg.br/noticias/1327189-audiencia-discute-impacto-da-inteligencia-artificial-na-violencia-sexual-contra-criancas-e-adolescentes</link>
+      <guid isPermaLink="false">aec9435ba0b78b5b</guid>
+      <description>Portal da Câmara dos Deputados — The Chamber of Deputies Committee on Prevention and Combating Child and Adolescent Sexual Violence holds a public hearing to discuss the impact of artificial intelligence on sexual violence against children and adolescents.</description>
+      <pubDate>Wed, 09 Dec 2026 18:04:43 +0000</pubDate>
     </item>
     <item>
       <title>ANPD Sets Rules for Social Media Platforms to Verify the Age of Their Users</title>

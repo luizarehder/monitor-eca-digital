@@ -1,5 +1,176 @@
 [
  {
+  "id": "323a837079ab82d6",
+  "titulo": "PL 6158/2026: Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para proibir a venda, a locação, a cessão e a disponibilização a crianças e adolescentes de jogos eletrônicos classificados como não recomendados para menores de 18 (dezoito) anos.",
+  "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662686",
+  "veiculo": "Câmara dos Deputados",
+  "fonte": "Câmara · Proposições (API)",
+  "grupo": "oficial",
+  "idioma": "pt",
+  "trecho": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para proibir a venda, a locação, a cessão e a disponibilização a crianças e adolescentes de jogos eletrônicos classificados como não recomendados para menores de 18 (dezoito) anos.",
+  "publicado_em": "2026-12-18T12:12:21.824862+00:00",
+  "coletado_em": "2026-12-18T12:11:17.639831+00:00",
+  "ia": {
+   "relevancia": 4,
+   "categoria": "legislacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "jogos_loot_boxes",
+    "idade_minima_redes_sociais"
+   ],
+   "resumo": "O PL 6158/2026 propõe proibir a venda, locação, cessão e disponibilização a crianças e adolescentes de jogos eletrônicos classificados como não recomendados para menores de 18 anos. A proposição aguarda despacho do Presidente da Câmara.",
+   "por_que_importa": "Cria vedação específica a jogos classificados para 18 anos no Estatuto da Criança e do Adolescente, com impacto direto na venda e disponibilização de jogos.",
+   "entidades": [
+    "Câmara dos Deputados"
+   ],
+   "norma": "classificacao_indicativa",
+   "modelo": "claude-haiku-5-5"
+  },
+  "leitura": {
+   "status": "ok",
+   "em": "2026-12-18T12:14:31.356776+00:00"
+  },
+  "en": {
+   "titulo": "PL 6158/2026: Amends Law No. 8.069, of July 13, 1990 (Statute of the Child and Adolescent), to prohibit the sale, rental, transfer, and making available to children and adolescents of electronic games classified as not recommended for persons under 18 (eighteen) years of age.",
+   "resumo": "PL 6158/2026 proposes prohibiting the sale, rental, transfer, and making available to children and adolescents of electronic games classified as not recommended for persons under 18 years of age. The bill is awaiting referral by the Speaker of the Chamber of Deputies.",
+   "por_que_importa": "Creates a specific prohibition on games classified for 18-year-olds in the Statute of the Child and Adolescent, with a direct impact on the sale and availability of games."
+  },
+  "trad_hash": "03b482c7e3d3",
+  "oficial": true
+ },
+ {
+  "id": "afcd0eddb414f516",
+  "titulo": "Ofcom's Investigations Into AI Platforms: The Online Safety Act's Framework",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRlFRSWhlcHduSEN1d3BMVGREQ0xEaXlKbGhId2U2ajdzRHZwRk9URmJUbHJIUU1qZlNOUERiNVhsMWZnV1haNHBJNUlRTE9PLUVfem8zeDN1SFI4U3Bwcy14dE5TNkRlb0lmakJlU3NhVTVCUk1ndEQ2SUhqbzk3enU5c0twQklxZ1BCVDk1ZnlwNEtHaTBCeHdoQWp3cllnYS1pcUctLWRhUk9palVSLXJqYkMwNW5hVjhaM2Zfek5yQk1saHFGWTkwZlJmNlNOdTA0?oc=5",
+  "veiculo": "Legal 500",
+  "fonte": "UK · Online Safety Act",
+  "grupo": "internacional",
+  "idioma": "en",
+  "trecho": "",
+  "publicado_em": "2026-12-18T03:00:29+00:00",
+  "dominio": "legal500.com",
+  "coletado_em": "2026-12-18T12:11:17.639831+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "debate_publico",
+   "jurisdicao": "reino_unido",
+   "temas": [
+    "governanca_autoridade",
+    "inteligencia_artificial"
+   ],
+   "resumo": "Artigo da Legal 500 analisa as investigações do Ofcom sobre plataformas de IA sob o Online Safety Act do Reino Unido.",
+   "por_que_importa": "",
+   "entidades": [
+    "Ofcom",
+    "Online Safety Act"
+   ],
+   "norma": "regulacao_plataformas",
+   "modelo": "claude-haiku-5-5"
+  },
+  "en": {
+   "titulo": "Ofcom's Investigations Into AI Platforms: The Online Safety Act's Framework",
+   "resumo": "Legal 500 article analyzes Ofcom's investigations into AI platforms under the United Kingdom's Online Safety Act."
+  },
+  "pt": {
+   "titulo": "Investigações da Ofcom sobre plataformas de IA: o marco do Online Safety Act"
+  },
+  "trad_hash": "d1f325cf55f6",
+  "oficial": false
+ },
+ {
+  "id": "aa2e371d4e54d149",
+  "titulo": "ECA Digital: ANPD aponta lacunas nos relatórios de transparência das plataformas",
+  "url": "https://www.mobiletime.com.br/noticias/17/12/2026/anpd-relatorio-transp/",
+  "veiculo": "Mobile Time",
+  "fonte": "Google News · ECA Digital",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-18T02:02:52+00:00",
+  "dominio": "mobiletime.com.br",
+  "coletado_em": "2026-12-18T12:11:17.639831+00:00",
+  "ia": {
+   "relevancia": 5,
+   "categoria": "regulamentacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "governanca_autoridade",
+    "dados_pessoais_criancas",
+    "conteudo_nocivo_moderacao"
+   ],
+   "resumo": "A ANPD apresentou seu primeiro Relatório de Transparência do ECA Digital, com análise de 19 documentos de plataformas no primeiro ciclo de vigência da lei, sem avaliação de conformidade.",
+   "por_que_importa": "Define o formato de comparação dos relatórios semestrais previstos no artigo 31 e aponta falta de padronização nas métricas de denúncias e aferição de idade.",
+   "entidades": [
+    "ANPD",
+    "Meta",
+    "TikTok",
+    "Discord",
+    "Kwai",
+    "Roblox",
+    "Pinterest",
+    "Google/YouTube"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5"
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DTWwyazE1UnRvX3RlT0lTaURPZENaT1pRM0xUYmdteTg1MXdwZTRZR21nRUZaQzlqU3FackNadFRKVmJwWE9KY3V4WklFMTE0ZzlSQVlvRTU2WTViOG9IbDFvTDUwdElPc0JMdE1TaEdsRnhOZlFrdUhBeXQ?oc=5",
+  "leitura": {
+   "status": "ok",
+   "em": "2026-12-18T12:14:31.356776+00:00"
+  },
+  "en": {
+   "titulo": "ECA Digital: ANPD points to gaps in platform transparency reports",
+   "resumo": "The ANPD presented its first Transparency Report on the ECA Digital, analyzing 19 platform documents in the law's first cycle in force, without a compliance assessment.",
+   "por_que_importa": "Defines the comparison format for the semiannual reports provided for in Article 31 and points to a lack of standardization in the metrics for complaints and age verification."
+  },
+  "trad_hash": "f560de0eb07b",
+  "oficial": false
+ },
+ {
+  "id": "fc386eea2a428b4a",
+  "titulo": "FTC Announces Proposed Revisions To Children's Online Privacy Protection Act Rule",
+  "url": "https://www.legal500.com/intelligence/united-states/privacy/ftc-announces-proposed-revisions-to-childrens-online-privacy-protection-act-rule",
+  "veiculo": "Legal 500",
+  "fonte": "EUA · KOSA / COPPA",
+  "grupo": "internacional",
+  "idioma": "en",
+  "trecho": "",
+  "publicado_em": "2026-12-17T13:59:13+00:00",
+  "dominio": "legal500.com",
+  "coletado_em": "2026-12-18T12:11:17.639831+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "regulamentacao",
+   "jurisdicao": "estados_unidos",
+   "temas": [
+    "dados_pessoais_criancas",
+    "governanca_autoridade"
+   ],
+   "resumo": "A Federal Trade Commission (FTC) propôs revisões na COPPA Rule, que regula a coleta de dados pessoais de crianças menores de 13 anos, com comentários públicos até 28/11/2011. A matéria tem data de 2011 e trata de proposta antiga.",
+   "por_que_importa": "",
+   "entidades": [
+    "Federal Trade Commission (FTC)",
+    "COPPA Rule"
+   ],
+   "norma": "lgpd",
+   "modelo": "claude-haiku-5-5"
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPek50Q0xId2prNlpOZHp5cnRfMGgxcnVlMUdlR0taTWtleWotY3MzeGswLWR3aW1rSzAwM19lRDdlaktjeGZSb3RHNWJTTnZHa3BaTFhDYzhqY3daYUZCZ3g1RlMwYS1xOGtwWTQzWlZtMUFLQUVmV0tMTGc2RkRlNl9QdlZBTjN1czN5MVpxZy1GMUhHQXpjN1liclhzZmJEaGhaQzhkNEJ1Wjl6N0RpMWVkaTZxcUxtVnZYNjhXdDZDMlh2MW1iUUk5MVdjX2MtWHJEcXJGUQ?oc=5",
+  "leitura": {
+   "status": "ok",
+   "em": "2026-12-18T12:14:31.356776+00:00"
+  },
+  "en": {
+   "titulo": "FTC Announces Proposed Revisions To Children's Online Privacy Protection Act Rule",
+   "resumo": "The Federal Trade Commission (FTC) proposed revisions to the COPPA Rule, which governs the collection of personal data from children under 13, with public comments until 11/28/2011. The item is dated 2011 and concerns an old proposal."
+  },
+  "pt": {
+   "titulo": "FTC anuncia propostas de revisão da Regra da Lei de Proteção da Privacidade Online de Crianças (COPPA)"
+  },
+  "trad_hash": "bffcb453c446",
+  "oficial": false
+ },
+ {
   "id": "cb836b6e24cb0c70",
   "titulo": "FTC Finalizes Changes To The Children's Online Privacy Protection Rule",
   "url": "https://www.legal500.com/intelligence/united-states/privacy/ftc-finalizes-changes-to-the-children's-online-privacy-protection-rule",
@@ -661,6 +832,41 @@
   "oficial": false
  },
  {
+  "id": "27da98857446f369",
+  "titulo": "ONU alerta para 10 riscos da inteligência artificial à segurança de crianças",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45YTVxUWFZc3JscDlRTVAzbGIxcVppN1VsVUtBR1dydEZoanVkUFVaZ2VDQ3hFcjdSX2Y2cjV2UTAwbC1tNW5qV0QzdzA2LXg1M013NHlIT09xZ0QwVUlMTHBObF9NanZIb05Wc0I0VDc0Zw?oc=5",
+  "veiculo": "ISTOÉ Independente",
+  "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-15T14:23:14+00:00",
+  "dominio": "istoe.com.br",
+  "coletado_em": "2026-12-18T12:11:17.639831+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "debate_publico",
+   "jurisdicao": "global_multilateral",
+   "temas": [
+    "inteligencia_artificial"
+   ],
+   "resumo": "A ONU publicou alerta sobre dez riscos da inteligência artificial à segurança de crianças, noticiado pela ISTOÉ.",
+   "por_que_importa": "",
+   "entidades": [
+    "ONU",
+    "ISTOÉ"
+   ],
+   "norma": "pl_ia",
+   "modelo": "claude-haiku-5-5"
+  },
+  "en": {
+   "titulo": "UN warns of 10 risks of artificial intelligence to children's safety",
+   "resumo": "The UN published a warning about ten risks of artificial intelligence to children's safety, as reported by ISTOÉ."
+  },
+  "trad_hash": "d690593a76bb",
+  "oficial": false
+ },
+ {
   "id": "41068cb2baa0d033",
   "titulo": "Flávia Morais (MDB/GO) - Saúde mental de crianças e jovens",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGJtLXMyTkVkZVdRXzBVSHVuYk0tQU9SUV9zVG05WXFoX0dnSzlob3BzRV83akF6Q0tTT1RSMDdKX2F1czV6YUV4VmQ3UEhYNmdZY2xES0kyTjBoZ3VDQndubzJ5N3k3R3hHaGpPSzlTWEFDUUp4bmxaVmRvbVptaUNjd3V3OXU1ekdPZUc5NEg1QXJuR3NZZG5hQzVmdnRGcW5VWHljWQ?oc=5",
@@ -690,6 +896,75 @@
    ],
    "modelo": "claude-haiku-5-5"
   },
+  "oficial": true
+ },
+ {
+  "id": "eb39ca6511ab6f28",
+  "titulo": "ONU alerta para riscos da inteligência artificial à segurança de crianças",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjFCSTJ5aHNhLTdweklSUE4tR3o1M0RqMDdhSHZ3aVJCZmxndVFtSTV1Ul9fNHh4NkxuYVBNSmxScllJQW4xbFk0MW5RcGgtZ0ZjWlQ4T0ZsaWljeTNKWXZTb2tlblFVdW5tQlp2LXU0eTFrZGtjZVFEM0tyLXZ6QlUwcW5NTl9CTXhJOGRFb3pETXFBT1NfYnJIUFVIenNZZ2FFdmthLS1Ya1g5TTIya1Z4dlYzeU02STk0S1ZoUFdVM2dTa1E?oc=5",
+  "veiculo": "Folha de S.Paulo",
+  "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-15T13:00:00+00:00",
+  "dominio": "www1.folha.uol.com.br",
+  "coletado_em": "2026-12-18T12:11:17.639831+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "debate_publico",
+   "jurisdicao": "global_multilateral",
+   "temas": [
+    "inteligencia_artificial"
+   ],
+   "resumo": "A ONU alerta para riscos da inteligência artificial à segurança de crianças, em reportagem da Folha de S.Paulo.",
+   "por_que_importa": "",
+   "entidades": [
+    "ONU",
+    "Folha de S.Paulo"
+   ],
+   "norma": "pl_ia",
+   "modelo": "claude-haiku-5-5"
+  },
+  "en": {
+   "titulo": "UN warns of risks of artificial intelligence to children's safety",
+   "resumo": "The UN warns of risks of artificial intelligence to children's safety, in a report by Folha de S.Paulo."
+  },
+  "trad_hash": "351644ede1d8",
+  "oficial": false
+ },
+ {
+  "id": "7520c958419684de",
+  "titulo": "Podcast Crianças Sabidas debate uso seguro da inteligência artificial",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQzJJbGZCdnNYczRkTkl4djIwU1lNdFBmTjgxTkxGZ2VDYnhSbGd2VVkwaDZ3US0xVjNUMS1GWUZjRDVMTnZtQ2VnZEx1cThUbUljby1yMWhBdUY3NnltVmt0MkduTDF1ZzQwbGNSd2VQekZrbmdKbUVxaG1IRlZSQ2hDOGp0WVFJSElXYmpqQjhxMko1VDAxVEtXU0JuY2RJUGxBMFpQYzROUk02N0xFcmlLdjBhNjAzRnMzTk9Ha3ZsbTAxazFMLUhmZjdHaUxsSFlaVmdmcFNkOVR3ek54OA?oc=5",
+  "veiculo": "Agência Brasil",
+  "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-15T10:14:00+00:00",
+  "dominio": "agenciabrasil.ebc.com.br",
+  "coletado_em": "2026-12-18T12:11:17.639831+00:00",
+  "ia": {
+   "relevancia": 1,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "inteligencia_artificial"
+   ],
+   "resumo": "Podcast Crianças Sabidas debate o uso seguro da inteligência artificial por crianças, divulgado pela Agência Brasil.",
+   "por_que_importa": "",
+   "entidades": [
+    "Agência Brasil",
+    "Crianças Sabidas"
+   ],
+   "norma": "pl_ia",
+   "modelo": "claude-haiku-5-5"
+  },
+  "en": {
+   "titulo": "Crianças Sabidas podcast discusses the safe use of artificial intelligence"
+  },
+  "trad_hash": "a8880582de0e",
   "oficial": true
  },
  {
@@ -990,6 +1265,43 @@
   "oficial": true
  },
  {
+  "id": "e2492d5ac50c20b4",
+  "titulo": "Agência de Comunicação - GTA 6 reacende debate sobre classificação etária e segurança nos games; Afterverse explica cuidados na criação de jogos para crianças",
+  "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPVDlHSXJicV9sRmNveklJMEhxX2o1ZHJmLVlGMGZWc1FWUnBMUF9XeVd0cHFWTG5QZ0VReEF3dVhrY3dIREZOeWMtNGRuM0xjaElGajhSeWlEMEpSRC1pQ25UaVNWNkh5RmlncjZyWHdFcFVXdHhIdlliM29JS2RwTFpSRTBhMWNibEs0WE13R0VIejVrdWUtTlBudGVPem1ONlVQNUFLRnpXNEUxNmY1Vk1HQS0zZGRVSnJSZFNYbVo1bUdEV280MVFkcUlyTGxudkFuN25UbzM3T3VtWXF1UnFOcWZoRWRjWFBqdVRiMjZTSTRnX2RlYlJoc1JhdWRxU0RxSHRSQlJ5RVRaT3dQb0ZvdXUxdF9QTFhpOWtQcFRRYnRJZjhXWA?oc=5",
+  "veiculo": "Estadão Blue Studio",
+  "fonte": "Normas relacionadas · Classificação indicativa",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-11T12:15:48+00:00",
+  "dominio": "bluestudio.estadao.com.br",
+  "coletado_em": "2026-12-18T12:11:17.639831+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "idade_minima_redes_sociais",
+    "outro"
+   ],
+   "resumo": "Reportagem do Estadão Blue Studio aborda o debate sobre classificação etária de games após o lançamento de GTA 6 e cuidados na criação de jogos para crianças.",
+   "por_que_importa": "",
+   "entidades": [
+    "Estadão Blue Studio",
+    "Afterverse",
+    "GTA 6"
+   ],
+   "norma": "classificacao_indicativa",
+   "modelo": "claude-haiku-5-5"
+  },
+  "en": {
+   "titulo": "Communication Agency - GTA 6 reignites debate on age rating and safety in games; Afterverse explains precautions in creating games for children",
+   "resumo": "Estadão Blue Studio report addresses the debate on age classification of games after the launch of GTA 6 and precautions in creating games for children."
+  },
+  "trad_hash": "46ecd9f7c396",
+  "oficial": false
+ },
+ {
   "id": "ea964c0652b2690c",
   "titulo": "TikTok first to be fined under Australia's social media age ban",
   "url": "https://www.1news.co.nz/2026/12/10/tiktok-first-to-be-fined-under-australias-social-media-age-ban/",
@@ -1144,6 +1456,41 @@
    "em": "2026-12-17T16:05:18.915267+00:00"
   },
   "oficial": true
+ },
+ {
+  "id": "23fcfd6551fc869c",
+  "titulo": "SBP alerta para riscos do acesso de crianças e adolescentes a jogos eletrônicos adultos",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNjNEVlFmSmViVDUtYmpFMVhob0UyTHpNVDlHSVIxbXRNUWcxdnI0TlVyXzdMaFEtMTUzbGNuYnp6VS1TbUY1V2tzNndJSGtaYXV1TXp2dHBNYlZYcnNYUXNfWi0tNUxqeEZHcklqQWl4MXdOWXRYaWxvZ1E2cUNNT0gzUW55WWhGbVVheGwyOTdyeHR3TVN3STBoMGRlWDlrQUx0T05EVmVnbW1UZVVBSm93VWExOTUtSkRBS2N2dUFmNnpPMnpZTHBBdkdNTjJKVVhxYk94Skc2QdIB3wFBVV95cUxONUpnVHJITUhGVjUyQ1RUZVpJZXV3VndmdjVjVHptOUJOVHBoUm40ZnlYeUJZNS1Ic0F3ZHA0QWg4VnlnUldZZFhxSGFqNnFQM3VNMm90cFdsaXdrb2toUDFYTDlsY2ROalZROTVPS2JmZUs0akNmYnljbUo3V0IyMUJyVUxtMGhpbFpQRGlsYlpfWS0zMlVRNTJ4N0NPMW9LTDkzU0Uza2ZveGFza2dvdm96TGFSalBzZTlrT01IN0VMNXhjZ3hUcFFEWFRTVmNEa2hsckRuZ0ROV1FDU1V3?oc=5",
+  "veiculo": "Estadão",
+  "fonte": "Normas relacionadas · Classificação indicativa",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-10T12:46:00+00:00",
+  "dominio": "estadao.com.br",
+  "coletado_em": "2026-12-18T12:11:17.639831+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "sociedade_civil_academia",
+   "jurisdicao": "brasil",
+   "temas": [
+    "outro"
+   ],
+   "resumo": "A Sociedade Brasileira de Pediatria alerta para riscos do acesso de crianças e adolescentes a jogos eletrônicos para adultos.",
+   "por_que_importa": "",
+   "entidades": [
+    "SBP",
+    "Estadão"
+   ],
+   "norma": "classificacao_indicativa",
+   "modelo": "claude-haiku-5-5"
+  },
+  "en": {
+   "titulo": "SBP warns of risks of children and adolescents accessing adult electronic games",
+   "resumo": "The Brazilian Society of Pediatrics warns of risks of children and adolescents accessing electronic games for adults."
+  },
+  "trad_hash": "dd25355b188d",
+  "oficial": false
  },
  {
   "id": "f9481622b50eaaec",
@@ -1500,6 +1847,48 @@
    "titulo": "STJ hosts international meeting on the protection of children and adolescents in the digital environment"
   },
   "trad_hash": "9d69a6fd7959",
+  "oficial": true
+ },
+ {
+  "id": "aec9435ba0b78b5b",
+  "titulo": "Audiência discute impacto da inteligência artificial na violência sexual contra crianças e adolescentes",
+  "url": "https://www.camara.leg.br/noticias/1327189-audiencia-discute-impacto-da-inteligencia-artificial-na-violencia-sexual-contra-criancas-e-adolescentes",
+  "veiculo": "Portal da Câmara dos Deputados",
+  "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-09T18:04:43+00:00",
+  "dominio": "camara.leg.br",
+  "coletado_em": "2026-12-18T12:11:17.639831+00:00",
+  "ia": {
+   "relevancia": 3,
+   "categoria": "sociedade_civil_academia",
+   "jurisdicao": "brasil",
+   "temas": [
+    "inteligencia_artificial",
+    "exploracao_abuso_sexual"
+   ],
+   "resumo": "A Comissão da Câmara sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil realiza audiência pública para discutir o impacto da inteligência artificial na violência sexual contra crianças e adolescentes.",
+   "por_que_importa": "",
+   "entidades": [
+    "Câmara dos Deputados",
+    "Fernando Rodolfo",
+    "Unicef"
+   ],
+   "norma": "pl_ia",
+   "modelo": "claude-haiku-5-5"
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYm9tNXcwWlloTXo5RWFtZ3dCbko4MzNMVjNWdTVNUFh5SEp6N0dZOG1qcmFfZWRSZm1UQ29kSHUyQWwyZGFyWDNMYWc5YjJLRWdJR01IMjFOR2t4cHBhY2tOc1hERU5vM3FhUjBhTXlndzFCUDk0QTBuODdOajdRaklnaFVTWU45TlJmR3BxcG43RXpYUmpFQm5OQmtMRlAyVkZVaUI2UmVUM1hjNEdzU05kQ2dCaFdwem9xTnFvbmpRUDdqNzE4QkxtQWc1STgzQ2pnaVZ0b3QzVlR3a0dB?oc=5",
+  "leitura": {
+   "status": "ok",
+   "em": "2026-12-18T12:14:31.356776+00:00"
+  },
+  "en": {
+   "titulo": "Hearing discusses the impact of artificial intelligence on sexual violence against children and adolescents",
+   "resumo": "The Chamber of Deputies Committee on Prevention and Combating Child and Adolescent Sexual Violence holds a public hearing to discuss the impact of artificial intelligence on sexual violence against children and adolescents."
+  },
+  "trad_hash": "bc123f3afd71",
   "oficial": true
  },
  {
@@ -2201,6 +2590,39 @@
    "modelo": "claude-haiku-5-5"
   },
   "oficial": true
+ },
+ {
+  "id": "1764eaa1b039a970",
+  "titulo": "Para que serve o bonequinho que apareceu no WhatsApp e o que muda no app",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbTBnTTBfTDdXUVNNR2NHcXdjLXZDMjlveDNoNjRGTVo0eXU5T0h6LTl1WEpDWkJhcmNVLWR0Q25NaFRKdzlHaU1wdXZ6dDM5REVlOWxPQzg2Nlhyd3VSQlg2TkhUczdQZEFqaVFIYnQ5eVFxUGtSN19Gb29YZVpoWkRnSHZadFhhR2k0U3pEWkhQQVF1RXhLTnBlTXBHUVcwM1d3cVc1Z2lnWGJFN184SkRVdHZINU4yc3M0WDluVHZkNFFSaTRXZUdnYll0UQ?oc=5",
+  "veiculo": "UOL",
+  "fonte": "UOL · coluna de Lilian Cintra de Melo",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-09T08:00:00+00:00",
+  "dominio": "uol.com.br",
+  "coletado_em": "2026-12-18T12:11:17.639831+00:00",
+  "ia": {
+   "relevancia": 1,
+   "categoria": "debate_publico",
+   "jurisdicao": "outra",
+   "temas": [
+    "outro"
+   ],
+   "resumo": "Explicação sobre o bonequinho que apareceu no WhatsApp e as mudanças no aplicativo.",
+   "por_que_importa": "",
+   "entidades": [
+    "WhatsApp"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5"
+  },
+  "en": {
+   "titulo": "What is the little figure that appeared on WhatsApp for and what changes in the app"
+  },
+  "trad_hash": "90fa230d3eaf",
+  "oficial": false
  },
  {
   "id": "28858f9489149b7f",

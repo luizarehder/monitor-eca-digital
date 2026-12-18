@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-18T01:05:43.489930+00:00",
- "novos": 9,
+ "atualizado_em": "2026-12-18T12:11:17.639831+00:00",
+ "novos": 110,
  "no_boletim": 0,
- "total": 121,
- "ia": "ok (9 classificados)",
+ "total": 132,
+ "ia": "ok (110 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 14,
-   "fora_da_lista": 15
+   "mantidos": 15,
+   "fora_da_lista": 14
   },
   {
    "fonte": "Google News · PL 2628",
@@ -22,7 +22,7 @@
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 98,
+   "coletados": 96,
    "mantidos": 3,
    "fora_da_lista": 2
   },
@@ -31,7 +31,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 3,
-   "fora_da_lista": 4
+   "fora_da_lista": 3
   },
   {
    "fonte": "Google News · Publicidade infantil e jogos",
@@ -41,17 +41,73 @@
    "fora_da_lista": 0
   },
   {
+   "fonte": "Normas relacionadas · LGPD e dados de crianças",
+   "status": "ok",
+   "coletados": 97,
+   "mantidos": 1,
+   "fora_da_lista": 0
+  },
+  {
+   "fonte": "Normas relacionadas · PL da IA (PL 2338)",
+   "status": "ok",
+   "coletados": 46,
+   "mantidos": 0,
+   "fora_da_lista": 2
+  },
+  {
+   "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
+   "status": "ok",
+   "coletados": 100,
+   "mantidos": 4,
+   "fora_da_lista": 8
+  },
+  {
+   "fonte": "Normas relacionadas · Classificação indicativa",
+   "status": "ok",
+   "coletados": 100,
+   "mantidos": 2,
+   "fora_da_lista": 0
+  },
+  {
+   "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
+   "status": "ok",
+   "coletados": 55,
+   "mantidos": 0,
+   "fora_da_lista": 0
+  },
+  {
+   "fonte": "Normas relacionadas · Celulares nas escolas",
+   "status": "ok",
+   "coletados": 100,
+   "mantidos": 0,
+   "fora_da_lista": 3
+  },
+  {
+   "fonte": "Normas relacionadas · Apostas e loot boxes",
+   "status": "ok",
+   "coletados": 100,
+   "mantidos": 0,
+   "fora_da_lista": 4
+  },
+  {
+   "fonte": "Normas relacionadas · Publicidade infantil",
+   "status": "ok",
+   "coletados": 100,
+   "mantidos": 0,
+   "fora_da_lista": 2
+  },
+  {
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 9,
-   "fora_da_lista": 2
+   "mantidos": 11,
+   "fora_da_lista": 4
   },
   {
    "fonte": "Agência Câmara",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 6,
+   "mantidos": 2,
    "fora_da_lista": 0
   },
   {
@@ -64,8 +120,8 @@
   {
    "fonte": "Câmara · Proposições (API)",
    "status": "ok",
-   "coletados": 0,
-   "mantidos": 0,
+   "coletados": 1,
+   "mantidos": 1,
    "fora_da_lista": 0
   },
   {
@@ -162,7 +218,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 83,
+   "coletados": 81,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -170,7 +226,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 6,
+   "mantidos": 100,
    "fora_da_lista": 0
   },
   {
@@ -184,21 +240,21 @@
    "fonte": "UK · Online Safety Act",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
-   "fora_da_lista": 4
+   "mantidos": 2,
+   "fora_da_lista": 6
   },
   {
    "fonte": "UE · DSA e menores",
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 3
+   "fora_da_lista": 6
   },
   {
    "fonte": "EUA · KOSA / COPPA",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0,
+   "mantidos": 2,
    "fora_da_lista": 5
   },
   {
@@ -206,14 +262,14 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 7,
-   "fora_da_lista": 13
+   "fora_da_lista": 16
   },
   {
    "fonte": "Global · age verification laws",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
-   "fora_da_lista": 2
+   "mantidos": 0,
+   "fora_da_lista": 0
   },
   {
    "fonte": "Global · organizações internacionais",
@@ -225,13 +281,13 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 64,
+   "coletados": 63,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
+ "traducao": "ok. Claude (11 traduzidos. 2.957 caracteres)",
  "relatorio": "gerado",
- "leitura": "ok (2 lidas, 0 com assinatura, 1 sem texto; 2 resumos refeitos)",
+ "leitura": "ok (4 lidas, 0 com assinatura, 0 sem texto; 4 resumos refeitos)",
  "curadoria_em": "2026-12-18T01:30:28.075111+00:00"
 }
