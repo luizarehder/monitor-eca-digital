@@ -1,5 +1,54 @@
 [
  {
+  "id": "afaa41f58b0901c5",
+  "titulo": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+  "url": "https://www.bbc.com/news/articles/cm4gnnnyq5pzo",
+  "veiculo": "BBC",
+  "fonte": "UK · Online Safety Act",
+  "grupo": "internacional",
+  "idioma": "en",
+  "trecho": "",
+  "publicado_em": "2026-12-18T12:26:05+00:00",
+  "dominio": "bbc.com",
+  "coletado_em": "2026-12-18T16:17:18.465656+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "jurisprudencia",
+   "jurisdicao": "reino_unido",
+   "temas": [
+    "governanca_autoridade",
+    "outro"
+   ],
+   "resumo": "A High Court do Reino Unido rejeitou a contestação da Meta às multas e taxas que a Ofcom pode aplicar sob o Online Safety Act, com base na receita mundial das empresas.",
+   "por_que_importa": "",
+   "entidades": [
+    "Meta",
+    "Ofcom",
+    "High Court",
+    "Epic Games",
+    "5Rights Foundation",
+    "Roblox"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yNEszREUzVEJIc3ZoY1ZQeXQ0RVFfa19heWJWZjNZNVNFRFBST3lwbDVqYmtwRDFWUlJDRkFNSl9iZUd1TElGTnJ1dEtkNEw0OUNxWWVnelBfMjA?oc=5",
+  "leitura": {
+   "status": "ok",
+   "em": "2026-12-18T16:20:41.589342+00:00"
+  },
+  "en": {
+   "titulo": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "resumo": "The UK High Court rejected Meta's challenge to the fines and charges that Ofcom may impose under the Online Safety Act, based on the companies' worldwide revenue."
+  },
+  "pt": {
+   "titulo": "Meta perde contestação judicial contra as multas da Lei de Segurança Online (Online Safety Act) do Ofcom"
+  },
+  "trad_hash": "96963d0e5b61",
+  "oficial": false
+ },
+ {
   "id": "323a837079ab82d6",
   "titulo": "PL 6158/2026: Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para proibir a venda, a locação, a cessão e a disponibilização a crianças e adolescentes de jogos eletrônicos classificados como não recomendados para menores de 18 (dezoito) anos.",
   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662686",
@@ -19,23 +68,24 @@
     "idade_minima_redes_sociais"
    ],
    "resumo": "O PL 6158/2026 propõe proibir a venda, locação, cessão e disponibilização a crianças e adolescentes de jogos eletrônicos classificados como não recomendados para menores de 18 anos. A proposição aguarda despacho do Presidente da Câmara.",
-   "por_que_importa": "Cria vedação específica a jogos classificados para 18 anos no Estatuto da Criança e do Adolescente, com impacto direto na venda e disponibilização de jogos.",
+   "por_que_importa": "Altera o Estatuto da Criança e do Adolescente (Lei nº 8.069/1990), e não a Lei nº 15.211/2025. Trata de classificação de jogos, tema ligado à proteção contra conteúdos de risco do art. 6 do ECA Digital.",
    "entidades": [
     "Câmara dos Deputados"
    ],
    "norma": "classificacao_indicativa",
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "leitura": {
    "status": "ok",
    "em": "2026-12-18T12:14:31.356776+00:00"
   },
   "en": {
-   "titulo": "PL 6158/2026: Amends Law No. 8.069, of July 13, 1990 (Statute of the Child and Adolescent), to prohibit the sale, rental, transfer, and making available to children and adolescents of electronic games classified as not recommended for persons under 18 (eighteen) years of age.",
-   "resumo": "PL 6158/2026 proposes prohibiting the sale, rental, transfer, and making available to children and adolescents of electronic games classified as not recommended for persons under 18 years of age. The bill is awaiting referral by the Speaker of the Chamber of Deputies.",
-   "por_que_importa": "Creates a specific prohibition on games classified for 18-year-olds in the Statute of the Child and Adolescent, with a direct impact on the sale and availability of games."
+   "titulo": "PL 6158/2026: Amends Law No. 8,069, of July 13, 1990 (Statute of the Child and Adolescent), to prohibit the sale, rental, assignment, and making available to children and adolescents of electronic games classified as not recommended for persons under 18 (eighteen) years of age.",
+   "resumo": "PL 6158/2026 proposes prohibiting the sale, rental, assignment, and making available to children and adolescents of electronic games classified as not recommended for persons under 18 years of age. The bill awaits dispatch by the President of the Chamber of Deputies.",
+   "por_que_importa": "Amends the Statute of the Child and Adolescent (Law No. 8,069/1990), and not Law No. 15.211/2025. It addresses game classification, a topic linked to protection against risk content under Art. 6 of the ECA Digital."
   },
-  "trad_hash": "03b482c7e3d3",
+  "trad_hash": "4b12a74c7536",
   "oficial": true
  },
  {
@@ -78,52 +128,43 @@
   "oficial": false
  },
  {
-  "id": "aa2e371d4e54d149",
-  "titulo": "ECA Digital: ANPD aponta lacunas nos relatórios de transparência das plataformas",
-  "url": "https://www.mobiletime.com.br/noticias/17/12/2026/anpd-relatorio-transp/",
-  "veiculo": "Mobile Time",
-  "fonte": "Google News · ECA Digital",
-  "grupo": "nacional",
-  "idioma": "pt",
+  "id": "8c92f451a5ccde9a",
+  "titulo": "FTC Answers 92 Questions About Its Revised Children's Online Privacy Protection Act Rules",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTXo2Z1laZDlWQmo3M1VYUVc2czYxVHVoQlJiWHhscVQ3bmstTHZPNnEycXhvZFBCb2FnWHVWWHhjZUdhSVhPY1JQdkFzVUtFdWk2dHFMZnlZWFhNOGhYd2d6dXM2dUFqWk1zUU1mYWUwX1VMYjBHMElmaGd4Sno1aU8tV196ZTRWejBFX2l1aHV0QmZyYmpSeHBKa0hLTk5iY1RKdGo2ZzNkRHd2QUd2b1dmMWZOeE1kWmRZMzlKdmJvb25NSmZxOHBoMVJtaTQ0LUIxbWdhSnR1S2lDWlloQXFn?oc=5",
+  "veiculo": "Legal 500",
+  "fonte": "EUA · KOSA / COPPA",
+  "grupo": "internacional",
+  "idioma": "en",
   "trecho": "",
-  "publicado_em": "2026-12-18T02:02:52+00:00",
-  "dominio": "mobiletime.com.br",
-  "coletado_em": "2026-12-18T12:11:17.639831+00:00",
+  "publicado_em": "2026-12-17T16:00:14+00:00",
+  "dominio": "legal500.com",
+  "coletado_em": "2026-12-18T16:17:18.465656+00:00",
   "ia": {
-   "relevancia": 5,
-   "categoria": "regulamentacao",
-   "jurisdicao": "brasil",
+   "relevancia": 2,
+   "categoria": "debate_publico",
+   "jurisdicao": "estados_unidos",
    "temas": [
-    "governanca_autoridade",
     "dados_pessoais_criancas",
-    "conteudo_nocivo_moderacao"
+    "outro"
    ],
-   "resumo": "A ANPD apresentou seu primeiro Relatório de Transparência do ECA Digital, com análise de 19 documentos de plataformas no primeiro ciclo de vigência da lei, sem avaliação de conformidade.",
-   "por_que_importa": "Define o formato de comparação dos relatórios semestrais previstos no artigo 31 e aponta falta de padronização nas métricas de denúncias e aferição de idade.",
+   "resumo": "A FTC respondeu a 92 perguntas sobre as regras revisadas da Lei de Proteção à Privacidade Online das Crianças (COPPA), segundo o Legal 500.",
+   "por_que_importa": "",
    "entidades": [
-    "ANPD",
-    "Meta",
-    "TikTok",
-    "Discord",
-    "Kwai",
-    "Roblox",
-    "Pinterest",
-    "Google/YouTube"
+    "FTC",
+    "COPPA"
    ],
    "norma": "eca_digital",
-   "modelo": "claude-haiku-5-5"
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DTWwyazE1UnRvX3RlT0lTaURPZENaT1pRM0xUYmdteTg1MXdwZTRZR21nRUZaQzlqU3FackNadFRKVmJwWE9KY3V4WklFMTE0ZzlSQVlvRTU2WTViOG9IbDFvTDUwdElPc0JMdE1TaEdsRnhOZlFrdUhBeXQ?oc=5",
-  "leitura": {
-   "status": "ok",
-   "em": "2026-12-18T12:14:31.356776+00:00"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "en": {
-   "titulo": "ECA Digital: ANPD points to gaps in platform transparency reports",
-   "resumo": "The ANPD presented its first Transparency Report on the ECA Digital, analyzing 19 platform documents in the law's first cycle in force, without a compliance assessment.",
-   "por_que_importa": "Defines the comparison format for the semiannual reports provided for in Article 31 and points to a lack of standardization in the metrics for complaints and age verification."
+   "titulo": "FTC Answers 92 Questions About Its Revised Children's Online Privacy Protection Act Rules",
+   "resumo": "The FTC responded to 92 questions about the revised rules of the Children's Online Privacy Protection Act (COPPA), according to Legal 500."
   },
-  "trad_hash": "f560de0eb07b",
+  "pt": {
+   "titulo": "FTC responde 92 perguntas sobre suas regras revisadas da Lei de Proteção da Privacidade Online de Crianças (Children's Online Privacy Protection Act)"
+  },
+  "trad_hash": "f06ea2feb095",
   "oficial": false
  },
  {
@@ -190,22 +231,23 @@
     "publicidade_perfilamento"
    ],
    "resumo": "A FTC dos EUA finalizou emendas à COPPA Rule, anunciadas em 16 de janeiro de 2025, exigindo consentimento verificável separado para compartilhamento com terceiros para publicidade direcionada e limites de retenção de dados.",
-   "por_que_importa": "Referência comparada sobre consentimento parental e retenção de dados de crianças, útil para pensar obrigações semelhantes no ECA Digital.",
+   "por_que_importa": "Caso estrangeiro sobre proteção de dados de crianças. No Brasil, o tema aparece no art. 25 da Lei nº 15.211/2025 (regras documentadas para tratamento de dados) e no art. 14 da LGPD.",
    "entidades": [
     "Federal Trade Commission",
     "COPPA Rule"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "en": {
    "titulo": "FTC Finalizes Changes To The Children's Online Privacy Protection Rule",
-   "resumo": "The U.S. FTC has finalized amendments to the COPPA Rule, announced on January 16, 2025, requiring separate verifiable consent for sharing with third parties for targeted advertising and setting limits on data retention.",
-   "por_que_importa": "A comparative overview of parental consent and the retention of children's data, useful for considering similar obligations under the Digital ECA Digital Act."
+   "resumo": "The US FTC finalized amendments to the COPPA Rule, announced on January 16, 2025, requiring separate verifiable consent for sharing with third parties for targeted advertising and limits on data retention.",
+   "por_que_importa": "Foreign case on children's data protection. In Brazil, the topic appears in Art. 25 of Law No. 15.211/2025 (documented rules for data processing) and Art. 14 of the LGPD."
   },
   "pt": {
-   "titulo": "A FTC finaliza as alterações à Regra de Proteção à Privacidade Online das Crianças"
+   "titulo": "FTC finaliza mudanças na Regra de Proteção da Privacidade Online de Crianças (Children's Online Privacy Protection Rule)"
   },
-  "trad_hash": "fe9b7e17102f",
+  "trad_hash": "fcc4543240ec",
   "url_google": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNjNpUnBydTFiZEdnYXc1Zi1ERHNrYzNoUEJHVzdWcVVadTBEcWZGWFozbVNtR3FuNW5aNUdzOUl4Vk4yUldxc1NpNTJWZXFRSDZyQ3l4cWxHLXpEeUNaTm5HdHh4Y203SkNjZTJ3ZGpJSEd1cEc3Z3BiR0dXRW95R3VoSEcwSktoZjB4Q1FWbE1JSkVrUU5jc1pHRVBfYmFRVEdlR0FPTnBQc1JocUwzT2ZRQml3cXU4eV8tSUVkbThGVGJBTUJUdDhR?oc=5",
   "leitura": {
    "status": "ok",
@@ -267,14 +309,15 @@
     "exploracao_abuso_sexual"
    ],
    "resumo": "A UNICEF desenvolve o CAISSR, critério global para avaliar se chatbots de IA respondem com segurança a crianças, com publicação prevista para junho de 2027.",
-   "por_que_importa": "Define critérios de referência internacional sobre respostas de chatbots a crianças, útil para comparação regulatória no Brasil.",
+   "por_que_importa": "Iniciativa internacional sobre respostas de chatbots de IA a crianças. No Brasil, a IA é tratada pelo PL 2.338/2023, e os riscos de conteúdo pelo art. 6 da Lei nº 15.211/2025.",
    "entidades": [
     "UNICEF",
     "Safe Online",
     "Kaan Cetinturk",
     "Marija Manojlovic"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWnkxY3RDUzFMWE5OVGhZX2c1bENkRG45a0tRd3Z3UkgwX2ZYNGduY0RCRTVGbmY4NWlCMGstZ3ZCb25jTTEwbmx3TmdyYXUwNUh4ZHVlZUZJWnFlTFZwRHFPb1JZekVRS29PODlUZUUzbmI1b2NDNmVOLXIxM3JNRzJHak5pTjBmV3BaakFnNlZ6OXVLQ0xaZmxvUVBQTnU1c293c09YNUZ0Zmp4S1dmbnhfMmhpRGdlVE54ajZhM1ZfUQ?oc=5",
   "leitura": {
@@ -283,13 +326,13 @@
   },
   "en": {
    "titulo": "UNICEF is developing global criteria to evaluate how safely AI chatbots respond to children",
-   "resumo": "UNICEF is developing CAISSR, a global benchmark for assessing whether AI chatbots respond safely to children, with publication scheduled for June 2027.",
-   "por_que_importa": "Sets international benchmark criteria for chatbot responses to children, useful for regulatory comparison in Brazil."
+   "resumo": "UNICEF is developing the CAISSR, a global benchmark to assess whether AI chatbots respond safely to children, with publication expected in June 2027.",
+   "por_que_importa": "International initiative on AI chatbot responses to children. In Brazil, AI is governed by PL 2.338/2023, and content risks by Art. 6 of Law No. 15.211/2025."
   },
   "pt": {
-   "titulo": "O UNICEF está desenvolvendo critérios globais para avaliar o quão seguras são as respostas dos chatbots de IA para crianças"
+   "titulo": "UNICEF está desenvolvendo critérios globais para avaliar o quão seguramente chatbots de IA respondem a crianças"
   },
-  "trad_hash": "b7dae65bc1e9",
+  "trad_hash": "78da67a19972",
   "oficial": true
  },
  {
@@ -305,13 +348,13 @@
   "coletado_em": "2026-12-17T14:41:55.553213+00:00",
   "en": {
    "titulo": "Mexico to regulate violent social media content, require age verification",
-   "resumo": "Mexican President Claudia Sheinbaum signed a decree prohibiting platforms from displaying or recommending violent content to adolescents and requiring age verification and parental controls, with a one-month deadline for compliance.",
-   "por_que_importa": "A recent Latin American decree on age verification and harmful content for adolescents, serving as a point of comparison for Brazil."
+   "resumo": "The President of Mexico, Claudia Sheinbaum, signed a decree prohibiting platforms from displaying or recommending violent content to adolescents and requiring age verification and parental controls, with a one-month deadline for compliance.",
+   "por_que_importa": "Mexican decree on violent content and age verification for adolescents. In Brazil, age verification is addressed in Arts. 9 and 10 of Law No. 15.211/2025, and risk management in Art. 8."
   },
   "pt": {
-   "titulo": "México vai regulamentar conteúdos violentos nas redes sociais e exigir verificação de idade"
+   "titulo": "México vai regular conteúdo violento em redes sociais e exigir verificação de idade"
   },
-  "trad_hash": "6d2d0118b2c5",
+  "trad_hash": "26cbf7a39d9a",
   "ia": {
    "relevancia": 3,
    "categoria": "regulamentacao",
@@ -322,7 +365,7 @@
     "supervisao_parental"
    ],
    "resumo": "A presidente do México, Claudia Sheinbaum, assinou decreto que proíbe plataformas de exibir ou recomendar conteúdo violento a adolescentes e exige verificação de idade e controles parentais, com prazo de um mês para adequação.",
-   "por_que_importa": "Decreto latino-americano recente sobre verificação de idade e conteúdo nocivo para adolescentes, servindo de comparação para o Brasil.",
+   "por_que_importa": "Decreto mexicano sobre conteúdo violento e verificação de idade para adolescentes. No Brasil, a verificação de idade está nos arts. 9 e 10 da Lei nº 15.211/2025, e a gestão de riscos no art. 8.",
    "entidades": [
     "Claudia Sheinbaum",
     "Governo do México",
@@ -330,7 +373,8 @@
     "TikTok",
     "Google"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uQ09UTmlpQzRtd0NVRWNQZ29XUkhOc1FwNkJuRlpTbkpGUW9oV0hHQkdURmc1aVVSNGZRNHUyM25BZnItclBYLW4zcUhHbVdNMG40Ni1ZOEdIaW51eGlIZkhtbTZ0T1FDNkE?oc=5",
   "leitura": {
@@ -351,11 +395,11 @@
   "publicado_em": "2026-12-16T18:11:46+00:00",
   "coletado_em": "2026-12-16T19:55:05.825399+00:00",
   "en": {
-   "titulo": "Bill Requires Authorization for Commercial Content Featuring Minors on the Internet",
-   "resumo": "On December 16, 2026, the Senate Education Committee approved, in the form of a substitute bill, Bill No. 4,594/2025, which requires judicial authorization for commercial digital content involving minors. The bill will now proceed to the CCJ and CDH.",
-   "por_que_importa": "It requires platforms to verify that they have court authorization before allowing the monetization of content featuring children and adolescents, under penalty of immediate removal."
+   "titulo": "Bill requires authorization for commercial content involving minors on the internet",
+   "resumo": "The Senate Education Committee approved on 12/16/2026, in the form of a substitute, PL 4.594/2025, which requires judicial authorization for commercial digital content involving minors. The text proceeds to the CCJ and CDH.",
+   "por_que_importa": "Addresses a bill that conditions commercial content involving minors on judicial authorization. It is close to Art. 22 of Law No. 15.211/2025, which prohibits profiling for advertising directed at children and adolescents."
   },
-  "trad_hash": "ddd1323b0ef9",
+  "trad_hash": "7bd122dcee39",
   "ia": {
    "relevancia": 4,
    "categoria": "legislacao",
@@ -365,7 +409,7 @@
     "outro"
    ],
    "resumo": "A Comissão de Educação do Senado aprovou em 16/12/2026, na forma de substitutivo, o PL 4.594/2025, que exige autorização judicial para conteúdos digitais comerciais com menores. O texto segue para CCJ e CDH.",
-   "por_que_importa": "Obriga plataformas a verificar autorização judicial antes de permitir monetização de conteúdos com crianças e adolescentes, sob pena de retirada imediata.",
+   "por_que_importa": "Trata de projeto que condiciona conteúdos comerciais com menores à autorização judicial. Aproxima-se do art. 22 da Lei nº 15.211/2025, que proíbe perfilamento para publicidade dirigida a crianças e adolescentes.",
    "entidades": [
     "Comissão de Educação do Senado",
     "Jorge Kajuru",
@@ -374,7 +418,8 @@
     "Estatuto da Criança e do Adolescente",
     "Comissão de Direitos Humanos do Senado"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZFhnTV82dFRRMDF6d2JXVUdjTzYxdVJ5anVBODBzUnVXUXVLcWZLNV81Q0JpLUItam9qWDQtQ0gxcXJJbFp5ZjY0MlpYZGJTUHRHUlU1aTkwel9HQlNtaFlvUWxST3YyZkdjY21VYmYzOElJeWN5UFM1OUhoZno1SS0zZ3NtZzNoVEd4NkFubnRzQUVLQVVZQVFXZHR2bGtnR3JQVzlDMnRLYUlnR01wcjhMc1p0SlBJQV9RTl9yTVFSbWp6TVV5eGthOWk?oc=5",
   "leitura": {
@@ -429,11 +474,11 @@
   "publicado_em": "2026-12-16T17:24:00+00:00",
   "coletado_em": "2026-12-16T19:55:05.825399+00:00",
   "en": {
-   "titulo": "Commission Approves Bill Banning Minors from Appearing in Lottery and Gambling Advertisements",
-   "resumo": "The Chamber of Deputies’ CCJ approved Bill 3724/24, which prohibits the use of minors in advertisements for lotteries, games of chance, and products prohibited to them, in any medium, including digital media. Fines range from R$ 3,000 to R$ 10,000.",
-   "por_que_importa": "If approved, it will add a rule to the ECA regarding advertising to minors that covers digital platforms and child influencers."
+   "titulo": "Committee approves bill prohibiting minors from taking part in lottery and gambling advertisements",
+   "resumo": "The Chamber of Deputies' Constitution and Justice Committee (CCJ) approved PL 3724/24, which prohibits minors from appearing in advertising for lotteries, gambling, and products prohibited to them, in any medium, including digital. Fines of R$ 3,000 to R$ 10,000.",
+   "por_que_importa": "Addresses advertising of betting and gambling involving minors, a topic covered by Art. 6 of Law No. 15.211/2025. Law No. 14.790/2023 regulates fixed-odds betting."
   },
-  "trad_hash": "a7b26ac051d9",
+  "trad_hash": "d28ccda377c3",
   "ia": {
    "relevancia": 4,
    "categoria": "legislacao",
@@ -442,7 +487,7 @@
     "publicidade_perfilamento"
    ],
    "resumo": "A CCJ da Câmara dos Deputados aprovou o PL 3724/24, que proíbe menores de idade em publicidade de loterias, jogos de azar e produtos proibidos a eles, em qualquer meio, inclusive digital. Multas de R$ 3 mil a R$ 10 mil.",
-   "por_que_importa": "Se aprovado, acrescenta ao ECA regra de publicidade com menores que alcança plataformas digitais e influenciadores mirins.",
+   "por_que_importa": "Trata de publicidade de apostas e jogos de azar com menores, tema previsto no art. 6 da Lei nº 15.211/2025. A Lei nº 14.790/2023 regula as apostas de quota fixa.",
    "entidades": [
     "Comissão de Constituição e Justiça (CCJ)",
     "Câmara dos Deputados",
@@ -451,7 +496,8 @@
     "Sâmia Bomfim",
     "Estatuto da Criança e do Adolescente"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeWN5MWdGYmdoN3RYbTU3azZTUTVQTG52dWkzWGk5RjVoQlBGdEpTRkxhY1oxYi1GU1A4NzZqTzZBVnBpUXdVOUpuQXdDQmkzUTN5TzNqa2l3TG9JUU0xQzd2TGZJTEpNTTQ5WWZzS1FFR3A0MmhrVmR5dlY1N1JvS2N1b3hOcG83M19sTjRpZ3dwS1FGY1R6ZnFsa3k4SGxoTFYzamdId19tUVlzNG9rUzdiZ2pfNkdjWFEyLW5tYWVISjdRclZXbFp4UUU4bUZwTHlFMXN3?oc=5",
   "leitura": {
@@ -504,11 +550,11 @@
   "publicado_em": "2026-12-16T15:32:32+00:00",
   "coletado_em": "2026-12-16T19:55:05.825399+00:00",
   "en": {
-   "titulo": "ANPD Requires Transparency Reports from Platforms with More Than 5 Million Users",
-   "resumo": "The ANPD, through Decision CD/ANPD No. 226/2026, requires annual transparency and risk management reports from platforms with more than 5 million monthly active users. The first report is due on March 1, 2027.",
-   "por_que_importa": "It establishes deadlines and content requirements for transparency reports under the Marco Civil and the ECA Digital, with an additional month for the first half of 2026."
+   "titulo": "ANPD requires transparency reports from platforms with more than 5 million users",
+   "resumo": "ANPD, through Decision Order CD/ANPD No. 226/2026, requires annual transparency and risk management reports from platforms with more than 5 million monthly active users. The first report is due March 1, 2027.",
+   "por_que_importa": "Relates to Art. 31 of Law No. 15.211/2025, which provides for semiannual transparency reports. It follows the reporting deadline set by ANPD on 08/11/2026."
   },
-  "trad_hash": "c200a297bcdb",
+  "trad_hash": "6149e3f068a5",
   "ia": {
    "relevancia": 5,
    "categoria": "regulamentacao",
@@ -518,7 +564,7 @@
     "conteudo_nocivo_moderacao"
    ],
    "resumo": "A ANPD, pelo Despacho Decisório CD/ANPD nº 226/2026, exige relatórios anuais de transparência e gestão de riscos de plataformas com mais de 5 milhões de usuários ativos mensais. O primeiro relatório vence em 1º de março de 2027.",
-   "por_que_importa": "Define prazos e conteúdo dos relatórios de transparência do Marco Civil e do ECA Digital, com um mês adicional para o semestre de 2026.",
+   "por_que_importa": "Relaciona-se ao art. 31 da Lei nº 15.211/2025, que prevê relatórios semestrais de transparência. Dá sequência ao prazo de relatórios fixado pela ANPD em 11/08/2026.",
    "entidades": [
     "ANPD",
     "Despacho Decisório CD/ANPD nº 226/2026",
@@ -527,7 +573,8 @@
     "YouTube",
     "TikTok"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZF9IVDhOczNNYldtUi12cThTZmxRVXhtX0ZvczMxallOTUVsTmwzR3VnbzAxZDVRNV9EdGdmM3dzbGVGdGx4SzJNNVc3b2NDdGhZSDJ4Q1EzVDM5WFRGdEZRWHZHUGZpRWdoVkZGMjEzektIN0xFOVhNYm05Y2dYNkUtUUxlWElrNnZEUS1qZ1B0OGtZYTRXZU5uRkJrb3p0VmlMM0ZiOG5vRVdwMGdZVlpWRUQ?oc=5",
   "leitura": {
@@ -566,81 +613,6 @@
    "modelo": "claude-haiku-5-5"
   },
   "oficial": false
- },
- {
-  "id": "f6495e0593558181",
-  "titulo": "Comissão externa aprova recomendações para combater violência sexual contra crianças e adolescentes",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeUdjbng1a2VpYWJjajJ4cFlublRFR3lRaTV1aHhjVDdLM1RIdm9QVW50R0RyNWFvLW84TU1XeTVQempyQlFxZGFRMEowNEY3N1o4SlZ3NFFzZlpkNGlyZEwxWFhaaDAwNWd5NkhncklqbkptQVNrOG80LWRmNV9VcktoTm9MVERTX3k4SEZsbVpfajVyd2pYM21tcHR5c2N1X28xU2wtVk9adjNZbFRodDA4VFRtY0U1X3JIazAxM3l2SC0xVGhBb0U3QlluVjdIeWxNWWZPVlFqTmJfOVR6Zzh1elpONEE?oc=5",
-  "veiculo": "Portal da Câmara dos Deputados",
-  "fonte": "Agência Câmara",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-16T14:11:00+00:00",
-  "coletado_em": "2026-12-17T14:41:55.553213+00:00",
-  "en": {
-   "titulo": "External Commission Approves Recommendations to Combat Sexual Violence Against Children and Adolescents"
-  },
-  "trad_hash": "30d0df518056",
-  "ia": {
-   "relevancia": 1,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "exploracao_abuso_sexual"
-   ],
-   "resumo": "Comissão externa da Câmara aprovou recomendações para combater a violência sexual contra crianças e adolescentes. O título não indica dimensão digital nem efeitos normativos.",
-   "por_que_importa": "",
-   "entidades": [
-    "Comissão Externa da Câmara dos Deputados"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
-  "id": "e9a59ffdbf601666",
-  "titulo": "ANPD publica orientações sobre relatórios de transparência do MCI e atualiza cronograma dos relatórios do ECA Digital",
-  "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-orientacoes-sobre-relatorios-de-transparencia-do-mci-e-atualiza-cronograma-dos-relatorios-do-eca-digital",
-  "veiculo": "www.gov.br",
-  "fonte": "Google News · ECA Digital",
-  "grupo": "nacional",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-16T13:30:00+00:00",
-  "coletado_em": "2026-12-16T19:55:05.825399+00:00",
-  "en": {
-   "titulo": "ANPD Publishes Guidelines on MCI Transparency Reports and Updates the Schedule for ECA Digital Reports",
-   "resumo": "The ANPD published Decision Order CD/ANPD No. 226/2026, which provides guidance on MCI transparency reports, and updated the schedule for ECA Digital’s semiannual reports, with deadlines of September 1 and March 1. It also launched a webpage analyzing the 19 reports already submitted by the platforms.",
-   "por_que_importa": "It sets new deadlines for the publication of ECA Digital reports (September 1 and March 1) and provides guidance to platforms on the expected content."
-  },
-  "trad_hash": "59959df3f6a7",
-  "ia": {
-   "relevancia": 5,
-   "categoria": "regulamentacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "governanca_autoridade",
-    "outro"
-   ],
-   "resumo": "A ANPD publicou o Despacho Decisório CD/ANPD nº 226/2026 com orientações sobre relatórios de transparência do MCI e atualizou o cronograma dos relatórios semestrais do ECA Digital, com prazos de 1º de setembro e 1º de março. Também lançou página com análise dos 19 relatórios já enviados pelas plataformas.",
-   "por_que_importa": "Fixa novos prazos de publicação dos relatórios do ECA Digital (1º de setembro e 1º de março) e orienta plataformas sobre conteúdo esperado.",
-   "entidades": [
-    "ANPD",
-    "Despacho Decisório CD/ANPD nº 226/2026",
-    "ECA Digital",
-    "Marco Civil da Internet",
-    "Decreto nº 12.975/2026",
-    "Iagê Miola"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRnd1OGtXS1BReTQ0YWZoQkd4OXVyTTZud1o2aUw4UDBWdWpfcmtTU3FsM3lUZEo2QVlFNm1zSGhOeWxSbEM2UjFwX2RMZ2pUOWVCWnl6SlZLWFlJRmNqM1c1UnQtSlBlNy1FU25uM3V6QTM4Q1VoVDhId2xGRi1fbEZkb1lzdm91QmJPMzljbXlkNlUzYlFnR0VQVm5GUUNIbUI2eUdyT0VPSEZibXBqMkZlbklFRnNaakpMLTlnWEJ0NU9Vd19HbzhOUTR1T3R4dHdjaG43a3prS1hhb1ZWdDdvX2tMZlN0NGplcml3dUNfUEd0M203Rg?oc=5",
-  "leitura": {
-   "status": "ok",
-   "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": true
  },
  {
   "id": "c909e1de109849cb",
@@ -791,41 +763,6 @@
   "oficial": false
  },
  {
-  "id": "27da98857446f369",
-  "titulo": "ONU alerta para 10 riscos da inteligência artificial à segurança de crianças",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45YTVxUWFZc3JscDlRTVAzbGIxcVppN1VsVUtBR1dydEZoanVkUFVaZ2VDQ3hFcjdSX2Y2cjV2UTAwbC1tNW5qV0QzdzA2LXg1M013NHlIT09xZ0QwVUlMTHBObF9NanZIb05Wc0I0VDc0Zw?oc=5",
-  "veiculo": "ISTOÉ Independente",
-  "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
-  "grupo": "nacional",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-15T14:23:14+00:00",
-  "dominio": "istoe.com.br",
-  "coletado_em": "2026-12-18T12:11:17.639831+00:00",
-  "ia": {
-   "relevancia": 2,
-   "categoria": "debate_publico",
-   "jurisdicao": "global_multilateral",
-   "temas": [
-    "inteligencia_artificial"
-   ],
-   "resumo": "A ONU publicou alerta sobre dez riscos da inteligência artificial à segurança de crianças, noticiado pela ISTOÉ.",
-   "por_que_importa": "",
-   "entidades": [
-    "ONU",
-    "ISTOÉ"
-   ],
-   "norma": "pl_ia",
-   "modelo": "claude-haiku-5-5"
-  },
-  "en": {
-   "titulo": "UN warns of 10 risks of artificial intelligence to children's safety",
-   "resumo": "The UN published a warning about ten risks of artificial intelligence to children's safety, as reported by ISTOÉ."
-  },
-  "trad_hash": "d690593a76bb",
-  "oficial": false
- },
- {
   "id": "41068cb2baa0d033",
   "titulo": "Flávia Morais (MDB/GO) - Saúde mental de crianças e jovens",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGJtLXMyTkVkZVdRXzBVSHVuYk0tQU9SUV9zVG05WXFoX0dnSzlob3BzRV83akF6Q0tTT1RSMDdKX2F1czV6YUV4VmQ3UEhYNmdZY2xES0kyTjBoZ3VDQndubzJ5N3k3R3hHaGpPSzlTWEFDUUp4bmxaVmRvbVptaUNjd3V3OXU1ekdPZUc5NEg1QXJuR3NZZG5hQzVmdnRGcW5VWHljWQ?oc=5",
@@ -939,10 +876,10 @@
   "coletado_em": "2026-12-16T04:44:42.952386+00:00",
   "en": {
    "titulo": "AMENDMENT No. (to PL 2628/2022) JUSTIFICATION",
-   "resumo": "An amendment submitted to Bill No. PL 2.628/2022—the bill that gave rise to the ECA Digital—with a justification published by the Federal Senate. The specific content of the amendment is not included in the title.",
-   "por_que_importa": "Amendments to the bill could change the obligations and oversight structure of the ECA Digital in the final text."
+   "resumo": "Amendment submitted to PL 2.628/2022, the bill that gave rise to the ECA Digital, with justification published by the Federal Senate. The specific content of the amendment is not stated in the title.",
+   "por_que_importa": "Amendment to PL 2.628/2022, the bill that gave rise to Law No. 15.211/2025. The Senate approved the final version on 08/27/2025, and the law was signed on 09/17/2025."
   },
-  "trad_hash": "35cf1e62661f",
+  "trad_hash": "343af6466ad2",
   "ia": {
    "relevancia": 4,
    "categoria": "legislacao",
@@ -952,12 +889,13 @@
     "outro"
    ],
    "resumo": "Emenda apresentada ao PL 2.628/2022, projeto que originou o ECA Digital, com justificação publicada pelo Senado Federal. O conteúdo específico da emenda não consta no título.",
-   "por_que_importa": "Emendas ao PL podem alterar obrigações e a estrutura de fiscalização do ECA Digital no texto final.",
+   "por_que_importa": "Emenda ao PL 2.628/2022, projeto que originou a Lei nº 15.211/2025. O Senado aprovou a versão final em 27/08/2025, e a lei foi sancionada em 17/09/2025.",
    "entidades": [
     "Senado Federal",
     "PL 2.628/2022"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSUYzeVlrWHY1MUV3bFZmQVp3bVhpZkpreTAtbGxtVmExdGZyRm91blJjNjY3MzMyMWFTRF9FMGFtZzB4bDc4Z2QxejJSa2lxdnNyZU5MNjZ4dHVvbHZXQUk5WkF4Ym5PcGZXdG56YW85XzFTMVZ4OWdpTmt0RGtaWFVXa0oyQUVXcG45bkR3bE9SOVZOSklZeVVmV3hMYWwydkE?oc=5",
   "leitura": {
@@ -978,11 +916,11 @@
   "publicado_em": "2026-12-12T16:01:56+00:00",
   "coletado_em": "2026-12-13T01:59:46.844923+00:00",
   "en": {
-   "titulo": "ECA Digital: Which companies must comply with the new law?",
-   "resumo": "On October 28, 2026, the ANPD published a guidance document on which companies are subject to the ECA Digital (Lei nº 15.211/2025), including general-purpose services likely to be accessed by minors.",
-   "por_que_importa": "It defines the criteria for probable access and expands the scope of the Digital ECA Digital to general-use services, with fines of up to R$ 50 million per violation."
+   "titulo": "ECA Digital: which companies must comply with the new law?",
+   "resumo": "On October 28, 2026, ANPD published an guidance document on which companies are subject to the ECA Digital (Law No. 15.211/2025), including general-use services with probable access by minors.",
+   "por_que_importa": "Addresses which companies are subject to the ECA Digital, the subject of Art. 1 of Law No. 15.211/2025. The guidance published by ANPD on 11/27/2026 defines the same scope."
   },
-  "trad_hash": "7b947d95fd76",
+  "trad_hash": "caa4d61c4d98",
   "ia": {
    "relevancia": 5,
    "categoria": "regulamentacao",
@@ -993,14 +931,15 @@
     "design_viciante"
    ],
    "resumo": "A ANPD publicou em 28 de outubro de 2026 guia orientativo sobre quais empresas estão sujeitas ao ECA Digital (Lei nº 15.211/2025), incluindo serviços de uso geral com acesso provável por menores.",
-   "por_que_importa": "Define o critério de acesso provável e amplia o alcance do ECA Digital a serviços de uso geral, com multas de até R$ 50 milhões por infração.",
+   "por_que_importa": "Trata de quais empresas estão sujeitas ao ECA Digital, tema do art. 1 da Lei nº 15.211/2025. O guia publicado pela ANPD em 27/11/2026 delimita o mesmo escopo.",
    "entidades": [
     "ANPD",
     "ECA Digital",
     "Lei nº 15.211/2025",
     "LGPD"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS0w2ZHRFb2tfbnk2UnlpS1ZHdmhYdXZWQ3hKd2ItMmt1Z2wxZEhHUm1RNENkRTNRMzM1RXA1OVlScVE1bjBEQmdqTndVRnJ0dmNETkRSekVJemZZUy1abFlOZ084WFhSekc5YlA3aTBIakk1cmprRVdjY0dzaFhaMEloLXNLa2FNYVlRczFpMEtGY21kcFRLVVpSWTl0OHlrUFBv?oc=5",
   "assinatura": true,
@@ -1056,11 +995,11 @@
   "publicado_em": "2026-12-11T17:07:00+00:00",
   "coletado_em": "2026-12-12T03:21:48.711934+00:00",
   "en": {
-   "titulo": "The ANPD Participates in the Launch of the Three-Year Plan for the National Policy on the Protection of Children and Adolescents in the Digital Environment",
-   "resumo": "The ANPD participated in the launch of the Three-Year Plan for the National Policy on the Protection of Children and Adolescents in the Digital Environment, which was approved by the Intersectoral Committee on December 4, 2026, following a public consultation. The event took place in Brasília during National Human Rights Week.",
-   "por_que_importa": "It defines the areas of focus for the Intersectoral Committee as set forth in Decree 12,880/2026, which guide the work of the ANPD and other agencies."
+   "titulo": "ANPD takes part in the launch of the Three-Year Plan of the National Policy for the Protection of Children and Adolescents in the Digital Environment",
+   "resumo": "ANPD took part in the launch of the Three-Year Plan of the National Policy for the Protection of Children and Adolescents in the Digital Environment, approved by the Intersectoral Committee on December 4, 2026 after public consultation. The event took place in Brasília during the National Week of Human Rights.",
+   "por_que_importa": "Plan linked to the national policy created by Decree No. 12.880/2026, published on 03/18/2026 to regulate Law No. 15.211/2025. It advances the implementation of that policy."
   },
-  "trad_hash": "7d72dac7cb45",
+  "trad_hash": "0d483ce3c67d",
   "ia": {
    "relevancia": 3,
    "categoria": "regulamentacao",
@@ -1071,7 +1010,7 @@
     "governanca_autoridade"
    ],
    "resumo": "A ANPD participou do lançamento do Plano Trienal da Política Nacional de Proteção de Crianças e Adolescentes no Ambiente Digital, aprovado pelo Comitê Intersetorial em 4 de dezembro de 2026 após consulta pública. O ato ocorreu em Brasília na Semana Nacional dos Direitos Humanos.",
-   "por_que_importa": "Define eixos de atuação do Comitê Intersetorial previstos no Decreto 12.880/2026, que orientam a atuação da ANPD e de outros órgãos.",
+   "por_que_importa": "Plano ligado à política nacional criada pelo Decreto nº 12.880/2026, publicado em 18/03/2026 para regulamentar a Lei nº 15.211/2025. Dá sequência à implementação dessa política.",
    "entidades": [
     "ANPD",
     "Ministério dos Direitos Humanos e da Cidadania",
@@ -1080,7 +1019,8 @@
     "Iagê Miola",
     "Conanda"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdWN6TjQ0QzJGQzFrX09PbzgwYmZGM3lXeFNGQ0dvS0FKTk1qTDRDcXc3OFNoUndQenVSX2RmV2Faa25Fd0J1aXN0bmZwVndyc3ZiazZTQXRYZHRsRnJPdm5lczVRSDBDajBrMm5FWGdlRWdvX2hoYjRiYzBmekdNc3J5RURlc1hnUEQzOUI1SEtYVkg3ZVRMSFRYWVFpdnQ4R0FuV3Zjb0d4VkJpM05TWnFwTjhJUVQyREpnM296Qmc2RFZEM2tVN0UySzV0RkRoV0NseElEY0NkYjN3QzQzN0JfRWtJZ2lGNld1SldpOVVGZk9xVEo3OW54OS00Ry12dU8xMw?oc=5",
   "leitura": {
@@ -1261,53 +1201,6 @@
   "oficial": false
  },
  {
-  "id": "ea964c0652b2690c",
-  "titulo": "TikTok first to be fined under Australia's social media age ban",
-  "url": "https://www.1news.co.nz/2026/12/10/tiktok-first-to-be-fined-under-australias-social-media-age-ban/",
-  "veiculo": "1News",
-  "fonte": "Austrália · idade mínima redes",
-  "grupo": "internacional",
-  "idioma": "en",
-  "trecho": "",
-  "publicado_em": "2026-12-10T19:38:25+00:00",
-  "coletado_em": "2026-12-11T03:24:23.248510+00:00",
-  "en": {
-   "titulo": "TikTok first to be fined under Australia's social media age ban",
-   "resumo": "TikTok was fined A$364,000 by eSafety for failing to provide documents requested as part of an investigation into the enforcement of age restrictions for users under 16, one year after the law took effect.",
-   "por_que_importa": "An example from another country of a penalty for failure to comply with reporting requirements regarding the minimum age policy on social media platforms."
-  },
-  "pt": {
-   "titulo": "TikTok é a primeira empresa a ser multada por violação da proibição de uso de redes sociais por menores na Austrália"
-  },
-  "trad_hash": "5db7645e16ba",
-  "ia": {
-   "relevancia": 3,
-   "categoria": "fiscalizacao",
-   "jurisdicao": "australia",
-   "temas": [
-    "idade_minima_redes_sociais",
-    "governanca_autoridade"
-   ],
-   "resumo": "O TikTok foi multado em A$364.000 pela eSafety por não fornecer documentos solicitados em investigação sobre a verificação da restrição de idade para menores de 16 anos, um ano após a lei entrar em vigor.",
-   "por_que_importa": "Exemplo estrangeiro de sanção por descumprimento de requisitos de informação em regime de idade mínima nas redes.",
-   "entidades": [
-    "eSafety",
-    "TikTok",
-    "Meta",
-    "Julie Inman Grant",
-    "Anthony Albanese",
-    "Anika Wells"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbU1UM1UxbUN1ZWQ5ck55cW1yd000UFpneEotRS1qcXlQT0JRX3NmbUU2cHdjaEN2Mmd0S0ZicGxRcExhNjJDa1hrZzl5MmQ1TEt5LURYcHdNdFNkZGwtTWY3TXFaRXZJLXg0VlVQbnJuM2xObzhHSFR5YkRHWWdTbHhpUnl4Y0FqakZyNjVscE1GdFFKSThkTVRla216NkU?oc=5",
-  "leitura": {
-   "status": "ok",
-   "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": false
- },
- {
   "id": "3d3d133955082b10",
   "titulo": "Brasil lança diálogo global sobre segurança de crianças e adolescentes e confiança digital",
   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdEpqUXJhaXQtc3JjTllUNTM3dElsbkhQWlhIdGJFQ2xKbTFGWmZmM21kSmtfekVJUGw5akhFRmp0Z3Awa2tDa2VXSmRYLTJsM2tDSEhWYmNtbzZSS2N0QS1mOThpbElOYXZYNUR6bUl1OWR1M292dnJILTBrRWkwSV9MSTdfTnA0eGhSOUdlUmVHR3pIUFB0UlozUlY2ZEZ6N09NZ0JDdmZWbXdzdkhaaVJibFhHOEZMaTFOMGJyQWJqN3lXWnk1UURXRjdDUEFpMjJKTXNzb2pVZEFUUXlJaTRBcTU?oc=5",
@@ -1384,11 +1277,11 @@
   "publicado_em": "2026-12-10T13:22:00+00:00",
   "coletado_em": "2026-12-11T03:24:23.248510+00:00",
   "en": {
-   "titulo": "ANPD Publishes Call for Proposals to Select a Partner Institution for the Digital Games Regulatory Sandbox",
-   "resumo": "ANPD, in partnership with UNDP, has issued a call for proposals to select a partner institution for the second edition of the Regulatory Sandbox on digital games and children. Proposals are due by January 18; funding of R$750,000 is available, and results are expected on February 26, 2027.",
-   "por_que_importa": "ANPD Sandbox on safeguards in digital games, with guidance on supplementary guidelines and standards under the ECA Digital."
+   "titulo": "ANPD publishes notice for selecting a partner institution for the Regulatory Sandbox on digital games",
+   "resumo": "ANPD, together with UNDP, published a notice to select a partner institution for the 2nd edition of the Regulatory Sandbox on digital games and children. Proposals are accepted until January 18, with funding of R$ 750 thousand and results expected on February 26, 2027.",
+   "por_que_importa": "Follows the Safety by Design Guide of 12/07/2026, which addresses dark patterns in games. The notice relies on the game safeguards in Art. 21 of the ECA Digital."
   },
-  "trad_hash": "80dae9391d91",
+  "trad_hash": "2b6e1a83ddae",
   "ia": {
    "relevancia": 5,
    "categoria": "regulamentacao",
@@ -1399,7 +1292,7 @@
     "governanca_autoridade"
    ],
    "resumo": "A ANPD, com o PNUD, publicou edital para selecionar instituição parceira da 2ª edição do Sandbox Regulatório sobre jogos digitais e crianças. Propostas até 18 de janeiro, com apoio de R$ 750 mil e resultado previsto para 26 de fevereiro de 2027.",
-   "por_que_importa": "Sandbox da ANPD sobre salvaguardas em jogos digitais, com subsídio para orientações e normas complementares do ECA Digital.",
+   "por_que_importa": "Dá sequência ao Guia de Segurança por Design de 07/12/2026, que trata de padrões obscuros em jogos. O edital se apoia nas salvaguardas de jogos do art. 21 do ECA Digital.",
    "entidades": [
     "ANPD",
     "PNUD",
@@ -1407,7 +1300,8 @@
     "CIAAM/USP",
     "ECA Digital"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM0s4UTRfUUx5TW5UcVVvdllPdkd1eWQ4QXktbUZlMmNCSkxHa085YVBKeTA2VWk1WmxSNkJWbzhCOVp3OU1KSHFLd2FiNDdJbXFKU3VfTVJxTGJZdXRLaUR2OXNCbFR5dGZNTDdWRmlwZnkyT3dPa25LN01RdXBCc2NJZ1pIakVERjc0?oc=5",
   "leitura": {
@@ -1452,39 +1346,6 @@
   "oficial": false
  },
  {
-  "id": "f9481622b50eaaec",
-  "titulo": "Cancelado debate sobre cumprimento das regras do ECA Digital pelas plataformas",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeG9QSENNWXlvTk55WWI1Z3QxOC14eDVGMjdmcmNuZWtiTHJQM0g1RXhZd05YS2dNLTJES0xFNUtnVk95YXA2MHJjRFRhYm9YMU12aG1UYU5WekluZGJWeC1DYUM4OFEyYzl5UndldXFXbldoWk9xN2dsU0haaE00cWY4N0FlVVVwY01fNTludE1iLVRnZDdUVVJaNGFSQnN1eVJDTFYxMWMzODc1YTN3bkFfSVhoNFhYZW4zSW5n?oc=5",
-  "veiculo": "Portal da Câmara dos Deputados",
-  "fonte": "Google News · ECA Digital",
-  "grupo": "nacional",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-10T11:40:00+00:00",
-  "coletado_em": "2026-12-11T03:24:23.248510+00:00",
-  "en": {
-   "titulo": "Debate on platforms' compliance with ECA Digital rules canceled",
-   "resumo": "A debate in the Chamber of Deputies on platforms' compliance with the rules of the ECA Digital has been canceled. The article does not mention a new date."
-  },
-  "trad_hash": "03d918781c59",
-  "ia": {
-   "relevancia": 2,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "governanca_autoridade"
-   ],
-   "resumo": "Debate na Câmara sobre o cumprimento das regras do ECA Digital pelas plataformas foi cancelado. O trecho não informa nova data.",
-   "por_que_importa": "",
-   "entidades": [
-    "Câmara dos Deputados",
-    "ECA Digital"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
   "id": "93fe425d9c793a08",
   "titulo": "Interim eSafety boss named as Anika Wells weighs shake-up to online regulator",
   "url": "https://www.theaustralian.com.au/business/technology/interim-esafety-boss-named-as-anika-wells-weighs-shakeup-to-online-regulator/news-story/c2ebf1961f982b70aacb6155fabf42ee",
@@ -1497,13 +1358,13 @@
   "coletado_em": "2026-12-11T03:24:23.248510+00:00",
   "en": {
    "titulo": "Interim eSafety boss named as Anika Wells weighs shake-up to online regulator",
-   "resumo": "A news report states that an interim head of eSafety has been appointed while the minister considers restructuring the Australian online regulator. The proposal has not yet been finalized.",
-   "por_que_importa": "Changes in the governance of the Australian regulator may point to models for the institutionalization of online protection authorities."
+   "resumo": "A report states that an acting head of eSafety has been appointed while the minister considers restructuring the Australian online regulator. The proposal has not yet been defined.",
+   "por_que_importa": "Foreign case on the structure of the Australian online regulator. In Brazil, enforcement of the ECA Digital falls to ANPD, under Art. 34."
   },
   "pt": {
-   "titulo": "Nomeado diretor interino da eSafety enquanto Anika Wells avalia uma reestruturação no órgão regulador do setor digital"
+   "titulo": "Chefe interino da eSafety é nomeado enquanto Anika Wells avalia reestruturação do regulador online"
   },
-  "trad_hash": "2e561aad30f1",
+  "trad_hash": "ef769aa073c7",
   "ia": {
    "relevancia": 3,
    "categoria": "debate_publico",
@@ -1513,64 +1374,18 @@
     "idade_minima_redes_sociais"
    ],
    "resumo": "Uma reportagem informa que foi nomeado um chefe interino do eSafety enquanto a ministra avalia reformular o regulador online australiano. A proposta ainda não foi definida.",
-   "por_que_importa": "Mudanças na governança do regulador australiano podem indicar modelos de institucionalização de autoridades de proteção online.",
+   "por_que_importa": "Caso estrangeiro sobre a estrutura do regulador online australiano. No Brasil, a fiscalização do ECA Digital cabe à ANPD, conforme o art. 34.",
    "entidades": [
     "eSafety",
     "Anika Wells"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMXJXX0JBRGl1OWFXUnhzdW05a3R4M2dPRnIyMTQ0VW1Nc0ROY0xKNmdySXQ1N3FLcWpVZ1V1LXBuSlp0d3gzR0tEb21HUmNtQ1RYMF9HbmZnQWVsSUlCTTR4OG9FX2Fyb3EwYkNwLWl4QTQ1c3lfUVFTaTFTbEk3ZjJuWHk4VEliZFEtRzlZZms3RlZBSGUybVFLLTZ6aWg4NWxGNFlodlplWFJFajNNTDNiTHRtLU04bDVSQi0xTm05eV9mcndKb0xzSUw2TlJnNTd2WHBDRTVEamJYMkhHcEZ0MFFXWHJzUC1jSFpvcVg5Qm5zVDhJMXB5ZGl4eEFkZmJj?oc=5",
   "assinatura": true,
   "leitura": {
    "status": "assinatura",
-   "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": false
- },
- {
-  "id": "fec91b0ec821250d",
-  "titulo": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-  "url": "https://www.bbc.com/news/articles/c64gn0jqnp09o",
-  "veiculo": "BBC",
-  "fonte": "Austrália · idade mínima redes",
-  "grupo": "internacional",
-  "idioma": "en",
-  "trecho": "",
-  "publicado_em": "2026-12-10T03:04:24+00:00",
-  "coletado_em": "2026-12-11T03:24:23.248510+00:00",
-  "en": {
-   "titulo": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-   "resumo": "An eSafety report, based on a survey of more than 1,400 children under the age of 16, indicates that the use of banned platforms increased six months after the Australian ban.",
-   "por_que_importa": "It presents data from an evaluation of a minimum-age policy that serves as a reference for the debate on the ban in Brazil."
-  },
-  "pt": {
-   "titulo": "Pesquisa mostra que há mais crianças no Instagram e no TikTok do que antes da proibição das redes sociais na Austrália"
-  },
-  "trad_hash": "ba629de5f320",
-  "ia": {
-   "relevancia": 3,
-   "categoria": "sociedade_civil_academia",
-   "jurisdicao": "outra",
-   "temas": [
-    "idade_minima_redes_sociais",
-    "governanca_autoridade"
-   ],
-   "resumo": "Relatório da eSafety, baseado em pesquisa com mais de 1.400 crianças menores de 16 anos, indica que o uso de plataformas proibidas aumentou seis meses após a proibição australiana.",
-   "por_que_importa": "Traz dados de avaliação de uma política de idade mínima que servem de referência para o debate sobre a proibição no Brasil.",
-   "entidades": [
-    "eSafety",
-    "TikTok",
-    "Instagram",
-    "Anthony Albanese",
-    "Anika Wells",
-    "Julie Inman Grant"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IZTF5T0pWMXNrNGMzSzhtMC15VEd6ZGF1ZUlCUFgwaVA5SnFta1JJcURiaEZGVmZEZ0NZVUVHM3dlWlIwNlhGLW5jYVBpZFU5LVJ2MHM1cHMwRms?oc=5",
-  "leitura": {
-   "status": "ok",
    "em": "2026-12-17T16:05:18.915267+00:00"
   },
   "oficial": false
@@ -1611,49 +1426,6 @@
   "oficial": false
  },
  {
-  "id": "ca3f90123e610b13",
-  "titulo": "eSafety slaps TikTok with $364k fine as new children’s privacy code revealed",
-  "url": "https://www.dailytelegraph.com.au/news/national/let-them-be-kids/tiktok-fined-364000-by-esafety-commissioner-over-australias-under16-social-media-ban/news-story/a0c939e967d26957d81a326f963c3174",
-  "veiculo": "The Daily Telegraph",
-  "fonte": "Austrália · idade mínima redes",
-  "grupo": "internacional",
-  "idioma": "en",
-  "trecho": "",
-  "publicado_em": "2026-12-09T23:40:32+00:00",
-  "coletado_em": "2026-12-10T00:54:18.472333+00:00",
-  "en": {
-   "titulo": "eSafety slaps TikTok with $364k fine as new children’s privacy code revealed",
-   "resumo": "eSafety imposed a fine of $364,000 on TikTok, and the same news report announced a new privacy code for children. The report does not provide details on the content of the code.",
-   "por_que_importa": "It highlights the combination of enforcement and specific rules on children’s privacy, which serves as a model for Brazil in coordination with the ANPD."
-  },
-  "pt": {
-   "titulo": "A eSafety aplica multa de US$ 364 mil ao TikTok, enquanto é divulgado o novo código de privacidade infantil"
-  },
-  "trad_hash": "854c4dfb2b2a",
-  "ia": {
-   "relevancia": 3,
-   "categoria": "fiscalizacao",
-   "jurisdicao": "australia",
-   "temas": [
-    "dados_pessoais_criancas",
-    "idade_minima_redes_sociais"
-   ],
-   "resumo": "A eSafety aplicou multa de US$ 364 mil ao TikTok e, na mesma notícia, foi divulgado um novo código de privacidade infantil. A notícia não detalha o conteúdo do código.",
-   "por_que_importa": "Mostra a combinação de fiscalização e regras específicas de privacidade infantil, referência para o Brasil na articulação com a ANPD.",
-   "entidades": [
-    "eSafety",
-    "TikTok"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMingJBVV95cUxPSXNKVUphNHVuamd3QXNfQ0g5QkxMVEN2NFpEaTdNYmhkaUdieGFMZjJWTnJQWW1uREhoZVcyOU5yVWtQdDdIdDRMN2xXejlEM1oxN241aE42SDJlakQxTXFCdHlnTjlNblp0X1pjLVBBbjF2Si1UMFItcVlpVUFiemd3VmM2X1BrMlViQ2xVaHdTM2dYdTBzd2tYVm1mcjRuSGhJVVhJWS1aYnFZVTNXb2lUTUw1VjFpUzY4eklib3NEaVB6OHUzdWpBNHFnM2pLZWlQQjVPUzNyTzBYTHN4S2ROR3BSejU5YzY0WUx6SmpTak4yTmw2eXlnRERJaWY2RkRKRmdjWm9aMHhSTUpLdWdBdjlOcFlwMGdwTm9R?oc=5",
-  "leitura": {
-   "status": "sem_texto",
-   "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": false
- },
- {
   "id": "641d7b8e86a12d1a",
   "titulo": "Aracaju reforça proteção digital de alunos com medidas do ECA Digital",
   "url": "https://www.aracaju.se.gov.br/noticias/116934/aracaju-reforca-protecao-digital-de-alunos-com-medidas-do-eca-digital",
@@ -1665,11 +1437,11 @@
   "publicado_em": "2026-12-09T21:47:44+00:00",
   "coletado_em": "2026-12-10T00:54:18.472333+00:00",
   "en": {
-   "titulo": "Aracaju Strengthens Digital Protection for Students Through Measures Under the ECA Digital Law",
-   "resumo": "The City of Aracaju announced measures under the ECA Digital initiative to strengthen digital protection for students in the municipal school system. The news report does not provide details on the actions taken.",
-   "por_que_importa": "It showcases the local implementation of the ECA Digital program in schools, which can serve as an example for other municipalities."
+   "titulo": "Aracaju strengthens digital protection of students with ECA Digital measures",
+   "resumo": "The Municipality of Aracaju announced ECA Digital measures to strengthen the digital protection of students in the municipal school system. The news does not detail the actions adopted.",
+   "por_que_importa": "Municipal measure for digital protection of students based on the ECA Digital. Art. 5 sets out the duties of prevention, protection, information, and safety that guide these actions."
   },
-  "trad_hash": "7dfe6b0a2ffe",
+  "trad_hash": "88f3dfb204cf",
   "ia": {
    "relevancia": 3,
    "categoria": "implementacao",
@@ -1679,12 +1451,13 @@
     "governanca_autoridade"
    ],
    "resumo": "A Prefeitura de Aracaju anunciou medidas do ECA Digital para reforçar a proteção digital de alunos da rede municipal. A notícia não detalha as ações adotadas.",
-   "por_que_importa": "Mostra a implementação local do ECA Digital em escolas, que pode servir de exemplo para outros municípios.",
+   "por_que_importa": "Medida municipal de proteção digital de alunos com base no ECA Digital. O art. 5 estabelece os deveres de prevenção, proteção, informação e segurança que orientam essas ações.",
    "entidades": [
     "Prefeitura de Aracaju",
     "ECA Digital"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOazJKMlR6dnB5Y0w2WVE4UUZQYWxuYjBIeS1VOGxKUGpLNlRYOXY1VVNoWDVOaUEtUnVvNUNTdlhOWEZiLTZORVV6Y0V0SlRqYmg2LWQxR1lBVVNrNm1QTEV3Z0VfRl9rQ2lHYTllYkx1dGhTNUdnTUtYc2MxZll2U09TdU5UY2NwOU5uNWN5TGVCNG1kRzJBWkpwLVFwVjJpVEpCTEZxcW8zbklEOHE3VDhpRFRzUQ?oc=5",
   "leitura": {
@@ -1692,49 +1465,6 @@
    "em": "2026-12-17T16:05:18.915267+00:00"
   },
   "oficial": true
- },
- {
-  "id": "7da2a9e152cfdb92",
-  "titulo": "Plataformas digitais têm até março para implantar aferição de idade",
-  "url": "https://telesintese.com.br/plataformas-digitais-tem-ate-marco-para-implantar-afericao-de-idade/",
-  "veiculo": "TeleSíntese",
-  "fonte": "Google News · ECA Digital",
-  "grupo": "nacional",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-09T21:22:46+00:00",
-  "coletado_em": "2026-12-10T00:54:18.472333+00:00",
-  "en": {
-   "titulo": "Digital platforms have until March to implement age verification",
-   "resumo": "The ANPD published the Guidance on Age Verification Mechanisms and extended the deadline for providers to comply to March 17, 2027, with specific enforcement beginning on March 18, pursuant to a resolution by the Board of Directors.",
-   "por_que_importa": "Sets a compliance deadline of March 17, 2027, and the start of age verification inspections on March 18, 2027, for suppliers under the ECA Digital program."
-  },
-  "trad_hash": "00fe834b7b52",
-  "ia": {
-   "relevancia": 5,
-   "categoria": "regulamentacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "verificacao_idade",
-    "governanca_autoridade"
-   ],
-   "resumo": "A ANPD publicou o Guia Orientativo sobre Mecanismos de Aferição de Idade e prorrogou para 17 de março de 2027 o prazo de adequação dos fornecedores, com fiscalização específica a partir de 18 de março, por despacho do Conselho Diretor.",
-   "por_que_importa": "Fixa prazo de adequação até 17/03/2027 e início da fiscalização de aferição de idade em 18/03/2027 para fornecedores sob o ECA Digital.",
-   "entidades": [
-    "ANPD",
-    "ECA Digital",
-    "Miriam Wimmer",
-    "Lucas Borges",
-    "Decreto nº 12.880/2026"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUNhdVFDQ3Vad0lDZTBpcjVudWpQalR0anRNS2hmblZOT05xbzdCcE1UbVBlSV9YSm95RTViSzQyd01yQmtEeTBhYzRYZHo4T3VtamVpQ2VxT2tmZGI0OHJNWEV3dWJabVhXcHF1SDh6RUZ5Mzh6dEpCT19MbFY2SjhjUE8tbkRsa29DNGdScEF3V1lvQnJGRkdPaw?oc=5",
-  "leitura": {
-   "status": "ok",
-   "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": false
  },
  {
   "id": "97938780b3dd026d",
@@ -1748,11 +1478,11 @@
   "publicado_em": "2026-12-09T21:14:04+00:00",
   "coletado_em": "2026-12-10T00:54:18.472333+00:00",
   "en": {
-   "titulo": "ANPD Releases Guide on Age Verification Tools",
-   "resumo": "The ANPD has released a guide on age verification tools. The document provides guidance to platforms on the age verification required by the ECA Digital.",
-   "por_que_importa": "ECA Digital Central Authority Guide providing guidance on how platforms can comply with age verification requirements."
+   "titulo": "ANPD publishes guidance on age assurance tools",
+   "resumo": "ANPD published guidance on age assurance tools. The document guides platforms on the age verification required by the ECA Digital.",
+   "por_que_importa": "Follows ANPD's preliminary guidance of 03/20/2026 on age assurance. Art. 10 of the ECA Digital addresses age assurance mechanisms for age-appropriate experiences."
   },
-  "trad_hash": "9fef6bfb32c6",
+  "trad_hash": "3f04ea901158",
   "ia": {
    "relevancia": 5,
    "categoria": "regulamentacao",
@@ -1762,12 +1492,13 @@
     "governanca_autoridade"
    ],
    "resumo": "A ANPD divulgou guia sobre ferramentas de aferição de idade. O documento orienta plataformas sobre a verificação de idade exigida pelo ECA Digital.",
-   "por_que_importa": "Guia da autoridade central do ECA Digital que orienta a adequação das plataformas à aferição de idade.",
+   "por_que_importa": "Dá sequência às orientações preliminares da ANPD de 20/03/2026 sobre aferição de idade. O art. 10 do ECA Digital trata dos mecanismos de aferição de idade para experiências adequadas à idade.",
    "entidades": [
     "ANPD",
     "ECA Digital"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbFVMNkF4aHNBN2tEUnVrbEM4bmtuLTI2OURNRFZpd2NhbVZUMzB1ODRYR29oT1lIYzF3RXZTS2pVdXR5VzZ4NTRiMjVvN1hEOGJXTDI0a0NDTUZEdzhQT0FJRW1NMUhrZS1JQmQ0OXZLYlUzQmdBcUk0ZUhncVhjdmVBUQ?oc=5",
   "leitura": {
@@ -1829,14 +1560,15 @@
     "exploracao_abuso_sexual"
    ],
    "resumo": "A Comissão da Câmara sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil realiza audiência pública para discutir o impacto da inteligência artificial na violência sexual contra crianças e adolescentes.",
-   "por_que_importa": "",
+   "por_que_importa": "Discussão no Legislativo sobre IA e violência sexual infantojuvenil. O art. 27 do ECA Digital trata da remoção e comunicação às autoridades de conteúdo de exploração e abuso sexual, e o PL 2.338/2023 regula a IA.",
    "entidades": [
     "Câmara dos Deputados",
     "Fernando Rodolfo",
     "Unicef"
    ],
    "norma": "pl_ia",
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYm9tNXcwWlloTXo5RWFtZ3dCbko4MzNMVjNWdTVNUFh5SEp6N0dZOG1qcmFfZWRSZm1UQ29kSHUyQWwyZGFyWDNMYWc5YjJLRWdJR01IMjFOR2t4cHBhY2tOc1hERU5vM3FhUjBhTXlndzFCUDk0QTBuODdOajdRaklnaFVTWU45TlJmR3BxcG43RXpYUmpFQm5OQmtMRlAyVkZVaUI2UmVUM1hjNEdzU05kQ2dCaFdwem9xTnFvbmpRUDdqNzE4QkxtQWc1STgzQ2pnaVZ0b3QzVlR3a0dB?oc=5",
   "leitura": {
@@ -1844,55 +1576,12 @@
    "em": "2026-12-18T12:14:31.356776+00:00"
   },
   "en": {
-   "titulo": "Hearing discusses the impact of artificial intelligence on sexual violence against children and adolescents",
-   "resumo": "The Chamber of Deputies Committee on Prevention and Combating Child and Adolescent Sexual Violence holds a public hearing to discuss the impact of artificial intelligence on sexual violence against children and adolescents."
+   "titulo": "Hearing Discusses the Impact of Artificial Intelligence on Sexual Violence Against Children and Adolescents",
+   "resumo": "The Chamber of Deputies Committee on the Prevention and Combating of Sexual Violence Against Children and Adolescents holds a public hearing to discuss the impact of artificial intelligence on sexual violence against children and adolescents.",
+   "por_que_importa": "Legislative discussion on AI and sexual violence against children and adolescents. Article 27 of the ECA Digital addresses the removal of content depicting sexual exploitation and abuse and its reporting to authorities, and PL 2.338/2023 regulates AI."
   },
-  "trad_hash": "bc123f3afd71",
+  "trad_hash": "229c002f8bdd",
   "oficial": true
- },
- {
-  "id": "e021f04a0f0442e6",
-  "titulo": "ANPD define regras para redes sociais verificarem a idade de seus usuários",
-  "url": "https://olhardigital.com.br/2026/12/09/internet-e-redes-sociais/anpd-define-regras-para-redes-sociais-verificarem-a-idade-de-seus-usuarios/",
-  "veiculo": "Olhar Digital",
-  "fonte": "Google News · Verificação de idade",
-  "grupo": "nacional",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-09T16:05:00+00:00",
-  "coletado_em": "2026-12-10T00:54:18.472333+00:00",
-  "en": {
-   "titulo": "ANPD Sets Rules for Social Media Platforms to Verify the Age of Their Users",
-   "resumo": "On July 9, the ANPD published the Guidance on Age Verification Mechanisms, following 74 submissions during the public comment period. The compliance deadline has been extended to March 17, 2027, and specific enforcement will begin on March 18.",
-   "por_que_importa": "It establishes verification methods, shared responsibilities, and the compliance deadline for platforms to comply with the ECA Digital."
-  },
-  "trad_hash": "9d7a2d6d97be",
-  "ia": {
-   "relevancia": 5,
-   "categoria": "regulamentacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "verificacao_idade",
-    "idade_minima_redes_sociais"
-   ],
-   "resumo": "A ANPD publicou em 9 de julho o Guia Orientativo sobre Mecanismos de Aferição de Idade, após 74 contribuições em tomada de subsídios. O prazo de adaptação foi ampliado até 17 de março de 2027 e a fiscalização específica começa em 18 de março.",
-   "por_que_importa": "Fixa métodos de verificação, responsabilidades compartilhadas e o prazo de adequação para plataformas cumprirem o ECA Digital.",
-   "entidades": [
-    "ANPD",
-    "ECA Digital",
-    "Miriam Wimmer",
-    "Lucas Borges",
-    "Meta",
-    "Microsoft"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY1VfUlJRNFl3WndGTjF5RmJpR09LZkpYYXJOVGwxUkRQSnFiYkVXNE5rS1RZdklSZHIyRTdjN1NXNWpGaUhZN0c3ZlQxZ3REVmZCZGs3dEtXZk1TTzhJSmN6ZFBHYURXVmdsNld0dmdESWg0TDNyTHlLVHdobnh1a0FMOV8tS0laRzFvQjdrMm5LRjlnaGw4U0tSb0FuMW5kWW5EY096MXpBbVhQVUpaWkU5YTR0dl9TYldyZmFaZFlYSEJIMVlfVkNZMFZrQ0swczQyeHln?oc=5",
-  "leitura": {
-   "status": "ok",
-   "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": false
  },
  {
   "id": "55b73bdda55b58c1",
@@ -1959,95 +1648,6 @@
   "oficial": true
  },
  {
-  "id": "acfbe930276ff03b",
-  "titulo": "Australia fines TikTok $240,000 under new social media minimum age law",
-  "url": "https://english.kyodonews.net/articles/-/94044",
-  "veiculo": "Japan Wire by Kyodo News",
-  "fonte": "Austrália · idade mínima redes",
-  "grupo": "internacional",
-  "idioma": "en",
-  "trecho": "",
-  "publicado_em": "2026-12-09T12:46:00+00:00",
-  "coletado_em": "2026-12-11T03:24:23.248510+00:00",
-  "en": {
-   "titulo": "Australia fines TikTok $240,000 under new social media minimum age law",
-   "resumo": "The Australian regulator eSafety has issued TikTok a A$364,000 penalty notice for failing to provide documents in an investigation into the ban on social media for children under 16, giving the company 28 days to pay or request an extension.",
-   "por_que_importa": "Foreign example of a violation notice for failure to comply with the minimum age requirement; useful for comparison with the ANPD's enforcement activities."
-  },
-  "pt": {
-   "titulo": "Austrália multa o TikTok em US$ 240.000 com base na nova lei sobre a idade mínima para uso de redes sociais"
-  },
-  "trad_hash": "ac45d2234a14",
-  "ia": {
-   "relevancia": 3,
-   "categoria": "fiscalizacao",
-   "jurisdicao": "outra",
-   "temas": [
-    "idade_minima_redes_sociais",
-    "governanca_autoridade"
-   ],
-   "resumo": "O regulador australiano eSafety emitiu ao TikTok um aviso de infração de A$364.000 por não fornecer documentos em investigação sobre a proibição de redes sociais para menores de 16 anos, com prazo de 28 dias para pagar ou pedir prorrogação.",
-   "por_que_importa": "Exemplo estrangeiro de notificação de infração por descumprimento de idade mínima; útil para comparação com a fiscalização da ANPD.",
-   "entidades": [
-    "eSafety",
-    "TikTok",
-    "Kyodo News"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HR0Y5ZmZzS0x5YmtjaEx1cmU0YlRFVlBRQ3RCakZLZmdJUk9ONWVPUDVEUmVXeEFLYjNXUFJkMVY2ZEhVaXhaNVNMblNIZ2VOVUhMQmo0RVZqUQ?oc=5",
-  "leitura": {
-   "status": "ok",
-   "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": false
- },
- {
-  "id": "f9ce3f1786a63f13",
-  "titulo": "Agência indica restringir acesso de adultos a redes e apps em caso de dúvida sobre idade",
-  "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/agencia-federal-preve-restringir-acesso-de-adultos-a-internet-em-caso-de-duvida-sobre-idade.shtml",
-  "veiculo": "Folha de S.Paulo",
-  "fonte": "Google News · ECA Digital",
-  "grupo": "nacional",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-09T12:30:00+00:00",
-  "coletado_em": "2026-12-10T00:54:18.472333+00:00",
-  "en": {
-   "titulo": "Agency recommends restricting adult access to networks and apps when there is doubt about age",
-   "resumo": "The ANPD is preparing a definitive guide on age verification, scheduled for release on Wednesday, the 9th, which stipulates that information indicating a younger age takes precedence in the event of a discrepancy. The document allows for facial estimation and recommends digital proof of age.",
-   "por_que_importa": "It establishes criteria for companies to verify age, provides for users to contest such determinations, and stipulates that parental supervision continues until age 18, with enforcement scheduled for 2027."
-  },
-  "trad_hash": "9a661c01f6b5",
-  "ia": {
-   "relevancia": 5,
-   "categoria": "regulamentacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "verificacao_idade",
-    "dados_pessoais_criancas",
-    "supervisao_parental"
-   ],
-   "resumo": "A ANPD prepara guia definitivo de aferição de idade, previsto para lançamento em 9 de quarta-feira, que define que prevalece a informação indicativa de menor idade em caso de divergência. O texto admite estimativa facial e recomenda comprovante digital de idade.",
-   "por_que_importa": "Define critérios para empresas aferirem idade, prevê contestação pelo usuário e fixa que supervisão parental continua até 18 anos, com fiscalização prevista para 2027.",
-   "entidades": [
-    "ANPD",
-    "ECA Digital",
-    "Apple",
-    "Google",
-    "Folha de S.Paulo"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMktQbHpRUG9vVm9NbUZiUmRQUkU5TXdJZUdSYXdrcGZKT1kweWFHbUxSTzFJTkpadHoxQWYyRFk3UWRYLUJiQlZhUWxIaGw5TDZtOEF3RVF3cDlpYjFBQzY4ZGxGNGVrRVNwU1R3RHcyTXNQXzNRaktyY1Z5V0ppdnR2RDladWY1Z0FNOW10c3RsY0daZUttRnZ6ZXBqTmtmcXJhVTZjMjM5NFlHQzNubG5tcVctaUhHYUR4U2R3bGh2aWk0UTFqYm0xRXZ4NUNMUTNIaHpJZ2l5aDFDVGc?oc=5",
-  "assinatura": true,
-  "leitura": {
-   "status": "assinatura",
-   "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": false
- },
- {
   "id": "765b65302bedf5d0",
   "titulo": "Comissão externa debate cumprimento das regras do ECA Digital pelas plataformas",
   "url": "https://www.camara.leg.br/noticias/1327049-comissao-externa-debate-cumprimento-das-regras-do-eca-digital-pelas-plataformas",
@@ -2059,11 +1659,11 @@
   "publicado_em": "2026-12-09T12:27:00+00:00",
   "coletado_em": "2026-12-10T00:54:18.472333+00:00",
   "en": {
-   "titulo": "External Commission Discusses Platforms' Compliance with ECA Digital Rules",
-   "resumo": "The External Affairs Committee of the Chamber of Deputies canceled a public hearing—requested by Deputy Fernando Rodolfo (PRD-PE)—that was to assess the platforms’ compliance with the “ECA Digital.” No new date has been set.",
-   "por_que_importa": "Postpones the legislative discussion on implementation gaps and potential improvements to the \"ECA Digital.\""
+   "titulo": "External committee debates compliance with ECA Digital rules by platforms",
+   "resumo": "The External Committee of the Chamber of Deputies canceled a public hearing that would assess platforms' compliance with the ECA Digital, requested by Deputy Fernando Rodolfo (PRD-PE). No new date has been set.",
+   "por_que_importa": "The canceled hearing would address platforms' compliance with the ECA Digital (Law No. 15.211/2025), in force since March 17, 2026, and enforcement falls to the ANPD (Article 34)."
   },
-  "trad_hash": "b5aaf11539c5",
+  "trad_hash": "d016ba99a03e",
   "ia": {
    "relevancia": 3,
    "categoria": "legislacao",
@@ -2073,13 +1673,14 @@
     "verificacao_idade"
    ],
    "resumo": "A Comissão Externa da Câmara dos Deputados cancelou audiência pública que avaliaria o cumprimento do ECA Digital pelas plataformas, solicitada pelo deputado Fernando Rodolfo (PRD-PE). Não há nova data marcada.",
-   "por_que_importa": "Adia a discussão legislativa sobre lacunas de implementação e eventuais aperfeiçoamentos do ECA Digital.",
+   "por_que_importa": "A audiência cancelada trataria do cumprimento do ECA Digital (Lei nº 15.211/2025) pelas plataformas, em vigor desde 17/03/2026, e a fiscalização cabe à ANPD (art. 34).",
    "entidades": [
     "Câmara dos Deputados",
     "Fernando Rodolfo",
     "ECA Digital"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN1ZwM0E3TDZCbjluWnVJNkRQOTVNVl9lMWlHS0dXcFlwVlBZNlZIbEV2NERidENDMGxoQXdkVzh1aXVUQ19jTkxwYV9mYjBfb3lKZWtkUmdGUnZMM0hQTm9BdFlGNzQzMU5nMGNQXzV1YjNLSTM3eDdkWEozdzFTSnd6emZ3YURXV3BGQ2JYMGVWZGhBU2t3bWZoRllfMkRqV3gzUVBSN2RiYnhjN0h5TTZHVHRHWHJBR3ctVW14Yw?oc=5",
   "leitura": {
@@ -2087,38 +1688,6 @@
    "em": "2026-12-17T16:05:18.915267+00:00"
   },
   "oficial": true
- },
- {
-  "id": "e6d1f3e0dff30906",
-  "titulo": "Efeito GTA 6: deputado cria PL para proibir venda de jogos +18 para menores de idade",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY19sNndWZUNvdkNoaVpUalBoUEhYNlA2cHhKWmgtMDRvaGxNMXNpM3Q1aXU2dU1BMnFqa09LTVpBSGVSVGhhdmVvcUxuN2w2STcwVm03QmM5Z0pHek1KdUtfYmtrNGdSNnV4NFNDd0c5ZWlLbVpJZGw5QlM3bEpkdlJiS0ZHT2RsZ0JJUFpYZlpTMzM3akJ4MXh4ekNBSFl6MnpWbWtZQ3p4SjlySXI1bFRnRnFRVTc2U1Aya1hzVEZ2Z9IBxwFBVV95cUxQYnJObHVnaEY3MUMtSUg3TWpxVUJrS20yMTdfUy1ndXdYRGZVcWtnRm9IeEFKaFgtbHZzUThoVS1QbEppcEk5WFgtVThOSXNOM0NSOTcwdzhucHVkSnVJOWZpeDMyaDZyWEowbTNBdHZ0Qzd5RUNyaC1ZeEluckkzZVZpLVRVT29jOXVoZEpQNlhGd0FsalZRSnluSUo5c0R4bTNOUmwxaEktU096bTBHRTNDS1F3SG1OdEpQa2tjLVY5WUpfYmxV?oc=5",
-  "veiculo": "Estadão",
-  "fonte": "Google News · ECA Digital",
-  "grupo": "nacional",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-09T12:00:00+00:00",
-  "coletado_em": "2026-12-10T00:54:18.472333+00:00",
-  "en": {
-   "titulo": "\"GTA 6\" Effect: Lawmaker Introduces Bill to Ban the Sale of 18+ Games to Minors",
-   "resumo": "A congressman introduced a bill to ban the sale of games rated 18+ to minors, in response to the GTA 6 case, according to the Estadão headline. The excerpt is blank, with no details from the text."
-  },
-  "trad_hash": "26c052d7685c",
-  "ia": {
-   "relevancia": 2,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "jogos_loot_boxes"
-   ],
-   "resumo": "Um deputado criou projeto de lei para proibir a venda de jogos classificados +18 a menores de idade, em reação ao caso GTA 6, segundo o título do Estadão. O trecho está vazio, sem detalhes do texto.",
-   "por_que_importa": "",
-   "entidades": [
-    "Estadão"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": false
  },
  {
   "id": "ac30c4c2644e3233",
@@ -2133,13 +1702,13 @@
   "coletado_em": "2026-12-11T03:24:23.248510+00:00",
   "en": {
    "titulo": "Six Months On: A snapshot of children’s and families’ experiences of social media age restrictions",
-   "resumo": "eSafety published a survey on the experiences of children and families six months after age restrictions were implemented on social media. This section is blank, and the full content has not been made available.",
-   "por_que_importa": "It provides empirical evidence on a minimum age policy already in effect, which serves as a useful reference for Brazil."
+   "resumo": "eSafety published a survey on the experiences of children and families six months after age restrictions on social media. The excerpt is empty, and the full content has not been made available.",
+   "por_que_importa": "The Australian survey addresses age restrictions on social media, a topic linked to Article 10 of Law No. 15.211/2025. The ANPD already published preliminary guidance on age assurance on March 20, 2026."
   },
   "pt": {
-   "titulo": "Seis meses depois: um panorama das experiências de crianças e famílias com as restrições de idade nas redes sociais"
+   "titulo": "Seis meses depois: um retrato das experiências de crianças e famílias com as restrições de idade em redes sociais"
   },
-  "trad_hash": "0de64ad5ebd3",
+  "trad_hash": "6c7006192944",
   "ia": {
    "relevancia": 3,
    "categoria": "sociedade_civil_academia",
@@ -2148,11 +1717,12 @@
     "idade_minima_redes_sociais"
    ],
    "resumo": "A eSafety publicou um levantamento sobre as experiências de crianças e famílias seis meses após as restrições de idade em redes sociais. O trecho está vazio, e o conteúdo completo não foi disponibilizado.",
-   "por_que_importa": "Traz evidências empíricas de uma política de idade mínima já em vigor, úteis como referência para o Brasil.",
+   "por_que_importa": "O levantamento australiano trata de restrições etárias em redes sociais, tema ligado ao art. 10 da Lei nº 15.211/2025. A ANPD já publicou orientações preliminares sobre aferição de idade em 20/03/2026.",
    "entidades": [
     "eSafety Commissioner"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNzlHNXBseld2Q3hhRWU3ZjAySVZDN2FSX2ZPcnljNUUyY1FxTmx5RG1TRkJFbWZXeThYdm04TXZ4M1dZd3VwY1AtTXl0TlBVNHBZRTJuUG9YbjJnQk03OUVfRm01cUQ5TTV1dzRWNG1naV9wamFNN0xEbldjVnZUbXN3dTNUejhLemVfYUtJaTQ5QnFVcEliVjNTemtORlJQ?oc=5",
   "leitura": {
@@ -2174,13 +1744,13 @@
   "coletado_em": "2026-12-10T00:54:18.472333+00:00",
   "en": {
    "titulo": "TikTok issued first failure to comply fine under social media crackdown",
-   "resumo": "Australia's eSafety imposed the maximum fine of A$364,000 on TikTok for failing to provide documents in the investigation into the ban on social media for children under 16. The Children's Online Privacy Code has been registered and will take effect in 12 months.",
-   "por_que_importa": "It shows how the Australian regulator uses its powers to collect documents and impose fines, serving as a model for ECA Digital's oversight in Brazil."
+   "resumo": "Australia's eSafety applied the maximum fine of A$364,000 to TikTok for failure to provide documents in the investigation into the social media ban for users under 16. The Children's Online Privacy Code was registered and takes effect in 12 months.",
+   "por_que_importa": "The Australian fine applies the sanctions model of Article 35 of Law No. 15.211/2025, which provides for warning, fine, suspension, and prohibition of activities, with enforcement by the ANPD (Article 34)."
   },
   "pt": {
-   "titulo": "O TikTok aplicou a primeira multa por descumprimento no âmbito da campanha de repressão às redes sociais"
+   "titulo": "TikTok recebe a primeira multa por descumprimento no âmbito da repressão às redes sociais"
   },
-  "trad_hash": "464459bf7584",
+  "trad_hash": "7dbc3b7fa022",
   "ia": {
    "relevancia": 5,
    "categoria": "fiscalizacao",
@@ -2191,7 +1761,7 @@
     "dados_pessoais_criancas"
    ],
    "resumo": "A eSafety australiana aplicou ao TikTok a multa máxima de A$364.000 por falta de entrega de documentos na investigação sobre a proibição de redes sociais para menores de 16 anos. O Children's Online Privacy Code foi registrado e entra em vigor em 12 meses.",
-   "por_que_importa": "Mostra como o regulador australiano usa poderes de coleta de documentos e multas, referência para a fiscalização do ECA Digital no Brasil.",
+   "por_que_importa": "A multa australiana aplica o modelo de sanções do art. 35 da Lei nº 15.211/2025, que prevê advertência, multa, suspensão e proibição de atividades, com fiscalização a cargo da ANPD (art. 34).",
    "entidades": [
     "eSafety",
     "TikTok",
@@ -2202,150 +1772,12 @@
     "YouTube",
     "Office of the Australian Information Commissioner"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUzQwV3NqdDNpbVdVT2VENjJjUGZzTU5PZnIxY3AwandMTnhwbHhTMUlnbkw2ZWJqYzVBYXBCd3BhSC0yNXNyMWZwQ0hKOFpJZEdaRkZOVkZZSzdBUERxNU9nYjJLRnpndndLRUgyT21FVUdqMXJnQnB6dXNxUXQ3bEM0RmdSTllZMEN2clJrTnlMdnYxODlVNHFhWS14bGxyZnhnLTRKRnZPTzRWV1JScTZR?oc=5",
   "leitura": {
    "status": "ok",
-   "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": false
- },
- {
-  "id": "226fca78e43cbb7d",
-  "titulo": "TikTok fined by Australia’s eSafety regulator over teen social media breaches",
-  "url": "https://www.politico.com/news/2026/12/09/tiktok-fined-by-australias-esafety-regulator-over-teen-social-media-ban-01200911",
-  "veiculo": "Politico",
-  "fonte": "Austrália · idade mínima redes",
-  "grupo": "internacional",
-  "idioma": "en",
-  "trecho": "",
-  "publicado_em": "2026-12-09T11:04:00+00:00",
-  "coletado_em": "2026-12-10T00:54:18.472333+00:00",
-  "en": {
-   "titulo": "TikTok fined by Australia’s eSafety regulator over teen social media breaches",
-   "resumo": "The Australian regulator eSafety fined TikTok for violations related to teenagers on social media. The section is blank, and the amount of the fine is not listed in the item.",
-   "por_que_importa": "It serves as a comparative reference on eSafety's efforts to monitor platforms with regard to minors."
-  },
-  "pt": {
-   "titulo": "TikTok é multado pelo órgão regulador de segurança digital da Austrália por violações relacionadas às redes sociais envolvendo adolescentes"
-  },
-  "trad_hash": "ac1214805868",
-  "ia": {
-   "relevancia": 3,
-   "categoria": "fiscalizacao",
-   "jurisdicao": "australia",
-   "temas": [
-    "idade_minima_redes_sociais",
-    "governanca_autoridade"
-   ],
-   "resumo": "O regulador australiano eSafety multou a TikTok por violações relacionadas a adolescentes nas redes sociais. O trecho está vazio, e o valor da multa não aparece no item.",
-   "por_que_importa": "Serve como referência comparada sobre a atuação do eSafety na fiscalização de plataformas quanto a menores.",
-   "entidades": [
-    "TikTok",
-    "eSafety",
-    "Politico"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUlZsQ3dQbDlRUUY5R2VZTFhoLWxxZkM3NnRyMGVqcmRTck1HLTBzRm9LdzZUSDFxeWdqLUlEME5DWEVlRlRsbVRDUlN2RkhUSnB4TjI0YS1LblNBaHU3aGI2LVJXdnlRTUk1ejJ6NVZpTVhlTktIdjZvNnVOMGFsUWF5d0RZYmRjUktpalhqMHBvTEl6blJrMFdTR2lfUlJGclJhR2pWOFdXRE91bnZhSWswTGZhM1huNWlBM3dn?oc=5",
-  "leitura": {
-   "status": "sem_texto",
-   "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": false
- },
- {
-  "id": "cdabe35123f7f4f4",
-  "titulo": "TikTok cops tiny fine for teen ban breach in Australian first",
-  "url": "https://www.smh.com.au/technology/tiktok-cops-tiny-fine-for-teen-ban-breach-in-australian-first-20261209-p61l72.html",
-  "veiculo": "SMH.com.au",
-  "fonte": "Austrália · idade mínima redes",
-  "grupo": "internacional",
-  "idioma": "en",
-  "trecho": "",
-  "publicado_em": "2026-12-09T11:00:00+00:00",
-  "coletado_em": "2026-12-10T00:54:18.472333+00:00",
-  "en": {
-   "titulo": "TikTok cops tiny fine for teen ban breach in Australian first",
-   "resumo": "eSafety fined TikTok A$364,000 for failing to provide documents regarding its compliance with the ban on users under 16—the first penalty imposed under its new enforcement powers. The Australian High Court has not yet ruled on two challenges to the law.",
-   "por_que_importa": "It shows the range of fines provided for under Australian law and pending legal cases, which are useful for comparison with Brazilian enforcement practices."
-  },
-  "pt": {
-   "titulo": "TikTok recebe multa insignificante por violação da proibição de adolescentes, em um caso inédito na Austrália"
-  },
-  "trad_hash": "a0bcfa920f16",
-  "ia": {
-   "relevancia": 4,
-   "categoria": "fiscalizacao",
-   "jurisdicao": "outra",
-   "temas": [
-    "idade_minima_redes_sociais",
-    "governanca_autoridade"
-   ],
-   "resumo": "A eSafety aplicou ao TikTok multa de A$364.000 por não entregar documentos sobre o cumprimento da proibição a menores de 16 anos, primeira penalidade sob os novos poderes de fiscalização. A Alta Corte australiana ainda não decidiu sobre duas ações contra a lei.",
-   "por_que_importa": "Mostra o alcance das multas previstas na lei australiana e a pendência judicial, úteis para comparar com a fiscalização brasileira.",
-   "entidades": [
-    "eSafety",
-    "TikTok",
-    "Julie Inman Grant",
-    "Anika Wells",
-    "High Court",
-    "Reddit",
-    "Meta",
-    "Snapchat",
-    "YouTube"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVTVrWkYxaTI5QmxmaEM1OGtEN1Nka25zam8wZjJIQzZQS284eGFxejdQVjM5WF9GTUlTTDlSaU9VSkNwODZRand3NF9vZDdndzd5SGdTdmRpcXVJaXdHdlItRkJ3a24ybG1MSW1sc05pWFZTRlBJYjhKTDVOUWdOeV92Q25GdldpZWx3S1VJSjV6blBMenR4QVdoS2k2Q29TVDFNNnBfVVlIVU5tbzEzdHMyQ0xIcGs?oc=5",
-  "leitura": {
-   "status": "ok",
-   "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": false
- },
- {
-  "id": "90cfc4506b934c25",
-  "titulo": "ESafety takes on TikTok as teen social media ban ticks over one year",
-  "url": "https://www.afr.com/technology/esafety-takes-on-tiktok-as-teen-social-media-ban-ticks-over-one-year-20261209-p61l75",
-  "veiculo": "AFR",
-  "fonte": "Austrália · idade mínima redes",
-  "grupo": "internacional",
-  "idioma": "en",
-  "trecho": "",
-  "publicado_em": "2026-12-09T11:00:00+00:00",
-  "coletado_em": "2026-12-15T07:39:21.488089+00:00",
-  "en": {
-   "titulo": "ESafety takes on TikTok as teen social media ban ticks over one year",
-   "resumo": "Australia's eSafety Commission fined TikTok $364,000 for failing to comply with requests for documents, one year after banning social media for children under 16.",
-   "por_que_importa": "A landmark case regarding information-gathering powers and sanctions under the minimum age rule, useful for comparison with enforcement in Brazil."
-  },
-  "pt": {
-   "titulo": "A ESafety entra na briga contra o TikTok, enquanto a proibição do uso de redes sociais por adolescentes completa mais de um ano"
-  },
-  "trad_hash": "f43045364003",
-  "ia": {
-   "relevancia": 3,
-   "categoria": "fiscalizacao",
-   "jurisdicao": "australia",
-   "temas": [
-    "idade_minima_redes_sociais",
-    "governanca_autoridade"
-   ],
-   "resumo": "A eSafety Commission australiana aplicou ao TikTok multa de 364 mil dólares por não atender notificações de coleta de documentos, um ano após a proibição de redes sociais para menores de 16 anos.",
-   "por_que_importa": "Caso de referência sobre poderes de coleta de informações e sanções sob regra de idade mínima, útil para comparação com a fiscalização no Brasil.",
-   "entidades": [
-    "eSafety Commission",
-    "TikTok",
-    "Julie Inman Grant"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGh2X05LVGFFRVpwZjNsNDM3Zmo0Z0tVbnhJRV9xWTBxZHRLU0JlWHJINTVXLWVQNVR2bVhYaU51c0RQNkR0WDhuNzVHcGFFZGxEQWlzT2hBWE5vRC1hQ1A3OFBhTEJLNGxlTW9PekdWWDI4Y0dsemdoUmZ3TkNoZmswTnVUWFpuV3ExcUpzMVlEMHE4bXVQaXlraERGZ0tsT2ZjR1hxazl6QmpHeXdleFd3QzBrQQ?oc=5",
-  "assinatura": true,
-  "leitura": {
-   "status": "assinatura",
    "em": "2026-12-17T16:05:18.915267+00:00"
   },
   "oficial": false
@@ -2371,7 +1803,7 @@
     "governanca_autoridade"
    ],
    "resumo": "O Instituto de Referência em Internet e Sociedade (Iris) divulgou estudo que avalia o cumprimento pelas plataformas YouTube, Instagram, TikTok, Facebook e X das regras do ECA Digital sobre transparência e denúncias abusivas. Apenas 47 de 105 verificações tiveram cumprimento integral.",
-   "por_que_importa": "Mostra descumprimento generalizado dos artigos 31 a 33 do ECA Digital, base para fiscalização sobre transparência e contestação de denúncias.",
+   "por_que_importa": "O estudo avalia obrigações de transparência (art. 31) e de denúncias abusivas (arts. 32 e 33) do ECA Digital. Em 11/08/2026, a ANPD fixou 17 de setembro para os primeiros relatórios semestrais, e em 16/12/2026 atualizou o cronograma.",
    "entidades": [
     "Instituto de Referência em Internet e Sociedade (Iris)",
     "ECA Digital",
@@ -2382,7 +1814,8 @@
     "X",
     "Fernanda Rodrigues"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYjJicTViN20yTThWTDVJYThveVZsUklzRlE2bS1fRVBiRmtkc0M2NDB0X0VKeUFGc3ZfUU50MW40b0ZkV3RQRF9yNzRSOFYwS2didFRZbDY4X094R0FCVmtyQVhoOWE3aVJUNnhpMy1NNURwanZldmE4WV9KdXUxZFRDckNRMy1ES0RFNUR5Y3E0VXZveWZkRGZZY2lWdEItQ1R3enNoVjhDQXNEckNRczhrQkhhYXZ5R20yQ1JLLXQ2ZDd5cE1JNk8xYWtvSldQMmQ0?oc=5",
   "assinatura": true,
@@ -2391,11 +1824,11 @@
    "em": "2026-12-17T17:08:07.154545+00:00"
   },
   "en": {
-   "titulo": "Social networks fail to comply with ECA Digital rules against abusive complaints, study says",
-   "resumo": "The Institute for Internet and Society Reference (Iris) released a study assessing whether the platforms YouTube, Instagram, TikTok, Facebook and X comply with ECA Digital rules on transparency and abusive complaints. Only 47 of 105 checks were fully compliant.",
-   "por_que_importa": "Shows widespread non-compliance with Articles 31 to 33 of the ECA Digital, a basis for enforcement regarding transparency and the contestation of complaints."
+   "titulo": "Social media platforms violate ECA Digital rules on abusive reports, study finds",
+   "resumo": "The Institute for Internet and Society Reference (Iris) released a study assessing platforms YouTube, Instagram, TikTok, Facebook, and X's compliance with ECA Digital rules on transparency and abusive reports. Only 47 of 105 checks were fully compliant.",
+   "por_que_importa": "The study assesses transparency obligations (Article 31) and abusive report obligations (Articles 32 and 33) of the ECA Digital. On August 11, 2026, the ANPD set September 17 for the first semiannual reports, and on December 16, 2026, it updated the schedule."
   },
-  "trad_hash": "2f229041200b",
+  "trad_hash": "303529610cc2",
   "oficial": false
  },
  {
@@ -2431,50 +1864,6 @@
     "OCDE"
    ],
    "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
-  "id": "192af5660421bc2c",
-  "titulo": "ANPD publica Guia sobre Mecanismos de Aferição de Idade e estende prazo para plataformas se adaptarem",
-  "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes",
-  "veiculo": "Governo Federal",
-  "fonte": "Google News · Verificação de idade",
-  "grupo": "nacional",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-09T09:53:00+00:00",
-  "coletado_em": "2026-12-12T03:21:48.711934+00:00",
-  "en": {
-   "titulo": "ANPD Publishes Guide on Age Verification Mechanisms and Extends the Deadline for Platforms to Comply",
-   "resumo": "The ANPD has published the Guidance on Age Verification Mechanisms, with a compliance deadline of March 17, 2027, and enforcement set to begin on March 18, 2027, in accordance with the Executive Board’s Decision.",
-   "por_que_importa": "It establishes when to verify age, requires reliable methods for identifying prohibited content, and marks the beginning of oversight of age-verification solutions."
-  },
-  "trad_hash": "c263df4ebc5a",
-  "ia": {
-   "relevancia": 5,
-   "categoria": "regulamentacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "verificacao_idade",
-    "dados_pessoais_criancas",
-    "publicidade_perfilamento"
-   ],
-   "resumo": "A ANPD publicou o Guia Orientativo sobre Mecanismos de Aferição de Idade, com prazo de adaptação até 17/03/2027 e início de fiscalização em 18/03/2027, conforme Despacho Decisório do Conselho Diretor.",
-   "por_que_importa": "Define quando aferir idade, exige métodos confiáveis para conteúdos proibidos e marca o início da fiscalização das soluções de aferição.",
-   "entidades": [
-    "ANPD",
-    "ECA Digital",
-    "Miriam Wimmer",
-    "Lucas Borges",
-    "Decreto regulamentador do ECA Digital"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPNGtBdUZlWThoTkRPdFQtU2VTNFJzdGF5VTRtckNReGRueGVFNFo0ZDdEOTlYZWpjRVp1UlB6cTM1Q3Frbk5hdEJrdmlLbXB1RE1nQVpabk1qa0Z2eUpFWmQtVU85WFVpdnlwM1BCMFZreEFLeEg1d0w4TnlWNDlhLUFSV3c4RTFxWEQwZmFsUmZkVjZlSU12eFEzN084dU9sX3d0NWJXaWNZazJneEpIaHhsakxKUTdKVlctcHlmQlpIank0WjQwNmdYUEFiT1I4R3dBdmFHQTF4RW1iX2VldmpKdUNwSVplbGdPMkFDR2V5ZlI2T1h6bmhad2RvMWhqWGg3bnhxNjhXcFk?oc=5",
-  "leitura": {
-   "status": "ok",
-   "em": "2026-12-17T16:05:18.915267+00:00"
   },
   "oficial": true
  },
@@ -2686,47 +2075,6 @@
   "oficial": true
  },
  {
-  "id": "ef1fe3f98dac87bd",
-  "titulo": "DANIEL lança guia prático sobre o \"ECA Digital\"",
-  "url": "https://www.migalhas.com.br/quentes/470081/daniel-lanca-guia-pratico-sobre-o-eca-digital",
-  "veiculo": "Migalhas",
-  "fonte": "Google News · ECA Digital",
-  "grupo": "nacional",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-08T17:23:50+00:00",
-  "coletado_em": "2026-12-08T21:57:12.848848+00:00",
-  "en": {
-   "titulo": "DANIEL Releases a Practical Guide on the \"Digital ECA Digital\"",
-   "resumo": "The DANIEL law firm has published a free practical guide on the ECA Digital—for social media, app stores, operating systems, and publishing services—based on the ANPD guide dated October 28, 2026.",
-   "por_que_importa": "A legal advisory document that summarizes the ANPD’s guidelines, but is not an official act; the general inspection is scheduled for January 2027."
-  },
-  "trad_hash": "563780e1fb94",
-  "ia": {
-   "relevancia": 3,
-   "categoria": "implementacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "governanca_autoridade",
-    "idade_minima_redes_sociais",
-    "lojas_aplicativos"
-   ],
-   "resumo": "O escritório DANIEL publicou guia prático gratuito sobre o ECA Digital para redes sociais, lojas de aplicativos, sistemas operacionais e serviços editoriais, com base no guia da ANPD de 28/10/26.",
-   "por_que_importa": "Material de consultoria jurídica que resume o guia da ANPD, mas não é ato oficial; a fiscalização geral está prevista para janeiro de 2027.",
-   "entidades": [
-    "DANIEL",
-    "ANPD"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVWVfUW1PYkVGR2ktcUxkRGhxWkVVQ09VcWhhaTV0MkswNF9NN1FTM0tqODY4N3FkU3NsNUJiNUxTTkVQVFQ5M1JhckhweExSN25Zc3NJWXhSUXBKbDVWdTRpWHBhNzBxQ0o5MzVWRGdDSjFoX1o4Wmh0MUE5c0hrMlBra3FhNm82dUItc1hzNnZzUQ?oc=5",
-  "leitura": {
-   "status": "ok",
-   "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": false
- },
- {
   "id": "500306d0ec813cbf",
   "titulo": "Discord: ANPD não está atualizada para tratar o ECA Digital, diz professor",
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGJ6Zmt3LWg5ZHg0UzhvaXp0S2U5WGJoSEVLckNsUE1HOU91TWVFMEItYUFqMjFXYWE5Z2Nucjhnb3MyOERLSTBhTXJmdkIzZm81NEFidG1NWlloc2phQmVOb1EzeVdweWlrT3pQT28tbW9hTlI2Q2dGV2dsN3MtTm9idkVrWTZGRFJkQnhXYWY4Y0NOY3hrWlItM2NWMFp2R2tkODE0VFRyREg0azBtNg?oc=5",
@@ -2781,11 +2129,12 @@
     "idade_minima_redes_sociais"
    ],
    "resumo": "Proposta britânica de proibir redes sociais para menores de 16 anos deve afetar 200 plataformas, segundo reportagem.",
-   "por_que_importa": "Proposta estrangeira sobre idade mínima em redes sociais, útil como referência comparada para o debate brasileiro.",
+   "por_que_importa": "A proposta britânica de restrição a menores de 16 anos corresponde, no Brasil, ao art. 24 da Lei nº 15.211/2025, que vincula contas de menores de 16 anos em redes sociais a um responsável.",
    "entidades": [
     "Reino Unido"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOTzdfY3FKNHdsaFFfQjlhclJFTzBiRy1uZF96aTV1Q1Zubmt1bHZxRGp2MnBQeVNKVml1Mm5YSnJFdU0xVFRWc3FKblEyQzhKcUdrRHUtT1dRWWsya2RrX3gwRzE0T05mazg3Z0N2TlFQSnJuQjNYeWZUTnc4b1RLaUdXRmhCY04wUV9kbTFZU3hjdWxlYlZ6LWo0RGQySjdtLTNIbUV6SzZZalhFeUhwZWtCU0NCWnk4RDVwampfOHdBSW9JRlVuQ3VDT05lZVB0TmxwWFVTd0RYX2NXdS14cEVvZlA2VkF6cjJSNlh0OXJkUldTVWpqcU80NUlfRkpvd0c2ajhEQUZ6MWdZTURPazEtQQ?oc=5",
   "leitura": {
@@ -2793,11 +2142,11 @@
    "em": "2026-12-18T01:07:26.206370+00:00"
   },
   "en": {
-   "titulo": "The British proposal to ban social media for minors under 16 is expected to affect 200 platforms, but it may be circumvented.",
-   "resumo": "The British proposal to ban social media for minors under 16 is expected to affect 200 platforms, according to a news report.",
-   "por_que_importa": "Foreign proposal on minimum age for social media, useful as a comparative reference for the Brazilian debate."
+   "titulo": "British proposal to ban social media for under-16s would affect 200 platforms but could be circumvented",
+   "resumo": "The British proposal to ban social media for users under 16 would affect 200 platforms, according to a report.",
+   "por_que_importa": "In Brazil, the British proposal to restrict under-16s corresponds to Article 24 of Law No. 15.211/2025, which links accounts of users under 16 on social media to a guardian."
   },
-  "trad_hash": "836148734cca",
+  "trad_hash": "84e5a79440e2",
   "oficial": false
  },
  {
@@ -2812,11 +2161,11 @@
   "publicado_em": "2026-12-08T12:01:00+00:00",
   "coletado_em": "2026-12-10T00:54:18.472333+00:00",
   "en": {
-   "titulo": "ANPD Hosts a Special Edition of “Technical Studies” to Present Research on AI and the Protection of Children and Adolescents",
-   "resumo": "The ANPD held a special edition of its “Technical Studies” series, presenting preliminary results from research conducted with the UNDP on AI, data protection, and children in the digital environment. The publications are scheduled for the first half of 2027.",
-   "por_que_importa": "The studies commissioned by the ANPD should inform the regulatory and enforcement agenda regarding the ECA Digital and related topics."
+   "titulo": "ANPD holds special edition of Technical Studies to present research on AI and child and adolescent protection",
+   "resumo": "The ANPD held a special edition of its Technical Studies series presenting preliminary results of research with UNDP on AI, data protection, and children in the digital environment. The publications are scheduled for the first half of 2027.",
+   "por_que_importa": "The studies address AI and data protection of children in the digital environment, the subject of Article 14 of the LGPD (Law No. 13.709/2018). The publications are scheduled for the first half of 2027."
   },
-  "trad_hash": "b6ec2700bcc3",
+  "trad_hash": "8cd00571537b",
   "ia": {
    "relevancia": 3,
    "categoria": "sociedade_civil_academia",
@@ -2827,7 +2176,7 @@
     "publicidade_perfilamento"
    ],
    "resumo": "A ANPD realizou edição especial da série Estudos Técnicos apresentando resultados preliminares de pesquisas com o PNUD sobre IA, proteção de dados e crianças no ambiente digital. As publicações estão previstas para o primeiro semestre de 2027.",
-   "por_que_importa": "Os estudos comissionados pela ANPD devem subsidiar a agenda regulatória e fiscalizatória sobre o ECA Digital e temas correlatos.",
+   "por_que_importa": "Os estudos tratam de IA e proteção de dados de crianças no ambiente digital, tema do art. 14 da LGPD (Lei nº 13.709/2018). As publicações estão previstas para o primeiro semestre de 2027.",
    "entidades": [
     "ANPD",
     "PNUD",
@@ -2837,7 +2186,8 @@
     "Bruno Bioni",
     "George Valença"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNM2lIMndRdjZlTWh4OHY4M0dtSUpLSXhhdTZVSkJFbDdROXl3d1lTZEVsdXotRDlVcHl1NVJ0enZMX2tQVHRuQWJOQV9mTG5GamxQVGw4dEh1YXVlWkd4NWlVbUdLSGhneW5UQndwbHJDV3hUSEw2RU1mcERXYTJwVmk3RG11NzBoNmZUVWtUeENfc0tGVVVKY0NMd1NvRUFMdTJkMjFsWHU1Y3BWVFVKaU1VTWdJTFJiT25KS2UwRUlsVEQyOFRWSV9PR3RielN3WkN3THI4NXhHSExJMzYtaERIdnFua3RLT0JfLTlKTQ?oc=5",
   "leitura": {
@@ -2868,12 +2218,13 @@
     "governanca_autoridade"
    ],
    "resumo": "O Governo Federal lançou um Guia de Segurança por Design para o ECA Digital, com padrões obscuros da arquitetura de redes sociais, jogos e plataformas. O material não traz data no título.",
-   "por_que_importa": "Orienta plataformas sobre padrões de design que podem prejudicar crianças e adolescentes, com efeito prático na adequação ao ECA Digital.",
+   "por_que_importa": "O guia trata de padrões de arquitetura de plataformas que o ECA Digital busca limitar, em linha com o dever de gestão de riscos e proteção contra uso compulsivo do art. 8 da Lei nº 15.211/2025.",
    "entidades": [
     "Governo Federal",
     "ECA Digital"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQclNtbXpzdUpacWwwb1NjbEFmanpkTHZ3Z0F1OFpWRm11XzBULVNlSVV3SEJ3eXIteUV6Wnk3T2FLdGZmNWNYQ2lRSnBGNkp6dXhkRFdfNHV6WFVoQU5qV256ckxvNWpNVXUxamUtYlpBUmlwUWlaai1jMW1FaUp1b3BVSm54dVBBN1p5U0lJYjZNM2tHX3ZKNS1MZ2NmT1BGTlMxTXFMN2Y0bzRMX3N4blJqVWZ3akVMck8tNHBHQUNZU2RzdjBvU3BvU0ZRZXI2eVZxYzlBQTZPaG8yYjFRQ1MtbVZxelJnR25XSTNuaERNVU13V1dLaFAxTklvSjRzNGJMcHNLYlRUWENsYTNTNkJLRU4?oc=5",
   "leitura": {
@@ -2881,46 +2232,11 @@
    "em": "2026-12-17T17:08:07.154545+00:00"
   },
   "en": {
-   "titulo": "ECA Digital receives Safety by Design Guide: an unprecedented reference on dark patterns in the architecture of social networks, games and platforms",
-   "resumo": "The Federal Government launched a Safety by Design Guide for the ECA Digital, covering dark patterns in the architecture of social networks, games and platforms. The material does not include a date in the title.",
-   "por_que_importa": "Guides platforms on design patterns that may harm children and adolescents, with practical effect on adapting to the ECA Digital."
+   "titulo": "ECA Digital receives Safety by Design Guide: unprecedented reference on dark patterns in the architecture of social networks, games, and platforms",
+   "resumo": "The Federal Government launched a Safety by Design Guide for the ECA Digital, covering dark patterns in the architecture of social networks, games, and platforms. The material does not show a date in its title.",
+   "por_que_importa": "The guide addresses platform architecture patterns that the ECA Digital seeks to limit, in line with the duty of risk management and protection against compulsive use under Article 8 of Law No. 15.211/2025."
   },
-  "trad_hash": "ec4e698a5f14",
-  "oficial": true
- },
- {
-  "id": "1c4873ddb1cacf4f",
-  "titulo": "STJ sedia encontro internacional sobre proteção de crianças e adolescentes no ambiente digital promovido por PF e UNODC",
-  "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQdG8xX0RsQlp5QTBiQl93Wmt6b3ZhWmRKZTNLS09mTDlVRTFHZHFXV25zbElva0xLLVIycGdfLThjalh0bDByY3cwVVRNVnlDblM5RmljalE1WlAzVS1qc0duNVRBcm1qOVVtTHBwcGZNNDRMSF85dHlGb0RBNlpibGc3LWgxLUw2SlFXbkhZV09WVHpZaHFVZnhsRml2Tm9wZm9iZ1RSS3VVWGlkUUVIUnBBNDNIUHRyZmI5dUk5MkVVNHFjdGZMb0NSNXYzZ0NFbjU4QVFsNGZtYW0tUUkzNXd1ZTUtekhFR0JYa0l2SlNNN3ZYaWtEM3dkaVJLeTlPMF9MTXpZbGNwcFB2aklDNmNTcjNrVDlyNVJNUDRHNTZmZw?oc=5",
-  "veiculo": "Superior Tribunal de Justiça",
-  "fonte": "Google News · Proteção de crianças online",
-  "grupo": "nacional",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-07T13:04:00+00:00",
-  "coletado_em": "2026-12-07T23:49:53.945083+00:00",
-  "en": {
-   "titulo": "The STJ, hosts an international meeting on the protection of children and adolescents in the digital environment, organized by the Federal Police and UNODC",
-   "resumo": "The STJ will host an international meeting on the protection of children and adolescents in the digital environment, organized by the Federal Police and UNODC. This event will not result in any new decisions or regulations."
-  },
-  "trad_hash": "422848431ebc",
-  "ia": {
-   "relevancia": 2,
-   "categoria": "sociedade_civil_academia",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro",
-    "governanca_autoridade"
-   ],
-   "resumo": "O STJ sediará encontro internacional sobre proteção de crianças e adolescentes no ambiente digital, promovido pela Polícia Federal e pelo UNODC. Trata-se de evento sem decisão ou norma nova.",
-   "por_que_importa": "",
-   "entidades": [
-    "STJ",
-    "Polícia Federal",
-    "UNODC"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
+  "trad_hash": "ca1a31d2e801",
   "oficial": true
  },
  {
@@ -2935,11 +2251,11 @@
   "publicado_em": "2026-12-07T12:12:00+00:00",
   "coletado_em": "2026-12-07T23:49:53.945083+00:00",
   "en": {
-   "titulo": "Bill Calls for Facial Biometrics to Protect Children in the Digital Environment",
-   "resumo": "Bill No. 5,593/2026, currently under consideration in the Senate, provides for the use of facial biometrics to support age verification and deems live streams without moderation and private chat rooms without parental supervision to be inappropriate for children. The bill has not yet been referred to the relevant committees.",
-   "por_que_importa": "The bill could establish age verification requirements and restrictions on platform features, thereby changing the framework for protecting children online."
+   "titulo": "Bill provides for facial biometrics to protect children in the digital environment",
+   "resumo": "Bill PL 5.593/2026, under review in the Senate, provides for facial biometrics as support for age verification and considers live broadcasts without moderation and private rooms without parental supervision to be inappropriate for children. The text has not yet been referred to thematic committees.",
+   "por_que_importa": "Bill PL 5.593/2026 proposes facial biometrics for age verification, a matter that Article 10 of the ECA Digital addresses with age assurance mechanisms. It continues the debate opened after Decree No. 12.880/2026, which regulated the law on March 18, 2026."
   },
-  "trad_hash": "d0e4c99e633a",
+  "trad_hash": "7c17352155b1",
   "ia": {
    "relevancia": 4,
    "categoria": "legislacao",
@@ -2950,13 +2266,14 @@
     "supervisao_parental"
    ],
    "resumo": "O PL 5.593/2026, em análise no Senado, prevê biometria facial como apoio à verificação de idade e considera impróprias para crianças transmissões ao vivo sem moderação e salas privadas sem supervisão parental. O texto ainda não foi distribuído às comissões temáticas.",
-   "por_que_importa": "O projeto pode criar obrigações de verificação de idade e restrições a funcionalidades de plataformas, alterando o regime de proteção de crianças online.",
+   "por_que_importa": "O PL 5.593/2026 propõe biometria facial para verificação de idade, tema que o art. 10 do ECA Digital trata com mecanismos de aferição. Dá sequência ao debate aberto após o Decreto nº 12.880/2026, que regulamentou a lei em 18/03/2026.",
    "entidades": [
     "Senado Federal",
     "PL 5.593/2026",
     "Alexandre Campos"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSXlqSlFMcFB2S0NlMFVNQVJnbTJMdjFkZEZGaEo3VGE2VTczWVlRZC03SkRkcmx3WEhPZy1mRkRFaTFUODhBbFg4b1VFcGNSN1JzbzUzYUZDalY5WkUyZUY0TzdVd05qR0FUd0RCZnhORXdqUmF5dHZlRFRTU2RYWElZMnprWVpWQlU1cjNWa2h0MnVUSEx3UlZCUlRrY2d6c1FLUFE0T3lsTlZMdi1QUFBUdlhKLVBDWVlMVC16SXdrak1ITmhZ?oc=5",
   "leitura": {
@@ -2978,13 +2295,13 @@
   "coletado_em": "2026-12-08T21:57:12.848848+00:00",
   "en": {
    "titulo": "UK's Ofcom releases report about age-verification law",
-   "resumo": "Ofcom published a report on the first year of the Online Safety Act, noting a 25% to 43% increase in age verification among children and a 33% increase in unverified results in Google searches.",
-   "por_que_importa": "A report by the British regulator that serves as a reference on the effectiveness of age verification and age inference."
+   "resumo": "Ofcom published a report on one year of the Online Safety Act, showing an increase in age verification from 25% to 43% among children and 33% of unchecked results in Google searches.",
+   "por_que_importa": "The Ofcom report addresses age verification and inappropriate content for minors, matters addressed in Brazil by Article 9 and Article 10 of the ECA Digital."
   },
   "pt": {
-   "titulo": "A Ofcom do Reino Unido divulga relatório sobre a lei de verificação de idade"
+   "titulo": "Relatório do Ofcom do Reino Unido sobre a lei de verificação de idade"
   },
-  "trad_hash": "4e550b89bee0",
+  "trad_hash": "878dde4d5887",
   "ia": {
    "relevancia": 3,
    "categoria": "sociedade_civil_academia",
@@ -2995,7 +2312,7 @@
     "idade_minima_redes_sociais"
    ],
    "resumo": "Ofcom publicou relatório sobre um ano de vigência do Online Safety Act, apontando aumento de verificações de idade de 25% para 43% entre crianças e 33% de resultados sem checagem em buscas do Google.",
-   "por_que_importa": "Relatório do regulador britânico que serve de referência sobre eficácia de verificação de idade e inferência etária.",
+   "por_que_importa": "O relatório da Ofcom trata de verificação de idade e de conteúdo impróprio para menores, assuntos tratados no Brasil pelo art. 9 e pelo art. 10 do ECA Digital.",
    "entidades": [
     "Ofcom",
     "Online Safety Act",
@@ -3003,7 +2320,8 @@
     "Bing",
     "Mashable"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mWWZheHJGMjlKMk1hTThyR0NvY1RSQjBodjhjQXVidE9TZEpXSG5HWDFYSWh0bVo2cF9IT1NMUldIT2dqdUNUVldzcGVDZkdDSVhjMmx3bU4zR3FlMzdqOEt1QjdSUWd3X2hvNGtfNDFucTBr?oc=5",
   "leitura": {
@@ -3167,11 +2485,11 @@
   "publicado_em": "2026-12-03T22:07:54+00:00",
   "coletado_em": "2026-12-04T07:09:23.132795+00:00",
   "en": {
-   "titulo": "ANPD Opens Investigation Against the Government of Paraná Over Biometric Data Collection",
-   "resumo": "The ANPD has initiated administrative disciplinary proceedings against Seed-PR for collecting facial biometric data from approximately 1 million public school students. The defense is due on December 15, and the collection of biometric data was suspended as a precautionary measure on August 6.",
-   "por_que_importa": "A specific case involving an ANPD investigation into the processing of sensitive data pertaining to children in schools, including a deadline for submitting a defense and potential sanctions."
+   "titulo": "ANPD opens proceeding against Paraná state government over biometric collection",
+   "resumo": "The ANPD opened a sanctioning administrative proceeding against Seed-PR over facial biometric collection from about 1 million public school students. The defense deadline is December 15, and the biometrics were preventively suspended on August 6.",
+   "por_que_importa": "The ANPD proceeding against Seed-PR applies the enforcement authority provided in Article 34 of the ECA Digital and the sanctions of Article 35. It concerns facial biometrics of students in public schools."
   },
-  "trad_hash": "814ab203b3b9",
+  "trad_hash": "6d5869d6ee32",
   "ia": {
    "relevancia": 5,
    "categoria": "fiscalizacao",
@@ -3181,14 +2499,15 @@
     "educacao_escolas"
    ],
    "resumo": "A ANPD instaurou processo administrativo sancionador contra a Seed-PR por coleta de biometria facial de cerca de 1 milhão de alunos da rede pública. A defesa vence em 15 de dezembro e a biometria foi suspensa preventivamente em 6 de agosto.",
-   "por_que_importa": "Caso concreto de fiscalização da ANPD sobre dados sensíveis de crianças em escolas, com prazo de defesa e possíveis sanções.",
+   "por_que_importa": "O processo da ANPD contra a Seed-PR aplica a competência de fiscalização prevista no art. 34 do ECA Digital e as sanções do art. 35. Trata de biometria facial de estudantes em escolas públicas.",
    "entidades": [
     "ANPD",
     "Seed-PR",
     "Governo do Paraná",
     "LGPD"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVUFybElmZ2pYSkZaRWhUS0gzc1hQOHhONURyUktMdzY1NEs1VG9XOVNpcUNzdWdxOFgzRk9tcVlrTnFMd2YtWnlhNXNrZXRuOUFwWUVkejd0Wm9PVHl0WFZzWno5OG83RmpKT3VhWUkya3NDUV9kdmZmTUg5QkNoUU5Vc1hvdFJzN1BybFdPWDBGdWJrZ01LMk1JTURLYUxkeWtpZ1hmSmJlb0NWclJYdG95TWRZeUU?oc=5",
   "leitura": {
@@ -3243,11 +2562,11 @@
   "publicado_em": "2026-12-03T19:29:21+00:00",
   "coletado_em": "2026-12-04T07:09:23.132795+00:00",
   "en": {
-   "titulo": "ANPD Opens Proceedings Against the Government of Paraná Over Facial Biometrics in Schools",
-   "resumo": "The ANPD has filed a complaint against the Government of Paraná over the use of facial biometrics in schools. The available excerpt is blank, so there are no additional details.",
-   "por_que_importa": "It shows the ANPD monitoring the use of biometric data by public agencies, which has a direct impact on the protection of children's data."
+   "titulo": "ANPD opens proceeding against Government of Paraná over facial biometrics in schools",
+   "resumo": "The ANPD opened a proceeding against the Government of Paraná over facial biometrics in schools. The available excerpt is empty, so there are no additional details.",
+   "por_que_importa": "The ANPD proceeding against the Government of Paraná applies the enforcement authority provided in Article 34 of the ECA Digital and the sanctions of Article 35. It concerns facial biometrics of students in public schools."
   },
-  "trad_hash": "2ff9475f59c1",
+  "trad_hash": "b449488ec2f6",
   "ia": {
    "relevancia": 5,
    "categoria": "fiscalizacao",
@@ -3257,12 +2576,13 @@
     "educacao_escolas"
    ],
    "resumo": "A ANPD abriu processo contra o Governo do Paraná por biometria facial em escolas. O trecho disponível é vazio, então não há detalhes adicionais.",
-   "por_que_importa": "Mostra a ANPD fiscalizando o uso de biometria de estudantes por órgãos públicos, com efeito direto sobre a proteção de dados de crianças.",
+   "por_que_importa": "O processo da ANPD contra o Governo do Paraná aplica a competência de fiscalização prevista no art. 34 do ECA Digital e as sanções do art. 35. Trata de biometria facial de estudantes em escolas públicas.",
    "entidades": [
     "ANPD",
     "Governo do Paraná"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMlJETWh0X0R0eFhNTkZ5aWdTVWpEQ2RwS3VLODVaWlNPeV95c0FYN251bW94bEk4amtoMG0yZGVZNjd6alhNUWMtUXFuemRrTGMtSkpTcF9KR0pNMnE5Yzg4LW5TaU95SnB2Q0hXSXJYeVVSQTNudDdMS3ZuNVZjajVOUUp1N1lGbXhKODVzdk10U3MxdElqdEJQOFltQkZiVUNnZjdURGR1c08xeEdrcERzSk9XYlR1RFp4ZmhNcjJBS09lc1B4YmdBRm7SAcwBQVVfeXFMUDJSRE1odF9EdHhYTU5GeWlnU1VqRENkcEt1Szg1WlpTT3lfeXNBWDdudW1veGxJOGpraDBtMmRlWTY3empYTVFjLVFxbnpka0xjLUpKU3BfSkdKTTJxOWM4OC1uU2lPeUpwdkNIV0lyWHlVUkEzbnQ3TEt2bjVWY2o1TlFKdTdZRm14Sjg1c3ZNdFNzMXRJanRCUDhZbUJGYlVDZ2Y3VERkdXNPMXhHa3BEc0pPV2JUdURaeGZoTXIyQUtPZXNQeGJnQUZu?oc=5",
   "leitura": {
@@ -3284,13 +2604,13 @@
   "coletado_em": "2026-12-04T07:09:23.132795+00:00",
   "en": {
    "titulo": "NetChoice Asks Eleventh Circuit to Keep Georgia’s Social Media Age-Verification Law on Hold",
-   "resumo": "NetChoice has asked the 11th Circuit Court of Appeals to stay the issuance of the writ while it seeks review by the Supreme Court of Georgia’s age verification law (S.B. 351). The injunction remains in effect until the writ is issued.",
-   "por_que_importa": "A foreign ruling on age verification and parental consent on social media, useful as a point of comparison with Brazil."
+   "resumo": "NetChoice asked the Eleventh Circuit Court of Appeals to delay issuing the mandate while it seeks Supreme Court review of Georgia's age verification law (S.B. 351). The injunction remains in effect until the mandate is issued.",
+   "por_que_importa": "NetChoice's request concerns a state age verification law for social media, a subject addressed in Brazil by Article 9 and Article 10 of the ECA Digital. It has no direct effect in the country."
   },
   "pt": {
-   "titulo": "A NetChoice solicita ao 11º Circuito que mantenha suspensa a lei da Geórgia sobre a verificação de idade nas redes sociais"
+   "titulo": "NetChoice pede ao Tribunal de Apelações do Décimo Primeiro Circuito que mantenha suspensa a lei de verificação de idade em redes sociais da Geórgia"
   },
-  "trad_hash": "33c5b4a31e06",
+  "trad_hash": "ff21fc9b5dad",
   "ia": {
    "relevancia": 3,
    "categoria": "jurisprudencia",
@@ -3300,14 +2620,15 @@
     "supervisao_parental"
    ],
    "resumo": "A NetChoice pediu ao Tribunal de Apelações do 11º Circuito que adie a emissão do mandato enquanto busca revisão pela Suprema Corte da lei de verificação de idade da Geórgia (S.B. 351). A injunção permanece até a emissão do mandato.",
-   "por_que_importa": "Decisão estrangeira sobre verificação de idade e consentimento parental em redes sociais, útil como referência comparada ao Brasil.",
+   "por_que_importa": "O pedido da NetChoice trata de lei estadual de verificação de idade em redes sociais, assunto que o art. 9 e o art. 10 do ECA Digital tratam no Brasil. Não há efeito direto no país.",
    "entidades": [
     "NetChoice",
     "Tribunal de Apelações do 11º Circuito",
     "Suprema Corte dos EUA",
     "Geórgia S.B. 351"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeTRaQ0wyWTVucm54Qzl3Z3VqTlZMMDFuYVFoMEQxNFRxTVFVWDhtVGs0ckZoWXZmZ3hUeElwbWlibWtvTlNHTzZSNkJIb2VRVTJfUlM1OTN5b085d3lyZEZqdTM0ZVZVbFhUWElkcy1pWko2ZktIclQ0QmNlMUZGcElzbVA4dnFZd0N4VE5OWlpqU0JfVGVPbTQzcjRzekhrT282cVRkaUpkeXVuYjBRVmFn0gG3AUFVX3lxTFB5Ump2QmtLaEZrQmxrMzlrQUpRN2JVR2tvZE5vZE5KYVZkTEZwbXlxV0dNcXlEUmYzZGwxS0lpT3M4bm80b2lGd0tyYWFIZUFTdGNHZ2RBcmhyR3Z3Yk1seTRJbUc0dGFRUUZCbHd1LXY4WmdFWjlPbTdCUFFoMnJNZkxCcmZjMmltVHgxbVhWbDRUWklUTXJ6ZE9GQjM4WG5NTjd2MFo3Ym1nc3RGaHJ6aEZ2M1lHZw?oc=5",
   "leitura": {
@@ -3328,11 +2649,11 @@
   "publicado_em": "2026-12-03T16:57:00+00:00",
   "coletado_em": "2026-12-08T21:57:12.848848+00:00",
   "en": {
-   "titulo": "ANPD Initiates Disciplinary Proceedings Against the Government of Paraná for Collecting Students' Biometric Data",
-   "resumo": "The ANPD initiated administrative disciplinary proceedings against the Paraná State Department of Education for collecting students’ facial biometric data for attendance tracking. The defense is scheduled for December 15.",
-   "por_que_importa": "It shows how the ANPD applies the LGPD to the processing of sensitive data pertaining to children in schools, including preventive measures and possible penalties."
+   "titulo": "ANPD initiates sanctioning proceeding against Paraná State Government over biometric collection from students",
+   "resumo": "The ANPD initiated a sanctioning administrative proceeding against the Paraná State Department of Education over facial biometric collection from students for attendance recording. The defense deadline is December 15.",
+   "por_que_importa": "The ANPD sanctioning proceeding against the Paraná State Department of Education applies the enforcement under Article 34 of the ECA Digital and the sanctions of Article 35. It concerns facial biometric collection from students."
   },
-  "trad_hash": "2e74ae1a2890",
+  "trad_hash": "8ed31c9069f3",
   "ia": {
    "relevancia": 5,
    "categoria": "fiscalizacao",
@@ -3342,14 +2663,15 @@
     "educacao_escolas"
    ],
    "resumo": "A ANPD instaurou processo administrativo sancionador contra a Secretaria Estadual de Educação do Paraná por coleta de biometria facial de estudantes para registro de frequência. A defesa vence em 15/12.",
-   "por_que_importa": "Mostra a ANPD aplicando a LGPD a tratamento de dados sensíveis de crianças em escolas, com medidas preventivas e possível sanção.",
+   "por_que_importa": "O processo sancionador da ANPD contra a Secretaria Estadual de Educação do Paraná aplica a fiscalização do art. 34 do ECA Digital e as sanções do art. 35. Trata de coleta de biometria facial de estudantes.",
    "entidades": [
     "ANPD",
     "SEED/PR",
     "Governo do Paraná",
     "LGPD"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQnV0UktubTJPWUU5UG9iX19adGE1VGxmNUtKUHZvVzE3bUFpVnlsanA2R1VwZ0pUSXhmMTZhVGpxdFFuZjROdmVXSE9zaXJvQWEzOHFkMnhELXJETWI1WjJZQ1ZJZXQzZWJ0S3VSU2J3dUwwOG9tT3cyN2dCaTZZRmlOd3FNRkltTWVVOVZzMTFPVXZOUHBWMFlzbE9sMC1CVGFsbWQ2VmJZRXFFaXBTRnI5ejFvZXpFaWFaV2owcVVvRHVQTS1PSGxFQ2o5ZVVEX1daaGxQR05VS055TW40?oc=5",
   "leitura": {
@@ -3370,11 +2692,11 @@
   "publicado_em": "2026-12-03T10:10:00+00:00",
   "coletado_em": "2026-12-04T07:09:23.132795+00:00",
   "en": {
-   "titulo": "The Discord Case: The ANPD’s Power to Grant Preliminary Injunctions and the Reservation of Jurisdiction in the ECA Digital",
-   "resumo": "This article analyzes the ANPD’s suspension of Discord’s “Go Live” appeal on August 12, 2026—a decision confirmed by the Board of Directors—and questions the agency’s authority to issue preliminary injunctions in light of the ECA Digital’s reservation of jurisdiction.",
-   "por_que_importa": "It discusses whether the ANPD can order the suspension of a feature as a precautionary measure, an issue that defines the limits of sanctions under the ECA Digital."
+   "titulo": "The Discord case: ANPD's precautionary power and reserved jurisdiction under the ECA Digital",
+   "resumo": "Article analyzes the ANPD's suspension of Discord's Go Live feature on August 12, 2026, confirmed by the Board of Directors, questioning the agency's precautionary power in light of the reserved jurisdiction under the ECA Digital.",
+   "por_que_importa": "The article analyzes the ANPD's preventive measure against Discord dated 08/12/2026 (August 12, 2026), upheld by the Board of Directors on 11/18/2026 (November 18, 2026). It discusses the supervisory jurisdiction under Art. 34 and the sanctions under Art. 35 of the ECA Digital."
   },
-  "trad_hash": "32c7cba8c629",
+  "trad_hash": "002c7591c8c3",
   "ia": {
    "relevancia": 5,
    "categoria": "debate_publico",
@@ -3384,7 +2706,7 @@
     "outro"
    ],
    "resumo": "Artigo analisa a suspensão do recurso Go Live do Discord pela ANPD em 12/8/2026, confirmada pelo Conselho Diretor, questionando o poder cautelar da agência frente à reserva de jurisdição do ECA Digital.",
-   "por_que_importa": "Discute se a ANPD pode impor suspensão de funcionalidade por medida cautelar, tema que define os limites de sanções do ECA Digital.",
+   "por_que_importa": "O artigo analisa a medida preventiva da ANPD contra o Discord de 12/08/2026, mantida pelo Conselho Diretor em 18/11/2026. Discute a competência de fiscalização do art. 34 e as sanções do art. 35 do ECA Digital.",
    "entidades": [
     "ANPD",
     "Discord",
@@ -3392,7 +2714,8 @@
     "Conselho Diretor da ANPD",
     "Lei 9.784/1999"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMEN3RGdydDV6TWVValNFaVhkX3lPSFdjTC1JUW5neHhxUGNhV2tkUzBWdHlvcVgzbVJxdzFoMVFaaDFUQmRNLXhHMWJ4MGxLMFc0T1N5SV84VkFkb2g1SzVENTh3cEtmRDNJNmdCeGJtd3Y1OG9nNWEyNmdzcXJFWUJFQU1xc0I5bVZYMHMwaHBSLXdkLWZNVFpiSmg3Skl3NEpSdGM2cjc5ZGVGRFVOTmRCVmlKdGUzb1ZBMV9tVUQ?oc=5",
   "leitura": {
@@ -3558,13 +2881,13 @@
   "coletado_em": "2026-12-02T16:20:51.260319+00:00",
   "en": {
    "titulo": "From Buzzword to Legal Category: Addictive Design in the EU KIDS Act and Digital Fairness Act",
-   "resumo": "An analysis by the Verfassungsblog of the European Commission’s proposals for the KIDS Act (September 2026) and the Digital Fairness Act (November 2026), which establish “addictive design” as a legal category.",
-   "por_que_importa": "European proposals on addictive design serve as a reference point for the Brazilian debate on protecting children from addictive features."
+   "resumo": "Analysis by Verfassungsblog of the European Commission's proposal for the KIDS Act of September 2026 and the Digital Fairness Act of November 2026, which turn addictive design into an operational legal category.",
+   "por_que_importa": "The European proposals address addictive design, a topic that Art. 8 of the ECA Digital tackles through protection against compulsive use of platforms. The comparison remains at the international level."
   },
   "pt": {
-   "titulo": "De termo da moda a categoria jurídica: o design viciante na Lei KIDS da UE e na Lei da Equidade Digital"
+   "titulo": "De termo da moda a categoria jurídica: o design viciante na EU KIDS Act e no Digital Fairness Act"
   },
-  "trad_hash": "d080710276a4",
+  "trad_hash": "b171a12c3ab5",
   "ia": {
    "relevancia": 3,
    "categoria": "debate_publico",
@@ -3574,7 +2897,7 @@
     "idade_minima_redes_sociais"
    ],
    "resumo": "Análise do Verfassungsblog sobre a proposta da Comissão Europeia do KIDS Act, de setembro de 2026, e do Digital Fairness Act, de novembro de 2026, que transformam design viciante em categoria jurídica operativa.",
-   "por_que_importa": "Propostas europeias sobre design viciante servem de referência para o debate brasileiro sobre proteção de crianças contra funcionalidades viciantes.",
+   "por_que_importa": "As propostas europeias tratam de design viciante, tema que o art. 8 do ECA Digital aborda com proteção contra uso compulsivo de plataformas. A comparação permanece no plano internacional.",
    "entidades": [
     "Comissão Europeia",
     "KIDS Act",
@@ -3582,7 +2905,8 @@
     "Digital Services Act",
     "Verfassungsblog"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tS0N3QUpORUdKS0taYjlraDlqT0RHVlVCMWJ3UUZTYWh5NWZ5bllWeENndExBSERtTHpNdlZNS2duVDNvSFUyS0JVWklCVzJLQlN1QlBzRQ?oc=5",
   "leitura": {
@@ -3604,13 +2928,13 @@
   "coletado_em": "2026-12-02T16:20:51.260319+00:00",
   "en": {
    "titulo": "5 Things to Know About the Digital Services Act 2026 Risk Reports",
-   "resumo": "On December 1, 2026, Tech Policy Press published an analysis of the 2026 risk reports under the Digital Services Act, highlighting child protection, age verification, and generative AI on platforms such as Meta, TikTok, and AliExpress.",
-   "por_que_importa": "It shows how major platforms report to the European Commission on the protection of minors, providing a useful reference for comparing similar obligations in Brazil."
+   "resumo": "Tech Policy Press published on December 1, 2026 an analysis of the 2026 risk reports under the Digital Services Act, highlighting child protection, age verification, and generative AI on platforms such as Meta, TikTok, and AliExpress.",
+   "por_que_importa": "The risk reports under the Digital Services Act address child protection and age verification, topics that Art. 8 of the ECA Digital handles through risk management and age classification."
   },
   "pt": {
-   "titulo": "5 coisas que você precisa saber sobre os relatórios de risco da Lei de Serviços Digitais de 2026"
+   "titulo": "5 coisas para saber sobre os Relatórios de Risco do Digital Services Act 2026"
   },
-  "trad_hash": "0ad368b0ab24",
+  "trad_hash": "9bff98807bee",
   "ia": {
    "relevancia": 3,
    "categoria": "sociedade_civil_academia",
@@ -3621,7 +2945,7 @@
     "inteligencia_artificial"
    ],
    "resumo": "Tech Policy Press publicou em 1º de dezembro de 2026 análise dos relatórios de risco de 2026 sob o Digital Services Act, com destaque para proteção de crianças, verificação de idade e IA generativa em plataformas como Meta, TikTok e AliExpress.",
-   "por_que_importa": "Mostra como grandes plataformas reportam à Comissão Europeia a proteção de menores, referência útil para comparar obrigações semelhantes no Brasil.",
+   "por_que_importa": "Os relatórios de risco do Digital Services Act tratam de proteção de crianças e verificação de idade, temas que o art. 8 do ECA Digital trata com gestão de riscos e classificação etária.",
    "entidades": [
     "Digital Services Act",
     "Meta",
@@ -3631,7 +2955,8 @@
     "Tech Policy Press",
     "Comissão Europeia"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZmNGZEJqTWdvQ0NfMWM3N25XSkhVRHJxNEo0REZlRllWY3g5clRZRlJud2pfaHZvak9ITUEtWHVYOHdiT0xXZzhRRktsS3B6bmJJSzF2OU56U3g5d2E1U1YxeEVGZmZvSk5HS0tPUFEzMGo2SGVSWGplUTVQVkNJLXFGYWI5cFg0dUM4bmtsVWZxaFdwQjllTmRUSQ?oc=5",
   "leitura": {
@@ -3757,11 +3082,11 @@
   "publicado_em": "2026-11-30T19:08:56+00:00",
   "coletado_em": "2026-12-04T07:09:23.132795+00:00",
   "en": {
-   "titulo": "ANPD Closes Public Comment Period Today on New Rules for Imposing Fines",
-   "resumo": "The ANPD is closing a public consultation on the revision of the Regulation on Dosimetry and the Imposition of Administrative Sanctions, which includes parameters for violations of the ECA Digital. The deadline is Monday, the 30th, via the Brasil Participativo platform.",
-   "por_que_importa": "It defines how the ANPD will calculate penalties for violations of the ECA Digital, including the accumulation of fines and the classification of severity."
+   "titulo": "ANPD closes today public consultation on new rules for applying fines",
+   "resumo": "The ANPD is closing a public consultation on the revision of the Regulation on Dosimetry and Application of Administrative Sanctions, which includes parameters for violations of the ECA Digital. The deadline ends on Monday, the 30th, through the Brasil Participativo platform.",
+   "por_que_importa": "The ANPD consultation on the Dosimetry Regulation addresses sanction parameters, including violations of the ECA Digital provided for in Art. 35. The consultation is linked to the supervision under Art. 34."
   },
-  "trad_hash": "28f05a23cc99",
+  "trad_hash": "bde8ed259e9d",
   "ia": {
    "relevancia": 5,
    "categoria": "regulamentacao",
@@ -3771,7 +3096,7 @@
     "outro"
    ],
    "resumo": "A ANPD encerra consulta pública sobre a revisão do Regulamento de Dosimetria e Aplicação de Sanções Administrativas, que inclui parâmetros para infrações ao ECA Digital. O prazo termina na segunda-feira, 30, pela plataforma Brasil Participativo.",
-   "por_que_importa": "Define como a ANPD calculará sanções por infrações ao ECA Digital, incluindo cumulatividade de multas e classificação de gravidade.",
+   "por_que_importa": "A consulta da ANPD sobre o Regulamento de Dosimetria trata de parâmetros de sanção, incluindo infrações ao ECA Digital previstas no art. 35. A consulta está ligada à fiscalização do art. 34.",
    "entidades": [
     "ANPD",
     "Data Privacy Brasil",
@@ -3779,7 +3104,8 @@
     "ECA Digital",
     "Marco Civil da Internet"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTlhaQkpVVkFkNVNZcW51NVViYkRoT2hxamI0WlJubE1lRm5qLXVWTEIyTmRVQlZscHBSRmw1bEhzQzFGRkFVQWVmWUQzS2RUNzZIWEpSdk5ObWpDVmJMaE5USkt4VHRBWFlsSlljZXYxOEFfb1VjWU10bUZEV0hxVUZNVGdnNnY3d09RTUZHV2tObmpWY05zT05iS0xvZ3M?oc=5",
   "leitura": {
@@ -3800,11 +3126,11 @@
   "publicado_em": "2026-11-29T17:00:00+00:00",
   "coletado_em": "2026-12-02T16:20:51.260319+00:00",
   "en": {
-   "titulo": "Social Media Only for Those 16 and Older? Learn About the Debate in Brazil and What Other Countries Are Already Doing",
-   "resumo": "The article compares bills in the Chamber of Deputies and the Senate that set a minimum age of 13, 14, or 16 for social media use with the Australian rule that has been in effect since December 2025. The bills are still in the early stages of the legislative process.",
-   "por_que_importa": "Displays the proposed minimum age and age verification measures currently under consideration, which are useful for following the debate on access restrictions in Brazil."
+   "titulo": "Social media only from age 16? Understanding the debate in Brazil and what other countries are doing",
+   "resumo": "The report compares bills in the Chamber of Deputies and the Senate that set a minimum age of 13, 14, or 16 for social media, and Australia's rule in force since December 2025. The bills remain at an early stage of processing.",
+   "por_que_importa": "The bills cited set a minimum age for social media, a topic close to Art. 24 of the ECA Digital, which links accounts of minors under 16 to a guardian. The bills are at an early stage of processing."
   },
-  "trad_hash": "853be041a90c",
+  "trad_hash": "6b609f4ed98c",
   "ia": {
    "relevancia": 3,
    "categoria": "debate_publico",
@@ -3814,7 +3140,7 @@
     "verificacao_idade"
    ],
    "resumo": "Reportagem compara projetos de lei na Câmara e no Senado que fixam idade mínima de 13, 14 ou 16 anos para redes sociais e a regra australiana em vigor desde dezembro de 2025. Os projetos seguem em fase inicial de tramitação.",
-   "por_que_importa": "Mostra as propostas de idade mínima e de verificação de idade em tramitação, úteis para acompanhar o debate sobre restrição de acesso no Brasil.",
+   "por_que_importa": "Os projetos citados fixam idade mínima para redes sociais, tema próximo ao art. 24 do ECA Digital, que vincula contas de menores de 16 anos a um responsável. Os projetos estão em fase inicial de tramitação.",
    "entidades": [
     "Câmara dos Deputados",
     "Senado Federal",
@@ -3825,7 +3151,8 @@
     "Fernanda Campagnucci",
     "Austrália"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOXy16SndNWEJDLXViM2Rya09PNHNBdDEtSVppVF90TXFHYl9EaWlrME50ZkM4ZklURGdIaFY2YWdSRFRuSFFJbXdVRXNlQ0xiVVRVWnczRTlzdHJVVVk4bDhiV0xnNTFOOUdaMEtadnJfS0FmWTk3dnV2QVJtbVV6Zk9sRzlpazN6NVF6MWJnNURvZy1FREFFMEpiMXp5WnA0V3k4dVR5SHg0Uk9HREJwZzNoTHBGS0pYRlZmaWp6WDBWNkQ3cmdieWdJMnIwU2tRb2MxYVluOWlCQlpnVEJMYUJQcWk5TFBPcEpfd2E2eTItdw?oc=5",
   "leitura": {
@@ -3846,11 +3173,11 @@
   "publicado_em": "2026-11-27T21:54:00+00:00",
   "coletado_em": "2026-12-02T16:20:51.260319+00:00",
   "en": {
-   "titulo": "First National Public Hearing Following the ECA Digital Law Hears from Children and Adolescents on Age Verification on the Internet",
-   "resumo": "The Ministry of Justice released preliminary results of a survey of 173 children and adolescents in 12 cities on age verification on the internet, conducted by LabGRIM/UFC between August and October 2026.",
-   "por_que_importa": "It provides empirical evidence on children’s and adolescents’ perceptions of age verification, which serves as input for the ANPD in the implementation of the ECA Digital."
+   "titulo": "First national listening session after the ECA Digital hears children and adolescents on age verification on the internet",
+   "resumo": "The Ministry of Justice released preliminary results of a survey with 173 children and adolescents in 12 cities on age verification on the internet, conducted by LabGRIM/UFC between August and October 2026.",
+   "por_que_importa": "The national listening session addresses age verification on the internet, a topic of Art. 10 of the ECA Digital on estimation mechanisms. The results are preliminary and the survey was conducted by LabGRIM/UFC."
   },
-  "trad_hash": "5f8b09c9d538",
+  "trad_hash": "208f889a098a",
   "ia": {
    "relevancia": 3,
    "categoria": "sociedade_civil_academia",
@@ -3860,7 +3187,7 @@
     "governanca_autoridade"
    ],
    "resumo": "O Ministério da Justiça divulgou resultados preliminares de pesquisa com 173 crianças e adolescentes em 12 cidades sobre verificação de idade na internet, realizada pelo LabGRIM/UFC entre agosto e outubro de 2026.",
-   "por_que_importa": "Traz evidência empírica da percepção infantojuvenil sobre aferição de idade, insumo para a ANPD na implementação do ECA Digital.",
+   "por_que_importa": "A escuta nacional trata de verificação de idade na internet, tema do art. 10 do ECA Digital sobre mecanismos de aferição. Os resultados são preliminares e a pesquisa foi conduzida pelo LabGRIM/UFC.",
    "entidades": [
     "Ministério da Justiça e Segurança Pública",
     "Sedigi",
@@ -3869,7 +3196,8 @@
     "ANPD",
     "Conanda"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWmZvbkJQeVpaaEN3QjdpSm80eG4wbTIxWDlQUHluVFVQVEV3WGFaazR5TEpmRVd4YW40VFFLYTkxNlRfZmRYUXVyOXpVbDUtbEg3dUJXRzBXbVRYVmpiZFpRdkxMaDNuOFlrNzJVWTVLdlJWSjllbGk1SU5nLXFNVzc2VVd2cmUyNjRLWVFyelFsQ1JNTzY2MVB6X2xteGlQZV9tckk5OGhZYU9TSHAtdVBiWk5MS3d0QTYtYi1JTUR5Nm45ZkdKUjJiTUx0enJKVU1VbmFwaXpGQ3k0allvejBQaEJRRjJyMVZQWGVB?oc=5",
   "leitura": {
@@ -3955,11 +3283,11 @@
   "publicado_em": "2026-11-27T10:14:10+00:00",
   "coletado_em": "2026-12-02T16:20:51.260319+00:00",
   "en": {
-   "titulo": "ANPD publishes a guide that defines who is subject to the ECA Digital and details the duty of care for providers",
-   "resumo": "The ANPD published the Guidance Document on the scope and general obligations of the ECA Digital, which defines the concept of “likely access” and the categories of suppliers, following a consultation process conducted between April and June 2026.",
-   "por_que_importa": "It defines who is subject to the Digital Children's Act (ECA Digital) and the four duties of prevention, protection, information, and safety, providing guidance on their implementation by companies."
+   "titulo": "ANPD publishes guide defining who is subject to the ECA Digital and detailing providers' duty of prevention",
+   "resumo": "The ANPD published the Guidance on the Scope and General Obligations of the ECA Digital, which defines the concept of probable access and the categories of providers, following a call for input between April and June 2026.",
+   "por_que_importa": "The ANPD guide details the reach of the ECA Digital, which applies to products and services directed at children and adolescents or likely to be accessed by them (Art. 1), and providers' duty of prevention (Art. 5)."
   },
-  "trad_hash": "f36daad6ee08",
+  "trad_hash": "e54721514d61",
   "ia": {
    "relevancia": 5,
    "categoria": "regulamentacao",
@@ -3969,14 +3297,15 @@
     "idade_minima_redes_sociais"
    ],
    "resumo": "A ANPD publicou o Guia Orientativo sobre escopo e obrigações gerais do ECA Digital, que define o conceito de acesso provável e as categorias de fornecedores, após tomada de subsídios entre abril e junho de 2026.",
-   "por_que_importa": "Define quem está sujeito ao ECA Digital e os quatro deveres de prevenção, proteção, informação e segurança, orientando a aplicação pelas empresas.",
+   "por_que_importa": "O guia da ANPD detalha o alcance do ECA Digital, que se aplica a produtos e serviços direcionados a crianças e adolescentes ou de acesso provável por eles (art. 1), e o dever de prevenção dos fornecedores (art. 5).",
    "entidades": [
     "ANPD",
     "ECA Digital",
     "Lei nº 15.211/2025",
     "Legal 500"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNcTF1eGFyZm9VcXdXMEZ5RjlVUy1acTd0WWQyaWRzWkszWnc0eEJKeGNlZGhHS3Zlb0hqak5wYXlYVFB3SGJtS3J1X3l0SDNvUWpfZGJicmd4dm1LTHI4Q3l6RkpTdndYLWJjLWJSUkJObWJnbE1tYnVNc2dXV3lVekFxem9xeWRLU1I5Z1YwaEh6QWdSVEtPczFQRUtxX0o2amJ4YjRvSmx4MnRyS29WczhtV2NhQ2V6Ulp6ZHlreEU2bWM4elE3UlpjZzNrNl9ES2J4LVJxTjktX3o3a0V3cHh4cG1pUDF5Y01oWTBLX1d3SGYzNlFBU3RvNzFEMzhqcnRJVlJUdUREQjg?oc=5",
   "leitura": {
@@ -3997,11 +3326,11 @@
   "publicado_em": "2026-11-26T16:44:31+00:00",
   "coletado_em": "2026-12-04T07:09:23.132795+00:00",
   "en": {
-   "titulo": "ANPD Signs Inspection Agreement with South Korean Authority",
-   "resumo": "The ANPD signed a memorandum of understanding with South Korea’s PIPC for technical, regulatory, and enforcement cooperation on personal data protection, which was published in the Official Gazette. The agreement does not specifically address children.",
-   "por_que_importa": "ANPD's general international cooperation agreement, which has no direct effect on the implementation of the ECA Digital."
+   "titulo": "ANPD signs enforcement agreement with South Korean authority",
+   "resumo": "The ANPD signed a memorandum of understanding with South Korea's PIPC for technical, regulatory, and enforcement cooperation on personal data protection, published in the Official Gazette (DOU). The agreement does not specifically address children.",
+   "por_que_importa": "The memorandum does not address children, but cooperation and enforcement between data protection authorities fit the ANPD's role as the supervisory authority of the ECA Digital (Art. 34)."
   },
-  "trad_hash": "deac8fbcf79b",
+  "trad_hash": "25f4175146b2",
   "ia": {
    "relevancia": 3,
    "categoria": "regulamentacao",
@@ -4010,14 +3339,15 @@
     "governanca_autoridade"
    ],
    "resumo": "A ANPD firmou memorando de entendimento com a PIPC da Coreia do Sul para cooperação técnica, regulatória e fiscalizatória em proteção de dados pessoais, publicado no DOU. O acordo não trata especificamente de crianças.",
-   "por_que_importa": "Acordo de cooperação internacional geral da ANPD, sem efeito direto sobre a aplicação do ECA Digital.",
+   "por_que_importa": "O memorando não trata de crianças, mas cooperação e fiscalização entre autoridades de proteção de dados se encaixam na atuação da ANPD como autoridade fiscalizadora do ECA Digital (art. 34).",
    "entidades": [
     "ANPD",
     "Comissão de Proteção de Informações Pessoais (PIPC)",
     "Lorena Giuberti Coutinho",
     "Kyung Hee Song"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSnowMXBZMHBQRnFzakVFeTNkakR6Mms2VUtpcC1mWG9rMVdLbnowYWpXRmp0OHpMWGttdlNDOG5lVnpIUXNTSTZmSTJ4dGNGQTNadElub0p0NEtUcWNaVUgweXBCR0U1V3kzRzB0ZUVMTHBZSHB6bTY5cFVPM0dkV19UTTllYUQzQ2prbmdSUGJuT1NGQUVWbw?oc=5",
   "leitura": {
@@ -4134,11 +3464,11 @@
   "publicado_em": "2026-11-24T15:40:00+00:00",
   "coletado_em": "2026-12-02T16:20:51.260319+00:00",
   "en": {
-   "titulo": "ANPD Translates the ECA Digital Supplier Guide and the Deepfakes Technology Radar into English",
-   "resumo": "The ANPD has made English versions of the ECA Digital Guidance on Information Technology Product and Service Providers and the Technology Radar on Deepfakes available. The translations can be found on the ECA Digital website.",
-   "por_que_importa": "The translation of the supplier guide helps foreign companies operating in Brazil understand the scope of the ECA Digital."
+   "titulo": "ANPD translates the ECA Digital Provider Guide and the Deepfake Technology Radar into English",
+   "resumo": "The ANPD made English versions of the Guidance on Providers of Information Technology Products or Services under the ECA Digital and the Technology Radar on Deepfakes available. The translations are on the ECA Digital page.",
+   "por_que_importa": "The translation expands English-language access to the guide on technology providers' obligations, whose duty of prevention is in Art. 5 of the ECA Digital; the deepfake radar has no corresponding article in the reference guide."
   },
-  "trad_hash": "7766708976ae",
+  "trad_hash": "8c3163ff9b8e",
   "ia": {
    "relevancia": 3,
    "categoria": "regulamentacao",
@@ -4149,7 +3479,7 @@
     "idade_minima_redes_sociais"
    ],
    "resumo": "A ANPD disponibilizou versões em inglês do Guia Orientativo sobre Fornecedores de Produtos ou Serviços de Tecnologia da Informação do ECA Digital e do Radar Tecnológico sobre Deepfakes. As traduções estão na página do ECA Digital.",
-   "por_que_importa": "A tradução do guia de fornecedores facilita a compreensão do alcance do ECA Digital por empresas estrangeiras que atuam no Brasil.",
+   "por_que_importa": "A tradução amplia o acesso em inglês ao guia sobre as obrigações dos fornecedores de tecnologia, cujo dever de prevenção está no art. 5 do ECA Digital; o radar sobre deepfakes não tem artigo correspondente no guia de referência.",
    "entidades": [
     "ANPD",
     "ECA Digital",
@@ -4157,7 +3487,8 @@
     "Lucas Borges",
     "PIPC"
    ],
-   "modelo": "claude-haiku-5-5"
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
   },
   "url_google": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdGdZTjdVNUlpNHFVbm0tVXhNb1k1RTktSGRWdnlYZ1NmVDNzbXU2a0FCbGFWMEl2X1dwckJUSGZpbmlPOFFLaWRvRVZ2MWthRnV3MkVKbjVlTlI4UmtVMGwyZGZxRDJLakhRQzNyVVJQdEhZOHlrVGE1OXFOdEFpUlRNaFpGdFVwQnhieXJZMmwzZGVZcUpfQkhsLU9DcHFVUUVNbG1vZTMxWWpQUzQ4?oc=5",
   "leitura": {

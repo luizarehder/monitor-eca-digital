@@ -1,28 +1,28 @@
 {
- "atualizado_em": "2026-12-18T12:11:17.639831+00:00",
- "novos": 110,
+ "atualizado_em": "2026-12-18T16:17:18.465656+00:00",
+ "novos": 85,
  "no_boletim": 0,
- "total": 131,
- "ia": "ok (110 classificados)",
+ "total": 114,
+ "ia": "ok (85 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 15,
-   "fora_da_lista": 14
+   "mantidos": 14,
+   "fora_da_lista": 19
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 45,
+   "coletados": 46,
    "mantidos": 0,
    "fora_da_lista": 0
   },
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 96,
+   "coletados": 97,
    "mantidos": 3,
    "fora_da_lista": 2
   },
@@ -43,14 +43,14 @@
   {
    "fonte": "Normas relacionadas · LGPD e dados de crianças",
    "status": "ok",
-   "coletados": 97,
+   "coletados": 96,
    "mantidos": 1,
    "fora_da_lista": 0
   },
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 46,
+   "coletados": 44,
    "mantidos": 0,
    "fora_da_lista": 2
   },
@@ -59,19 +59,19 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 4,
-   "fora_da_lista": 8
+   "fora_da_lista": 7
   },
   {
    "fonte": "Normas relacionadas · Classificação indicativa",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2,
+   "mantidos": 1,
    "fora_da_lista": 0
   },
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 55,
+   "coletados": 54,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -87,7 +87,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 4
+   "fora_da_lista": 3
   },
   {
    "fonte": "Normas relacionadas · Publicidade infantil",
@@ -101,7 +101,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 11,
-   "fora_da_lista": 4
+   "fora_da_lista": 3
   },
   {
    "fonte": "Agência Câmara",
@@ -114,7 +114,7 @@
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 12,
+   "mantidos": 10,
    "fora_da_lista": 0
   },
   {
@@ -176,7 +176,7 @@
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 67,
+   "coletados": 66,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -240,21 +240,21 @@
    "fonte": "UK · Online Safety Act",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2,
-   "fora_da_lista": 6
+   "mantidos": 3,
+   "fora_da_lista": 10
   },
   {
    "fonte": "UE · DSA e menores",
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 6
+   "fora_da_lista": 7
   },
   {
    "fonte": "EUA · KOSA / COPPA",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2,
+   "mantidos": 3,
    "fora_da_lista": 5
   },
   {
@@ -262,7 +262,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 7,
-   "fora_da_lista": 16
+   "fora_da_lista": 15
   },
   {
    "fonte": "Global · age verification laws",
@@ -286,8 +286,8 @@
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (11 traduzidos. 2.957 caracteres)",
- "relatorio": "gerado",
- "leitura": "ok (4 lidas, 0 com assinatura, 0 sem texto; 4 resumos refeitos)",
+ "traducao": "ok. Claude (39 traduzidos. 18.665 caracteres)",
+ "relatorio": "não solicitado",
+ "leitura": "ok (1 lidas, 0 com assinatura, 0 sem texto; 1 resumos refeitos)",
  "curadoria_em": "2026-12-18T01:30:28.075111+00:00"
 }
