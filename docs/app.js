@@ -19,7 +19,7 @@ const L = {
     bib_meta: (n, d) => `${n} obras. Lista atualizada em ${d}.`, bib_vazio: "Nenhuma obra encontrada com esses filtros.",
     busca: "Buscar no monitor", mais_filtros: "Mais filtros", mostrar_mais: "Mostrar mais",
     periodos: [["", "Todo o período"], ["7", "Últimos 7 dias"], ["30", "Últimos 30 dias"], ["90", "Últimos 90 dias"], ["365", "Últimos 12 meses"]],
-    ordens: [["desc", "Mais recentes primeiro"], ["asc", "Mais antigos primeiro"]],
+    ordens: [["desc", "Mais recentes primeiro"], ["asc", "Mais antigos primeiro"]], limpar: "↺ Limpar filtros",
     todos_temas: "Todos os temas", todos_grupos: "Todos os tipos de fonte",
     normas_rot: "Normas relacionadas", leg_normas: "LGPD, PL da IA e outras normas, quando tratam de crianças e adolescentes no ambiente digital.",
     escopos: [["", "ECA Digital e normas relacionadas"], ["eca", "Só ECA Digital"], ["rel", "Só normas relacionadas"]],
@@ -57,7 +57,7 @@ const L = {
     bib_meta: (n, d) => `${n} works. List updated ${d}.`, bib_vazio: "No works match these filters.",
     busca: "Search the monitor", mais_filtros: "More filters", mostrar_mais: "Show more",
     periodos: [["", "All time"], ["7", "Last 7 days"], ["30", "Last 30 days"], ["90", "Last 90 days"], ["365", "Last 12 months"]],
-    ordens: [["desc", "Newest first"], ["asc", "Oldest first"]],
+    ordens: [["desc", "Newest first"], ["asc", "Oldest first"]], limpar: "↺ Reset filters",
     todos_temas: "All topics", todos_grupos: "All source types",
     normas_rot: "Related laws", leg_normas: "Data protection (LGPD), the AI bill and other laws, when they concern children and adolescents online.",
     escopos: [["", "ECA Digital and related laws"], ["eca", "ECA Digital only"], ["rel", "Related laws only"]],
@@ -331,8 +331,15 @@ function renderTabs(f) {
   }).join("");
 }
 
+// Valores padrão dos filtros: o botão "Limpar filtros" aparece quando algum deles foi mudado.
+const PADRAO_MONITOR = { "f-q": "", "f-periodo": "", "f-ordem": "desc", "f-tema": "", "f-grupo": "", "f-rel": "2", "f-escopo": "" };
+const PADRAO_BIB = { "b-q": "", "b-sub": "", "b-ano": "", "b-ordem": "desc" };
+const mudou = (padrao) => Object.entries(padrao).some(([id, v]) => $(id).value !== v);
+function limpar(padrao) { for (const [id, v] of Object.entries(padrao)) $(id).value = v; }
+
 function render() {
   const f = readFilters();
+  $("f-reset").hidden = !mudou(PADRAO_MONITOR);
   const tab = TABS.find((t) => t.key === TAB);
   renderTabs(f);
   $("sheet").style.setProperty("--active", `var(--c-${tab.cor})`);
@@ -393,6 +400,7 @@ function buildBibFilters() {
 }
 
 function renderBib() {
+  $("b-reset").hidden = !mudou(PADRAO_BIB);
   $("lib-cats").innerHTML = [["", { n: BIB.obras.length }], ...bibCats()].map(([c, info]) =>
     `<button type="button" class="tab${c === BIB_CAT ? "" : ""}" aria-selected="${c === BIB_CAT}" data-cat="${esc(c)}" style="--c: var(--c-estudos); --cs: var(--s-estudos)">
       <span class="n">${info.n}</span><span class="lbl">${esc(c ? bibT(c) : T("bib_todas"))}</span></button>`).join("");
@@ -550,6 +558,8 @@ async function init() {
   applyLang(initialLang());
 
   $("filters").addEventListener("input", () => { shown = PAGE; render(); });
+  $("f-reset").addEventListener("click", () => { limpar(PADRAO_MONITOR); shown = PAGE; render(); $("f-q").focus(); });
+  $("b-reset").addEventListener("click", () => { limpar(PADRAO_BIB); bibShown = PAGE; renderBib(); $("b-q").focus(); });
   $("more").addEventListener("click", () => { shown += PAGE; render(); });
   $("lang").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-idioma]");

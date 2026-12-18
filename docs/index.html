@@ -24,7 +24,7 @@
       if (t === "claro" || t === "escuro") document.documentElement.dataset.tema = t;
     })();
   </script>
-  <link rel="stylesheet" href="style.css?v=20261218i">
+  <link rel="stylesheet" href="style.css?v=20261218j">
 </head>
 <body>
   <header class="masthead">
@@ -81,6 +81,7 @@
                   <select id="f-escopo" aria-label="ECA Digital e normas relacionadas"></select>
                 </div>
               </details>
+              <button type="button" class="reset" id="f-reset" hidden data-i18n="limpar">Limpar filtros</button>
             </form>
             <div class="side-box side-legenda">
               <h3 data-i18n="como_ler">Legenda</h3>
@@ -121,6 +122,7 @@
             <select id="b-sub" aria-label="Tipo"></select>
             <select id="b-ano" aria-label="Ano"></select>
             <select id="b-ordem" aria-label="Ordem / Order"></select>
+            <button type="button" class="reset" id="b-reset" hidden data-i18n="limpar">Limpar filtros</button>
           </form>
           <div class="side-box">
             <p class="side-meta" id="lib-meta"></p>
@@ -242,6 +244,6 @@
 
   <footer class="wrap foot" data-i18n="rodape"></footer>
   <button class="to-top" id="to-top" type="button" hidden><span aria-hidden="true">↑</span> <span data-i18n="topo">Voltar ao topo</span></button>
-    <script src="app.js?v=20261218i"></script>
+    <script src="app.js?v=20261218j"></script>
 </body>
 </html>

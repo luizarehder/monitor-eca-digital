@@ -419,3 +419,10 @@ html.pastel .sheet-title { color: var(--ink); }
 .fb-status.erro { color: var(--c-decisoes); }
 .feedback .note { color: var(--muted); font-size: 0.85rem; margin: 2px 0 0; }
 @media (max-width: 640px) { .fb-row { grid-template-columns: 1fr; } }
+
+/* ───────── limpar filtros ───────── */
+.reset {
+  justify-self: start; font: 600 0.86rem var(--sans); color: var(--link); cursor: pointer;
+  background: transparent; border: 1px solid color-mix(in srgb, var(--link) 40%, var(--line)); border-radius: 999px; padding: 6px 13px;
+}
+.reset:hover { background: color-mix(in srgb, var(--link) 8%, var(--sheet)); border-color: var(--link); }
