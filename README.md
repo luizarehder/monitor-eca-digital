@@ -3,7 +3,7 @@
 Monitor bilíngue (português e inglês) de notícias, normas, decisões e materiais sobre o **ECA Digital**
 (Lei nº 15.211/2025) e a proteção de crianças e adolescentes no ambiente digital, no Brasil e no exterior.
 
-**Site:** https://luizarehder.github.io/monitor-eca-digital/ · **em inglês:** https://luizarehder.github.io/monitor-eca-digital/?lang=en
+**Site:** https://monitorecadigital.com.br · **em inglês:** https://monitorecadigital.com.br/?lang=en (o endereço antigo, luizarehder.github.io/monitor-eca-digital, redireciona para o novo)
 
 ## Como funciona
 
