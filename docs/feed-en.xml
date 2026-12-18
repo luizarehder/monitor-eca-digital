@@ -2,7 +2,7 @@
 <rss version="2.0">
   <channel>
     <title>ECA Digital Monitor (Brazil)</title>
-    <link>https://github.com</link>
+    <link>https://luizarehder.github.io/monitor-eca-digital/?lang=en</link>
     <description>News, rules and decisions on Brazil's Digital Statute for Children and Adolescents (ECA Digital, Law 15.211/2025) and child online safety. Machine-translated from Portuguese.</description>
     <language>en</language>
     <item>
@@ -11,6 +11,13 @@
       <guid isPermaLink="false">cb836b6e24cb0c70</guid>
       <description>Legal 500 — The U.S. FTC has finalized amendments to the COPPA Rule, announced on January 16, 2025, requiring separate verifiable consent for sharing with third parties for targeted advertising and setting limits on data retention.</description>
       <pubDate>Thu, 17 Dec 2026 01:52:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>UNICEF is developing global criteria to evaluate how safely AI chatbots respond to children</title>
+      <link>https://www.unicef.org/digitalimpact/blog/unicef-developing-global-criteria-evaluate-how-safely-ai-chatbots-respond-children</link>
+      <guid isPermaLink="false">10c4abdb552273ad</guid>
+      <description>Unicef — UNICEF is developing CAISSR, a global benchmark for assessing whether AI chatbots respond safely to children, with publication scheduled for June 2027.</description>
+      <pubDate>Wed, 16 Dec 2026 23:40:26 +0000</pubDate>
     </item>
     <item>
       <title>Mexico to regulate violent social media content, require age verification</title>
@@ -214,6 +221,13 @@
       <guid isPermaLink="false">ef1fe3f98dac87bd</guid>
       <description>Migalhas — The DANIEL law firm has published a free practical guide on the ECA Digital—for social media, app stores, operating systems, and publishing services—based on the ANPD guide dated October 28, 2026.</description>
       <pubDate>Tue, 08 Dec 2026 17:23:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>The British proposal to ban social media for minors under 16 is expected to affect 200 platforms, but it may be circumvented.</title>
+      <link>https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/08/proposta-britanica-de-proibir-rede-social-para-menores-de-16-anos-deve-afetar-200-plataformas-mas-pode-ser-contornada.htm</link>
+      <guid isPermaLink="false">661bae23c51fe4e5</guid>
+      <description>UOL Notícias — The British proposal to ban social media for minors under 16 is expected to affect 200 platforms, according to a news report.</description>
+      <pubDate>Tue, 08 Dec 2026 14:01:15 +0000</pubDate>
     </item>
     <item>
       <title>ANPD Hosts a Special Edition of “Technical Studies” to Present Research on AI and the Protection of Children and Adolescents</title>

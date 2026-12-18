@@ -2,7 +2,7 @@
 <rss version="2.0">
   <channel>
     <title>Monitor ECA Digital</title>
-    <link>https://github.com</link>
+    <link>https://luizarehder.github.io/monitor-eca-digital</link>
     <description>Notícias, normas e decisões sobre o ECA Digital e a proteção de crianças e adolescentes no ambiente digital.</description>
     <language>pt-br</language>
     <item>
@@ -12,6 +12,14 @@
       <description>Legal 500 — A FTC dos EUA finalizou emendas à COPPA Rule, anunciadas em 16 de janeiro de 2025, exigindo consentimento verificável separado para compartilhamento com terceiros para publicidade direcionada e limites de retenção de dados.</description>
       <category>Regulamentação</category>
       <pubDate>Thu, 17 Dec 2026 01:52:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>O UNICEF está desenvolvendo critérios globais para avaliar o quão seguras são as respostas dos chatbots de IA para crianças</title>
+      <link>https://www.unicef.org/digitalimpact/blog/unicef-developing-global-criteria-evaluate-how-safely-ai-chatbots-respond-children</link>
+      <guid isPermaLink="false">10c4abdb552273ad</guid>
+      <description>Unicef — A UNICEF desenvolve o CAISSR, critério global para avaliar se chatbots de IA respondem com segurança a crianças, com publicação prevista para junho de 2027.</description>
+      <category>Sociedade civil e academia</category>
+      <pubDate>Wed, 16 Dec 2026 23:40:26 +0000</pubDate>
     </item>
     <item>
       <title>México vai regulamentar conteúdos violentos nas redes sociais e exigir verificação de idade</title>
@@ -244,6 +252,14 @@
       <description>Migalhas — O escritório DANIEL publicou guia prático gratuito sobre o ECA Digital para redes sociais, lojas de aplicativos, sistemas operacionais e serviços editoriais, com base no guia da ANPD de 28/10/26.</description>
       <category>Implementação pelas plataformas</category>
       <pubDate>Tue, 08 Dec 2026 17:23:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Proposta britânica de proibir rede social para menores de 16 anos deve afetar 200 plataformas, mas pode ser contornada</title>
+      <link>https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/08/proposta-britanica-de-proibir-rede-social-para-menores-de-16-anos-deve-afetar-200-plataformas-mas-pode-ser-contornada.htm</link>
+      <guid isPermaLink="false">661bae23c51fe4e5</guid>
+      <description>UOL Notícias — Proposta britânica de proibir redes sociais para menores de 16 anos deve afetar 200 plataformas, segundo reportagem.</description>
+      <category>Debate público</category>
+      <pubDate>Tue, 08 Dec 2026 14:01:15 +0000</pubDate>
     </item>
     <item>
       <title>ANPD promove edição especial dos Estudos Técnicos para apresentar pesquisas sobre IA e proteção infantojuvenil</title>

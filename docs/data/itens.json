@@ -1,5 +1,44 @@
 [
  {
+  "id": "dbdb40f4a27ad265",
+  "titulo": "Senado aprova projetos de proteção à saúde e ao bem-estar de crianças e adolescentes",
+  "url": "https://www12.senado.leg.br/tv/programas/noticias-1/2026/12/senado-aprova-projetos-de-protecao-a-saude-e-ao-bem-estar-de-criancas-e-adolescentes",
+  "veiculo": "Senado Federal",
+  "fonte": "Agência Senado",
+  "grupo": "oficial",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-17T22:53:49+00:00",
+  "dominio": "www12.senado.leg.br",
+  "coletado_em": "2026-12-18T01:05:43.489930+00:00",
+  "ia": {
+   "relevancia": 1,
+   "categoria": "legislacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "outro"
+   ],
+   "resumo": "O Senado aprovou o PL 2.413/2026, que prevê triagem periódica no SUS para sinais de TEA em crianças de até cinco anos, e enviou o texto à Câmara.",
+   "por_que_importa": "",
+   "entidades": [
+    "Senado Federal",
+    "SUS",
+    "Câmara dos Deputados"
+   ],
+   "modelo": "claude-haiku-5-5"
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbF9VYnJkRjFUa3lwWFQ0SkhpMi1EWWsxZm1xaWhTS25OcDNQTW94MDdILWxJV3Z3UVFTOXpYWTU1S0tucklpNlFwTmlOdUZyaDhYRjl5a0ZlcGdCN29pTzhmcVViRl9YS3lBOVpuQUtLaUZ1RjcxR0F5eFlpUFBlVGhTSTNwOUY3QUFLSnlTekJlVkRPZXlGb2JmbV9XMmhsMHBIcWhGQk9YN2FfUGl6bWp0dzBrT21vNW1aWUFpWmdRNG5nSnplbVEwQjZlYUJCdzM4MUhQaFhSNnh3?oc=5",
+  "leitura": {
+   "status": "ok",
+   "em": "2026-12-18T01:07:26.206370+00:00"
+  },
+  "en": {
+   "titulo": "Senate approves bills to protect the health and well-being of children and adolescents"
+  },
+  "trad_hash": "e3ed48b378d1",
+  "oficial": true
+ },
+ {
   "id": "cb836b6e24cb0c70",
   "titulo": "FTC Finalizes Changes To The Children's Online Privacy Protection Rule",
   "url": "https://www.legal500.com/intelligence/united-states/privacy/ftc-finalizes-changes-to-the-children's-online-privacy-protection-rule",
@@ -74,6 +113,52 @@
    "modelo": "claude-haiku-5-5"
   },
   "oficial": false
+ },
+ {
+  "id": "10c4abdb552273ad",
+  "titulo": "UNICEF is developing global criteria to evaluate how safely AI chatbots respond to children",
+  "url": "https://www.unicef.org/digitalimpact/blog/unicef-developing-global-criteria-evaluate-how-safely-ai-chatbots-respond-children",
+  "veiculo": "Unicef",
+  "fonte": "Global · organizações internacionais",
+  "grupo": "internacional",
+  "idioma": "en",
+  "trecho": "",
+  "publicado_em": "2026-12-16T23:40:26+00:00",
+  "dominio": "unicef.org",
+  "coletado_em": "2026-12-18T01:05:43.489930+00:00",
+  "ia": {
+   "relevancia": 3,
+   "categoria": "sociedade_civil_academia",
+   "jurisdicao": "global_multilateral",
+   "temas": [
+    "inteligencia_artificial",
+    "exploracao_abuso_sexual"
+   ],
+   "resumo": "A UNICEF desenvolve o CAISSR, critério global para avaliar se chatbots de IA respondem com segurança a crianças, com publicação prevista para junho de 2027.",
+   "por_que_importa": "Define critérios de referência internacional sobre respostas de chatbots a crianças, útil para comparação regulatória no Brasil.",
+   "entidades": [
+    "UNICEF",
+    "Safe Online",
+    "Kaan Cetinturk",
+    "Marija Manojlovic"
+   ],
+   "modelo": "claude-haiku-5-5"
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWnkxY3RDUzFMWE5OVGhZX2c1bENkRG45a0tRd3Z3UkgwX2ZYNGduY0RCRTVGbmY4NWlCMGstZ3ZCb25jTTEwbmx3TmdyYXUwNUh4ZHVlZUZJWnFlTFZwRHFPb1JZekVRS29PODlUZUUzbmI1b2NDNmVOLXIxM3JNRzJHak5pTjBmV3BaakFnNlZ6OXVLQ0xaZmxvUVBQTnU1c293c09YNUZ0Zmp4S1dmbnhfMmhpRGdlVE54ajZhM1ZfUQ?oc=5",
+  "leitura": {
+   "status": "ok",
+   "em": "2026-12-18T01:07:26.206370+00:00"
+  },
+  "en": {
+   "titulo": "UNICEF is developing global criteria to evaluate how safely AI chatbots respond to children",
+   "resumo": "UNICEF is developing CAISSR, a global benchmark for assessing whether AI chatbots respond safely to children, with publication scheduled for June 2027.",
+   "por_que_importa": "Sets international benchmark criteria for chatbot responses to children, useful for regulatory comparison in Brazil."
+  },
+  "pt": {
+   "titulo": "O UNICEF está desenvolvendo critérios globais para avaliar o quão seguras são as respostas dos chatbots de IA para crianças"
+  },
+  "trad_hash": "b7dae65bc1e9",
+  "oficial": true
  },
  {
   "id": "6bd98118dd59776a",
@@ -2332,6 +2417,45 @@
    ],
    "modelo": "claude-haiku-5-5"
   },
+  "oficial": false
+ },
+ {
+  "id": "661bae23c51fe4e5",
+  "titulo": "Proposta britânica de proibir rede social para menores de 16 anos deve afetar 200 plataformas, mas pode ser contornada",
+  "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/08/proposta-britanica-de-proibir-rede-social-para-menores-de-16-anos-deve-afetar-200-plataformas-mas-pode-ser-contornada.htm",
+  "veiculo": "UOL Notícias",
+  "fonte": "UOL · coluna de Lilian Cintra de Melo",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-08T14:01:15+00:00",
+  "dominio": "noticias.uol.com.br",
+  "coletado_em": "2026-12-18T01:05:43.489930+00:00",
+  "ia": {
+   "relevancia": 3,
+   "categoria": "debate_publico",
+   "jurisdicao": "reino_unido",
+   "temas": [
+    "idade_minima_redes_sociais"
+   ],
+   "resumo": "Proposta britânica de proibir redes sociais para menores de 16 anos deve afetar 200 plataformas, segundo reportagem.",
+   "por_que_importa": "Proposta estrangeira sobre idade mínima em redes sociais, útil como referência comparada para o debate brasileiro.",
+   "entidades": [
+    "Reino Unido"
+   ],
+   "modelo": "claude-haiku-5-5"
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOTzdfY3FKNHdsaFFfQjlhclJFTzBiRy1uZF96aTV1Q1Zubmt1bHZxRGp2MnBQeVNKVml1Mm5YSnJFdU0xVFRWc3FKblEyQzhKcUdrRHUtT1dRWWsya2RrX3gwRzE0T05mazg3Z0N2TlFQSnJuQjNYeWZUTnc4b1RLaUdXRmhCY04wUV9kbTFZU3hjdWxlYlZ6LWo0RGQySjdtLTNIbUV6SzZZalhFeUhwZWtCU0NCWnk4RDVwampfOHdBSW9JRlVuQ3VDT05lZVB0TmxwWFVTd0RYX2NXdS14cEVvZlA2VkF6cjJSNlh0OXJkUldTVWpqcU80NUlfRkpvd0c2ajhEQUZ6MWdZTURPazEtQQ?oc=5",
+  "leitura": {
+   "status": "sem_texto",
+   "em": "2026-12-18T01:07:26.206370+00:00"
+  },
+  "en": {
+   "titulo": "The British proposal to ban social media for minors under 16 is expected to affect 200 platforms, but it may be circumvented.",
+   "resumo": "The British proposal to ban social media for minors under 16 is expected to affect 200 platforms, according to a news report.",
+   "por_que_importa": "Foreign proposal on minimum age for social media, useful as a comparative reference for the Brazilian debate."
+  },
+  "trad_hash": "836148734cca",
   "oficial": false
  },
  {
