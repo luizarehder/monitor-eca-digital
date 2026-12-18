@@ -29,6 +29,20 @@ JURISDICOES = [
     "brasil", "uniao_europeia", "reino_unido", "estados_unidos", "australia",
     "america_latina", "global_multilateral", "outra",
 ]
+# Norma principal de que o item trata. "eca_digital" é o núcleo (o ECA Digital e a proteção de crianças online
+# em geral, inclusive leis estrangeiras); as demais são normas relacionadas, que só entram quando tocam
+# crianças e adolescentes no ambiente digital. No site, aparecem com a etiqueta "Normas relacionadas".
+NORMAS = {
+    "eca_digital": "ECA Digital e proteção de crianças online em geral (inclusive leis e casos estrangeiros)",
+    "lgpd": "LGPD e proteção de dados de crianças (art. 14, atos da ANPD sobre dados, consentimento dos pais)",
+    "pl_ia": "PL 2.338/2023 e regulação de inteligência artificial (chatbots, deepfakes, nudez falsa de menores)",
+    "classificacao_indicativa": "Classificação indicativa (streaming, jogos, aplicativos)",
+    "regulacao_plataformas": "Regulação de plataformas e dever de cuidado (Marco Civil art. 19, PL 2.630 etc.)",
+    "celulares_escolas": "Restrição de celulares nas escolas (Lei 15.100/2025)",
+    "apostas_jogos": "Apostas online (bets) e jogos com caixas de recompensa (loot boxes)",
+    "publicidade_infantil": "Publicidade infantil (Conanda, CDC, influenciadores mirins)",
+}
+
 TEMAS = [
     "verificacao_idade", "supervisao_parental", "dados_pessoais_criancas", "publicidade_perfilamento",
     "jogos_loot_boxes", "conteudo_nocivo_moderacao", "exploracao_abuso_sexual", "design_viciante",
@@ -68,6 +82,12 @@ frase, sem comentar que falta informação.
 aplicação do ECA Digital (obrigações, prazos, interpretação, fiscalização) ou, para itens estrangeiros, por que \
 serve de referência ao Brasil. String vazia se relevancia <= 2.
 7. entidades: órgãos, empresas, tribunais, normas e pessoas centrais citadas (no máximo 6).
+8. norma: a norma principal de que o item trata, uma de {json.dumps(NORMAS, ensure_ascii=False)}. \
+Use "eca_digital" para o ECA Digital e para a proteção de crianças online em geral. As demais são NORMAS \
+RELACIONADAS e só estão no escopo quando o item trata de crianças ou adolescentes no ambiente digital: se uma \
+notícia sobre LGPD, IA, apostas, regulação de plataformas etc. não falar de crianças ou adolescentes, dê \
+relevancia 0. Para normas relacionadas, a relevância segue a mesma escala, pensando no efeito sobre a proteção \
+de crianças e adolescentes no ambiente digital.
 
 Devolva um objeto para cada id recebido, mantendo o id exatamente igual."""
 
@@ -82,8 +102,10 @@ ITEM_SCHEMA = {
         "resumo": {"type": "string"},
         "por_que_importa": {"type": "string"},
         "entidades": {"type": "array", "items": {"type": "string"}},
+        "norma": {"type": "string", "enum": list(NORMAS)},
     },
-    "required": ["id", "relevancia", "categoria", "jurisdicao", "temas", "resumo", "por_que_importa", "entidades"],
+    "required": ["id", "relevancia", "categoria", "jurisdicao", "temas", "resumo", "por_que_importa", "entidades",
+                 "norma"],
     "additionalProperties": False,
 }
 OUTPUT_SCHEMA = {

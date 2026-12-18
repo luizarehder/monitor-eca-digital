@@ -67,7 +67,7 @@ class FakeMessages:
             out = {"itens": [{
                 "id": i, "relevancia": 4, "categoria": "regulamentacao", "jurisdicao": "brasil",
                 "temas": ["verificacao_idade"], "resumo": "Resumo de teste.", "por_que_importa": "Teste.",
-                "entidades": ["ANPD"],
+                "entidades": ["ANPD"], "norma": "lgpd",
             } for i in ids]}
             text = json.dumps(out)
         else:
@@ -124,6 +124,7 @@ class PipelineTest(unittest.TestCase):
 
             calls = fake.calls
             self.assertEqual(calls[0]["model"], "claude-haiku-5-5")
+            self.assertIn("norma", calls[0]["output_config"]["format"]["schema"]["properties"]["itens"]["items"]["required"])
             self.assertNotIn("fallbacks", calls[0])  # Haiku não aceita fallback do servidor
 
             status = json.loads((docs / "data" / "status.json").read_text())
@@ -150,6 +151,7 @@ class PipelineTest(unittest.TestCase):
 
             csv_text = (docs / "data" / "eca_digital.csv").read_text(encoding="utf-8-sig")
             self.assertIn("verificacao_idade", csv_text)
+            self.assertIn(",lgpd,", csv_text)  # norma relacionada vai para a planilha
             self.assertIn("<item>", (docs / "feed.xml").read_text())
 
             # Segunda execução: nada novo, nenhuma chamada extra à IA

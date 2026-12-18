@@ -234,6 +234,33 @@ fontes:
   - {nome: "Google News · Publicidade infantil e jogos", tipo: google_news, grupo: nacional, idioma: pt,
      consulta: '("publicidade infantil" OR "loot box" OR "caixas de recompensa") digital'}
 
+  # ───────────── Normas relacionadas (só quando tocam crianças e adolescentes no ambiente digital) ─────────────
+  # LGPD, PL da IA, classificação indicativa, regulação de plataformas, celulares nas escolas, apostas e
+  # publicidade infantil. A IA marca a norma de cada item (campo `norma`); no site, etiqueta "Normas relacionadas".
+  - {nome: "Normas relacionadas · LGPD e dados de crianças", tipo: google_news, grupo: nacional, idioma: pt,
+     consulta: '(LGPD OR "Lei Geral de Proteção de Dados" OR ANPD) ("dados de crianças" OR "dados pessoais de crianças" OR "art. 14" OR "consentimento parental" OR "crianças e adolescentes")',
+     exigir_todos: [*criancas]}
+  - {nome: "Normas relacionadas · PL da IA (PL 2338)", tipo: google_news, grupo: nacional, idioma: pt,
+     consulta: '("PL 2338" OR "PL 2.338" OR "marco legal da inteligência artificial" OR "regulação da IA") (crianças OR adolescentes OR menores)',
+     exigir_todos: [*criancas]}
+  - {nome: "Normas relacionadas · IA, chatbots e deepfakes com menores", tipo: google_news, grupo: nacional, idioma: pt,
+     consulta: '(chatbot OR chatbots OR "inteligência artificial" OR deepfake OR "nudez falsa" OR "nudes falsos") (crianças OR adolescentes OR menores)',
+     exigir_todos: [*criancas]}
+  - {nome: "Normas relacionadas · Classificação indicativa", tipo: google_news, grupo: nacional, idioma: pt,
+     consulta: '"classificação indicativa" (streaming OR jogos OR games OR plataformas OR aplicativos OR online)',
+     exigir_todos: [*digital]}
+  - {nome: "Normas relacionadas · Regulação de plataformas e dever de cuidado", tipo: google_news, grupo: nacional, idioma: pt,
+     consulta: '("regulação das plataformas" OR "regulação de plataformas" OR "dever de cuidado" OR "PL 2630" OR "artigo 19 do Marco Civil") (crianças OR adolescentes)',
+     exigir_todos: [*criancas]}
+  - {nome: "Normas relacionadas · Celulares nas escolas", tipo: google_news, grupo: nacional, idioma: pt,
+     consulta: '("celular nas escolas" OR "celulares nas escolas" OR "proibição do celular" OR "Lei 15.100") (escola OR escolas OR alunos OR estudantes)'}
+  - {nome: "Normas relacionadas · Apostas e loot boxes", tipo: google_news, grupo: nacional, idioma: pt,
+     consulta: '(bets OR "apostas online" OR "apostas esportivas" OR "loot box" OR "caixas de recompensa") (crianças OR adolescentes OR menores)',
+     exigir_todos: [*criancas]}
+  - {nome: "Normas relacionadas · Publicidade infantil", tipo: google_news, grupo: nacional, idioma: pt,
+     consulta: '("publicidade infantil" OR "Resolução 163" OR Conanda OR "influenciadores mirins") (digital OR internet OR redes OR plataformas OR influenciadores)',
+     exigir_todos: [*criancas]}
+
   # ───────────── Fontes oficiais (gov.br, Congresso, tribunais) ─────────────
   - {nome: "ANPD (notícias)", tipo: google_news, filtrar: true, grupo: oficial, idioma: pt,
      consulta: 'ANPD (criança OR crianças OR adolescentes OR "ECA Digital")'}
@@ -243,7 +270,9 @@ fontes:
      consulta: 'site:senado.leg.br (crianças OR adolescentes) (internet OR digital OR redes OR plataformas)'}
   - {nome: "Câmara · Proposições (API)", tipo: camara, grupo: oficial, idioma: pt,
      termos: ["crianças internet", "adolescentes redes sociais", "ECA Digital", "verificação de idade",
-              "crianças plataformas digitais", "publicidade infantil"]}
+              "crianças plataformas digitais", "publicidade infantil", "dados pessoais crianças",
+              "inteligência artificial crianças", "classificação indicativa", "celular escolas",
+              "apostas menores"]}
   - {nome: "Tribunais (STF/STJ/TJs)", tipo: google_news, filtrar: true, grupo: oficial, idioma: pt,
      consulta: '(STF OR STJ OR TJSP OR tribunal OR "decisão judicial") (crianças OR adolescentes) ("redes sociais" OR plataformas OR "ECA Digital")'}
   # Tribunais superiores e CNJ: feed oficial + busca no Google News restrita ao domínio. Os feeds de notícias

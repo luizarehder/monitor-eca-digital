@@ -17,6 +17,8 @@ const L = {
     periodos: [["", "Todo o período"], ["7", "Últimos 7 dias"], ["30", "Últimos 30 dias"], ["90", "Últimos 90 dias"], ["365", "Últimos 12 meses"]],
     ordens: [["desc", "Mais recentes primeiro"], ["asc", "Mais antigos primeiro"]],
     todos_temas: "Todos os temas", todos_grupos: "Todos os tipos de fonte",
+    normas_rot: "Normas relacionadas", leg_normas: "LGPD, PL da IA e outras normas, quando tratam de crianças e adolescentes no ambiente digital.",
+    escopos: [["", "ECA Digital e normas relacionadas"], ["eca", "Só ECA Digital"], ["rel", "Só normas relacionadas"]],
     rels: [["2", "Relevância alta, média e baixa"], ["3", "Relevância alta e média"], ["4", "Só relevância alta"]],
     item: "item", itens: "itens",
     vazio: (aba) => `Nada em “${aba}” neste período.`, ampliar: "Ver todo o período",
@@ -49,6 +51,8 @@ const L = {
     periodos: [["", "All time"], ["7", "Last 7 days"], ["30", "Last 30 days"], ["90", "Last 90 days"], ["365", "Last 12 months"]],
     ordens: [["desc", "Newest first"], ["asc", "Oldest first"]],
     todos_temas: "All topics", todos_grupos: "All source types",
+    normas_rot: "Related laws", leg_normas: "Data protection (LGPD), the AI bill and other laws, when they concern children and adolescents online.",
+    escopos: [["", "ECA Digital and related laws"], ["eca", "ECA Digital only"], ["rel", "Related laws only"]],
     rels: [["2", "High, medium and low relevance"], ["3", "High and medium relevance"], ["4", "High relevance only"]],
     item: "item", itens: "items",
     vazio: (aba) => `Nothing in “${aba}” for this period.`, ampliar: "See all time",
@@ -126,6 +130,16 @@ const TEMAS = {
     governanca_autoridade: "Governance and regulator", outro: "Other",
   },
 };
+// Normas relacionadas ao ECA Digital: só entram quando tocam crianças e adolescentes no ambiente digital.
+const NORMAS = {
+  pt: { lgpd: "LGPD", pl_ia: "PL da IA", classificacao_indicativa: "Classificação indicativa",
+    regulacao_plataformas: "Regulação de plataformas", celulares_escolas: "Celulares nas escolas",
+    apostas_jogos: "Apostas e loot boxes", publicidade_infantil: "Publicidade infantil" },
+  en: { lgpd: "LGPD (data protection)", pl_ia: "AI bill", classificacao_indicativa: "Age ratings",
+    regulacao_plataformas: "Platform regulation", celulares_escolas: "Phones in schools",
+    apostas_jogos: "Gambling and loot boxes", publicidade_infantil: "Advertising to children" },
+};
+const normaDe = (it) => (it.ia?.norma && it.ia.norma !== "eca_digital" && !it.manual) ? it.ia.norma : "";
 const GRUPOS = {
   pt: { curadoria: "Curadoria", oficial: "Fontes oficiais", nacional: "Imprensa nacional", sociedade_civil: "Sociedade civil e academia", internacional: "Fontes internacionais" },
   en: { curadoria: "Curated items", oficial: "Official sources", nacional: "Brazilian press", sociedade_civil: "Civil society and academia", internacional: "International sources" },
@@ -236,6 +250,7 @@ function buildFilters() {
   fillSelect($("f-tema"), T("todos_temas"), Object.entries(TEMAS[LANG]));
   fillSelect($("f-grupo"), T("todos_grupos"), Object.entries(GRUPOS[LANG]));
   fillSelect($("f-rel"), null, T("rels"));
+  fillSelect($("f-escopo"), null, T("escopos"));
   if (!filtersReady) { $("f-periodo").value = ""; $("f-rel").value = "2"; filtersReady = true; }
   $("f-rel").hidden = !HAS_IA;
   $("f-tema").hidden = !ITEMS.some((it) => it.ia?.temas?.length);
@@ -243,13 +258,15 @@ function buildFilters() {
 
 function readFilters() {
   return { q: fold($("f-q").value.trim()), periodo: $("f-periodo").value, tema: $("f-tema").value,
-    grupo: $("f-grupo").value, rel: HAS_IA ? Number($("f-rel").value) : 0 };
+    grupo: $("f-grupo").value, rel: HAS_IA ? Number($("f-rel").value) : 0, escopo: $("f-escopo").value };
 }
 
 function passes(it, f) {
   if (!it.manual && rel(it) < f.rel) return false;
   if (f.tema && !(it.ia?.temas || []).includes(f.tema)) return false;
   if (f.grupo && it.grupo !== f.grupo) return false;
+  if (f.escopo === "eca" && normaDe(it)) return false;
+  if (f.escopo === "rel" && !normaDe(it)) return false;
   // Itens da curadoria contam também pela data em que entraram no monitor: um documento antigo incluído hoje
   // (ex.: nota técnica de agosto) aparece no filtro "Últimos 30 dias".
   const quando = Math.max(new Date(dateOf(it)).getTime() || 0, it.manual ? new Date(it.coletado_em || 0).getTime() || 0 : 0);
@@ -282,7 +299,8 @@ function entry(it, { showKind = true } = {}) {
   const temas = (ia.temas || []).filter((t) => t !== "outro")
     .map((t) => `<button class="tag" type="button" data-tema="${esc(t)}">${esc(TEMAS[LANG][t] || t)}</button>`).join("");
   const kind = [showKind ? `<b>${esc(kindLabel)}</b>` : "", impactDots(it),
-    it.manual && !it.historico ? `<span class="pick">${esc(T("curadoria"))}</span>` : ""].join("");
+    it.manual && !it.historico ? `<span class="pick">${esc(T("curadoria"))}</span>` : "",
+    normaDe(it) ? `<span class="norma">${esc(T("normas_rot"))} · ${esc(NORMAS[LANG][normaDe(it)] || "")}</span>` : ""].join("");
   return `<li class="entry" style="--c: var(--c-${tab.cor}); --cs: var(--s-${tab.cor})">
     ${kind ? `<div class="kind">${kind}</div>` : ""}
     <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(tx.titulo)}</a>${marca}</h3>
