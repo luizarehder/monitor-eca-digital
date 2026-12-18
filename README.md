@@ -108,6 +108,12 @@ O relatório sai por e-mail a partir de uma conta Gmail. O ideal é uma conta s�
 | `RELATORIO_PARA_EN` | opcional; quem recebe **em inglês** |
 | `RELATORIO_DE` | opcional; padrão = `SMTP_USER` |
 
+**Lista em repositório privado (recomendado).** Em vez de manter os e-mails nos secrets, a lista pode ficar no
+arquivo `destinatarios.txt` do repositório **privado** `monitor-eca-digital-destinatarios`, com as seções `[pt]` e
+`[en]`, um e-mail por linha (`#` começa um comentário). A rotina baixa esse arquivo a cada envio usando o secret
+`DESTINATARIOS_TOKEN` (token *fine-grained* só com leitura de *Contents* desse repositório). Os endereços nunca vão
+para os registros da rotina nem para este repositório público. Arquivo e secrets se somam.
+
 O **Boletim ECA Digital** vai no corpo do e-mail e, no mesmo visual, em PDF anexado; cada lista recebe o e-mail e o PDF da sua língua.
 Para incluir ou tirar alguém da lista, edite o secret `RELATORIO_PARA` (ou `RELATORIO_PARA_EN`) (Settings → Secrets and variables →
 Actions → lápis). Se o e-mail não estiver configurado ou falhar, a coleta é salva normalmente, mas a execução

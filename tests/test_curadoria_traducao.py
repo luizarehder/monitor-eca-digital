@@ -481,6 +481,21 @@ def data_anexo(msg):
     return next(msg.iter_attachments()).get_filename().rsplit(" - ", 1)[1][:-4]
 
 
+class DestinatariosTest(unittest.TestCase):
+    def test_arquivo_privado_soma_aos_secrets(self):
+        from monitor import relatorio
+        with tempfile.TemporaryDirectory() as tmp:
+            arq = Path(tmp) / "destinatarios.txt"
+            arq.write_text("# Lista do boletim\n[pt]\nAna Silva <ana@exemplo.com>\nbeto@exemplo.org  # parceiro\n\n"
+                           "[en]\nreader@exemplo.com\n", encoding="utf-8")
+            env = {"DESTINATARIOS_ARQUIVO": str(arq), "RELATORIO_PARA": "Ana@exemplo.com, luiza@exemplo.com",
+                   "RELATORIO_PARA_EN": "", "BOLETIM_PARA": ""}
+            with mock.patch.dict("os.environ", env):
+                listas = relatorio.destinatarios()
+        self.assertEqual(listas["pt"], ["ana@exemplo.com", "luiza@exemplo.com", "beto@exemplo.org"])
+        self.assertEqual(listas["en"], ["reader@exemplo.com"])
+
+
 class RepetidosTest(unittest.TestCase):
     def test_junta_mesmo_fato_e_prefere_fonte_oficial(self):
         from monitor import relatorio

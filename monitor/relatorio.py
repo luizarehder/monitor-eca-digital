@@ -552,9 +552,33 @@ def _lista(nome: str) -> list[str]:
     return [a.strip() for a in bruto.replace(";", ",").split(",") if a.strip()]
 
 
+ARQUIVO_DESTINATARIOS = "saida/destinatarios/destinatarios.txt"
+
+
+def ler_arquivo_destinatarios(caminho: Path) -> dict[str, list[str]]:
+    """Lê a lista do repositório privado. Formato: seções [pt] e [en], um e-mail por linha; # é comentário.
+
+    Aceita "Nome <email>" ou "email  # observação". Nada daqui vai para o log, só as contagens."""
+    import re
+    listas, secao = {"pt": [], "en": []}, "pt"
+    for linha in caminho.read_text(encoding="utf-8").splitlines():
+        linha = linha.split("#", 1)[0].strip()
+        marca = re.fullmatch(r"\[\s*(pt|en)\s*\]", linha, re.I)
+        if marca:
+            secao = marca.group(1).lower()
+            continue
+        listas[secao] += re.findall(r"[\w.+'-]+@[\w-]+(?:\.[\w-]+)+", linha)
+    return listas
+
+
 def destinatarios(lang: str | None = None) -> list[str] | dict[str, list[str]]:
-    """Listas por língua: RELATORIO_PARA (português) e RELATORIO_PARA_EN (inglês)."""
+    """Listas por língua. Vêm do arquivo do repositório privado (se a rotina o baixou) e dos secrets
+    RELATORIO_PARA (português) e RELATORIO_PARA_EN (inglês); as duas fontes se somam, sem repetir."""
     listas = {"pt": _lista("RELATORIO_PARA") or _lista("BOLETIM_PARA"), "en": _lista("RELATORIO_PARA_EN")}
+    arquivo = Path(os.environ.get("DESTINATARIOS_ARQUIVO") or ARQUIVO_DESTINATARIOS)
+    if arquivo.exists():
+        for k, v in ler_arquivo_destinatarios(arquivo).items():
+            listas[k] = list(dict.fromkeys([e.lower() for e in listas[k] + v]))
     return listas[lang] if lang else listas
 
 

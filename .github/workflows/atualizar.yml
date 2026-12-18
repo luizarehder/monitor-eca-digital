@@ -25,10 +25,22 @@ jobs:
   atualizar:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      TEM_LISTA_PRIVADA: ${{ secrets.DESTINATARIOS_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v5
         with:
           ref: main
+
+      # lista de destinatários do boletim: fica num repositório PRIVADO, nunca neste (que é público)
+      - name: Baixar a lista de destinatários (repositório privado)
+        if: env.TEM_LISTA_PRIVADA == 'true'
+        uses: actions/checkout@v5
+        with:
+          repository: ${{ github.repository_owner }}/monitor-eca-digital-destinatarios
+          token: ${{ secrets.DESTINATARIOS_TOKEN }}
+          path: saida/destinatarios
+          persist-credentials: false
 
       - uses: actions/setup-python@v6
         with:
