@@ -101,12 +101,19 @@ def _brasil(item: dict) -> bool:
 
 
 def selecionar(items: list[dict], inicio: datetime, fim: datetime) -> dict:
-    """Escolhe os itens coletados (ou adicionados pela equipe) no período."""
+    """Escolhe os itens publicados (e coletados) no período."""
     def no_periodo(i):
         if i.get("historico"):  # marcos históricos não são novidade da semana
             return False
-        quando = i.get("coletado_em") or i.get("publicado_em")
-        return bool(quando) and inicio < datetime.fromisoformat(quando) <= fim
+        # Só o que aconteceu na semana: a data de publicação manda. Itens antigos adicionados agora (registro
+        # histórico pela curadoria, por exemplo) ficam no site, mas não no boletim. Tolerância de 2 dias para
+        # o que foi publicado logo antes do boletim anterior e só coletado depois dele.
+        coletado = i.get("coletado_em") or i.get("publicado_em")
+        publicado = i.get("publicado_em") or coletado
+        if not coletado:
+            return False
+        return (inicio < datetime.fromisoformat(coletado) <= fim
+                and inicio - timedelta(days=2) < datetime.fromisoformat(publicado) <= fim)
 
     semana = [i for i in items if no_periodo(i)]
     chave = lambda i: (ORDEM.index(_cat(i)) if _cat(i) in ORDEM else 99, -_rel(i), i.get("publicado_em") or "")
@@ -227,14 +234,51 @@ def _data_curta(item: dict, lang: str) -> str:
     return f"{TXT['en']['meses'][d.month - 1][:3]} {d.day}" if lang == "en" else f"{d.day:02d}/{d.month:02d}"
 
 
+NORMAS_ROT = {
+    "pt": {"lgpd": "LGPD", "pl_ia": "PL da IA", "classificacao_indicativa": "Classificação indicativa",
+           "regulacao_plataformas": "Regulação de plataformas", "celulares_escolas": "Celulares nas escolas",
+           "apostas_jogos": "Apostas e loot boxes", "publicidade_infantil": "Publicidade infantil"},
+    "en": {"lgpd": "LGPD (data protection)", "pl_ia": "AI bill", "classificacao_indicativa": "Age ratings",
+           "regulacao_plataformas": "Platform regulation", "celulares_escolas": "Phones in schools",
+           "apostas_jogos": "Betting and loot boxes", "publicidade_infantil": "Advertising to children"},
+}
+ETIQUETAS_ROT = {
+    "pt": {"curadoria": "Curadoria", "norma": "Normas relacionadas", "assinatura": "Requer assinatura"},
+    "en": {"curadoria": "Curated", "norma": "Related laws", "assinatura": "Subscription required"},
+}
+# mesmas cores e emojis das etiquetas do site: (emoji, cor do texto, cor do fundo)
+ETIQUETAS_ESTILO = {"curadoria": ("📌", "#2C6E4F", "#D4F1E2"), "norma": ("⚖️", "#0F6B74", "#D0F0F2"),
+                    "assinatura": ("🔒", "#7D5200", "#FDEEC2")}
+
+
+def _etiquetas(item: dict, lang: str) -> list[tuple[str, str]]:
+    """Etiquetas do item, como no site: [(tipo, texto)]."""
+    rot, saida = ETIQUETAS_ROT[lang], []
+    if item.get("manual"):
+        saida.append(("curadoria", rot["curadoria"]))
+    norma = (item.get("ia") or {}).get("norma")
+    if norma and norma != "eca_digital":
+        saida.append(("norma", f'{rot["norma"]} · {NORMAS_ROT[lang].get(norma, norma)}'))
+    if item.get("assinatura"):
+        saida.append(("assinatura", rot["assinatura"]))
+    return saida
+
+
+def _etiquetas_html(item: dict, lang: str) -> str:
+    return "".join(f'<span style="display:inline-block;font-size:12px;font-weight:600;color:{ETIQUETAS_ESTILO[k][1]};'
+                   f'background:{ETIQUETAS_ESTILO[k][2]};border-radius:999px;padding:1px 9px;margin:0 6px 4px 0;'
+                   f'white-space:nowrap">{ETIQUETAS_ESTILO[k][0]} {escape(txt)}</span>'
+                   for k, txt in _etiquetas(item, lang))
+
+
+def _etiquetas_md(item: dict, lang: str) -> str:
+    return " ".join(f"{ETIQUETAS_ESTILO[k][0]} {txt}" for k, txt in _etiquetas(item, lang))
+
+
 def _meta(rel: dict, item: dict, lang: str) -> str:
-    """Linha de fonte: veículo, data, curadoria e outros veículos que noticiaram o mesmo fato."""
+    """Linha de fonte: veículo, data e outros veículos que noticiaram o mesmo fato (etiquetas vêm à parte)."""
     t = TXT[lang]
     partes = [f"{item['veiculo']}, {_data_curta(item, lang)}"]
-    if item.get("manual"):
-        partes.append(t["curadoria"])
-    if item.get("assinatura"):
-        partes.append(t["assinatura"])
     outros = (rel.get("tambem") or {}).get(item["id"]) or []
     if outros:
         partes.append(f"{t['tambem']} {', '.join(outros)}")
@@ -313,14 +357,16 @@ def markdown(rel: dict, por_id: dict, lang: str) -> str:
         linhas += [f"_{t['vazio']}_", ""]
     for i in destaques:
         tx = _txt(i, lang)
-        linhas += [f"_{_rotulo(i, lang)}_  ", f"**[{tx['titulo']}]({i['url']})**  ", _meta(rel, i, lang), ""]
+        linhas += [f"_{_rotulo(i, lang)}_  ", f"**[{tx['titulo']}]({i['url']})**  ", _meta(rel, i, lang)
+                   + (f"  \n{_etiquetas_md(i, lang)}" if _etiquetas(i, lang) else ""), ""]
         if tx["resumo"]:
             linhas += [tx["resumo"], ""]
         if tx["impacto"]:
             linhas += [f"> **{t['impacto']}** {tx['impacto']}", ""]
     for titulo, itens in ((t["outros"], _outros(rel, por_id)), (t["mundo"], _mundo(rel, por_id))):
         if itens:
-            linhas += [f"## {titulo}", ""] + [f"- [{_txt(i, lang)['titulo']}]({i['url']}) ({i['veiculo']})" for i in itens] + [""]
+            linhas += [f"## {titulo}", ""] + [f"- [{_txt(i, lang)['titulo']}]({i['url']}) ({i['veiculo']})"
+                                                     + (f" {_etiquetas_md(i, lang)}" if _etiquetas(i, lang) else "") for i in itens] + [""]
     if _site(lang):
         linhas += [f"[{t['ver']}]({_site(lang)})", ""]
     linhas += ["---", "", t["assinatura_rodape"], "", f"_{t['aviso']}_"]
@@ -367,6 +413,8 @@ def html(rel: dict, por_id: dict, lang: str) -> str:
                  f'<a href="{escape(i["url"])}" style="display:block;font-family:{serif};font-weight:600;font-size:16.5px;'
                  f'line-height:1.3;color:{TINTA};text-decoration:none;margin:3px 0 4px">{escape(tx["titulo"])}</a>'
                  f'<div style="font-size:12.5px;color:{CINZA};margin:0 0 6px">{escape(_meta(rel, i, lang))}</div>')
+        if _etiquetas(i, lang):
+            p.append(f'<div style="margin:0 0 4px">{_etiquetas_html(i, lang)}</div>')
         if tx["resumo"]:
             p.append(f'<div style="font-size:14px;line-height:1.5;margin:0 0 6px">{escape(tx["resumo"])}</div>')
         if tx["impacto"]:
@@ -377,7 +425,7 @@ def html(rel: dict, por_id: dict, lang: str) -> str:
         if itens:
             p.append(f'<h2 style="{h2}">{escape(titulo)}</h2><ul style="padding-left:18px;margin:0;font-size:14px;line-height:1.5">')
             p += [f'<li style="margin-bottom:6px"><a href="{escape(i["url"])}" style="color:{ROXO}">{escape(_txt(i, lang)["titulo"])}</a> '
-                  f'<span style="color:{CINZA}">({escape(i["veiculo"])})</span></li>' for i in itens]
+                  f'<span style="color:{CINZA}">({escape(i["veiculo"])})</span> {_etiquetas_html(i, lang)}</li>' for i in itens]
             p.append("</ul>")
     if site:
         p.append(f'<div style="margin:22px 0 4px"><a href="{escape(site)}" style="display:inline-block;background:{ROXO};color:#ffffff;'
@@ -451,6 +499,18 @@ def pdf(rel: dict, por_id: dict, lang: str, destino: Path) -> None:
                                  ("ROUNDEDCORNERS", [raio, raio, raio, raio])]))
         return tab
 
+    pasta_emoji = Path(__file__).resolve().parent / "emoji"
+
+    def etiquetas_pdf(item):
+        """Etiquetas com emoji (imagem, pois a fonte não tem emojis) e as cores do site."""
+        partes = []
+        for k, txt in _etiquetas(item, lang):
+            _, cor, fundo = ETIQUETAS_ESTILO[k]
+            img = pasta_emoji / f"{k}.png"
+            ico = f'<img src="{img}" width="8.5" height="8.5" valign="-1"/> ' if img.exists() else ""
+            partes.append(f'{ico}<font name="Sans-Bold" color="{cor}" backColor="{fundo}">&nbsp;{E(txt)}&nbsp;</font>')
+        return "&nbsp;&nbsp;".join(partes)
+
     ALTURA_TOPO = 34 * mm
     corpo = [Spacer(1, ALTURA_TOPO - 14 * mm + 8 * mm)]
     if _panorama(rel, lang):
@@ -466,6 +526,8 @@ def pdf(rel: dict, por_id: dict, lang: str, destino: Path) -> None:
         bloco = [Paragraph(f'<font color="{cor}">{E(_rotulo(i, lang))}</font>', est["rot"]),
                  Paragraph(f'<link href="{escape(i["url"])}">{E(tx["titulo"])}</link>', est["item"]),
                  Paragraph(E(_meta(rel, i, lang)), est["meta"])]
+        if _etiquetas(i, lang):
+            bloco.append(Paragraph(etiquetas_pdf(i), est["meta"]))
         if tx["resumo"]:
             bloco.append(Paragraph(E(tx["resumo"]), est["resumo"]))
         if tx["impacto"]:
@@ -479,7 +541,7 @@ def pdf(rel: dict, por_id: dict, lang: str, destino: Path) -> None:
     for titulo, itens in ((t["outros"], _outros(rel, por_id)), (t["mundo"], _mundo(rel, por_id))):
         if itens:
             linhas = [Paragraph(f'<link href="{escape(i["url"])}"><font color="{ROXO}"><u>{E(_txt(i, lang)["titulo"])}</u></font></link> '
-                                f'<font color="{CINZA}">({E(i["veiculo"])})</font>', est["lista"], bulletText="•") for i in itens]
+                                f'<font color="{CINZA}">({E(i["veiculo"])})</font> {etiquetas_pdf(i)}', est["lista"], bulletText="•") for i in itens]
             corpo += [KeepTogether([Paragraph(E(titulo), est["h2"]), linhas[0]])] + linhas[1:]
     fecho = []
     site = _site(lang)
