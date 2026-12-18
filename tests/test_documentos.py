@@ -44,3 +44,11 @@ class DocumentosTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TituloTest(unittest.TestCase):
+    def test_sem_repetir_o_numero(self):
+        self.assertEqual(m.juntar_titulo("Despacho Decisório no 3/2026/SFI", "Despacho Decisório nº 3/2026/SFI: Discord"),
+                         "Despacho Decisório nº 3/2026/SFI: Discord")
+        self.assertEqual(m.juntar_titulo("Nota Técnica nº 9/2026", "Uso de biometria"), "Nota Técnica nº 9/2026: Uso de biometria")
+        self.assertEqual(m.juntar_titulo("Radar nº 5", ""), "Radar nº 5")

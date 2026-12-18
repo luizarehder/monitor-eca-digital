@@ -325,6 +325,18 @@ def filtrar_documentos_vistos(fetched: list[dict], caminho: Path) -> list[dict]:
     return saida
 
 
+def juntar_titulo(nome: str, titulo: str) -> str:
+    """Título do documento: o do agente; o nome do link ("Nota Técnica nº 4/2026...") só entra na frente
+    quando o número do documento não aparece no título do agente."""
+    titulo = (titulo or "").strip()
+    if not titulo:
+        return nome
+    numero = re.search(r"\d+/\d{4}", nome)
+    if numero and numero.group() not in titulo:
+        return f"{nome}: {titulo}"
+    return titulo
+
+
 def ler_documentos(client, items: list[dict]) -> None:
     """Documentos novos (PDFs de páginas como a da ANPD): o agente da curadoria lê o PDF e devolve título,
     data e resumo. Depois disso, o item é classificado como os demais (e sai se não for do tema)."""
@@ -339,10 +351,7 @@ def ler_documentos(client, items: list[dict]) -> None:
         except Exception as exc:  # noqa: BLE001 — um PDF ilegível não para a rotina
             log.warning("Documento %s não lido: %s", item["url"], exc)
             continue
-        nome = item["titulo"]
-        titulo = ficha.get("titulo", "").strip()
-        item["titulo"] = titulo if not titulo or nome.lower() in titulo.lower() else f"{nome}: {titulo}"
-        item["titulo"] = item["titulo"] or nome
+        item["titulo"] = juntar_titulo(item["titulo"], ficha.get("titulo", ""))
         if ficha.get("data"):
             item["publicado_em"] = _data(ficha["data"]) or item["publicado_em"]
         item["trecho"] = " ".join(x for x in (ficha.get("resumo", ""), ficha.get("por_que_importa", "")) if x)

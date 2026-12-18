@@ -34,7 +34,7 @@ const L = {
     como_ler: "Legenda", curadoria_rot: "Curadoria", assinatura_rot: "Requer assinatura",
     leg_impacto: "A relevância mede o impacto prático na aplicação do ECA Digital.",
     leg_niveis: { alta: "decisões, atos da ANPD, sanções e passos concretos", media: "informações úteis e exemplos estrangeiros", baixa: "menções e contexto" },
-    leg_curadoria: "incluído manualmente na revisão.", leg_assinatura: "a matéria está em um veículo pago.",
+    leg_curadoria: "material adicionado manualmente, fora da busca automática.", dica_curadoria: "Material adicionado manualmente", leg_assinatura: "a matéria está em um veículo pago.",
     baixar_csv: "Baixar planilha (CSV)", assinar_rss: "Assinar o feed RSS", titulo_fontes: "Situação das fontes na última varredura",
     rodape: "Monitor ECA Digital, por Luiza Rehder. Atualização diária.", topo: "Voltar ao topo", tema_escuro: "Ativar modo escuro", tema_claro: "Ativar modo claro",
     botao_lang: "English", aviso_mt: "",
@@ -72,7 +72,7 @@ const L = {
     como_ler: "Legend", curadoria_rot: "Curated", assinatura_rot: "Subscription required",
     leg_impacto: "Relevance measures practical impact on how ECA Digital is applied.",
     leg_niveis: { alta: "court decisions, ANPD acts, sanctions and concrete steps", media: "useful information and foreign examples", baixa: "mentions and background" },
-    leg_curadoria: "added by hand during review.", leg_assinatura: "the article is on a paid outlet.",
+    leg_curadoria: "material added manually, outside the automated search.", dica_curadoria: "Material added manually", leg_assinatura: "the article is on a paid outlet.",
     baixar_csv: "Download spreadsheet (CSV)", assinar_rss: "Subscribe to the RSS feed", titulo_fontes: "Source status in the latest scan",
     rodape: "ECA Digital Monitor, by Luiza Rehder. Updated daily.", topo: "Back to top", tema_escuro: "Switch to dark mode", tema_claro: "Switch to light mode",
     botao_lang: "Português",
@@ -307,7 +307,7 @@ function entry(it, { showKind = true } = {}) {
   const temas = (ia.temas || []).filter((t) => t !== "outro")
     .map((t) => `<button class="tag" type="button" data-tema="${esc(t)}">${esc(TEMAS[LANG][t] || t)}</button>`).join("");
   const kind = [showKind ? `<b>${esc(kindLabel)}</b>` : "", impactDots(it),
-    it.manual && !it.historico ? `<span class="pick">${esc(T("curadoria"))}</span>` : "",
+    it.manual && !it.historico ? `<span class="pick" title="${esc(T("dica_curadoria"))}">${esc(T("curadoria"))}</span>` : "",
     normaDe(it) ? `<span class="norma">${esc(T("normas_rot"))} · ${esc(NORMAS[LANG][normaDe(it)] || "")}</span>` : ""].join("");
   return `<li class="entry" style="--c: var(--c-${tab.cor}); --cs: var(--s-${tab.cor})">
     ${kind ? `<div class="kind">${kind}</div>` : ""}
