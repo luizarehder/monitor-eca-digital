@@ -437,7 +437,10 @@ function renderStatus() {
 // As mensagens vão para um Formulário Google da conta do Monitor, que avisa por e-mail a cada resposta.
 // Para trocar de formulário: "action" é o endereço do formulário com /formResponse no fim, e os campos
 // são os "entry.NNN" de cada pergunta (Mensagem, Nome, E-mail).
-const FEEDBACK = { action: "", mensagem: "", nome: "", email: "" };
+const FEEDBACK = {
+  action: "https://docs.google.com/forms/d/e/1FAIpQLSflcvpvyI7gYo8v6whzPWCBaxBPSZUn23zgr11Blg_IuDNMew/formResponse",
+  mensagem: "entry.733431932", nome: "entry.779310761", email: "entry.379978736",
+};
 
 async function enviarFeedback(e) {
   e.preventDefault();
