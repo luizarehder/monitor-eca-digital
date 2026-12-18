@@ -3737,6 +3737,41 @@
   "oficial": true
  },
  {
+  "id": "66cb9189479e48a4",
+  "titulo": "Perguntas e respostas sobre o ECA Digital (Lei nº 15.211/2025), atualizado em 30/07/2026",
+  "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/perguntas_respostas_eca_digital_18032026.pdf/@@display-file/file",
+  "veiculo": "ANPD, MJSP e Secom/PR",
+  "fonte": "Curadoria manual",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-07-30T12:00:00-03:00",
+  "coletado_em": "2026-12-18T17:47:44.738234+00:00",
+  "manual": true,
+  "ia": {
+   "relevancia": 5,
+   "categoria": "regulamentacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "verificacao_idade",
+    "supervisao_parental",
+    "design_viciante"
+   ],
+   "resumo": "Documento de perguntas e respostas da ANPD, do MJSP e da Secom/PR sobre o ECA Digital. Aborda verificação de idade, supervisão parental, proibição de perfilamento para publicidade, caixas de recompensa em jogos, idade mínima para redes sociais, Centro Nacional de Proteção à Criança e ao Adolescente e autorização judicial para influenciadores mirins.",
+   "por_que_importa": "O documento explica a Lei nº 15.211/2025 e o decreto regulamentador, que tratam de verificação de idade (art. 9), supervisão parental (art. 17), vedação de perfilamento para publicidade (art. 22) e caixas de recompensa (art. 20).",
+   "entidades": [],
+   "modelo": "agente-curadoria"
+  },
+  "issue": 8,
+  "en": {
+   "titulo": "Questions and Answers on the ECA Digital (Law No. 15.211/2025), updated on 07/30/2026",
+   "resumo": "Questions and answers document from the ANPD, the MJSP, and the Secom/PR on the ECA Digital. It addresses age verification, parental supervision, prohibition of profiling for advertising, reward boxes in games, minimum age for social networks, the National Center for the Protection of Children and Adolescents, and judicial authorization for child influencers.",
+   "por_que_importa": "The document explains Law No. 15.211/2025 and its implementing decree, which address age verification (art. 9), parental supervision (art. 17), prohibition of profiling for advertising (art. 22), and reward boxes (art. 20)."
+  },
+  "trad_hash": "f6740b40b88c",
+  "oficial": true
+ },
+ {
   "id": "hedabdd04c566453",
   "titulo": "ANPD passa a monitorar 18 sites de pornografia e de acompanhantes quanto à verificação de idade",
   "url": "https://teletime.com.br/19/06/2026/anpd-sites-adultos-verificacao-idade/",
