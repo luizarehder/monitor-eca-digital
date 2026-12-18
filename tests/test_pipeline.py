@@ -184,7 +184,7 @@ class ConfigTest(unittest.TestCase):
     def test_real_sources_file_is_valid(self):
         import yaml
         cfg = yaml.safe_load((main_mod.ROOT / "config" / "sources.yaml").read_text(encoding="utf-8"))
-        tipos = {"google_news", "rss", "camara"}
+        tipos = {"google_news", "rss", "camara", "pagina_documentos"}
         self.assertGreater(len(cfg["fontes"]), 10)
         for f in cfg["fontes"]:
             self.assertIn(f["tipo"], tipos, f)

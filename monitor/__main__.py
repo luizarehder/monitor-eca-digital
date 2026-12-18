@@ -14,6 +14,7 @@ import argparse
 import json
 import logging
 import os
+import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -28,6 +29,8 @@ DOCS = ROOT / "docs"
 DATA = DOCS / "data"
 ITEMS_PATH = DATA / "itens.json"
 OCULTOS_PATH = ROOT / "config" / "ocultos.json"
+VISTOS_PATH = ROOT / "config" / "documentos_vistos.json"  # links já vistos nas páginas de documentos
+MAX_DOCUMENTOS = 8  # documentos novos lidos pelo agente por execução (o resto fica para a próxima)
 RELATORIOS_META = ROOT / "config" / "relatorios.json"   # só as datas dos relatórios (o conteúdo é privado)
 SAIDA = ROOT / "saida" / "relatorios"                    # pasta temporária, ignorada pelo Git
 
@@ -167,6 +170,7 @@ def main(argv: list[str] | None = None) -> None:
     }
     known_urls = {o["url"] for o in ocultos if o.get("url")}
     fetched, report = collect(config)
+    fetched = filtrar_documentos_vistos(fetched, VISTOS_PATH)
 
     new_items = []
     for item in fetched:
@@ -176,6 +180,7 @@ def main(argv: list[str] | None = None) -> None:
         known_ids.add(item["id"])
         known_titles.add(key)
         item["coletado_em"] = now.isoformat()
+        item["publicado_em"] = item.get("publicado_em") or item["coletado_em"]  # documentos sem data
         new_items.append(item)
     items.extend(new_items)
     log.info("Coletados %d itens; %d novos.", len(fetched), len(new_items))
@@ -188,6 +193,7 @@ def main(argv: list[str] | None = None) -> None:
         pending = [i for i in items if not i.get("ia")][:MAX_CLASSIFICAR]
         try:
             client = make_client()
+            ler_documentos(client, items)
             n = classify_items(client, pending, base=items)
             ia_status = f"ok ({n} classificados)"
             log.info("Classificados %d de %d pendentes.", n, len(pending))
@@ -288,6 +294,58 @@ def main(argv: list[str] | None = None) -> None:
         except Exception as exc:  # noqa: BLE001 — a coleta já foi salva; só avisa
             log.error("Não foi possível abrir a issue de revisão: %s", exc)
 
+
+
+def filtrar_documentos_vistos(fetched: list[dict], caminho: Path) -> list[dict]:
+    """Páginas de documentos (sem datas): só passam os links que a rotina ainda não tinha visto.
+
+    Na primeira vez que uma página é lida, tudo o que já estava nela é só registrado, para não encher o
+    monitor de documentos antigos."""
+    vistos = json.loads(caminho.read_text(encoding="utf-8")) if caminho.exists() else {}
+    saida, mudou = [], False
+    novas_fontes = {i["fonte"] for i in fetched if i.get("documento")} - set(vistos)
+    for item in fetched:
+        if not item.get("documento"):
+            saida.append(item)
+            continue
+        fonte = item["fonte"]
+        primeira_vez = fonte in novas_fontes
+        lista = vistos.setdefault(fonte, [])
+        if item["url"] in lista:
+            continue
+        lista.append(item["url"])
+        mudou = True
+        padrao = item.pop("primeira_vez", "")
+        # seções por ano ("Ano - 2026") contam; as demais seções da página não (os títulos delas se misturam)
+        secao = item["trecho"] if item["trecho"].lower().startswith("ano") else ""
+        if not primeira_vez or (padrao and re.search(padrao, f"{secao} {item['titulo']}", re.I)):
+            saida.append(item)
+    if mudou:
+        caminho.write_text(json.dumps(vistos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return saida
+
+
+def ler_documentos(client, items: list[dict]) -> None:
+    """Documentos novos (PDFs de páginas como a da ANPD): o agente da curadoria lê o PDF e devolve título,
+    data e resumo. Depois disso, o item é classificado como os demais (e sai se não for do tema)."""
+    from . import agente
+    from .curadoria import _data
+
+    fila = [i for i in items if i.get("documento") and not i.get("ia") and not i.get("documento_lido")]
+    for item in fila[:MAX_DOCUMENTOS]:
+        item["documento_lido"] = True
+        try:
+            ficha = agente.preencher(client, agente.baixar(item["url"]), item["url"])
+        except Exception as exc:  # noqa: BLE001 — um PDF ilegível não para a rotina
+            log.warning("Documento %s não lido: %s", item["url"], exc)
+            continue
+        nome = item["titulo"]
+        titulo = ficha.get("titulo", "").strip()
+        item["titulo"] = titulo if not titulo or nome.lower() in titulo.lower() else f"{nome}: {titulo}"
+        item["titulo"] = item["titulo"] or nome
+        if ficha.get("data"):
+            item["publicado_em"] = _data(ficha["data"]) or item["publicado_em"]
+        item["trecho"] = " ".join(x for x in (ficha.get("resumo", ""), ficha.get("por_que_importa", "")) if x)
 
 
 def remover_repetidos(client, items: list[dict], ocultos: list[dict], now, dias: int = 14) -> int:
