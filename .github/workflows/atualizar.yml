@@ -51,6 +51,7 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           RELATORIO_DE: ${{ secrets.RELATORIO_DE }}
           RELATORIO_PARA: ${{ secrets.RELATORIO_PARA }}
+          RELATORIO_PARA_EN: ${{ secrets.RELATORIO_PARA_EN }}
           CLAUDE_MODEL_RELATORIO: ${{ vars.CLAUDE_MODEL_RELATORIO }}
           GERAR_RELATORIO: ${{ inputs.relatorio || false }}
         run: |

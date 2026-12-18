@@ -199,10 +199,11 @@ def write_overview(client: anthropic.Anthropic, items: list[dict], periodo: str)
     system = ("Você redige o relatório semanal de monitoramento do ECA Digital (Lei nº 15.211/2025), lido por "
               "juristas, pesquisadores e organizações da sociedade civil.")
     user = (f"Itens da semana ({periodo}):\n{listing}\n\n"
-            "Escreva um panorama em português com 2 ou 3 parágrafos curtos (no máximo 220 palavras no total). "
-            "Comece pelo que tem impacto prático na aplicação do ECA Digital no Brasil: decisões judiciais, atos "
-            "e orientações da ANPD e de outros órgãos, fiscalização. Depois o Legislativo e as plataformas, e por "
-            "fim o cenário internacional, se houver. Diga o que mudou e para quem. Use só as informações acima, "
+            "Escreva \"a semana em poucas linhas\" para a abertura de um boletim por e-mail: um parágrafo em "
+            "português, de 2 a 4 frases e no máximo 90 palavras. Comece pelo que tem impacto prático na aplicação "
+            "do ECA Digital no Brasil (decisões judiciais, atos da ANPD e de outros órgãos, fiscalização, prazos), "
+            "depois o Legislativo e, se couber, uma frase sobre o cenário internacional. Diga o que mudou e para quem. "
+            "Use só as informações acima, "
             "sem inventar fatos, datas ou números. Texto corrido, sem títulos, listas ou markdown.")
     for modelo in dict.fromkeys([MODELO_RELATORIO, MODEL]):  # se o modelo do relatório falhar, tenta o padrão
         try:

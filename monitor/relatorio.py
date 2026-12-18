@@ -1,12 +1,16 @@
-"""Relatório semanal: os itens de maior impacto prático na aplicação do ECA Digital, com panorama.
+"""Boletim semanal (Boletim ECA Digital): os itens de maior impacto prático na aplicação do ECA Digital.
+
+Formato: a semana em poucas linhas, destaques com "Por que importa", "Também na semana" e "No mundo".
+Vai no corpo do e-mail e, no mesmo visual, em PDF anexado. Cada língua tem sua lista de destinatários:
+RELATORIO_PARA recebe em português e RELATORIO_PARA_EN em inglês.
 
 O relatório é PRIVADO: como o repositório e o site são públicos, ele nunca é gravado em docs/ nem salvo
 no Git. É gerado no servidor do GitHub Actions, numa pasta temporária (saida/, ignorada pelo Git), e
 enviado por e-mail com os arquivos anexados:
 
-    AAAA-MM-DD-pt.pdf  AAAA-MM-DD-en.pdf    PDF para enviar e arquivar
-    AAAA-MM-DD-pt.md   AAAA-MM-DD-en.md     texto pronto para newsletter (Markdown)
-    AAAA-MM-DD-pt.html AAAA-MM-DD-en.html   HTML com estilos embutidos (o PT vai também no corpo do e-mail)
+    AAAA-MM-DD-pt.pdf  AAAA-MM-DD-en.pdf    PDF no mesmo visual do e-mail (anexado)
+    AAAA-MM-DD-pt.md   AAAA-MM-DD-en.md     versão em texto (vai como alternativa ao HTML no e-mail)
+    AAAA-MM-DD-pt.html AAAA-MM-DD-en.html   corpo do e-mail (HTML com estilos embutidos)
 
 No repositório fica só o registro das datas de cada relatório (config/relatorios.json), para que o
 seguinte comece onde o anterior terminou.
@@ -39,36 +43,40 @@ CORES = {  # texto escuro da paleta "Algodão-doce" do site
 }
 TXT = {
     "pt": {
-        "titulo": "Monitor ECA Digital", "relatorio": "Relatório semanal",
+        "titulo": "Monitor ECA Digital", "relatorio": "Boletim ECA Digital", "edicao": "nº {n} · semana de {periodo}",
+        "pan_t": "A semana em poucas linhas.", "mundo": "No mundo", "ver": "Ver tudo no Monitor",
+        "assinatura_rodape": "Boletim ECA Digital, por Luiza Rehder.",
         "cat": {
             "jurisprudencia": "Decisões judiciais", "regulamentacao": "ANPD e regulamentação",
             "fiscalizacao": "Fiscalização e sanções", "legislacao": "Legislativo",
             "implementacao": "Plataformas", "sociedade_civil_academia": "Estudos e materiais",
             "debate_publico": "Notícias e debate",
         },
-        "destaques": "Destaques da semana", "internacional": "Panorama internacional",
-        "outros": "Também nesta semana", "impacto": "Por que importa:", "curadoria": "curadoria", "tambem": "também noticiado por", "assinatura": "requer assinatura",
+        "destaques": "Destaques", "internacional": "Panorama internacional",
+        "outros": "Também na semana", "impacto": "Por que importa:", "curadoria": "curadoria", "tambem": "também noticiado por", "assinatura": "requer assinatura",
         "vazio": "Nenhum item com impacto prático relevante nesta semana.",
         "aviso": ("Resumos gerados por IA a partir de títulos e trechos das fontes, com revisão humana. "
                   "Confira sempre a fonte original antes de citar."),
-        "ver_site": "Ver todos os itens no monitor", "pagina": "Página",
+        "pagina": "Página",
         "meses": ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro",
                   "outubro", "novembro", "dezembro"],
     },
     "en": {
-        "titulo": "ECA Digital Monitor", "relatorio": "Weekly report",
+        "titulo": "ECA Digital Monitor", "relatorio": "ECA Digital Bulletin", "edicao": "No. {n} · week of {periodo}",
+        "pan_t": "The week in brief.", "mundo": "Around the world", "ver": "See everything on the Monitor",
+        "assinatura_rodape": "ECA Digital Bulletin, by Luiza Rehder.",
         "cat": {
             "jurisprudencia": "Court decisions", "regulamentacao": "ANPD and regulation",
             "fiscalizacao": "Enforcement and sanctions", "legislacao": "Legislation",
             "implementacao": "Platforms", "sociedade_civil_academia": "Studies and resources",
             "debate_publico": "News and debate",
         },
-        "destaques": "This week's highlights", "internacional": "International outlook",
+        "destaques": "Highlights", "internacional": "International outlook",
         "outros": "Also this week", "impacto": "Why it matters:", "curadoria": "curated", "tambem": "also reported by", "assinatura": "subscription required",
         "vazio": "No items with significant practical impact this week.",
         "aviso": ("AI-generated summaries based on source titles and excerpts, reviewed by a human editor, and "
                   "machine-translated from Portuguese. Always check the original source before citing."),
-        "ver_site": "See every item in the monitor", "pagina": "Page",
+        "pagina": "Page",
         "meses": ["January", "February", "March", "April", "May", "June", "July", "August", "September",
                   "October", "November", "December"],
     },
@@ -149,7 +157,7 @@ def carregar(meta: Path) -> list[dict]:
 
 def salvar(meta: Path, registros: list[dict]) -> None:
     """Grava só datas e contagens: nada do conteúdo do relatório vai para o repositório público."""
-    publicos = [{k: r[k] for k in ("data", "inicio", "fim", "itens") if k in r} for r in registros]
+    publicos = [{k: r[k] for k in ("data", "inicio", "fim", "itens", "numero") if k in r} for r in registros]
     publicos.sort(key=lambda r: r["data"], reverse=True)
     meta.parent.mkdir(parents=True, exist_ok=True)
     meta.write_text(json.dumps(publicos, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -175,6 +183,7 @@ def gerar(items: list[dict], client, agora: datetime, meta: Path) -> dict | None
         panorama = write_overview(client, [i for i in sel["destaques"] + sel["internacional"] if i.get("ia")], periodo)
     rel = {
         "data": data_label, "inicio": inicio.isoformat(), "fim": agora.isoformat(), "panorama": panorama,
+        "numero": len(registros) + 1,
         "itens": sum(len(v) for v in sel.values()), "tambem": tambem,
         **{k: [i["id"] for i in v] for k, v in sel.items()},
     }
@@ -229,21 +238,6 @@ def _meta(rel: dict, item: dict, lang: str) -> str:
     return " · ".join(partes)
 
 
-def _secoes(rel: dict, por_id: dict, lang: str) -> list[tuple[str, str, list[dict]]]:
-    """[(chave_cor, título da seção, itens)] na ordem do relatório."""
-    t = TXT[lang]
-    destaques = [por_id[i] for i in rel.get("destaques", []) if i in por_id]
-    secoes = []
-    for cat in ORDEM:
-        sub = [i for i in destaques if _cat(i) == cat]
-        if sub:
-            secoes.append((cat, t["cat"][cat], sub))
-    inter = [por_id[i] for i in rel.get("internacional", []) if i in por_id]
-    if inter:
-        secoes.append(("internacional", t["internacional"], inter))
-    return secoes
-
-
 def _outros(rel: dict, por_id: dict) -> list[dict]:
     return [por_id[i] for i in rel.get("outros", []) if i in por_id]
 
@@ -257,85 +251,139 @@ def _site(lang: str) -> str:
     return f"{site}/?lang=en" if site and lang == "en" else site
 
 
-# ───────────────────────── Markdown ─────────────────────────
+# ───────────────────────── partes comuns do boletim ─────────────────────────
+
+ROXO, TINTA, CINZA, FUNDO_PAN, LINHA, ESCURO, LILAS = ("#5b3fa8", "#221e2c", "#6b6478", "#f4f0fd", "#e2dfea",
+                                                       "#221e2c", "#c4b5fd")
+
+
+def periodo_curto(inicio: str, fim: str, lang: str) -> str:
+    """"10 a 17/12/2026" (PT) ou "Dec 10–17, 2026" (EN)."""
+    a = datetime.fromisoformat(inicio).astimezone(TZ) + timedelta(seconds=1)
+    b = datetime.fromisoformat(fim).astimezone(TZ)
+    if lang == "en":
+        m = TXT["en"]["meses"]
+        if (a.month, a.year) == (b.month, b.year):
+            return f"{m[b.month - 1][:3]} {a.day}–{b.day}, {b.year}"
+        return f"{m[a.month - 1][:3]} {a.day} – {m[b.month - 1][:3]} {b.day}, {b.year}"
+    if (a.month, a.year) == (b.month, b.year):
+        return f"{a.day:02d} a {b.day:02d}/{b.month:02d}/{b.year}"
+    return f"{a.day:02d}/{a.month:02d} a {b.day:02d}/{b.month:02d}/{b.year}"
+
+
+def _edicao(rel: dict, lang: str) -> str:
+    return TXT[lang]["edicao"].format(n=rel.get("numero") or 1, periodo=periodo_curto(rel["inicio"], rel["fim"], lang))
+
+
+def assunto(rel: dict, lang: str) -> str:
+    return f"{TXT[lang]['relatorio']} · {_edicao(rel, lang)}"
+
+
+def _destaques(rel: dict, por_id: dict) -> list[dict]:
+    itens = [por_id[i] for i in rel.get("destaques", []) if i in por_id]
+    return sorted(itens, key=lambda i: ORDEM.index(_cat(i)) if _cat(i) in ORDEM else 99)
+
+
+def _mundo(rel: dict, por_id: dict) -> list[dict]:
+    return [por_id[i] for i in rel.get("internacional", []) if i in por_id]
+
+
+def _rotulo(item: dict, lang: str) -> str:
+    return TXT[lang]["cat"].get(_cat(item), "")
+
+
+def _cor(item: dict) -> str:
+    return CORES.get(_cat(item), CORES["internacional"])
+
+
+# ───────────────────────── Markdown (texto puro) ─────────────────────────
 
 def markdown(rel: dict, por_id: dict, lang: str) -> str:
     t = TXT[lang]
-    linhas = [f"# {t['relatorio']} · {t['titulo']}", "", f"**{periodo_texto(rel['inicio'], rel['fim'], lang)}**", ""]
+    linhas = [f"# {t['relatorio']}", "", f"**{_edicao(rel, lang)}**", ""]
     if _panorama(rel, lang):
-        linhas += [p for par in _panorama(rel, lang).split("\n") if par.strip() for p in (par.strip(), "")]
-    secoes = _secoes(rel, por_id, lang)
-    if not secoes:
+        linhas += [f"**{t['pan_t']}** " + " ".join(p.strip() for p in _panorama(rel, lang).split("\n") if p.strip()), ""]
+    destaques = _destaques(rel, por_id)
+    linhas += [f"## {t['destaques']}", ""]
+    if not destaques:
         linhas += [f"_{t['vazio']}_", ""]
-    for _, titulo, itens in secoes:
-        linhas += [f"## {titulo}", ""]
-        for i in itens:
-            tx = _txt(i, lang)
-            linhas.append(f"**[{tx['titulo']}]({i['url']})**  ")
-            linhas.append(_meta(rel, i, lang))
-            linhas.append("")
-            if tx["resumo"]:
-                linhas += [tx["resumo"], ""]
-            if tx["impacto"]:
-                linhas += [f"> **{t['impacto']}** {tx['impacto']}", ""]
-    outros = _outros(rel, por_id)
-    if outros:
-        linhas += [f"## {t['outros']}", ""]
-        linhas += [f"- [{_txt(i, lang)['titulo']}]({i['url']}) ({i['veiculo']})" for i in outros]
-        linhas.append("")
-    linhas += ["---", "", f"_{t['aviso']}_"]
+    for i in destaques:
+        tx = _txt(i, lang)
+        linhas += [f"_{_rotulo(i, lang)}_  ", f"**[{tx['titulo']}]({i['url']})**  ", _meta(rel, i, lang), ""]
+        if tx["resumo"]:
+            linhas += [tx["resumo"], ""]
+        if tx["impacto"]:
+            linhas += [f"> **{t['impacto']}** {tx['impacto']}", ""]
+    for titulo, itens in ((t["outros"], _outros(rel, por_id)), (t["mundo"], _mundo(rel, por_id))):
+        if itens:
+            linhas += [f"## {titulo}", ""] + [f"- [{_txt(i, lang)['titulo']}]({i['url']}) ({i['veiculo']})" for i in itens] + [""]
     if _site(lang):
-        linhas += ["", f"[{t['ver_site']}]({_site(lang)})"]
+        linhas += [f"[{t['ver']}]({_site(lang)})", ""]
+    linhas += ["---", "", t["assinatura_rodape"], "", f"_{t['aviso']}_"]
     return "\n".join(linhas) + "\n"
 
 
-# ───────────────────────── HTML (newsletter e e-mail) ─────────────────────────
+# ───────────────────────── HTML (corpo do e-mail) ─────────────────────────
 
 def html(rel: dict, por_id: dict, lang: str) -> str:
-    """HTML com estilos embutidos: funciona colado em Substack, beehiiv, Gmail etc."""
+    """Corpo do e-mail. Feito com tabelas e estilos embutidos, que é o que os leitores de e-mail aceitam."""
     t = TXT[lang]
-    p = ['<div style="font-family:Georgia,\'Times New Roman\',serif;max-width:640px;color:#1b2430;line-height:1.55">',
-         f'<p style="font-family:Arial,sans-serif;font-size:13px;color:#5a6472;margin:0">{escape(t["titulo"])}</p>',
-         f'<h1 style="font-family:Fraunces,Georgia,serif;font-size:26px;margin:4px 0 2px">{escape(t["relatorio"])}</h1>',
-         f'<p style="font-family:Arial,sans-serif;font-size:14px;color:#5a6472;margin:0 0 18px">'
-         f'{escape(periodo_texto(rel["inicio"], rel["fim"], lang))}</p>']
-    for par in _panorama(rel, lang).split("\n"):
-        if par.strip():
-            p.append(f'<p style="font-size:16px;margin:0 0 12px">{escape(par.strip())}</p>')
-    secoes = _secoes(rel, por_id, lang)
-    if not secoes:
-        p.append(f'<p style="color:#5a6472"><em>{escape(t["vazio"])}</em></p>')
-    for cor, titulo, itens in secoes:
-        p.append(f'<h2 style="font-family:Fraunces,Georgia,serif;font-size:18px;color:{CORES[cor]};'
-                 f'border-bottom:2px solid {CORES[cor]};padding-bottom:4px;margin:26px 0 12px">{escape(titulo)}</h2>')
-        for i in itens:
-            tx = _txt(i, lang)
-            p.append(f'<div style="margin:0 0 16px;padding-left:12px;border-left:3px solid {CORES[cor]}">')
-            p.append(f'<a href="{escape(i["url"])}" style="font-family:Fraunces,Georgia,serif;font-size:17px;'
-                     f'font-weight:bold;color:#1b2430;text-decoration:none">{escape(tx["titulo"])}</a>')
-            p.append(f'<div style="font-family:Arial,sans-serif;font-size:12px;color:#5a6472;margin:2px 0 6px">'
-                     f'{escape(_meta(rel, i, lang))}</div>')
-            if tx["resumo"]:
-                p.append(f'<div style="font-size:15px">{escape(tx["resumo"])}</div>')
-            if tx["impacto"]:
-                p.append(f'<div style="font-size:14px;margin-top:8px;padding:8px 11px;border-radius:6px;'
-                         f'background:{_clara(CORES[cor])}"><strong style="color:{CORES[cor]}">'
-                         f'{escape(t["impacto"])}</strong> {escape(tx["impacto"])}</div>')
-            p.append("</div>")
-    outros = _outros(rel, por_id)
-    if outros:
-        p.append(f'<h2 style="font-family:Arial,sans-serif;font-size:15px;margin:26px 0 8px">{escape(t["outros"])}</h2><ul style="padding-left:18px;font-size:14px">')
-        p += [f'<li><a href="{escape(i["url"])}" style="color:#1d4f91">{escape(_txt(i, lang)["titulo"])}</a> '
-              f'({escape(i["veiculo"])})</li>' for i in outros]
-        p.append("</ul>")
-    p.append(f'<p style="font-family:Arial,sans-serif;font-size:12px;color:#5a6472;margin-top:28px;border-top:1px solid #d5dbe2;padding-top:10px">{escape(t["aviso"])}')
-    if _site(lang):
-        p.append(f'<br><a href="{escape(_site(lang))}" style="color:#1d4f91">{escape(t["ver_site"])}</a>')
-    p.append("</p></div>")
+    serif, sans = "Fraunces,Georgia,'Times New Roman',serif", "'Instrument Sans',Arial,Helvetica,sans-serif"
+    site = _site(lang)
+    raiz = os.environ.get("SITE_URL", "").rstrip("/")
+    icone = (f'<td width="56" valign="middle"><img src="{escape(raiz)}/apple-touch-icon.png" width="44" height="44" '
+             f'alt="" style="display:block;border-radius:10px"></td>') if raiz else ""
+    p = [f'<!doctype html><html lang="{"pt-BR" if lang == "pt" else "en"}"><head><meta charset="utf-8">'
+         f'<meta name="viewport" content="width=device-width">'
+         '<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">'
+         f'<title>{escape(assunto(rel, lang))}</title></head>',
+         f'<body style="margin:0;padding:0;background:#f8f6fb">',
+         f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f8f6fb"><tr><td align="center" style="padding:24px 10px">',
+         f'<table role="presentation" width="620" cellpadding="0" cellspacing="0" style="width:100%;max-width:620px;background:#ffffff;'
+         f'border:1px solid {LINHA};border-radius:14px;border-collapse:separate;overflow:hidden;font-family:{sans};color:{TINTA}">',
+         f'<tr><td style="background:{ESCURO};padding:22px 28px;border-radius:14px 14px 0 0">'
+         f'<table role="presentation" cellpadding="0" cellspacing="0"><tr>{icone}<td valign="middle">'
+         f'<div style="font-family:{serif};font-weight:600;font-size:24px;line-height:1.2;color:#ece8f4">{escape(t["relatorio"])}</div>'
+         f'<div style="font-size:13px;font-weight:600;color:{LILAS};margin-top:3px">{escape(_edicao(rel, lang))}</div>'
+         f'</td></tr></table></td></tr>',
+         '<tr><td style="padding:22px 28px">']
+    if _panorama(rel, lang):
+        texto = " ".join(x.strip() for x in _panorama(rel, lang).split("\n") if x.strip())
+        p.append(f'<div style="background:{FUNDO_PAN};border-radius:10px;padding:14px 16px;font-size:15px;line-height:1.55">'
+                 f'<strong style="color:{ROXO}">{escape(t["pan_t"])}</strong> {escape(texto)}</div>')
+    h2 = f'font-family:{serif};font-weight:600;font-size:18px;margin:24px 0 10px;color:{TINTA}'
+    p.append(f'<h2 style="{h2}">{escape(t["destaques"])}</h2>')
+    destaques = _destaques(rel, por_id)
+    if not destaques:
+        p.append(f'<p style="color:{CINZA}"><em>{escape(t["vazio"])}</em></p>')
+    for i in destaques:
+        tx, cor = _txt(i, lang), _cor(i)
+        p.append(f'<div style="border-left:4px solid {cor};padding:2px 0 2px 14px;margin:0 0 18px">'
+                 f'<div style="font-size:12px;font-weight:600;color:{cor}">{escape(_rotulo(i, lang))}</div>'
+                 f'<a href="{escape(i["url"])}" style="display:block;font-family:{serif};font-weight:600;font-size:16.5px;'
+                 f'line-height:1.3;color:{TINTA};text-decoration:none;margin:3px 0 4px">{escape(tx["titulo"])}</a>'
+                 f'<div style="font-size:12.5px;color:{CINZA};margin:0 0 6px">{escape(_meta(rel, i, lang))}</div>')
+        if tx["resumo"]:
+            p.append(f'<div style="font-size:14px;line-height:1.5;margin:0 0 6px">{escape(tx["resumo"])}</div>')
+        if tx["impacto"]:
+            p.append(f'<div style="background:{_clara(cor)};border-radius:6px;padding:7px 10px;font-size:13.5px;line-height:1.45">'
+                     f'<strong>{escape(t["impacto"])}</strong> {escape(tx["impacto"])}</div>')
+        p.append("</div>")
+    for titulo, itens in ((t["outros"], _outros(rel, por_id)), (t["mundo"], _mundo(rel, por_id))):
+        if itens:
+            p.append(f'<h2 style="{h2}">{escape(titulo)}</h2><ul style="padding-left:18px;margin:0;font-size:14px;line-height:1.5">')
+            p += [f'<li style="margin-bottom:6px"><a href="{escape(i["url"])}" style="color:{ROXO}">{escape(_txt(i, lang)["titulo"])}</a> '
+                  f'<span style="color:{CINZA}">({escape(i["veiculo"])})</span></li>' for i in itens]
+            p.append("</ul>")
+    if site:
+        p.append(f'<div style="margin:22px 0 4px"><a href="{escape(site)}" style="display:inline-block;background:{ROXO};color:#ffffff;'
+                 f'text-decoration:none;font-weight:600;padding:11px 20px;border-radius:999px">{escape(t["ver"])}</a></div>')
+    p.append(f'</td></tr><tr><td style="border-top:1px solid {LINHA};padding:16px 28px;font-size:12px;line-height:1.5;color:{CINZA}">'
+             f'{escape(t["assinatura_rodape"])} {escape(t["aviso"])}</td></tr></table></td></tr></table></body></html>')
     return "\n".join(p)
 
 
-# ───────────────────────── PDF ─────────────────────────
+# ───────────────────────── PDF (mesmo visual do e-mail) ─────────────────────────
 
 def _clara(hex_cor: str, forca: float = 0.13) -> str:
     """Versão clarinha (pastel) de uma cor, misturada com branco: fundo da caixa "Por que importa"."""
@@ -356,113 +404,133 @@ def pdf(rel: dict, por_id: dict, lang: str, destino: Path) -> None:
     from reportlab import rl_config
     rl_config.invariant = 1  # PDF idêntico para o mesmo conteúdo (sem data de criação variável)
     from reportlab.lib import colors
-    from reportlab.lib.enums import TA_LEFT
     from reportlab.lib.pagesizes import A4
     from reportlab.lib.styles import ParagraphStyle
     from reportlab.lib.units import mm
     from reportlab.pdfbase import pdfmetrics
     from reportlab.pdfbase.ttfonts import TTFont
-    from reportlab.platypus import HRFlowable, KeepTogether, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+    from reportlab.platypus import KeepTogether, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
-    # Fraunces nos títulos e Public Sans no texto, as mesmas fontes do site (licença OFL, em monitor/fonts).
+    # Fraunces nos títulos e Instrument Sans no texto, como no site (licença OFL, em monitor/fonts).
     fontes = Path(__file__).parent / "fonts"
-    for nome, arq in [("Fraunces", "Fraunces-SemiBold.ttf"), ("PublicSans", "PublicSans-Regular.ttf"),
-                      ("PublicSans-Bold", "PublicSans-SemiBold.ttf")]:
+    for nome, arq in [("Fraunces", "Fraunces-SemiBold.ttf"), ("Sans", "InstrumentSans-Regular.ttf"),
+                      ("Sans-Bold", "InstrumentSans-SemiBold.ttf")]:
         if nome not in pdfmetrics.getRegisteredFontNames():
             pdfmetrics.registerFont(TTFont(nome, str(fontes / arq)))
-    pdfmetrics.registerFontFamily("PublicSans", normal="PublicSans", bold="PublicSans-Bold",
-                                  italic="PublicSans", boldItalic="PublicSans-Bold")
+    pdfmetrics.registerFontFamily("Sans", normal="Sans", bold="Sans-Bold", italic="Sans", boldItalic="Sans-Bold")
 
     t = TXT[lang]
-    tinta, cinza = colors.HexColor("#1b2430"), colors.HexColor("#5a6472")
+    W, H = A4
+    MARGEM = 18 * mm
+    LARG = W - 2 * MARGEM
+    tinta, cinza, roxo = colors.HexColor(TINTA), colors.HexColor(CINZA), colors.HexColor(ROXO)
     est = {
-        "marca": ParagraphStyle("marca", fontName="PublicSans", fontSize=9, textColor=cinza, leading=12),
-        "h1": ParagraphStyle("h1", fontName="Fraunces", fontSize=24, leading=28, textColor=tinta, spaceAfter=2),
-        "periodo": ParagraphStyle("periodo", fontName="PublicSans", fontSize=11, textColor=cinza, leading=14, spaceAfter=12),
-        "corpo": ParagraphStyle("corpo", fontName="PublicSans", fontSize=10, leading=15.5, textColor=tinta, spaceAfter=7,
-                                alignment=TA_LEFT),
-        "item": ParagraphStyle("item", fontName="Fraunces", fontSize=11.5, leading=15, textColor=tinta),
-        "meta": ParagraphStyle("meta", fontName="PublicSans", fontSize=8, leading=11, textColor=cinza, spaceAfter=3),
-        "resumo": ParagraphStyle("resumo", fontName="PublicSans", fontSize=9.5, leading=13.5, textColor=tinta),
-        "impacto": ParagraphStyle("impacto", fontName="PublicSans", fontSize=9, leading=13, textColor=tinta),
-        "lista": ParagraphStyle("lista", fontName="PublicSans", fontSize=9, leading=13, textColor=tinta, leftIndent=8,
-                                spaceAfter=2),
-        "aviso": ParagraphStyle("aviso", fontName="PublicSans", fontSize=8, leading=11, textColor=cinza),
+        "pan": ParagraphStyle("pan", fontName="Sans", fontSize=11, leading=17, textColor=tinta),
+        "h2": ParagraphStyle("h2", fontName="Fraunces", fontSize=14.5, leading=18, textColor=tinta, spaceBefore=14, spaceAfter=8),
+        "rot": ParagraphStyle("rot", fontName="Sans-Bold", fontSize=8.8, leading=11),
+        "item": ParagraphStyle("item", fontName="Fraunces", fontSize=12.5, leading=16, textColor=tinta, spaceBefore=2, spaceAfter=2),
+        "meta": ParagraphStyle("meta", fontName="Sans", fontSize=9, leading=12, textColor=cinza, spaceAfter=4),
+        "resumo": ParagraphStyle("resumo", fontName="Sans", fontSize=10.5, leading=15.5, textColor=tinta, spaceAfter=5),
+        "why": ParagraphStyle("why", fontName="Sans", fontSize=10, leading=14.5, textColor=tinta),
+        "lista": ParagraphStyle("lista", fontName="Sans", fontSize=10.5, leading=15, textColor=tinta, leftIndent=12,
+                                bulletIndent=2, spaceAfter=4),
+        "botao": ParagraphStyle("botao", fontName="Sans-Bold", fontSize=10.5, leading=13, textColor=colors.white),
+        "rodape": ParagraphStyle("rodape", fontName="Sans", fontSize=8.5, leading=12, textColor=cinza),
     }
+    E = lambda x: escape(_limpo(x))
 
-    def P(texto, estilo):
-        return Paragraph(escape(_limpo(texto)), est[estilo])
+    def caixa(conteudo, fundo, pad=(10, 12), raio=6, largura=LARG):
+        tab = Table([[conteudo]], colWidths=[largura])
+        tab.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor(fundo)),
+                                 ("LEFTPADDING", (0, 0), (-1, -1), pad[1]), ("RIGHTPADDING", (0, 0), (-1, -1), pad[1]),
+                                 ("TOPPADDING", (0, 0), (-1, -1), pad[0]), ("BOTTOMPADDING", (0, 0), (-1, -1), pad[0] + 2),
+                                 ("ROUNDEDCORNERS", [raio, raio, raio, raio])]))
+        return tab
 
-    corpo = [P(t["titulo"], "marca"), P(t["relatorio"], "h1"),
-             P(periodo_texto(rel["inicio"], rel["fim"], lang), "periodo")]
-    for par in _panorama(rel, lang).split("\n"):
-        if par.strip():
-            corpo.append(P(par.strip(), "corpo"))
-    secoes = _secoes(rel, por_id, lang)
-    if not secoes:
-        corpo.append(P(t["vazio"], "corpo"))
-    for cor, titulo, itens in secoes:
-        c = colors.HexColor(CORES[cor])
-        cabecalho = [Spacer(1, 8), Paragraph(escape(titulo), ParagraphStyle(
-            "sec", fontName="Fraunces", fontSize=14, leading=18, textColor=c)),
-            HRFlowable(width="100%", thickness=1.5, color=c, spaceBefore=2, spaceAfter=8)]
-        for n, i in enumerate(itens):
-            tx = _txt(i, lang)
-            bloco = [Paragraph(f'<link href="{escape(i["url"])}">{escape(_limpo(tx["titulo"]))}</link>', est["item"]),
-                     P(_meta(rel, i, lang), "meta")]
-            if tx["resumo"]:
-                bloco.append(P(tx["resumo"], "resumo"))
-            if tx["impacto"]:
-                # "Por que importa" numa caixinha na cor clara da seção, com o rótulo em negrito na cor da seção
-                caixa = Table([[Paragraph(f'<font name="PublicSans-Bold" color="{CORES[cor]}">{escape(t["impacto"])}</font> '
-                                          f'{escape(_limpo(tx["impacto"]))}', est["impacto"])]],
-                              colWidths=[170 * mm - 15])  # mesma largura do texto do item
-                caixa.setStyle(TableStyle([
-                    ("BACKGROUND", (0, 0), (-1, -1), colors.HexColor(_clara(CORES[cor]))),
-                    ("LEFTPADDING", (0, 0), (-1, -1), 7), ("RIGHTPADDING", (0, 0), (-1, -1), 7),
-                    ("TOPPADDING", (0, 0), (-1, -1), 4), ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
-                ]))
-                bloco += [Spacer(1, 5), caixa]
-            tabela = Table([[bloco]], colWidths=[170 * mm])
-            tabela.setStyle(TableStyle([
-                ("LINEBEFORE", (0, 0), (0, 0), 2.5, c), ("LEFTPADDING", (0, 0), (-1, -1), 9),
-                ("TOPPADDING", (0, 0), (-1, -1), 1), ("BOTTOMPADDING", (0, 0), (-1, -1), 1),
-            ]))
-            # o título da seção nunca fica sozinho no pé da página: vai junto com o primeiro item
-            corpo += [KeepTogether((cabecalho if n == 0 else []) + [tabela]), Spacer(1, 9)]
-    outros = _outros(rel, por_id)
-    if outros:
-        corpo += [Spacer(1, 6), Paragraph(escape(t["outros"]), ParagraphStyle(
-            "sec2", fontName="Fraunces", fontSize=12.5, leading=15, textColor=tinta, spaceAfter=4))]
-        corpo += [Paragraph(f'• <link href="{escape(i["url"])}">{escape(_limpo(_txt(i, lang)["titulo"]))}</link> '
-                            f'({escape(_limpo(i["veiculo"]))})', est["lista"]) for i in outros]
-    fecho = [Spacer(1, 14), HRFlowable(width="100%", thickness=0.5, color=colors.HexColor("#d5dbe2"), spaceAfter=6),
-             P(t["aviso"], "aviso")]
-    # o aviso final não fica sozinho numa página: vai junto com a última linha antes dele
-    corpo = corpo[:-1] + [KeepTogether([corpo[-1]] + fecho)] if corpo else fecho
-
+    ALTURA_TOPO = 34 * mm
+    corpo = [Spacer(1, ALTURA_TOPO - 14 * mm + 8 * mm)]
+    if _panorama(rel, lang):
+        texto = " ".join(x.strip() for x in _panorama(rel, lang).split("\n") if x.strip())
+        corpo.append(caixa(Paragraph(f'<font name="Sans-Bold" color="{ROXO}">{E(t["pan_t"])}</font> {E(texto)}', est["pan"]),
+                           FUNDO_PAN, pad=(11, 14), raio=10))
+    corpo.append(Paragraph(E(t["destaques"]), est["h2"]))
+    destaques = _destaques(rel, por_id)
+    if not destaques:
+        corpo.append(Paragraph(E(t["vazio"]), est["resumo"]))
+    for i in destaques:
+        tx, cor = _txt(i, lang), _cor(i)
+        bloco = [Paragraph(f'<font color="{cor}">{E(_rotulo(i, lang))}</font>', est["rot"]),
+                 Paragraph(f'<link href="{escape(i["url"])}">{E(tx["titulo"])}</link>', est["item"]),
+                 Paragraph(E(_meta(rel, i, lang)), est["meta"])]
+        if tx["resumo"]:
+            bloco.append(Paragraph(E(tx["resumo"]), est["resumo"]))
+        if tx["impacto"]:
+            bloco.append(caixa(Paragraph(f'<b>{E(t["impacto"])}</b> {E(tx["impacto"])}', est["why"]),
+                               _clara(cor), pad=(5, 9), largura=LARG - 15))
+        tab = Table([[bloco]], colWidths=[LARG])
+        tab.setStyle(TableStyle([("LINEBEFORE", (0, 0), (0, 0), 3, colors.HexColor(cor)),
+                                 ("LEFTPADDING", (0, 0), (-1, -1), 12), ("RIGHTPADDING", (0, 0), (-1, -1), 0),
+                                 ("TOPPADDING", (0, 0), (-1, -1), 1), ("BOTTOMPADDING", (0, 0), (-1, -1), 2)]))
+        corpo += [KeepTogether([tab]), Spacer(1, 11)]
+    for titulo, itens in ((t["outros"], _outros(rel, por_id)), (t["mundo"], _mundo(rel, por_id))):
+        if itens:
+            linhas = [Paragraph(f'<link href="{escape(i["url"])}"><font color="{ROXO}"><u>{E(_txt(i, lang)["titulo"])}</u></font></link> '
+                                f'<font color="{CINZA}">({E(i["veiculo"])})</font>', est["lista"], bulletText="•") for i in itens]
+            corpo += [KeepTogether([Paragraph(E(titulo), est["h2"]), linhas[0]])] + linhas[1:]
+    fecho = []
     site = _site(lang)
+    if site:
+        largura_botao = pdfmetrics.stringWidth(_limpo(t["ver"]), "Sans-Bold", 10.5) + 34
+        botao = Table([[Paragraph(f'<link href="{escape(site)}">{E(t["ver"])}</link>', est["botao"])]], colWidths=[largura_botao])
+        botao.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), roxo), ("ROUNDEDCORNERS", [14, 14, 14, 14]),
+                                   ("LEFTPADDING", (0, 0), (-1, -1), 16), ("RIGHTPADDING", (0, 0), (-1, -1), 16),
+                                   ("TOPPADDING", (0, 0), (-1, -1), 7), ("BOTTOMPADDING", (0, 0), (-1, -1), 9)]))
+        botao.hAlign = "LEFT"
+        fecho += [Spacer(1, 14), botao]
+    fecho += [Spacer(1, 14), Table([[""]], colWidths=[LARG], rowHeights=[1],
+                                   style=[("LINEABOVE", (0, 0), (-1, -1), 0.6, colors.HexColor(LINHA))]),
+              Spacer(1, 6), Paragraph(f'{E(t["assinatura_rodape"])} {E(t["aviso"])}', est["rodape"])]
+    corpo.append(KeepTogether(fecho))
 
-    def rodape(canvas, doc):
+    raiz_docs = Path(__file__).resolve().parent.parent / "docs" / "icon-512.png"
+
+    def topo(canvas, doc):
         canvas.saveState()
-        canvas.setFont("PublicSans", 7.5)
+        canvas.setFillColor(colors.HexColor(ESCURO))
+        canvas.rect(0, H - ALTURA_TOPO, W, ALTURA_TOPO, stroke=0, fill=1)
+        x = MARGEM
+        if raiz_docs.exists():
+            canvas.drawImage(str(raiz_docs), x, H - ALTURA_TOPO + 8.5 * mm, 15 * mm, 15 * mm, mask="auto")
+            x += 19 * mm
+        canvas.setFillColor(colors.HexColor("#ece8f4"))
+        canvas.setFont("Fraunces", 24)
+        canvas.drawString(x, H - ALTURA_TOPO + 17 * mm, _limpo(t["relatorio"]))
+        canvas.setFillColor(colors.HexColor(LILAS))
+        canvas.setFont("Sans-Bold", 10.5)
+        canvas.drawString(x, H - ALTURA_TOPO + 10.5 * mm, _limpo(_edicao(rel, lang)))
+        canvas.restoreState()
+        numero(canvas, doc)
+
+    def numero(canvas, doc):
+        canvas.saveState()
+        canvas.setFont("Sans", 8)
         canvas.setFillColor(cinza)
-        canvas.drawString(20 * mm, 12 * mm, _limpo(f"{t['titulo']} · {site}" if site else t["titulo"]))
-        canvas.drawRightString(190 * mm, 12 * mm, f"{t['pagina']} {doc.page}")
+        canvas.drawString(MARGEM, 10 * mm, _limpo(t["relatorio"] + " · " + _edicao(rel, lang)))
+        canvas.drawRightString(W - MARGEM, 10 * mm, f"{t['pagina']} {doc.page}")
         canvas.restoreState()
 
     destino.parent.mkdir(parents=True, exist_ok=True)
-    doc = SimpleDocTemplate(str(destino), pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm,
-                            topMargin=18 * mm, bottomMargin=20 * mm,
-                            title=f"{t['relatorio']} · {t['titulo']} · {rel['data']}", author=t["titulo"],
+    doc = SimpleDocTemplate(str(destino), pagesize=A4, leftMargin=MARGEM, rightMargin=MARGEM,
+                            topMargin=14 * mm, bottomMargin=18 * mm,
+                            title=assunto(rel, lang), author="Luiza Rehder",
                             lang="pt-BR" if lang == "pt" else "en")
-    doc.build(corpo, onFirstPage=rodape, onLaterPages=rodape)
+    doc.build(corpo, onFirstPage=topo, onLaterPages=numero)
 
 
 # ───────────────────────── arquivos e envio ─────────────────────────
 
 def gerar_arquivos(rel: dict, items: list[dict], pasta: Path) -> list[Path]:
-    """Escreve os seis arquivos do relatório em `pasta` (fora do repositório). Retorna os caminhos."""
+    """Escreve os arquivos do boletim em `pasta` (fora do repositório). Retorna os caminhos."""
     por_id = {i["id"]: i for i in items}
     pasta.mkdir(parents=True, exist_ok=True)
     arquivos = []
@@ -479,39 +547,54 @@ def gerar_arquivos(rel: dict, items: list[dict], pasta: Path) -> list[Path]:
     return arquivos
 
 
-def destinatarios() -> list[str]:
-    bruto = os.environ.get("RELATORIO_PARA") or os.environ.get("BOLETIM_PARA") or ""
+def _lista(nome: str) -> list[str]:
+    bruto = os.environ.get(nome) or ""
     return [a.strip() for a in bruto.replace(";", ",").split(",") if a.strip()]
 
 
+def destinatarios(lang: str | None = None) -> list[str] | dict[str, list[str]]:
+    """Listas por língua: RELATORIO_PARA (português) e RELATORIO_PARA_EN (inglês)."""
+    listas = {"pt": _lista("RELATORIO_PARA") or _lista("BOLETIM_PARA"), "en": _lista("RELATORIO_PARA_EN")}
+    return listas[lang] if lang else listas
+
+
 def email_configurado() -> bool:
-    return bool(os.environ.get("SMTP_HOST") and destinatarios())
+    return bool(os.environ.get("SMTP_HOST") and any(destinatarios().values()))
 
 
-def enviar_email(rel: dict, items: list[dict], arquivos: list[Path]) -> int:
-    """Envia o relatório (HTML em português no corpo, PDFs e textos anexados). Retorna nº de destinatários."""
-    import smtplib
+def montar_email(rel: dict, items: list[dict], arquivos: list[Path], lang: str, para: list[str]):
     from email.message import EmailMessage
     from email.utils import format_datetime
 
-    para = destinatarios()
     por_id = {i["id"]: i for i in items}
     msg = EmailMessage()
-    msg["Subject"] = f"Relatório semanal ECA Digital · {periodo_texto(rel['inicio'], rel['fim'], 'pt')}"
+    msg["Subject"] = assunto(rel, lang)
     msg["From"] = os.environ.get("RELATORIO_DE") or os.environ.get("BOLETIM_DE") or os.environ.get("SMTP_USER", "")
     msg["To"] = msg["From"]
     msg["Bcc"] = ", ".join(para)  # cada destinatário vê só o próprio endereço
     msg["Date"] = format_datetime(datetime.now(TZ))
-    msg.set_content(markdown(rel, por_id, "pt"))
-    msg.add_alternative(html(rel, por_id, "pt"), subtype="html")
-    tipos = {".pdf": ("application", "pdf"), ".md": ("text", "markdown"), ".html": ("text", "html")}
+    msg.set_content(markdown(rel, por_id, lang))
+    msg.add_alternative(html(rel, por_id, lang), subtype="html")
+    nome_pdf = {"pt": "Boletim ECA Digital", "en": "ECA Digital Bulletin"}[lang]
     for arq in arquivos:
-        principal, sub = tipos[arq.suffix]
-        msg.add_attachment(arq.read_bytes(), maintype=principal, subtype=sub, filename=arq.name)
+        if arq.suffix == ".pdf" and arq.stem.endswith(f"-{lang}"):
+            msg.add_attachment(arq.read_bytes(), maintype="application", subtype="pdf",
+                               filename=f"{nome_pdf} - {rel['data']}.pdf")
+    return msg
+
+
+def enviar_email(rel: dict, items: list[dict], arquivos: list[Path]) -> int:
+    """Envia um e-mail por língua, cada um com o corpo e o PDF daquela língua. Retorna nº de destinatários."""
+    import smtplib
+
+    total = 0
     with smtplib.SMTP(os.environ["SMTP_HOST"], int(os.environ.get("SMTP_PORT") or "587"), timeout=60) as smtp:
         smtp.starttls()
         if os.environ.get("SMTP_USER"):
             smtp.login(os.environ["SMTP_USER"], os.environ.get("SMTP_PASSWORD", ""))
-        smtp.send_message(msg)
-    log.info("Relatório enviado para %d destinatário(s).", len(para))
-    return len(para)
+        for lang, para in destinatarios().items():
+            if para:
+                smtp.send_message(montar_email(rel, items, arquivos, lang, para))
+                log.info("Boletim (%s) enviado para %d destinatário(s).", lang, len(para))
+                total += len(para)
+    return total

@@ -104,10 +104,12 @@ O relatório sai por e-mail a partir de uma conta Gmail. O ideal é uma conta s�
 | `SMTP_PORT` | `587` |
 | `SMTP_USER` | o endereço Gmail que envia |
 | `SMTP_PASSWORD` | a senha de app |
-| `RELATORIO_PARA` | quem recebe, separados por vírgula (vão em cópia oculta). Ex.: `seu@email.com, pessoa@fgv.br` |
+| `RELATORIO_PARA` | quem recebe **em português**, separados por vírgula (vão em cópia oculta) |
+| `RELATORIO_PARA_EN` | opcional; quem recebe **em inglês** |
 | `RELATORIO_DE` | opcional; padrão = `SMTP_USER` |
 
-Para incluir ou tirar alguém da lista, edite o secret `RELATORIO_PARA` (Settings → Secrets and variables →
+O **Boletim ECA Digital** vai no corpo do e-mail e, no mesmo visual, em PDF anexado; cada lista recebe o e-mail e o PDF da sua língua.
+Para incluir ou tirar alguém da lista, edite o secret `RELATORIO_PARA` (ou `RELATORIO_PARA_EN`) (Settings → Secrets and variables →
 Actions → lápis). Se o e-mail não estiver configurado ou falhar, a coleta é salva normalmente, mas a execução
 fica **vermelha** na aba Actions, com a explicação.
 

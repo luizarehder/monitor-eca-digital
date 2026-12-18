@@ -132,14 +132,15 @@ class PipelineTest(unittest.TestCase):
 
             # Relatório: gerado fora de docs/ (privado); no repositório ficam só as datas
             meta = json.loads((docs.parent / "config" / "relatorios.json").read_text())
-            self.assertEqual(set(meta[0]), {"data", "inicio", "fim", "itens"})
+            self.assertEqual(set(meta[0]), {"data", "inicio", "fim", "itens", "numero"})
             self.assertEqual(calls[-1]["model"], "claude-sonnet-5-5")  # panorama usa o modelo do relatório
             base = docs.parent / "saida" / "relatorios" / meta[0]["data"]
             md = Path(f"{base}-pt.md").read_text()
             self.assertIn("Panorama de teste.", md)
-            self.assertIn("## ANPD e regulamentação", md)
+            self.assertIn("_ANPD e regulamentação_", md)
+            self.assertIn("# Boletim ECA Digital", md)
             self.assertIn("Por que importa:", md)
-            self.assertIn("## ANPD and regulation", Path(f"{base}-en.md").read_text())
+            self.assertIn("_ANPD and regulation_", Path(f"{base}-en.md").read_text())
             for lang in ("pt", "en"):
                 self.assertTrue(Path(f"{base}-{lang}.pdf").read_bytes().startswith(b"%PDF"))
                 self.assertIn("border-left", Path(f"{base}-{lang}.html").read_text())

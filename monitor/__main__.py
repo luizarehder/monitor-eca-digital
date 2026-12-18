@@ -228,7 +228,7 @@ def main(argv: list[str] | None = None) -> None:
     # 3. Relatório semanal (destaques por impacto prático + panorama escrito pela IA). Privado: vai por e-mail.
     registro, relatorio_status = None, "não solicitado"
     if args.relatorio and not args.sem_email and not relatorio.email_configurado():
-        relatorio_status = "não gerado: e-mail não configurado (SMTP_HOST e RELATORIO_PARA)"
+        relatorio_status = "não gerado: e-mail não configurado (SMTP_HOST e RELATORIO_PARA ou RELATORIO_PARA_EN)"
         log.warning("Relatório %s", relatorio_status)
         _alerta(relatorio_status)
     elif args.relatorio:

@@ -456,7 +456,7 @@ class RelatorioPrivadoTest(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as tmp, mock.patch("smtplib.SMTP", FakeSMTP):
             env = {"SMTP_HOST": "smtp.exemplo.com", "SMTP_USER": "monitor@exemplo.com", "SMTP_PASSWORD": "x",
-                   "RELATORIO_PARA": "luiza@exemplo.com; parceiro@fgv.br"}
+                   "RELATORIO_PARA": "luiza@exemplo.com; parceiro@exemplo.org", "RELATORIO_PARA_EN": "reader@exemplo.com"}
             # sem IA, entram só itens da curadoria: cria um item manual na base antes de rodar
             docs = Path(tmp) / "docs" / "data"
             docs.mkdir(parents=True)
@@ -464,12 +464,21 @@ class RelatorioPrivadoTest(unittest.TestCase):
             (docs / "itens.json").write_text(json.dumps([m]))
             base = self._rodar(tmp, ["--relatorio"], env)
             self.assertFalse((base / "saida" / "ALERTA.txt").exists())
-        self.assertEqual(len(enviados), 1)
-        msg = enviados[0]
-        self.assertEqual(msg["Bcc"], "luiza@exemplo.com, parceiro@fgv.br")
-        self.assertTrue(msg["Subject"].startswith("Relatório semanal ECA Digital"))
-        nomes = sorted(p.get_filename() for p in msg.iter_attachments())
-        self.assertEqual([n.split("-", 3)[-1] for n in nomes], ["en.html", "en.md", "en.pdf", "pt.html", "pt.md", "pt.pdf"])
+        # um e-mail por língua, cada um com o corpo e o PDF daquela língua
+        self.assertEqual(len(enviados), 2)
+        pt, en = enviados
+        self.assertEqual(pt["Bcc"], "luiza@exemplo.com, parceiro@exemplo.org")
+        self.assertEqual(en["Bcc"], "reader@exemplo.com")
+        self.assertTrue(pt["Subject"].startswith("Boletim ECA Digital · nº 1"))
+        self.assertTrue(en["Subject"].startswith("ECA Digital Bulletin · No. 1"))
+        self.assertEqual([p.get_filename() for p in pt.iter_attachments()], [f"Boletim ECA Digital - {data_anexo(pt)}.pdf"])
+        self.assertEqual([p.get_filename() for p in en.iter_attachments()], [f"ECA Digital Bulletin - {data_anexo(en)}.pdf"])
+        self.assertIn('lang="en"', en.get_body(("html",)).get_content())
+
+
+def data_anexo(msg):
+    """Data (AAAA-MM-DD) do nome do PDF anexado."""
+    return next(msg.iter_attachments()).get_filename().rsplit(" - ", 1)[1][:-4]
 
 
 class RepetidosTest(unittest.TestCase):
