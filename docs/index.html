@@ -24,7 +24,7 @@
       if (t === "claro" || t === "escuro") document.documentElement.dataset.tema = t;
     })();
   </script>
-  <link rel="stylesheet" href="style.css?v=20261217e">
+  <link rel="stylesheet" href="style.css?v=20261218a">
 </head>
 <body>
   <header class="masthead">
@@ -136,16 +136,52 @@
     <section id="view-sobre" class="about" hidden>
       <div class="about-main">
         <div data-lang="pt">
+          <h2>Sobre o Monitor</h2>
+          <p class="lead">O Monitor ECA Digital reúne, num só lugar, tudo o que acontece sobre o <strong>ECA Digital</strong> (Lei nº 15.211/2025), a lei que protege crianças e adolescentes no ambiente digital: decisões judiciais, atos da ANPD, projetos de lei, estudos e notícias, no Brasil e no mundo.</p>
+          <p>É um <strong>projeto independente</strong>, criado e mantido por Luiza Rehder. Não representa nenhum órgão público, empresa ou instituição, e é gratuito para quem lê.</p>
+
           <h2>Como funciona</h2>
-          <p>Todos os dias, uma rotina automática coleta notícias e documentos de órgãos oficiais (gov.br, Câmara e Senado, tribunais, Ministério Público) e de uma lista de veículos e organizações de referência, no Brasil e no exterior, e remove duplicatas. Uma IA lê as notícias mais relevantes e classifica cada item por tipo e pela <strong>relevância</strong>, isto é, o impacto prático na aplicação do ECA Digital, em três níveis (alta, média e baixa): decisões judiciais, guias e resoluções da ANPD e sanções têm relevância alta. As varreduras da semana são revisadas às sextas: falsos positivos saem e entram decisões, normas e materiais que a busca automática não encontra (marcados como <em>curadoria</em>).</p>
-          <p>Títulos e resumos são traduzidos automaticamente para o inglês por IA. Um relatório semanal com os destaques e um panorama analítico é distribuído separadamente.</p>
-          <p class="caveat">Resumos e traduções automáticos podem conter imprecisões. Confira sempre a fonte original antes de citar.</p>
+          <ol class="passos">
+            <li><strong>Coleta, todo dia às 7h.</strong> Uma rotina automática procura novidades em fontes oficiais (gov.br, ANPD, Câmara, Senado, tribunais, Ministério Público) e numa lista fechada de veículos e organizações de referência. Itens repetidos são descartados.</li>
+            <li><strong>Leitura e classificação por IA.</strong> Uma inteligência artificial lê cada item, escreve um resumo curto e o trecho “Por que importa”, indica o tipo (decisão, ANPD, legislativo etc.) e a <strong>relevância</strong>: alta, média ou baixa, conforme o impacto prático na aplicação do ECA Digital. O que não tem relação com o ambiente digital fica de fora.</li>
+            <li><strong>Revisão humana, toda sexta.</strong> Os itens da semana são conferidos: o que entrou por engano sai, e entram decisões, normas e materiais que a busca automática não encontrou (marcados como <em>curadoria</em>).</li>
+            <li><strong>Boletim semanal.</strong> Às sextas, os destaques da semana viram o Boletim ECA Digital, enviado por e-mail em português e em inglês.</li>
+          </ol>
+
+          <h2>Ferramentas usadas</h2>
+          <ul class="ferramentas">
+            <li><strong>Inteligência artificial:</strong> Claude, da Anthropic. O modelo Haiku classifica, resume e traduz os itens; o Sonnet escreve a abertura do boletim. O DeepL fica de reserva para traduções.</li>
+            <li><strong>Busca:</strong> Google Notícias, feeds RSS de órgãos públicos e os dados abertos da Câmara dos Deputados.</li>
+            <li><strong>Rotina e site:</strong> programa em Python que roda no GitHub Actions; o site fica no GitHub Pages. O <a href="https://github.com/luizarehder/monitor-eca-digital">código é aberto</a> e pode ser conferido por qualquer pessoa.</li>
+            <li><strong>Construção:</strong> o site e a rotina foram desenvolvidos com a ajuda do Claude.</li>
+          </ul>
+
+          <h2>Bom saber</h2>
+          <p>Resumos, classificações e traduções são feitos por IA e podem ter imprecisões: <strong>confira sempre a fonte original antes de citar</strong>. Os links levam ao site de cada veículo; alguns são pagos (marcados com “requer assinatura”). Todos os dados podem ser baixados ao lado.</p>
         </div>
         <div data-lang="en" hidden>
+          <h2>About the Monitor</h2>
+          <p class="lead">The ECA Digital Monitor brings together, in one place, everything happening around <strong>ECA Digital</strong> (Law 15.211/2025), Brazil’s law protecting children and adolescents online: court decisions, acts of the National Data Protection Agency (ANPD), bills, studies and news, in Brazil and abroad.</p>
+          <p>It is an <strong>independent project</strong>, created and maintained by Luiza Rehder. It does not represent any public body, company or institution, and it is free to read.</p>
+
           <h2>How it works</h2>
-          <p>Every day, an automated routine collects news and documents from official bodies (Brazilian government, Congress, courts, prosecutors) and from a curated list of reputable outlets and organizations, in Brazil and abroad, and removes duplicates. An AI model reads the most relevant stories and classifies each item by type and by its <strong>practical impact on how Brazil's Digital Statute for Children and Adolescents (ECA Digital, Law 15.211/2025) is applied</strong>, in three relevance levels (high, medium and low): court decisions, guidance and resolutions from the National Data Protection Agency (ANPD) and sanctions are high relevance. Each week's scans are reviewed on Fridays: false positives are removed and decisions, rules and materials that automated search misses are added (marked <em>curated</em>).</p>
-          <p>Titles and summaries are machine-translated from Portuguese by AI. A weekly report with the highlights and an analytical overview is distributed separately.</p>
-          <p class="caveat">Automated summaries and translations may contain inaccuracies. Always check the original source before citing.</p>
+          <ol class="passos">
+            <li><strong>Collection, every day at 7 a.m. (Brasília time).</strong> An automated routine looks for new items in official sources (Brazilian government, ANPD, Congress, courts, prosecutors) and in a closed list of reputable outlets and organizations. Duplicates are discarded.</li>
+            <li><strong>AI reading and classification.</strong> An AI model reads each item, writes a short summary and a “Why it matters” note, assigns a type (court decision, ANPD, legislation, etc.) and a <strong>relevance</strong> level: high, medium or low, according to its practical impact on how ECA Digital is applied. Anything unrelated to the digital environment is left out.</li>
+            <li><strong>Human review, every Friday.</strong> The week’s items are checked: mistakes are removed, and decisions, rules and materials that automated search missed are added (marked <em>curated</em>).</li>
+            <li><strong>Weekly bulletin.</strong> On Fridays, the week’s highlights become the ECA Digital Bulletin, sent by email in Portuguese and English.</li>
+          </ol>
+
+          <h2>Tools</h2>
+          <ul class="ferramentas">
+            <li><strong>Artificial intelligence:</strong> Claude, by Anthropic. The Haiku model classifies, summarizes and translates items; Sonnet writes the bulletin’s opening. DeepL is a backup for translations.</li>
+            <li><strong>Search:</strong> Google News, RSS feeds from public bodies and open data from Brazil’s Chamber of Deputies.</li>
+            <li><strong>Routine and website:</strong> a Python program running on GitHub Actions; the site is hosted on GitHub Pages. The <a href="https://github.com/luizarehder/monitor-eca-digital">code is open</a> for anyone to inspect.</li>
+            <li><strong>Building:</strong> the site and the routine were developed with help from Claude.</li>
+          </ul>
+
+          <h2>Good to know</h2>
+          <p>Summaries, classifications and translations are produced by AI and may contain inaccuracies: <strong>always check the original source before citing</strong>. Links go to each outlet’s website; some are paywalled (marked “subscription required”). All data can be downloaded on the side.</p>
         </div>
         <h2 data-i18n="titulo_fontes">Situação das fontes na última varredura</h2>
         <p class="meta" id="status"></p>
@@ -178,6 +214,6 @@
 
   <footer class="wrap foot" data-i18n="rodape"></footer>
   <button class="to-top" id="to-top" type="button" hidden><span aria-hidden="true">↑</span> <span data-i18n="topo">Voltar ao topo</span></button>
-    <script src="app.js?v=20261217e"></script>
+    <script src="app.js?v=20261218a"></script>
 </body>
 </html>

@@ -267,6 +267,10 @@ main.wrap { padding-top: 22px; padding-bottom: 48px; }
 .about { max-width: 72ch; }
 .about h2 { font: 600 1.2rem var(--serif); margin: 30px 0 8px; }
 .about h2:first-child { margin-top: 6px; }
+.about .lead { font-size: 1.08rem; }
+.about .passos, .about .ferramentas { padding-left: 1.3em; }
+.about .passos li, .about .ferramentas li { margin-bottom: 10px; }
+.about .passos li::marker { font: 600 1rem var(--serif); color: var(--link); }
 .downloads li { margin-bottom: 6px; }
 .note, .meta { font-size: 0.88rem; color: var(--muted); }
 code { background: color-mix(in srgb, var(--link) 9%, var(--sheet)); padding: 1px 5px; border-radius: 4px; font-size: 0.85em; word-break: break-all; }
