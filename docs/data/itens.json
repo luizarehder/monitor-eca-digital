@@ -1,44 +1,5 @@
 [
  {
-  "id": "dbdb40f4a27ad265",
-  "titulo": "Senado aprova projetos de proteção à saúde e ao bem-estar de crianças e adolescentes",
-  "url": "https://www12.senado.leg.br/tv/programas/noticias-1/2026/12/senado-aprova-projetos-de-protecao-a-saude-e-ao-bem-estar-de-criancas-e-adolescentes",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-17T22:53:49+00:00",
-  "dominio": "www12.senado.leg.br",
-  "coletado_em": "2026-12-18T01:05:43.489930+00:00",
-  "ia": {
-   "relevancia": 1,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "O Senado aprovou o PL 2.413/2026, que prevê triagem periódica no SUS para sinais de TEA em crianças de até cinco anos, e enviou o texto à Câmara.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal",
-    "SUS",
-    "Câmara dos Deputados"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbF9VYnJkRjFUa3lwWFQ0SkhpMi1EWWsxZm1xaWhTS25OcDNQTW94MDdILWxJV3Z3UVFTOXpYWTU1S0tucklpNlFwTmlOdUZyaDhYRjl5a0ZlcGdCN29pTzhmcVViRl9YS3lBOVpuQUtLaUZ1RjcxR0F5eFlpUFBlVGhTSTNwOUY3QUFLSnlTekJlVkRPZXlGb2JmbV9XMmhsMHBIcWhGQk9YN2FfUGl6bWp0dzBrT21vNW1aWUFpWmdRNG5nSnplbVEwQjZlYUJCdzM4MUhQaFhSNnh3?oc=5",
-  "leitura": {
-   "status": "ok",
-   "em": "2026-12-18T01:07:26.206370+00:00"
-  },
-  "en": {
-   "titulo": "Senate approves bills to protect the health and well-being of children and adolescents"
-  },
-  "trad_hash": "e3ed48b378d1",
-  "oficial": true
- },
- {
   "id": "cb836b6e24cb0c70",
   "titulo": "FTC Finalizes Changes To The Children's Online Privacy Protection Rule",
   "url": "https://www.legal500.com/intelligence/united-states/privacy/ftc-finalizes-changes-to-the-children's-online-privacy-protection-rule",
