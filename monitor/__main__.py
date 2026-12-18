@@ -188,7 +188,7 @@ def main(argv: list[str] | None = None) -> None:
         pending = [i for i in items if not i.get("ia")][:MAX_CLASSIFICAR]
         try:
             client = make_client()
-            n = classify_items(client, pending)
+            n = classify_items(client, pending, base=items)
             ia_status = f"ok ({n} classificados)"
             log.info("Classificados %d de %d pendentes.", n, len(pending))
         except ClassificationUnavailable as exc:
@@ -206,7 +206,7 @@ def main(argv: list[str] | None = None) -> None:
         if alvo:
             contagem = ler_itens(alvo)
             com_texto = [i for i in alvo if i.get("_texto")]
-            n = classify_items(client, com_texto, campo_texto="_texto", max_texto=7000, lote=3)
+            n = classify_items(client, com_texto, campo_texto="_texto", max_texto=7000, lote=3, base=items)
             for i in alvo:
                 i.pop("_texto", None)
             leitura_status = (f"ok ({contagem['ok']} lidas, {contagem['assinatura']} com assinatura, "
@@ -214,6 +214,14 @@ def main(argv: list[str] | None = None) -> None:
         else:
             leitura_status = "nada a ler"
         log.info("Leitura: %s", leitura_status)
+
+    # 2b'. Campo "Contexto" (antes "Por que importa"): os itens antigos são reescritos aos poucos com as
+    #      instruções novas (factual, com artigo da lei ou decreto e ligação com notícias anteriores).
+    if client:
+        from .classify import refazer_contexto
+        refeitos = refazer_contexto(client, items, items)
+        if refeitos:
+            log.info("Contexto reescrito em %d itens.", refeitos)
 
     # 2c. Fora do tema (relevância 0 dada pela IA): sai da base e não volta nas próximas varreduras.
     #     O escopo do monitor é o ambiente digital, que é o escopo do ECA Digital.

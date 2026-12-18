@@ -100,4 +100,4 @@ body:
   - type: textarea
     id: porque
     attributes:
-      label: Por que importa (opcional)
+      label: Contexto (opcional)

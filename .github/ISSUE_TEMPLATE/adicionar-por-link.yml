@@ -1,5 +1,5 @@
 name: Adicionar por link (o agente preenche)
-description: Cole só o link ou arraste o PDF. Um agente lê o documento e preenche título, data, tipo, resumo e "Por que importa".
+description: Cole só o link ou arraste o PDF. Um agente lê o documento e preenche título, data, tipo, resumo e "Contexto".
 title: "[Link] "
 labels: ["novo-link"]
 body:

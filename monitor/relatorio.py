@@ -1,6 +1,6 @@
 """Boletim semanal (Boletim ECA Digital): os itens de maior impacto prático na aplicação do ECA Digital.
 
-Formato: a semana em poucas linhas, destaques com "Por que importa", "Também na semana" e "No mundo".
+Formato: a semana em poucas linhas, destaques com "Contexto", "Também na semana" e "No mundo".
 Vai no corpo do e-mail e, no mesmo visual, em PDF anexado. Cada língua tem sua lista de destinatários:
 RELATORIO_PARA recebe em português e RELATORIO_PARA_EN em inglês.
 
@@ -53,7 +53,7 @@ TXT = {
             "debate_publico": "Notícias e debate",
         },
         "destaques": "Destaques", "internacional": "Panorama internacional",
-        "outros": "Também na semana", "impacto": "Por que importa:", "curadoria": "curadoria", "tambem": "também noticiado por", "assinatura": "requer assinatura",
+        "outros": "Também na semana", "impacto": "Contexto:", "curadoria": "curadoria", "tambem": "também noticiado por", "assinatura": "requer assinatura",
         "vazio": "Nenhum item com impacto prático relevante nesta semana.",
         "aviso": ("Resumos gerados por IA a partir de títulos e trechos das fontes, com revisão humana. "
                   "Confira sempre a fonte original antes de citar."),
@@ -72,7 +72,7 @@ TXT = {
             "debate_publico": "News and debate",
         },
         "destaques": "Highlights", "internacional": "International outlook",
-        "outros": "Also this week", "impacto": "Why it matters:", "curadoria": "curated", "tambem": "also reported by", "assinatura": "subscription required",
+        "outros": "Also this week", "impacto": "Context:", "curadoria": "curated", "tambem": "also reported by", "assinatura": "subscription required",
         "vazio": "No items with significant practical impact this week.",
         "aviso": ("AI-generated summaries based on source titles and excerpts, reviewed by a human editor, and "
                   "machine-translated from Portuguese. Always check the original source before citing."),
@@ -438,7 +438,7 @@ def html(rel: dict, por_id: dict, lang: str) -> str:
 # ───────────────────────── PDF (mesmo visual do e-mail) ─────────────────────────
 
 def _clara(hex_cor: str, forca: float = 0.13) -> str:
-    """Versão clarinha (pastel) de uma cor, misturada com branco: fundo da caixa "Por que importa"."""
+    """Versão clarinha (pastel) de uma cor, misturada com branco: fundo da caixa "Contexto"."""
     h = hex_cor.lstrip("#")
     return "#" + "".join(f"{round(255 - (255 - int(h[i:i + 2], 16)) * forca):02x}" for i in (0, 2, 4))
 

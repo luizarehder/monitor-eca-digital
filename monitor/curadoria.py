@@ -203,7 +203,7 @@ def item_manual(campos: dict[str, str], agora: datetime) -> tuple[dict | None, l
             "jurisdicao": JURISDICOES.get(_campo(campos, "Jurisdição"), "brasil"),
             "temas": temas,
             "resumo": _campo(campos, "Resumo").strip(),
-            "por_que_importa": _campo(campos, "Por que importa").strip(),
+            "por_que_importa": _campo(campos, "Contexto", "Por que importa").strip(),
             "entidades": [],
             "modelo": "curadoria",
         },
@@ -296,7 +296,7 @@ def item_por_agente(campos: dict[str, str], agora: datetime, client=None, sessao
         f"| Jurisdição | {JUR_ROTULO.get(item['ia']['jurisdicao'], item['ia']['jurisdicao'])} |",
         f"| Temas | {', '.join(TEMA_ROTULO.get(t, t) for t in item['ia']['temas']) or '—'} |",
         f"| Resumo | {item['ia']['resumo']} |",
-        f"| Por que importa | {item['ia']['por_que_importa'] or '—'} |",
+        f"| Contexto | {item['ia']['por_que_importa'] or '—'} |",
     ]
     texto = "Preenchi assim (confira):\n\n" + "\n".join(l.replace("\n", " ") for l in linhas)
     if ficha.get("avisos", "").strip():

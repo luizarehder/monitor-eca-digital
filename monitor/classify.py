@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import logging
 import os
+from pathlib import Path
 
 import anthropic
 
@@ -50,6 +51,9 @@ TEMAS = [
     "governanca_autoridade", "outro",
 ]
 
+_GUIA_PATH = Path(__file__).resolve().parent.parent / "config" / "contexto_eca.md"
+GUIA = _GUIA_PATH.read_text(encoding="utf-8") if _GUIA_PATH.exists() else ""
+
 SYSTEM_PROMPT = f"""Você apoia uma pesquisadora que acompanha o ECA Digital (Lei nº 15.211/2025, \
 Estatuto Digital da Criança e do Adolescente, originado do PL 2.628/2022) e, de forma mais ampla, a \
 regulação da proteção de crianças e adolescentes no ambiente digital, no Brasil e no exterior. A ANPD é a \
@@ -78,9 +82,7 @@ e em que estágio está (proposta, aprovado, em consulta, decidido, em vigor), c
 Sem adjetivos, sem opinião e sem frases genéricas. Mesmo se o item estiver em inglês ou espanhol, escreva em \
 português. Use só o que está no material recebido; não invente. Se houver só o título, resuma o título em uma \
 frase, sem comentar que falta informação.
-6. por_que_importa: 1 frase curta (no máximo 25 palavras) e direta sobre o efeito prático: o que muda na \
-aplicação do ECA Digital (obrigações, prazos, interpretação, fiscalização) ou, para itens estrangeiros, por que \
-serve de referência ao Brasil. String vazia se relevancia <= 2.
+6. por_que_importa (aparece no site como "Contexto"): 1 ou 2 frases, no máximo 40 palavras, FACTUAIS, que situem o item para quem lê: por que o assunto está em discussão agora e onde ele se encaixa. Quando o item tratar de uma obrigação ou tema do ECA Digital, cite o artigo da lei ou o decreto correspondente, usando SÓ o guia de referência abaixo (nunca invente número de artigo ou de norma; na dúvida, não cite). Quando houver item anterior relacionado na lista de antecedentes enviada com os itens, ligue os dois com a data (ex.: "Dá sequência ao guia da ANPD de 28/10/2026."), para mostrar a evolução do tema. Para itens estrangeiros, diga qual dispositivo brasileiro trata do mesmo assunto, se houver. NÃO avalie importância nem impacto, não opine e não use palavras como "importante", "relevante", "fundamental", "marco", "crucial" ou "significativo"; não repita o resumo. String vazia se relevancia <= 2.
 7. entidades: órgãos, empresas, tribunais, normas e pessoas centrais citadas (no máximo 6).
 8. norma: a norma principal de que o item trata, uma de {json.dumps(NORMAS, ensure_ascii=False)}. \
 Use "eca_digital" para o ECA Digital e para a proteção de crianças online em geral. As demais são NORMAS \
@@ -89,7 +91,10 @@ notícia sobre LGPD, IA, apostas, regulação de plataformas etc. não falar de 
 relevancia 0. Para normas relacionadas, a relevância segue a mesma escala, pensando no efeito sobre a proteção \
 de crianças e adolescentes no ambiente digital.
 
-Devolva um objeto para cada id recebido, mantendo o id exatamente igual."""
+Devolva um objeto para cada id recebido, mantendo o id exatamente igual.
+
+GUIA DE REFERÊNCIA (única fonte permitida para citar artigos e normas no campo por_que_importa):
+{GUIA}"""
 
 ITEM_SCHEMA = {
     "type": "object",
@@ -155,7 +160,21 @@ def _call(client: anthropic.Anthropic, *, system: str, user: str, schema: dict |
     return next(b.text for b in response.content if b.type == "text")
 
 
-def _format_batch(batch: list[dict], campo_texto: str = "trecho", max_texto: int = 600) -> str:
+MAX_ANTECEDENTES = 80
+
+
+def antecedentes(items: list[dict], excluir: set[str] | None = None) -> str:
+    """Lista curta dos itens já na base com relevância 4 ou 5 (mais recentes primeiro), para o campo Contexto
+    poder ligar uma novidade ao que veio antes."""
+    excluir = excluir or set()
+    base = [i for i in items if i["id"] not in excluir and (i.get("ia") or {}).get("relevancia", 0) >= 4]
+    base.sort(key=lambda i: i.get("publicado_em") or "", reverse=True)
+    linhas = [f"{(i.get('publicado_em') or '')[:10]} | {i['veiculo']} | {i['titulo']}" for i in base[:MAX_ANTECEDENTES]]
+    return "\n".join(linhas)
+
+
+def _format_batch(batch: list[dict], campo_texto: str = "trecho", max_texto: int = 600,
+                  contexto_base: str = "") -> str:
     lines = []
     for item in batch:
         lines.append(json.dumps({
@@ -167,11 +186,15 @@ def _format_batch(batch: list[dict], campo_texto: str = "trecho", max_texto: int
             ("texto_da_noticia" if campo_texto != "trecho" else "trecho"):
                 (item.get(campo_texto) or item.get("trecho", ""))[:max_texto],
         }, ensure_ascii=False))
-    return "Itens para classificar (um JSON por linha):\n" + "\n".join(lines)
+    texto = "Itens para classificar (um JSON por linha):\n" + "\n".join(lines)
+    if contexto_base:
+        texto += ("\n\nANTECEDENTES (itens já publicados no monitor, data | veículo | título), para o campo "
+                  "por_que_importa:\n" + contexto_base)
+    return texto
 
 
 def classify_items(client: anthropic.Anthropic, items: list[dict], campo_texto: str = "trecho",
-                   max_texto: int = 600, lote: int = BATCH_SIZE) -> int:
+                   max_texto: int = 600, lote: int = BATCH_SIZE, base: list[dict] | None = None) -> int:
     """Preenche o campo `ia` de cada item (in place). Retorna quantos foram classificados.
 
     Com `campo_texto="_texto"`, usa o texto completo da notícia (ver leitura.py), em lotes menores.
@@ -181,8 +204,9 @@ def classify_items(client: anthropic.Anthropic, items: list[dict], campo_texto: 
     done = 0
     for start in range(0, len(items), lote):
         batch = items[start:start + lote]
+        contexto_base = antecedentes(base, {i["id"] for i in batch}) if base else ""
         try:
-            text = _call(client, system=SYSTEM_PROMPT, user=_format_batch(batch, campo_texto, max_texto),
+            text = _call(client, system=SYSTEM_PROMPT, user=_format_batch(batch, campo_texto, max_texto, contexto_base),
                          schema=OUTPUT_SCHEMA, max_tokens=16000)
         except (anthropic.AuthenticationError, anthropic.PermissionDeniedError) as exc:
             raise ClassificationUnavailable(str(exc)) from exc
@@ -200,9 +224,67 @@ def classify_items(client: anthropic.Anthropic, items: list[dict], campo_texto: 
             result.pop("id")
             result["relevancia"] = max(0, min(5, int(result["relevancia"])))
             result["modelo"] = MODEL
+            result["contexto_v"] = CONTEXTO_VERSAO
             item["ia"] = result
             done += 1
     return done
+
+
+# ───────────── campo "Contexto" (antes "Por que importa") ─────────────
+# Versão das instruções do campo. Itens com versão menor são refeitos aos poucos pela rotina diária.
+CONTEXTO_VERSAO = 2
+MAX_CONTEXTO_POR_EXECUCAO = 60
+CONTEXTO_SCHEMA = {
+    "type": "object",
+    "properties": {"itens": {"type": "array", "items": {
+        "type": "object", "properties": {"id": {"type": "string"}, "por_que_importa": {"type": "string"}},
+        "required": ["id", "por_que_importa"], "additionalProperties": False}}},
+    "required": ["itens"],
+    "additionalProperties": False,
+}
+
+
+def contexto_pendente(item: dict) -> bool:
+    ia = item.get("ia") or {}
+    return (bool(ia) and not item.get("manual") and not item.get("historico")
+            and ia.get("relevancia", 0) >= 3 and ia.get("contexto_v", 1) < CONTEXTO_VERSAO)
+
+
+def marcar_contexto(items: list[dict]) -> None:
+    """Itens classificados agora já seguem as instruções novas."""
+    for item in items:
+        if item.get("ia"):
+            item["ia"]["contexto_v"] = CONTEXTO_VERSAO
+
+
+def refazer_contexto(client: anthropic.Anthropic, items: list[dict], base: list[dict],
+                     limite: int = MAX_CONTEXTO_POR_EXECUCAO) -> int:
+    """Reescreve só o campo Contexto dos itens antigos (mais recentes primeiro), com as instruções novas."""
+    fila = sorted((i for i in items if contexto_pendente(i)), key=lambda i: i.get("publicado_em") or "",
+                  reverse=True)[:limite]
+    feitos = 0
+    for inicio in range(0, len(fila), BATCH_SIZE):
+        lote = fila[inicio:inicio + BATCH_SIZE]
+        linhas = [json.dumps({"id": i["id"], "titulo": i["titulo"], "veiculo": i["veiculo"],
+                              "data": (i.get("publicado_em") or "")[:10], "resumo": i["ia"].get("resumo", "")},
+                             ensure_ascii=False) for i in lote]
+        user = ("Reescreva SÓ o campo por_que_importa (item 6 das instruções) de cada item abaixo. Todos têm "
+                "relevância 3 ou mais, então nenhum fica vazio.\n\n" + "\n".join(linhas)
+                + "\n\nANTECEDENTES (itens já publicados no monitor, data | veículo | título). Use só os "
+                  "ANTERIORES à data de cada item:\n" + antecedentes(base, {i["id"] for i in lote}))
+        try:
+            texto = _call(client, system=SYSTEM_PROMPT, user=user, schema=CONTEXTO_SCHEMA, max_tokens=8000)
+            por_id = {r["id"]: r["por_que_importa"].strip() for r in json.loads(texto)["itens"]}
+        except (anthropic.APIStatusError, anthropic.APIConnectionError, RuntimeError, ValueError, KeyError,
+                TypeError, AttributeError) as exc:
+            log.warning("Contexto não refeito neste lote: %s", exc)
+            continue
+        for item in lote:
+            if por_id.get(item["id"]):
+                item["ia"]["por_que_importa"] = por_id[item["id"]]
+                item["ia"]["contexto_v"] = CONTEXTO_VERSAO
+                feitos += 1
+    return feitos
 
 
 # Modelo do panorama do relatório semanal: uma chamada por semana, então vale um modelo mais forte.

@@ -63,7 +63,8 @@ class FakeMessages:
     def create(self, **kw):
         self.calls.append(kw)
         if "format" in kw["output_config"]:
-            ids = [json.loads(line)["id"] for line in kw["messages"][0]["content"].splitlines()[1:]]
+            ids = [json.loads(line)["id"] for line in kw["messages"][0]["content"].splitlines()
+                   if line.startswith("{")]
             out = {"itens": [{
                 "id": i, "relevancia": 4, "categoria": "regulamentacao", "jurisdicao": "brasil",
                 "temas": ["verificacao_idade"], "resumo": "Resumo de teste.", "por_que_importa": "Teste.",
@@ -140,7 +141,7 @@ class PipelineTest(unittest.TestCase):
             self.assertIn("Panorama de teste.", md)
             self.assertIn("_ANPD e regulamentação_", md)
             self.assertIn("# Boletim ECA Digital", md)
-            self.assertIn("Por que importa:", md)
+            self.assertIn("Contexto:", md)
             self.assertIn("_ANPD and regulation_", Path(f"{base}-en.md").read_text())
             for lang in ("pt", "en"):
                 self.assertTrue(Path(f"{base}-{lang}.pdf").read_bytes().startswith(b"%PDF"))

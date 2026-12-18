@@ -1,7 +1,7 @@
 """Agente de curadoria: recebe só um link (ou um PDF anexado ao formulário) e preenche o item sozinho.
 
 Fluxo: formulário "Adicionar por link" (issue) → a rotina de curadoria baixa a página ou o PDF → o Claude
-lê o documento e devolve título, data, órgão, tipo, jurisdição, temas, resumo e "Por que importa" →
+lê o documento e devolve título, data, órgão, tipo, jurisdição, temas, resumo e "Contexto" →
 o item entra no site e o agente responde na issue com o que preencheu. Para corrigir, basta editar a issue
 e escrever a correção no campo "Observações"; a issue é processada de novo, mesmo já fechada.
 """
@@ -16,7 +16,7 @@ from datetime import datetime
 
 import requests
 
-from .classify import CATEGORIAS, JURISDICOES, MODEL, TEMAS
+from .classify import CATEGORIAS, GUIA, JURISDICOES, MODEL, TEMAS
 
 log = logging.getLogger("monitor.agente")
 
@@ -117,12 +117,17 @@ gerais da ANPD são "regulamentacao"; decisões de tribunais são "jurisprudenci
 - idioma: idioma do título.
 - resumo: em português, 1 ou 2 frases, no máximo 45 palavras, só com fatos do documento (quem, o quê, prazos, \
 números). Sem comentários sobre o próprio texto ("o documento analisa...") e sem adjetivos.
-- por_que_importa: em português, 1 frase de até 25 palavras com o efeito prático na aplicação do ECA Digital.
+- por_que_importa (aparece como "Contexto"): em português, 1 ou 2 frases, no máximo 40 palavras, factuais: por que o \
+assunto está em discussão e qual artigo do ECA Digital ou decreto trata dele, citando só o guia de referência \
+abaixo (na dúvida, não cite). Sem avaliar importância nem opinar.
 - avisos: em português, o que a pesquisadora deve conferir (ex.: data não encontrada, medidas ainda propostas e \
 não decididas, documento incompleto); "" se nada.
 
 Não invente: use apenas o que está no documento e nas observações da pesquisadora. As observações da \
-pesquisadora têm prioridade sobre a sua leitura (ex.: "tipo: decisão judicial", "data: 12/08/2026")."""
+pesquisadora têm prioridade sobre a sua leitura (ex.: "tipo: decisão judicial", "data: 12/08/2026").
+
+GUIA DE REFERÊNCIA (única fonte permitida para citar artigos e normas no campo por_que_importa):
+{GUIA}"""
 
 
 def preencher(client, documento: dict, url: str, observacoes: str = "") -> dict:
