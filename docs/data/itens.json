@@ -1,126 +1,5 @@
 [
  {
-  "id": "ef629d23b740ae02",
-  "titulo": "ANPD, Estudo Preliminar: hipóteses legais aplicáveis ao tratamento de dados pessoais de crianças e adolescentes",
-  "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/estudo-preliminar-tratamento-de-dados-crianca-e-adolescente.pdf/@@display-file/file",
-  "veiculo": "ANPD",
-  "fonte": "ANPD · Documentos técnicos",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "Estudo preliminar da ANPD, de setembro de 2022, analisa três interpretações sobre as bases legais para tratar dados de crianças e adolescentes, com base na LGPD. Propõe, como terceira alternativa, a aplicação dos arts. 7º e 11 com observância do melhor interesse, e sugere texto de enunciado para consulta pública. O tema decorre de divergências sobre o art. 14 da LGPD, que trata do consentimento parental para dados de crianças. O estudo é anterior ao ECA Digital (Lei nº 15.211/2025), cujo art. 22 e art. 26 tratam de perfilamento e publicidade direcionada a crianças.",
-  "publicado_em": "2026-12-18T18:00:03.083593+00:00",
-  "documento": true,
-  "coletado_em": "2026-12-18T18:00:03.083593+00:00",
-  "documento_lido": true,
-  "ia": {
-   "relevancia": 3,
-   "categoria": "regulamentacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "dados_pessoais_criancas",
-    "publicidade_perfilamento"
-   ],
-   "resumo": "A ANPD publicou estudo preliminar de setembro de 2022 com três interpretações sobre bases legais para tratar dados de crianças e adolescentes, propondo aplicar os arts. 7º e 11 da LGPD com observância do melhor interesse.",
-   "por_que_importa": "Trata do art. 14 da LGPD, sobre consentimento parental para dados de crianças. É anterior ao ECA Digital, cujos arts. 22 e 26 proíbem perfilamento para publicidade direcionada a crianças e adolescentes.",
-   "entidades": [
-    "ANPD",
-    "LGPD"
-   ],
-   "norma": "lgpd",
-   "modelo": "claude-haiku-5-5",
-   "contexto_v": 2
-  },
-  "leitura": {
-   "status": "sem_texto",
-   "em": "2026-12-18T18:04:33.291130+00:00"
-  },
-  "en": {
-   "titulo": "ANPD, Preliminary Study: legal bases applicable to the processing of personal data of children and adolescents",
-   "resumo": "In September 2022, the ANPD published a preliminary study presenting three interpretations on legal bases for processing data of children and adolescents, proposing the application of Articles 7 and 11 of the LGPD in observance of the best interests of the child.",
-   "por_que_importa": "This deals with Article 14 of the LGPD, on parental consent for children's data. It predates the ECA Digital, whose Articles 22 and 26 prohibit profiling for targeted advertising directed at children and adolescents."
-  },
-  "trad_hash": "eb24b1bc582e",
-  "oficial": true
- },
- {
-  "id": "7709a42570f5f417",
-  "titulo": "Nota Técnica nº 1/2026/FIS/CGF/ANPD",
-  "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/nota-tecnica-no-1-2026-fis-cgf-anpd.pdf/@@display-file/file",
-  "veiculo": "ANPD",
-  "fonte": "ANPD · Documentos técnicos",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "Ano - 2026",
-  "publicado_em": "2026-12-18T18:00:03.083593+00:00",
-  "documento": true,
-  "coletado_em": "2026-12-18T18:00:03.083593+00:00",
-  "ia": {
-   "relevancia": 1,
-   "categoria": "regulamentacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "A ANPD publicou a Nota Técnica nº 1/2026/FIS/CGF/ANPD.",
-   "por_que_importa": "",
-   "entidades": [
-    "ANPD"
-   ],
-   "norma": "eca_digital",
-   "modelo": "claude-haiku-5-5",
-   "contexto_v": 2
-  },
-  "en": {
-   "titulo": "Technical Note No. 1/2026/FIS/CGF/ANPD"
-  },
-  "trad_hash": "ae2f33a2868e",
-  "oficial": true
- },
- {
-  "id": "473953480cff51a2",
-  "titulo": "Recomendação Conjunta da ANPD, MPF e SENACON - Caso Grok.",
-  "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/recomendacao_conjunta_anpd_mpf_senacon_caso_grok.pdf/@@display-file/file",
-  "veiculo": "ANPD",
-  "fonte": "ANPD · Documentos técnicos",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "Ano - 2026",
-  "publicado_em": "2026-12-18T18:00:03.083593+00:00",
-  "documento": true,
-  "coletado_em": "2026-12-18T18:00:03.083593+00:00",
-  "ia": {
-   "relevancia": 4,
-   "categoria": "fiscalizacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "inteligencia_artificial",
-    "conteudo_nocivo_moderacao"
-   ],
-   "resumo": "ANPD, MPF e Senacon publicaram uma recomendação conjunta sobre o caso Grok.",
-   "por_que_importa": "Reúne a ANPD com o MPF e a Senacon. A fiscalização do ECA Digital cabe à ANPD (art. 34).",
-   "entidades": [
-    "ANPD",
-    "MPF",
-    "Senacon",
-    "Grok"
-   ],
-   "norma": "eca_digital",
-   "modelo": "claude-haiku-5-5",
-   "contexto_v": 2
-  },
-  "leitura": {
-   "status": "sem_texto",
-   "em": "2026-12-18T18:04:33.291130+00:00"
-  },
-  "en": {
-   "titulo": "Joint Recommendation by the ANPD, MPF and SENACON - Grok Case.",
-   "resumo": "The ANPD, MPF and Senacon issued a joint recommendation regarding the Grok case.",
-   "por_que_importa": "It brings together the ANPD with the MPF and the Senacon. Supervision of the ECA Digital falls to the ANPD (Article 34)."
-  },
-  "trad_hash": "dd82fbfe03b1",
-  "oficial": true
- },
- {
   "id": "afaa41f58b0901c5",
   "titulo": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
   "url": "https://www.bbc.com/news/articles/cm4gnnnyq5pzo",
@@ -4052,48 +3931,6 @@
   "oficial": true
  },
  {
-  "id": "7989ac4c571921b3",
-  "titulo": "Perguntas Frequentes sobre o ECA Digital (ANPD)",
-  "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/perguntas_respostas_eca_digital_18032026.pdf",
-  "veiculo": "ANPD",
-  "fonte": "ANPD · Documentos técnicos",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "A ANPD publicou documento de perguntas e respostas sobre o ECA Digital, criado em 19/03/2026 e modificado em 30/07/2026. A página informa o arquivo PDF, de 113,21 KB, com a versão atualizada das respostas. A Lei nº 15.211/2025 (ECA Digital) entrou em vigor em 17/03/2026, e a ANPD foi designada como sua autoridade fiscalizadora pelo Decreto nº 12.622/2025. O documento orienta a aplicação da lei.",
-  "publicado_em": "2026-07-30T12:00:00-03:00",
-  "documento": true,
-  "coletado_em": "2026-12-18T18:00:03.083593+00:00",
-  "documento_lido": true,
-  "ia": {
-   "relevancia": 3,
-   "categoria": "regulamentacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "governanca_autoridade",
-    "outro"
-   ],
-   "resumo": "A ANPD publicou página de Perguntas Frequentes sobre o ECA Digital, criada em 19/03/2026 e modificada em 30/07/2026.",
-   "por_que_importa": "Dá sequência às orientações da ANPD sobre o ECA Digital, em vigor desde 17/03/2026 (Lei nº 15.211/2025, art. 41-A), e à Pergunta e Resposta conjunta de 30/07/2026.",
-   "entidades": [
-    "ANPD",
-    "ECA Digital"
-   ],
-   "norma": "eca_digital",
-   "modelo": "claude-haiku-5-5",
-   "contexto_v": 2
-  },
-  "leitura": {
-   "status": "sem_texto",
-   "em": "2026-12-18T18:04:33.291130+00:00"
-  },
-  "en": {
-   "titulo": "ECA Digital Questions and Answers: Frequently Asked Questions on the ECA Digital (ANPD)",
-   "resumo": "The ANPD published a Frequently Asked Questions page on the ECA Digital, created on 03/19/2026 and modified on 07/30/2026.",
-   "por_que_importa": "This follows the ANPD guidance on the ECA Digital, in force since 03/17/2026 (Law No. 15.211/2025, Article 41-A), and the joint Question and Answer of 07/30/2026."
-  },
-  "oficial": true
- },
- {
   "id": "hedabdd04c566453",
   "titulo": "ANPD passa a monitorar 18 sites de pornografia e de acompanhantes quanto à verificação de idade",
   "url": "https://teletime.com.br/19/06/2026/anpd-sites-adultos-verificacao-idade/",
@@ -4231,6 +4068,48 @@
   "oficial": true
  },
  {
+  "id": "7989ac4c571921b3",
+  "titulo": "Perguntas Frequentes sobre o ECA Digital (ANPD)",
+  "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/perguntas_respostas_eca_digital_18032026.pdf",
+  "veiculo": "ANPD",
+  "fonte": "ANPD · Documentos técnicos",
+  "grupo": "oficial",
+  "idioma": "pt",
+  "trecho": "A ANPD publicou documento de perguntas e respostas sobre o ECA Digital, criado em 19/03/2026 e modificado em 30/07/2026. A página informa o arquivo PDF, de 113,21 KB, com a versão atualizada das respostas. A Lei nº 15.211/2025 (ECA Digital) entrou em vigor em 17/03/2026, e a ANPD foi designada como sua autoridade fiscalizadora pelo Decreto nº 12.622/2025. O documento orienta a aplicação da lei.",
+  "publicado_em": "2026-03-19T12:00:00-03:00",
+  "documento": true,
+  "coletado_em": "2026-12-18T18:00:03.083593+00:00",
+  "documento_lido": true,
+  "ia": {
+   "relevancia": 3,
+   "categoria": "regulamentacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "governanca_autoridade",
+    "outro"
+   ],
+   "resumo": "A ANPD publicou página de Perguntas Frequentes sobre o ECA Digital, criada em 19/03/2026 e modificada em 30/07/2026.",
+   "por_que_importa": "Dá sequência às orientações da ANPD sobre o ECA Digital, em vigor desde 17/03/2026 (Lei nº 15.211/2025, art. 41-A), e à Pergunta e Resposta conjunta de 30/07/2026.",
+   "entidades": [
+    "ANPD",
+    "ECA Digital"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
+  },
+  "leitura": {
+   "status": "sem_texto",
+   "em": "2026-12-18T18:04:33.291130+00:00"
+  },
+  "en": {
+   "titulo": "ECA Digital Questions and Answers: Frequently Asked Questions on the ECA Digital (ANPD)",
+   "resumo": "The ANPD published a Frequently Asked Questions page on the ECA Digital, created on 03/19/2026 and modified on 07/30/2026.",
+   "por_que_importa": "This follows the ANPD guidance on the ECA Digital, in force since 03/17/2026 (Law No. 15.211/2025, Article 41-A), and the joint Question and Answer of 07/30/2026."
+  },
+  "oficial": true
+ },
+ {
   "id": "hbd1a4076fce66db",
   "titulo": "Decreto nº 12.880/2026 regulamenta o ECA Digital e cria a Política Nacional para o ambiente digital",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm",
@@ -4331,6 +4210,84 @@
    "por_que_importa": "It gave the ANPD agency status to enforce ECA Digital and settled when the law would start to apply."
   },
   "trad_hash": "b6469f674ef7",
+  "oficial": true
+ },
+ {
+  "id": "7709a42570f5f417",
+  "titulo": "Nota Técnica nº 1/2026/FIS/CGF/ANPD",
+  "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/nota-tecnica-no-1-2026-fis-cgf-anpd.pdf/@@display-file/file",
+  "veiculo": "ANPD",
+  "fonte": "ANPD · Documentos técnicos",
+  "grupo": "oficial",
+  "idioma": "pt",
+  "trecho": "Ano - 2026",
+  "publicado_em": "2026-01-20T12:00:00-03:00",
+  "documento": true,
+  "coletado_em": "2026-12-18T18:00:03.083593+00:00",
+  "ia": {
+   "relevancia": 1,
+   "categoria": "regulamentacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "outro"
+   ],
+   "resumo": "A ANPD publicou a Nota Técnica nº 1/2026/FIS/CGF/ANPD.",
+   "por_que_importa": "",
+   "entidades": [
+    "ANPD"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
+  },
+  "en": {
+   "titulo": "Technical Note No. 1/2026/FIS/CGF/ANPD"
+  },
+  "trad_hash": "ae2f33a2868e",
+  "oficial": true
+ },
+ {
+  "id": "473953480cff51a2",
+  "titulo": "Recomendação Conjunta da ANPD, MPF e SENACON - Caso Grok.",
+  "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/recomendacao_conjunta_anpd_mpf_senacon_caso_grok.pdf/@@display-file/file",
+  "veiculo": "ANPD",
+  "fonte": "ANPD · Documentos técnicos",
+  "grupo": "oficial",
+  "idioma": "pt",
+  "trecho": "Ano - 2026",
+  "publicado_em": "2026-01-20T12:00:00-03:00",
+  "documento": true,
+  "coletado_em": "2026-12-18T18:00:03.083593+00:00",
+  "ia": {
+   "relevancia": 4,
+   "categoria": "fiscalizacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "inteligencia_artificial",
+    "conteudo_nocivo_moderacao"
+   ],
+   "resumo": "ANPD, MPF e Senacon publicaram uma recomendação conjunta sobre o caso Grok.",
+   "por_que_importa": "Reúne a ANPD com o MPF e a Senacon. A fiscalização do ECA Digital cabe à ANPD (art. 34).",
+   "entidades": [
+    "ANPD",
+    "MPF",
+    "Senacon",
+    "Grok"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
+  },
+  "leitura": {
+   "status": "sem_texto",
+   "em": "2026-12-18T18:04:33.291130+00:00"
+  },
+  "en": {
+   "titulo": "Joint Recommendation by the ANPD, MPF and SENACON - Grok Case.",
+   "resumo": "The ANPD, MPF and Senacon issued a joint recommendation regarding the Grok case.",
+   "por_que_importa": "It brings together the ANPD with the MPF and the Senacon. Supervision of the ECA Digital falls to the ANPD (Article 34)."
+  },
+  "trad_hash": "dd82fbfe03b1",
   "oficial": true
  },
  {
@@ -4744,6 +4701,49 @@
    "por_que_importa": "This is the bill that, three years later, became Law 15,211/2025, ECA Digital."
   },
   "trad_hash": "3cd3dea8f8db",
+  "oficial": true
+ },
+ {
+  "id": "ef629d23b740ae02",
+  "titulo": "ANPD, Estudo Preliminar: hipóteses legais aplicáveis ao tratamento de dados pessoais de crianças e adolescentes",
+  "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/estudo-preliminar-tratamento-de-dados-crianca-e-adolescente.pdf/@@display-file/file",
+  "veiculo": "ANPD",
+  "fonte": "ANPD · Documentos técnicos",
+  "grupo": "oficial",
+  "idioma": "pt",
+  "trecho": "Estudo preliminar da ANPD, de setembro de 2022, analisa três interpretações sobre as bases legais para tratar dados de crianças e adolescentes, com base na LGPD. Propõe, como terceira alternativa, a aplicação dos arts. 7º e 11 com observância do melhor interesse, e sugere texto de enunciado para consulta pública. O tema decorre de divergências sobre o art. 14 da LGPD, que trata do consentimento parental para dados de crianças. O estudo é anterior ao ECA Digital (Lei nº 15.211/2025), cujo art. 22 e art. 26 tratam de perfilamento e publicidade direcionada a crianças.",
+  "publicado_em": "2022-09-08T12:00:00-03:00",
+  "documento": true,
+  "coletado_em": "2026-12-18T18:00:03.083593+00:00",
+  "documento_lido": true,
+  "ia": {
+   "relevancia": 3,
+   "categoria": "regulamentacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "dados_pessoais_criancas",
+    "publicidade_perfilamento"
+   ],
+   "resumo": "A ANPD publicou estudo preliminar de setembro de 2022 com três interpretações sobre bases legais para tratar dados de crianças e adolescentes, propondo aplicar os arts. 7º e 11 da LGPD com observância do melhor interesse.",
+   "por_que_importa": "Trata do art. 14 da LGPD, sobre consentimento parental para dados de crianças. É anterior ao ECA Digital, cujos arts. 22 e 26 proíbem perfilamento para publicidade direcionada a crianças e adolescentes.",
+   "entidades": [
+    "ANPD",
+    "LGPD"
+   ],
+   "norma": "lgpd",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
+  },
+  "leitura": {
+   "status": "sem_texto",
+   "em": "2026-12-18T18:04:33.291130+00:00"
+  },
+  "en": {
+   "titulo": "ANPD, Preliminary Study: legal bases applicable to the processing of personal data of children and adolescents",
+   "resumo": "In September 2022, the ANPD published a preliminary study presenting three interpretations on legal bases for processing data of children and adolescents, proposing the application of Articles 7 and 11 of the LGPD in observance of the best interests of the child.",
+   "por_que_importa": "This deals with Article 14 of the LGPD, on parental consent for children's data. It predates the ECA Digital, whose Articles 22 and 26 prohibit profiling for targeted advertising directed at children and adolescents."
+  },
+  "trad_hash": "eb24b1bc582e",
   "oficial": true
  }
 ]

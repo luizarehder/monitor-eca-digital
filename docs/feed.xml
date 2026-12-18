@@ -6,22 +6,6 @@
     <description>Notícias, normas e decisões sobre o ECA Digital e a proteção de crianças e adolescentes no ambiente digital.</description>
     <language>pt-br</language>
     <item>
-      <title>ANPD, Estudo Preliminar: hipóteses legais aplicáveis ao tratamento de dados pessoais de crianças e adolescentes</title>
-      <link>https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/estudo-preliminar-tratamento-de-dados-crianca-e-adolescente.pdf/@@display-file/file</link>
-      <guid isPermaLink="false">ef629d23b740ae02</guid>
-      <description>ANPD — A ANPD publicou estudo preliminar de setembro de 2022 com três interpretações sobre bases legais para tratar dados de crianças e adolescentes, propondo aplicar os arts. 7º e 11 da LGPD com observância do melhor interesse.</description>
-      <category>Regulamentação</category>
-      <pubDate>Fri, 18 Dec 2026 18:00:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Recomendação Conjunta da ANPD, MPF e SENACON - Caso Grok.</title>
-      <link>https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/recomendacao_conjunta_anpd_mpf_senacon_caso_grok.pdf/@@display-file/file</link>
-      <guid isPermaLink="false">473953480cff51a2</guid>
-      <description>ANPD — ANPD, MPF e Senacon publicaram uma recomendação conjunta sobre o caso Grok.</description>
-      <category>Fiscalização e sanções</category>
-      <pubDate>Fri, 18 Dec 2026 18:00:03 +0000</pubDate>
-    </item>
-    <item>
       <title>PL 6158/2026: Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para proibir a venda, a locação, a cessão e a disponibilização a crianças e adolescentes de jogos eletrônicos classificados como não recomendados para menores de 18 (dezoito) anos.</title>
       <link>https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662686</link>
       <guid isPermaLink="false">323a837079ab82d6</guid>
@@ -398,14 +382,6 @@
       <pubDate>Thu, 30 Jul 2026 12:00:00 -0300</pubDate>
     </item>
     <item>
-      <title>Perguntas Frequentes sobre o ECA Digital (ANPD)</title>
-      <link>https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/perguntas_respostas_eca_digital_18032026.pdf</link>
-      <guid isPermaLink="false">7989ac4c571921b3</guid>
-      <description>ANPD — A ANPD publicou página de Perguntas Frequentes sobre o ECA Digital, criada em 19/03/2026 e modificada em 30/07/2026.</description>
-      <category>Regulamentação</category>
-      <pubDate>Thu, 30 Jul 2026 12:00:00 -0300</pubDate>
-    </item>
-    <item>
       <title>ANPD passa a monitorar 18 sites de pornografia e de acompanhantes quanto à verificação de idade</title>
       <link>https://teletime.com.br/19/06/2026/anpd-sites-adultos-verificacao-idade/</link>
       <guid isPermaLink="false">hedabdd04c566453</guid>
@@ -438,6 +414,14 @@
       <pubDate>Fri, 20 Mar 2026 12:00:00 -0300</pubDate>
     </item>
     <item>
+      <title>Perguntas Frequentes sobre o ECA Digital (ANPD)</title>
+      <link>https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/perguntas_respostas_eca_digital_18032026.pdf</link>
+      <guid isPermaLink="false">7989ac4c571921b3</guid>
+      <description>ANPD — A ANPD publicou página de Perguntas Frequentes sobre o ECA Digital, criada em 19/03/2026 e modificada em 30/07/2026.</description>
+      <category>Regulamentação</category>
+      <pubDate>Thu, 19 Mar 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
       <title>Decreto nº 12.880/2026 regulamenta o ECA Digital e cria a Política Nacional para o ambiente digital</title>
       <link>https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm</link>
       <guid isPermaLink="false">hbd1a4076fce66db</guid>
@@ -460,6 +444,14 @@
       <description>Planalto — Sancionada em 25 de fevereiro, a lei transforma a ANPD em agência reguladora, cria a carreira de Regulação e Fiscalização de Proteção de Dados, com 200 vagas, e fixa em 17 de março de 2026 o início da vigência do ECA Digital.</description>
       <category>Legislativo</category>
       <pubDate>Wed, 25 Feb 2026 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>Recomendação Conjunta da ANPD, MPF e SENACON - Caso Grok.</title>
+      <link>https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/recomendacao_conjunta_anpd_mpf_senacon_caso_grok.pdf/@@display-file/file</link>
+      <guid isPermaLink="false">473953480cff51a2</guid>
+      <description>ANPD — ANPD, MPF e Senacon publicaram uma recomendação conjunta sobre o caso Grok.</description>
+      <category>Fiscalização e sanções</category>
+      <pubDate>Tue, 20 Jan 2026 12:00:00 -0300</pubDate>
     </item>
     <item>
       <title>ANPD inclui a proteção de crianças online entre as prioridades de fiscalização de 2026–2027</title>
@@ -556,6 +548,14 @@
       <description>Senado Federal — O senador Alessandro Vieira apresentou no Senado o PL 2.628/2022, que dispõe sobre a proteção de crianças e adolescentes em ambientes digitais. O texto foi distribuído às comissões de Direitos Humanos (CDH), Constituição e Justiça (CCJ) e Ciência e Tecnologia.</description>
       <category>Legislativo</category>
       <pubDate>Tue, 18 Oct 2022 12:00:00 -0300</pubDate>
+    </item>
+    <item>
+      <title>ANPD, Estudo Preliminar: hipóteses legais aplicáveis ao tratamento de dados pessoais de crianças e adolescentes</title>
+      <link>https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/estudo-preliminar-tratamento-de-dados-crianca-e-adolescente.pdf/@@display-file/file</link>
+      <guid isPermaLink="false">ef629d23b740ae02</guid>
+      <description>ANPD — A ANPD publicou estudo preliminar de setembro de 2022 com três interpretações sobre bases legais para tratar dados de crianças e adolescentes, propondo aplicar os arts. 7º e 11 da LGPD com observância do melhor interesse.</description>
+      <category>Regulamentação</category>
+      <pubDate>Thu, 08 Sep 2022 12:00:00 -0300</pubDate>
     </item>
   </channel>
 </rss>

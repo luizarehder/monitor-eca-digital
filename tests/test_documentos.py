@@ -52,3 +52,14 @@ class TituloTest(unittest.TestCase):
                          "Despacho Decisório nº 3/2026/SFI: Discord")
         self.assertEqual(m.juntar_titulo("Nota Técnica nº 9/2026", "Uso de biometria"), "Nota Técnica nº 9/2026: Uso de biometria")
         self.assertEqual(m.juntar_titulo("Radar nº 5", ""), "Radar nº 5")
+
+
+class DataSiteTest(unittest.TestCase):
+    def test_le_publicado_ou_criado(self):
+        from monitor import agente
+        html = '<span>Criado em 20/01/2026 16:30</span><span>Publicado em 21/01/2026 10:00</span>'
+        resp = SimpleNamespace(status_code=200, text=html, headers={"content-type": "text/html"})
+        sessao = SimpleNamespace(get=lambda *a, **k: resp)
+        self.assertEqual(agente.data_no_site("https://x/doc.pdf/@@display-file/file", sessao), "21/01/2026")
+        resp.text = '<span>Criado em 20/01/2026 16:30</span>'
+        self.assertEqual(agente.data_no_site("https://x/doc.pdf", sessao), "20/01/2026")

@@ -34,7 +34,7 @@ const L = {
     como_ler: "Legenda", curadoria_rot: "Curadoria", assinatura_rot: "Requer assinatura",
     leg_impacto: "A relevância mede o impacto prático na aplicação do ECA Digital.",
     leg_niveis: { alta: "decisões, atos da ANPD, sanções e passos concretos", media: "informações úteis e exemplos estrangeiros", baixa: "menções e contexto" },
-    leg_curadoria: "material adicionado manualmente, fora da busca automática.", dica_curadoria: "Material adicionado manualmente", leg_assinatura: "a matéria está em um veículo pago.",
+    leg_curadoria: "material adicionado manualmente, fora da busca automática.", sem_data: (d) => `data não informada (coletado em ${d})`, dica_curadoria: "Material adicionado manualmente", leg_assinatura: "a matéria está em um veículo pago.",
     baixar_csv: "Baixar planilha (CSV)", assinar_rss: "Assinar o feed RSS", titulo_fontes: "Situação das fontes na última varredura",
     rodape: "Monitor ECA Digital, por Luiza Rehder. Atualização diária.", topo: "Voltar ao topo", tema_escuro: "Ativar modo escuro", tema_claro: "Ativar modo claro",
     botao_lang: "English", aviso_mt: "",
@@ -72,7 +72,7 @@ const L = {
     como_ler: "Legend", curadoria_rot: "Curated", assinatura_rot: "Subscription required",
     leg_impacto: "Relevance measures practical impact on how ECA Digital is applied.",
     leg_niveis: { alta: "court decisions, ANPD acts, sanctions and concrete steps", media: "useful information and foreign examples", baixa: "mentions and background" },
-    leg_curadoria: "material added manually, outside the automated search.", dica_curadoria: "Material added manually", leg_assinatura: "the article is on a paid outlet.",
+    leg_curadoria: "material added manually, outside the automated search.", sem_data: (d) => `date not given (collected ${d})`, dica_curadoria: "Material added manually", leg_assinatura: "the article is on a paid outlet.",
     baixar_csv: "Download spreadsheet (CSV)", assinar_rss: "Subscribe to the RSS feed", titulo_fontes: "Source status in the latest scan",
     rodape: "ECA Digital Monitor, by Luiza Rehder. Updated daily.", topo: "Back to top", tema_escuro: "Switch to dark mode", tema_claro: "Switch to light mode",
     botao_lang: "Português",
@@ -308,7 +308,7 @@ function entry(it, { showKind = true } = {}) {
   return `<li class="entry" style="--c: var(--c-${tab.cor}); --cs: var(--s-${tab.cor})">
     ${kind ? `<div class="kind">${kind}</div>` : ""}
     <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(tx.titulo)}</a>${marca}</h3>
-    <div class="src">${esc(it.veiculo)}, ${esc(fmtDate(dateOf(it)))}${it.assinatura ? ` <span class="paywall" title="${esc(T("assinatura"))}">${esc(T("assinatura"))}</span>` : ""}</div>
+    <div class="src">${esc(it.veiculo)}, ${it.data_incerta ? esc(T("sem_data")(fmtDate(it.coletado_em))) : esc(fmtDate(dateOf(it)))}${it.assinatura ? ` <span class="paywall" title="${esc(T("assinatura"))}">${esc(T("assinatura"))}</span>` : ""}</div>
     ${tx.resumo ? `<p class="sum">${esc(tx.resumo)}</p>` : ""}
     ${tx.impacto ? `<p class="why"><b>${esc(T("impacto"))}</b> ${esc(tx.impacto)}</p>` : ""}
     ${temas ? `<div class="tags">${temas}</div>` : ""}

@@ -80,6 +80,24 @@ def baixar(url: str, sessao: requests.Session | None = None, token: str = "") ->
     return {"tipo": "html", "texto": texto[:MAX_TEXTO], "titulo": titulo}
 
 
+_DATA_GOVBR = re.compile(r"(Publicado|Criado) em (\d{2}/\d{2}/\d{4})")
+
+
+def data_no_site(url: str, sessao: requests.Session | None = None) -> str:
+    """Data de publicação que o gov.br mostra na página do arquivo ("Publicado em 18/12/2026 10:36" ou
+    "Criado em ..."). Devolve "DD/MM/AAAA" ou "" se não houver."""
+    sessao = sessao or requests.Session()
+    pagina = re.sub(r"/@@display-file/file$", "", url)
+    try:
+        resp = sessao.get(pagina, headers={"User-Agent": USER_AGENT}, timeout=40)
+    except requests.RequestException:
+        return ""
+    if resp.status_code >= 400 or "html" not in resp.headers.get("content-type", "").lower():
+        return ""
+    achados = dict((tipo, data) for tipo, data in reversed(_DATA_GOVBR.findall(resp.text)))
+    return achados.get("Publicado") or achados.get("Criado") or ""
+
+
 ESQUEMA = {
     "type": "object",
     "properties": {

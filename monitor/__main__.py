@@ -352,8 +352,16 @@ def ler_documentos(client, items: list[dict]) -> None:
             log.warning("Documento %s não lido: %s", item["url"], exc)
             continue
         item["titulo"] = juntar_titulo(item["titulo"], ficha.get("titulo", ""))
-        if ficha.get("data"):
-            item["publicado_em"] = _data(ficha["data"]) or item["publicado_em"]
+        # Data: a mais antiga entre a que o site do órgão mostra ("Publicado em"/"Criado em") e a que o agente
+        # achou no documento (assinatura); a mais nova costuma ser de atualização. A data da coleta nunca vira
+        # data de publicação: sem data, o item fica marcado como "data não informada".
+        datas = [d for d in (_data(agente.data_no_site(item["url"])), _data(ficha.get("data") or "")) if d]
+        data = min(datas) if datas else None
+        if data:
+            item["publicado_em"] = data
+            item.pop("data_incerta", None)
+        else:
+            item["data_incerta"] = True
         item["trecho"] = " ".join(x for x in (ficha.get("resumo", ""), ficha.get("por_que_importa", "")) if x)
 
 
