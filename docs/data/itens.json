@@ -340,47 +340,6 @@
   "oficial": false
  },
  {
-  "id": "ebc6fb4fe5d43f28",
-  "titulo": "Projeto restringe participação de menores em conteúdos remunerados na internet",
-  "url": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-restringe-participacao-de-menores-em-conteudos-remunerados-na-internet",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-16T19:13:18+00:00",
-  "coletado_em": "2026-12-16T19:55:05.825399+00:00",
-  "en": {
-   "titulo": "Bill Restricts Minors' Participation in Paid Online Content",
-   "resumo": "On December 16, 2026, the Senate Committee on Education and Culture approved Bill 4,594/2025, which requires judicial authorization for the participation of children and adolescents in paid digital content. The bill now proceeds to the CCJ.",
-   "por_que_importa": "Establishes a specific rule regarding the monetization of digital content involving minors, supplementing the Digital ECA Digital and affecting platforms."
-  },
-  "trad_hash": "cab8f87eb899",
-  "ia": {
-   "relevancia": 4,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "dados_pessoais_criancas",
-    "outro"
-   ],
-   "resumo": "A Comissão de Educação e Cultura do Senado aprovou em 16/12/2026 o PL 4.594/2025, que exige autorização judicial para participação de crianças e adolescentes em conteúdos digitais remunerados. O projeto segue para a CCJ.",
-   "por_que_importa": "Cria regra específica sobre monetização de conteúdos digitais com menores, complementando o ECA Digital e afetando plataformas.",
-   "entidades": [
-    "Comissão de Educação e Cultura do Senado",
-    "PL 4.594/2025",
-    "Comissão de Constituição e Justiça do Senado"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOGs0WTAwNnp6dU1lelhwMldBRnlGZVk1S2ZnZWQtakJKMWszQWI2RnkzUm1jZlBpcVEyZ2xFZkV6RS04T2Zpbm15dGJUZlIxSDRrSDFHM1pyYjEyOWd5ZXVFZ0tpWXRNV1JLSlVhVWY3QjdOLVZQcVpwWDBqS25tSE1CbWYzTmhfMnZtM0YwVzhfenZuUE9hSzlRcHZ1UjBWS1llMlBVMS01LXp6WFlkSU5yTUoyRklSU0w4bUdNVTlVcGMtcWVReTFn?oc=5",
-  "leitura": {
-   "status": "ok",
-   "em": "2026-12-17T16:05:18.915267+00:00"
-  },
-  "oficial": true
- },
- {
   "id": "2d7e360c7f8ac0bb",
   "titulo": "Projeto exige autorização para conteúdos comerciais com menores na internet",
   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/projeto-exige-autorizacao-para-conteudos-comerciais-com-menores-na-internet",

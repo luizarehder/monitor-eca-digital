@@ -225,6 +225,15 @@ def main(argv: list[str] | None = None) -> None:
         save_ocultos(ocultos)
         log.info("Removidos %d itens fora do tema.", len(fora))
 
+    # 2d. Repetidos: o mesmo fato noticiado duas vezes (ex.: matéria e áudio do Senado sobre o mesmo projeto).
+    #     Fica um item por fato (prioridade: curadoria, canal oficial, maior relevância, publicação mais antiga);
+    #     os outros saem da base e não voltam. Só roda quando a varredura trouxe novidades.
+    if client and new_items:
+        removidos = remover_repetidos(client, items, ocultos, now)
+        if removidos:
+            save_ocultos(ocultos)
+            log.info("Removidos %d itens repetidos.", removidos)
+
     # 3. Relatório semanal (destaques por impacto prático + panorama escrito pela IA). Privado: vai por e-mail.
     registro, relatorio_status = None, "não solicitado"
     if args.relatorio and not args.sem_email and not relatorio.email_configurado():
@@ -270,6 +279,31 @@ def main(argv: list[str] | None = None) -> None:
             abrir_issue_varredura(GitHub.from_env(), new_items, date_label)
         except Exception as exc:  # noqa: BLE001 — a coleta já foi salva; só avisa
             log.error("Não foi possível abrir a issue de revisão: %s", exc)
+
+
+
+def remover_repetidos(client, items: list[dict], ocultos: list[dict], now, dias: int = 14) -> int:
+    """Agrupa (com IA) os itens recentes que tratam do mesmo fato e deixa só um de cada grupo."""
+    from .classify import agrupar_repetidos
+    from .curadoria import _ocultar
+    from .relatorio import _rel
+
+    limite = (now - timedelta(days=dias)).isoformat()
+    recentes = [i for i in items if (i.get("publicado_em") or i.get("coletado_em") or "") >= limite
+                and (i.get("ia") or {}).get("resumo")]
+    por_id = {i["id"]: i for i in recentes}
+    prioridade = lambda i: (0 if i.get("manual") else 1, 0 if i.get("grupo") == "oficial" else 1, -_rel(i),
+                            i.get("publicado_em") or "")
+    removidos = 0
+    for grupo in agrupar_repetidos(client, recentes):
+        membros = sorted((por_id[x] for x in grupo if x in por_id and por_id[x] in items), key=prioridade)
+        principal = membros[0] if membros else None
+        for item in membros[1:]:
+            if item.get("manual"):
+                continue  # curadoria nunca sai sozinha
+            _ocultar(items, ocultos, item, f"repetido do item {principal['id']}", now)
+            removidos += 1
+    return removidos
 
 
 if __name__ == "__main__":

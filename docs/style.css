@@ -290,7 +290,9 @@ code { background: color-mix(in srgb, var(--link) 9%, var(--sheet)); padding: 1p
 
 @media (max-width: 640px) {
   .wrap { padding: 0 14px; }
-  .brand-row { padding-top: 20px; }
+  .brand-row { padding-top: 14px; flex-wrap: wrap; gap: 12px; }
+  .brand-row > div:first-child { flex: 1 1 100%; }
+  .prefs { order: -1; width: 100%; justify-content: flex-end; }
   .views { gap: 3px; overflow-x: auto; }
   .views a { padding: 8px 13px 9px; white-space: nowrap; font-size: 0.92rem; }
   .binder-sheet { padding: 16px 14px 20px; }
@@ -379,7 +381,7 @@ html.pastel .sheet-title { color: var(--ink); }
 }
 .to-top:hover { border-color: var(--link); background: color-mix(in srgb, var(--link) 8%, var(--sheet)); }
 .to-top[hidden] { display: none; }
-@media (max-width: 600px) { .to-top { right: 14px; bottom: 14px; padding: 10px 13px; } .to-top [data-i18n="topo"] { display: none; } }
+@media (max-width: 600px) { .to-top { right: 18px; bottom: calc(28px + env(safe-area-inset-bottom, 0px)); padding: 11px 14px; } .to-top [data-i18n="topo"] { display: none; } }
 @media print { .to-top { display: none !important; } }
 
 /* ───────── botão de tema (claro/escuro) ───────── */
