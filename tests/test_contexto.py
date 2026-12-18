@@ -45,3 +45,13 @@ class ContextoTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MetaTest(unittest.TestCase):
+    def test_tira_comentarios_sobre_o_material(self):
+        self.assertEqual(classify.limpar_metacomentarios("A ANPD abriu consulta. O trecho está vazio."), "A ANPD abriu consulta.")
+        self.assertEqual(classify.limpar_metacomentarios("Debate sobre redes. O material não traz data no título."),
+                         "Debate sobre redes.")
+        self.assertEqual(classify.limpar_metacomentarios("O trecho está vazio."), "O trecho está vazio.")
+        self.assertEqual(classify.limpar_metacomentarios("Audiência adiada. Não há nova data marcada."),
+                         "Audiência adiada. Não há nova data marcada.")

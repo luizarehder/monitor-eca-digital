@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import logging
 import os
+import re
 from pathlib import Path
 
 import anthropic
@@ -81,7 +82,8 @@ crianças sem relação com o ambiente digital, esportes, promoções). Seja rig
 e em que estágio está (proposta, aprovado, em consulta, decidido, em vigor), com datas e números quando houver. \
 Sem adjetivos, sem opinião e sem frases genéricas. Mesmo se o item estiver em inglês ou espanhol, escreva em \
 português. Use só o que está no material recebido; não invente. Se houver só o título, resuma o título em uma \
-frase, sem comentar que falta informação.
+frase. NUNCA comente o próprio material: nada de frases como "o trecho está vazio", "o título não traz data", \
+"não há fato novo", "a notícia não detalha" ou "o conteúdo completo não foi disponibilizado". Escreva só o fato.
 6. por_que_importa (aparece no site como "Contexto"): 1 ou 2 frases, no máximo 40 palavras, FACTUAIS, que situem o item para quem lê: por que o assunto está em discussão agora e onde ele se encaixa. Quando o item tratar de uma obrigação ou tema do ECA Digital, cite o artigo da lei ou o decreto correspondente, usando SÓ o guia de referência abaixo (nunca invente número de artigo ou de norma; na dúvida, não cite). Quando houver item anterior relacionado na lista de antecedentes enviada com os itens, ligue os dois com a data (ex.: "Dá sequência ao guia da ANPD de 28/10/2026."), para mostrar a evolução do tema. Para itens estrangeiros, diga qual dispositivo brasileiro trata do mesmo assunto, se houver. NÃO avalie importância nem impacto, não opine e não use palavras como "importante", "relevante", "fundamental", "marco", "crucial" ou "significativo"; não repita o resumo. String vazia se relevancia <= 2.
 7. entidades: órgãos, empresas, tribunais, normas e pessoas centrais citadas (no máximo 6).
 8. norma: a norma principal de que o item trata, uma de {json.dumps(NORMAS, ensure_ascii=False)}. \
@@ -160,6 +162,20 @@ def _call(client: anthropic.Anthropic, *, system: str, user: str, schema: dict |
     return next(b.text for b in response.content if b.type == "text")
 
 
+# Frases em que a IA comenta o próprio material ("o trecho está vazio", "o título não traz data"...): saem do texto.
+_META = re.compile(r"\btrecho\b|\bt[ií]tulo\b|\bo material\b|\bconte[uú]do completo\b|\bfato (normativo |regulat[oó]rio )?novo"
+                   r"|n[aã]o (detalha|especifica|traz detalhes)|\bsem trecho\b", re.I)
+
+
+def limpar_metacomentarios(texto: str) -> str:
+    """Tira do resumo as frases que falam do material, e não do fato. Se sobrar nada, mantém o original."""
+    frases = re.split(r"(?<=[.!?])\s+", (texto or "").strip())
+    if len(frases) < 2:
+        return texto
+    limpas = [f for f in frases if not _META.search(f)]
+    return " ".join(limpas) if limpas else texto
+
+
 MAX_ANTECEDENTES = 80
 
 
@@ -223,6 +239,7 @@ def classify_items(client: anthropic.Anthropic, items: list[dict], campo_texto: 
                 continue
             result.pop("id")
             result["relevancia"] = max(0, min(5, int(result["relevancia"])))
+            result["resumo"] = limpar_metacomentarios(result.get("resumo", ""))
             result["modelo"] = MODEL
             result["contexto_v"] = CONTEXTO_VERSAO
             item["ia"] = result
