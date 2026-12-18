@@ -6,7 +6,11 @@ const L = {
   pt: {
     titulo: "Monitor ECA Digital",
     subtitulo: "Decisões, atos da ANPD, projetos de lei, estudos e notícias sobre a Lei nº 15.211/2025 e a proteção de crianças e adolescentes no ambiente digital.",
-    v_monitor: "Monitor", v_sobre: "Sobre e dados", v_biblioteca: "Biblioteca",
+    v_monitor: "Monitor", v_sobre: "Sobre e dados", v_biblioteca: "Biblioteca", v_contato: "Contato",
+    fb_msg: "Mensagem", fb_nome: "Nome (opcional)", fb_email: "E-mail para resposta (opcional)", fb_enviar: "Enviar",
+    fb_privacidade: "Sua mensagem vai só para a responsável pelo Monitor e não é publicada.",
+    fb_vazio: "Escreva sua mensagem antes de enviar.", fb_enviando: "Enviando…", fb_ok: "Obrigada! Sua mensagem foi enviada.",
+    fb_erro: "Não foi possível enviar agora. Tente de novo ou escreva para monitorecadigital@gmail.com.",
     bib_titulo: "Biblioteca",
     bib_intro: "Levantamento bibliográfico sobre o ECA Digital e a proteção de crianças e adolescentes no ambiente digital: normas, documentos institucionais, pesquisa acadêmica e materiais de referência, do mais recente ao mais antigo.",
     bib_busca: "Buscar título, autoria ou resumo", bib_json: "Baixar a lista (JSON)",
@@ -40,7 +44,11 @@ const L = {
   en: {
     titulo: "ECA Digital Monitor",
     subtitulo: "Court decisions, ANPD guidance, bills, studies and news on Brazil's Digital Statute for Children and Adolescents (Law 15.211/2025) and child online safety.",
-    v_monitor: "Monitor", v_sobre: "About & data", v_biblioteca: "Library",
+    v_monitor: "Monitor", v_sobre: "About & data", v_biblioteca: "Library", v_contato: "Contact",
+    fb_msg: "Message", fb_nome: "Name (optional)", fb_email: "Email for a reply (optional)", fb_enviar: "Send",
+    fb_privacidade: "Your message goes only to the person who runs the Monitor and is not published.",
+    fb_vazio: "Please write a message before sending.", fb_enviando: "Sending…", fb_ok: "Thank you! Your message was sent.",
+    fb_erro: "Could not send right now. Please try again or write to monitorecadigital@gmail.com.",
     bib_titulo: "Library",
     bib_intro: "A bibliography on ECA Digital and the protection of children and adolescents online: legislation, institutional documents, academic research and reference materials, newest first. Titles and summaries are shown in their original language.",
     bib_busca: "Search title, author or summary", bib_json: "Download the list (JSON)",
@@ -425,12 +433,42 @@ function renderStatus() {
     <td>${s.coletados ?? "–"}</td><td>${s.mantidos ?? "–"}</td></tr>`).join("");
 }
 
+// ───────────────────────── contato (sugestões e feedback) ─────────────────────────
+// As mensagens vão para um Formulário Google da conta do Monitor, que avisa por e-mail a cada resposta.
+// Para trocar de formulário: "action" é o endereço do formulário com /formResponse no fim, e os campos
+// são os "entry.NNN" de cada pergunta (Mensagem, Nome, E-mail).
+const FEEDBACK = { action: "", mensagem: "", nome: "", email: "" };
+
+async function enviarFeedback(e) {
+  e.preventDefault();
+  const f = e.target, st = $("fb-status");
+  const msg = f.mensagem.value.trim();
+  if (f.site.value) return;  // campo invisível preenchido: robô de spam
+  if (!msg) { st.textContent = T("fb_vazio"); st.className = "fb-status erro"; f.mensagem.focus(); return; }
+  if (!FEEDBACK.action) {  // formulário ainda não configurado: abre o e-mail
+    const corpo = `${msg}\n\n${f.nome.value}\n${f.email.value}`.trim();
+    location.href = `mailto:monitorecadigital@gmail.com?subject=${encodeURIComponent("Monitor ECA Digital: feedback")}&body=${encodeURIComponent(corpo)}`;
+    return;
+  }
+  const dados = new URLSearchParams({ [FEEDBACK.mensagem]: msg, [FEEDBACK.nome]: f.nome.value.trim(), [FEEDBACK.email]: f.email.value.trim() });
+  st.textContent = T("fb_enviando"); st.className = "fb-status";
+  f.querySelector("button").disabled = true;
+  try {
+    await fetch(FEEDBACK.action, { method: "POST", mode: "no-cors", body: dados });
+    f.reset(); st.textContent = T("fb_ok"); st.className = "fb-status ok";
+  } catch {
+    st.textContent = T("fb_erro"); st.className = "fb-status erro";
+  } finally { f.querySelector("button").disabled = false; }
+}
+
 // ───────────────────────── navegação e idioma ─────────────────────────
+
+const VIEWS = ["monitor", "biblioteca", "sobre", "contato"];
 
 function route() {
   const [view, sub] = location.hash.slice(1).split("/");
-  const v = ["monitor", "biblioteca", "sobre"].includes(view) ? view : "monitor";
-  for (const name of ["monitor", "biblioteca", "sobre"]) $(`view-${name}`).hidden = name !== v;
+  const v = VIEWS.includes(view) ? view : "monitor";
+  for (const name of VIEWS) $(`view-${name}`).hidden = name !== v;
   document.querySelectorAll(".views a").forEach((a) => {
     if (a.dataset.view === v) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   });
@@ -439,7 +477,7 @@ function route() {
     render();
   }
   if (v === "biblioteca") renderBib();
-  $("mt-note").hidden = !T("aviso_mt") || v === "biblioteca";  // a biblioteca não é traduzida
+  $("mt-note").hidden = !T("aviso_mt") || v === "biblioteca" || v === "contato";  // a biblioteca não é traduzida
 }
 
 function applyLang(lang, { save } = {}) {
@@ -538,6 +576,7 @@ async function init() {
     BIB_CAT = b.dataset.cat; bibShown = PAGE; $("b-sub").value = ""; buildBibFilters(); renderBib();
   });
   window.addEventListener("hashchange", route);
+  $("feedback").addEventListener("submit", enviarFeedback);
   $("tema").addEventListener("click", alternarTema);
   ESCURO_SISTEMA.addEventListener?.("change", renderTema);
   // botão "voltar ao topo": aparece depois de rolar mais de uma tela

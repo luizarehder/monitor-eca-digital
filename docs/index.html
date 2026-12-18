@@ -24,7 +24,7 @@
       if (t === "claro" || t === "escuro") document.documentElement.dataset.tema = t;
     })();
   </script>
-  <link rel="stylesheet" href="style.css?v=20261218g">
+  <link rel="stylesheet" href="style.css?v=20261218h">
 </head>
 <body>
   <header class="masthead">
@@ -50,6 +50,7 @@
         <a href="#monitor" data-view="monitor" data-i18n="v_monitor">Monitor</a>
         <a href="#biblioteca" data-view="biblioteca" data-i18n="v_biblioteca">Biblioteca</a>
         <a href="#sobre" data-view="sobre" data-i18n="v_sobre">Sobre e dados</a>
+        <a href="#contato" data-view="contato" data-i18n="v_contato">Contato</a>
       </nav>
     </div>
   </header>
@@ -212,10 +213,35 @@
         </div>
       </aside>
     </section>
+    <!-- ───────── Contato (sugestões e feedback) ───────── -->
+    <section id="view-contato" class="contato" hidden>
+      <div data-lang="pt">
+        <h2>Sugestões e feedback</h2>
+        <p class="lead">Viu algo errado, sentiu falta de uma decisão ou notícia, ou tem uma ideia para o Monitor? Escreva aqui. Todas as mensagens são lidas.</p>
+      </div>
+      <div data-lang="en" hidden>
+        <h2>Suggestions and feedback</h2>
+        <p class="lead">Spotted a mistake, missed a decision or news story, or have an idea for the Monitor? Write here. Every message is read.</p>
+      </div>
+      <form id="feedback" class="feedback" novalidate>
+        <label for="fb-msg" data-i18n="fb_msg">Mensagem</label>
+        <textarea id="fb-msg" name="mensagem" rows="6" required maxlength="5000"></textarea>
+        <div class="fb-row">
+          <div><label for="fb-nome" data-i18n="fb_nome">Nome (opcional)</label>
+            <input id="fb-nome" name="nome" type="text" autocomplete="name" maxlength="200"></div>
+          <div><label for="fb-email" data-i18n="fb_email">E-mail para resposta (opcional)</label>
+            <input id="fb-email" name="email" type="email" autocomplete="email" maxlength="200"></div>
+        </div>
+        <input class="fb-hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn primary" type="submit" data-i18n="fb_enviar">Enviar</button>
+        <p class="fb-status" id="fb-status" role="status" aria-live="polite"></p>
+        <p class="note" data-i18n="fb_privacidade">Sua mensagem vai só para a responsável pelo Monitor e não é publicada.</p>
+      </form>
+    </section>
   </main>
 
   <footer class="wrap foot" data-i18n="rodape"></footer>
   <button class="to-top" id="to-top" type="button" hidden><span aria-hidden="true">↑</span> <span data-i18n="topo">Voltar ao topo</span></button>
-    <script src="app.js?v=20261218g"></script>
+    <script src="app.js?v=20261218h"></script>
 </body>
 </html>

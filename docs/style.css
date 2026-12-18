@@ -396,3 +396,26 @@ html.pastel .sheet-title { color: var(--ink); }
 :root[data-tema-ativo="escuro"] .tema .sol { display: block; }
 :root[data-tema-ativo="escuro"] .tema .lua { display: none; }
 :root[data-tema-ativo="escuro"] .to-top { box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45); }
+
+/* ───────── contato ───────── */
+.contato { max-width: 64ch; }
+.contato h2 { font: 600 1.2rem var(--serif); margin: 6px 0 8px; }
+.contato .lead { font-size: 1.05rem; margin: 0 0 18px; }
+.feedback { display: grid; gap: 6px; }
+.feedback label { font-weight: 600; font-size: 0.9rem; margin-top: 6px; }
+.feedback textarea, .feedback input {
+  width: 100%; padding: 10px 12px; font: 0.95rem var(--sans); color: var(--ink);
+  background: var(--sheet); border: 1px solid var(--line); border-radius: 8px;
+}
+.feedback textarea { resize: vertical; min-height: 130px; }
+.feedback textarea:focus, .feedback input:focus { border-color: var(--link); outline: none; box-shadow: 0 0 0 3px color-mix(in srgb, var(--link) 18%, transparent); }
+.fb-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.fb-row > div { display: grid; gap: 6px; }
+.feedback .btn { justify-self: start; margin-top: 10px; padding: 10px 22px; font-size: 0.92rem; border-radius: 999px; background: var(--link); border-color: var(--link); }
+.feedback .btn:disabled { opacity: 0.6; cursor: wait; }
+.fb-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.fb-status { margin: 4px 0 0; font-weight: 600; font-size: 0.9rem; min-height: 1.2em; }
+.fb-status.ok { color: var(--c-legislativo); }
+.fb-status.erro { color: var(--c-decisoes); }
+.feedback .note { color: var(--muted); font-size: 0.85rem; margin: 2px 0 0; }
+@media (max-width: 640px) { .fb-row { grid-template-columns: 1fr; } }
