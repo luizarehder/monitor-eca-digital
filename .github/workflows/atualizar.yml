@@ -2,14 +2,22 @@ name: Atualizar monitor
 
 on:
   schedule:
-    - cron: "17 10 * * *"   # todos os dias às 07:17 (horário de Brasília); relatório e revisão só na sexta
+    # Todos os dias às 07:17 (horário de Brasília), com duas tentativas de reserva (09:17 e 12:17): o GitHub às
+    # vezes pula horários agendados. Na sexta, o boletim e a revisão saem uma vez só, na primeira que rodar.
+    - cron: "17 10 * * *"
+    - cron: "17 12 * * *"
+    - cron: "17 15 * * *"
   push:                       # alterar o arquivo .github/executar também dispara a rotina
     branches: [main]
     paths: [".github/executar"]
   workflow_dispatch:          # permite rodar manualmente pela aba Actions
     inputs:
       relatorio:
-        description: "Gerar o relatório semanal nesta execução"
+        description: "Gerar o boletim nesta execução (de TESTE: assunto com [Teste], não conta como edição)"
+        type: boolean
+        default: false
+      oficial:
+        description: "Envio OFICIAL do boletim da semana (para a lista toda, conta como edição; use se o de sexta não saiu)"
         type: boolean
         default: false
 
@@ -66,12 +74,24 @@ jobs:
           RELATORIO_PARA_EN: ${{ secrets.RELATORIO_PARA_EN }}
           CLAUDE_MODEL_RELATORIO: ${{ vars.CLAUDE_MODEL_RELATORIO }}
           GERAR_RELATORIO: ${{ inputs.relatorio || false }}
+          OFICIAL: ${{ inputs.oficial || false }}
         run: |
-          # varredura agendada: todo dia; na sexta também gera o relatório e abre a issue de revisão da semana
+          # varredura agendada: todo dia; na sexta também gera o boletim e abre a issue de revisão da semana
+          HOJE=$(TZ=America/Sao_Paulo date +%F)
+          JA_ENVIADO=$(python -c "import json,pathlib,sys; p=pathlib.Path('config/relatorios.json'); print('sim' if p.exists() and any(r.get('data')=='$HOJE' for r in json.loads(p.read_text())) else 'nao')")
           SEXTA=false
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=America/Sao_Paulo date +%u)" = "5" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=America/Sao_Paulo date +%u)" = "5" ] && [ "$JA_ENVIADO" = "nao" ]; then
             SEXTA=true
             GERAR_RELATORIO=true
+          fi
+          # envio oficial manual (se o agendamento falhou): igual ao de sexta, uma vez por dia
+          if [ "$OFICIAL" = "true" ]; then
+            if [ "$JA_ENVIADO" = "sim" ]; then
+              echo "::warning::O boletim oficial de hoje já foi enviado; nada a fazer."
+            else
+              python -m monitor --abrir-issue --revisao-semanal --relatorio
+              exit 0
+            fi
           fi
           # disparo pelo arquivo .github/executar: gera o relatório se o arquivo contiver a palavra "relatorio"
           if [ "${{ github.event_name }}" = "push" ] && grep -qi "^relatorio" .github/executar; then
