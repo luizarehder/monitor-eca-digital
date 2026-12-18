@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-18T17:44:15.387621+00:00",
- "novos": 21,
+ "atualizado_em": "2026-12-18T18:00:03.083593+00:00",
+ "novos": 12,
  "no_boletim": 0,
- "total": 116,
- "ia": "ok (21 classificados)",
+ "total": 125,
+ "ia": "ok (12 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
@@ -43,7 +43,7 @@
   {
    "fonte": "Normas relacionadas · LGPD e dados de crianças",
    "status": "ok",
-   "coletados": 97,
+   "coletados": 96,
    "mantidos": 1,
    "fora_da_lista": 0
   },
@@ -102,6 +102,13 @@
    "coletados": 100,
    "mantidos": 11,
    "fora_da_lista": 4
+  },
+  {
+   "fonte": "ANPD · Documentos técnicos",
+   "status": "ok",
+   "coletados": 49,
+   "mantidos": 49,
+   "fora_da_lista": 0
   },
   {
    "fonte": "Agência Câmara",
@@ -176,7 +183,7 @@
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 66,
+   "coletados": 65,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -218,7 +225,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 82,
+   "coletados": 81,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -261,8 +268,8 @@
    "fonte": "Austrália · idade mínima redes",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3,
-   "fora_da_lista": 5
+   "mantidos": 7,
+   "fora_da_lista": 15
   },
   {
    "fonte": "Global · age verification laws",
@@ -286,8 +293,8 @@
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (1 traduzidos. 668 caracteres)",
+ "traducao": "ok. Claude (10 traduzidos. 4.207 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "nada a ler",
+ "leitura": "ok (0 lidas, 0 com assinatura, 9 sem texto; 4 resumos refeitos)",
  "curadoria_em": "2026-12-18T17:47:44.738234+00:00"
 }
