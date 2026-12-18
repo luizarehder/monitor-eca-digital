@@ -14,7 +14,7 @@ const L = {
     bib_obra: "obra", bib_obras: "obras", bib_resumo: "Resumo", bib_sem_link: "sem link disponível",
     bib_meta: (n, d) => `${n} obras. Lista atualizada em ${d}.`, bib_vazio: "Nenhuma obra encontrada com esses filtros.",
     busca: "Buscar no monitor", mais_filtros: "Mais filtros", mostrar_mais: "Mostrar mais",
-    periodos: [["7", "Últimos 7 dias"], ["30", "Últimos 30 dias"], ["90", "Últimos 90 dias"], ["365", "Últimos 12 meses"], ["", "Todo o período"]],
+    periodos: [["", "Todo o período"], ["7", "Últimos 7 dias"], ["30", "Últimos 30 dias"], ["90", "Últimos 90 dias"], ["365", "Últimos 12 meses"]],
     ordens: [["desc", "Mais recentes primeiro"], ["asc", "Mais antigos primeiro"]],
     todos_temas: "Todos os temas", todos_grupos: "Todos os tipos de fonte",
     rels: [["2", "Relevância alta, média e baixa"], ["3", "Relevância alta e média"], ["4", "Só relevância alta"]],
@@ -46,7 +46,7 @@ const L = {
     bib_obra: "work", bib_obras: "works", bib_resumo: "Summary (in Portuguese)", bib_sem_link: "no link available",
     bib_meta: (n, d) => `${n} works. List updated ${d}.`, bib_vazio: "No works match these filters.",
     busca: "Search the monitor", mais_filtros: "More filters", mostrar_mais: "Show more",
-    periodos: [["7", "Last 7 days"], ["30", "Last 30 days"], ["90", "Last 90 days"], ["365", "Last 12 months"], ["", "All time"]],
+    periodos: [["", "All time"], ["7", "Last 7 days"], ["30", "Last 30 days"], ["90", "Last 90 days"], ["365", "Last 12 months"]],
     ordens: [["desc", "Newest first"], ["asc", "Oldest first"]],
     todos_temas: "All topics", todos_grupos: "All source types",
     rels: [["2", "High, medium and low relevance"], ["3", "High and medium relevance"], ["4", "High relevance only"]],
@@ -236,7 +236,7 @@ function buildFilters() {
   fillSelect($("f-tema"), T("todos_temas"), Object.entries(TEMAS[LANG]));
   fillSelect($("f-grupo"), T("todos_grupos"), Object.entries(GRUPOS[LANG]));
   fillSelect($("f-rel"), null, T("rels"));
-  if (!filtersReady) { $("f-periodo").value = "30"; $("f-rel").value = "2"; filtersReady = true; }
+  if (!filtersReady) { $("f-periodo").value = ""; $("f-rel").value = "2"; filtersReady = true; }
   $("f-rel").hidden = !HAS_IA;
   $("f-tema").hidden = !ITEMS.some((it) => it.ia?.temas?.length);
 }
