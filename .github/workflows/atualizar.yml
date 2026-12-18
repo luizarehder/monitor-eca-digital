@@ -80,6 +80,7 @@ jobs:
           ARGS=""
           if [ "$GERAR_RELATORIO" = "true" ]; then ARGS="--relatorio"; fi
           if [ "${{ github.event_name }}" != "schedule" ]; then
+            export RELATORIO_TESTE=true                       # boletim de teste: não conta como edição
             python -m monitor --abrir-issue $ARGS            # execução manual: revisão dos itens desta execução
           elif [ "$SEXTA" = "true" ]; then
             python -m monitor --abrir-issue --revisao-semanal $ARGS

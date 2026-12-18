@@ -187,7 +187,10 @@ def gerar(items: list[dict], client, agora: datetime, meta: Path) -> dict | None
         "itens": sum(len(v) for v in sel.values()), "tambem": tambem,
         **{k: [i["id"] for i in v] for k, v in sel.items()},
     }
-    salvar(meta, registros + [rel])
+    if os.environ.get("RELATORIO_TESTE") == "true":
+        rel["teste"] = True  # envio de teste (execução manual): não conta como edição nem muda o período da próxima
+    else:
+        salvar(meta, registros + [rel])
     log.info("Relatório %s: %d destaques, %d internacionais.", data_label, len(sel["destaques"]),
              len(sel["internacional"]))
     return rel
@@ -276,7 +279,8 @@ def _edicao(rel: dict, lang: str) -> str:
 
 
 def assunto(rel: dict, lang: str) -> str:
-    return f"{TXT[lang]['relatorio']} · {_edicao(rel, lang)}"
+    teste = ("[Teste] " if lang == "pt" else "[Test] ") if rel.get("teste") else ""
+    return f"{teste}{TXT[lang]['relatorio']} · {_edicao(rel, lang)}"
 
 
 def _destaques(rel: dict, por_id: dict) -> list[dict]:
