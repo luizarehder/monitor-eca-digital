@@ -9,6 +9,7 @@ import re
 import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
 from urllib.parse import quote_plus, urlparse
 
 import feedparser
@@ -231,6 +232,69 @@ def fetch_camara(source: dict, since: datetime) -> list[dict]:
 
 # ───────────────────────── orquestração ─────────────────────────
 
+# ───────────── páginas de documentos (ex.: notas técnicas da ANPD) ─────────────
+# A página não tem feed nem datas: a rotina guarda a lista de links já vistos (config/documentos_vistos.json)
+# e só os links NOVOS viram itens. Na primeira vez, tudo o que já está na página é só registrado.
+
+class _LinksDaPagina(HTMLParser):
+    """Links de documentos da área de conteúdo, com o título da seção (h2/h3/h4) em que aparecem."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.links, self.secao, self._em_titulo, self._href, self._texto = [], "", False, None, []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag in ("h2", "h3", "h4"):
+            self._em_titulo, self._texto = True, []
+        elif tag == "a" and a.get("href"):
+            self._href, self._texto = a["href"], []
+
+    def handle_endtag(self, tag):
+        if tag in ("h2", "h3", "h4") and self._em_titulo:
+            self.secao = re.sub(r"\s+", " ", " ".join(self._texto)).strip()
+            self._em_titulo = False
+        elif tag == "a" and self._href:
+            texto = re.sub(r"\s+", " ", " ".join(self._texto)).strip()
+            self.links.append((self._href, texto, self.secao))
+            self._href = None
+
+    def handle_data(self, data):
+        if self._em_titulo or self._href:
+            self._texto.append(data)
+
+
+def _eh_documento(url: str) -> bool:
+    caminho = urlparse(url).path.lower()
+    return ".pdf" in caminho or caminho.endswith("@@display-file/file")
+
+
+def fetch_pagina_documentos(source: dict) -> list[dict]:
+    """Lista os documentos (PDFs) de uma página. Título = texto do link; trecho = seção da página."""
+    from urllib.parse import urljoin
+
+    resp = _http_get(source["url"])
+    leitor = _LinksDaPagina()
+    leitor.feed(resp.text)
+    dominio = urlparse(source["url"]).hostname
+    prefixo = source.get("prefixo", "")
+    ignorar = [normalize(x) for x in source.get("ignorar", [])]  # ex.: versões em inglês do mesmo documento
+    itens, vistos = [], set()
+    for href, texto, secao in leitor.links:
+        url = urljoin(source["url"], href)
+        if urlparse(url).hostname != dominio or not _eh_documento(url) or (prefixo and prefixo not in url):
+            continue
+        if url in vistos or not texto or any(x in normalize(texto) for x in ignorar):
+            continue
+        vistos.add(url)
+        itens.append({
+            "id": make_id(url, texto), "titulo": texto, "url": url, "veiculo": source.get("veiculo", dominio),
+            "fonte": source["nome"], "grupo": source.get("grupo", "oficial"), "idioma": source.get("idioma", "pt"),
+            "trecho": secao, "publicado_em": "", "documento": True, "primeira_vez": source.get("primeira_vez", ""),
+        })
+    return itens
+
+
 def collect(config: dict) -> tuple[list[dict], list[dict]]:
     """Coleta todas as fontes ativas. Retorna (itens, relatório por fonte).
 
@@ -253,6 +317,8 @@ def collect(config: dict) -> tuple[list[dict], list[dict]]:
                 items = fetch_rss(source)
             elif source["tipo"] == "camara":
                 items = fetch_camara(source, since)
+            elif source["tipo"] == "pagina_documentos":
+                items = fetch_pagina_documentos(source)
             else:
                 raise ValueError(f"tipo de fonte desconhecido: {source['tipo']}")
         except Exception as exc:  # noqa: BLE001 — uma fonte fora do ar não deve parar a coleta
@@ -270,7 +336,7 @@ def collect(config: dict) -> tuple[list[dict], list[dict]]:
             # `exigir_todos`: o item precisa conter ao menos um termo de CADA grupo (ex.: crianças E digital).
             if any(not _matches_keywords(texto, grupo) for grupo in source.get("exigir_todos", [])):
                 continue
-            if source["tipo"] != "camara" and not source.get("qualquer_veiculo") and not veiculo_aprovado(item, regras):
+            if source["tipo"] not in ("camara", "pagina_documentos") and not source.get("qualquer_veiculo") and not veiculo_aprovado(item, regras):
                 fora += 1
                 continue
             kept.append(item)

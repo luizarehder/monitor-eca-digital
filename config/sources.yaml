@@ -264,6 +264,13 @@ fontes:
   # ───────────── Fontes oficiais (gov.br, Congresso, tribunais) ─────────────
   - {nome: "ANPD (notícias)", tipo: google_news, filtrar: true, grupo: oficial, idioma: pt,
      consulta: 'ANPD (criança OR crianças OR adolescentes OR "ECA Digital")'}
+  # Página de documentos técnicos da ANPD (notas técnicas, despachos, estudos): só documentos NOVOS viram itens;
+  # o agente lê o PDF, e a IA descarta o que não for sobre crianças e adolescentes no ambiente digital.
+  - {nome: "ANPD · Documentos técnicos", tipo: pagina_documentos, grupo: oficial, idioma: pt, veiculo: ANPD,
+     url: "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos",
+     prefixo: "/anpd/", ignorar: ["língua inglesa", "versão em inglês"],
+     # na primeira leitura, estes (2026 e temas do ECA Digital) entram; o resto da página fica só registrado
+     primeira_vez: "2026|ECA Digital|crianç|adolescent|aferição de idade|Transparência|Notificação"}
   - {nome: "Agência Câmara", tipo: google_news, filtrar: true, grupo: oficial, idioma: pt,
      consulta: 'site:camara.leg.br (crianças OR adolescentes) (internet OR digital OR redes OR plataformas)'}
   - {nome: "Agência Senado", tipo: google_news, filtrar: true, grupo: oficial, idioma: pt,
