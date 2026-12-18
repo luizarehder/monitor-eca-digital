@@ -77,7 +77,7 @@ const L = {
     rodape: "ECA Digital Monitor, by Luiza Rehder. Updated daily.", topo: "Back to top", tema_escuro: "Switch to dark mode", tema_claro: "Switch to light mode",
     botao_lang: "Português",
     aviso_mt: "Titles and summaries on this page are machine-translated from Portuguese and may contain inaccuracies.",
-    meses: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    meses: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
     html_lang: "en",
   },
 };
@@ -174,17 +174,13 @@ function partes(iso) {
   return Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/Sao_Paulo", day: "numeric", month: "numeric", year: "numeric" })
     .formatToParts(new Date(iso)).filter((x) => x.type !== "literal").map((x) => [x.type, Number(x.value)]));
 }
+// Datas: DD/MM/AAAA em português e "December 17, 2026" em inglês (padrão do Monitor, em todo lugar).
 function fmtDate(iso) {
   if (!iso) return "";
-  const p = partes(iso), mes = T("meses")[p.month - 1];
-  return LANG === "en" ? `${mes} ${p.day}, ${p.year}` : `${p.day} ${mes} ${p.year}`;
-}
-// Data numérica do cabeçalho: DD/MM/AAAA em português (em inglês continua "Dec 17, 2026").
-function fmtDateNum(iso) {
-  if (LANG === "en") return fmtDate(iso);
   const p = partes(iso), dd = (n) => String(n).padStart(2, "0");
-  return `${dd(p.day)}/${dd(p.month)}/${p.year}`;
+  return LANG === "en" ? `${T("meses")[p.month - 1]} ${p.day}, ${p.year}` : `${dd(p.day)}/${dd(p.month)}/${p.year}`;
 }
+const fmtDateNum = fmtDate;
 function fmtTime(iso) {
   const o = { timeZone: "America/Sao_Paulo", hour: "numeric", minute: "2-digit" };
   if (LANG === "en") return new Intl.DateTimeFormat("en-US", o).format(new Date(iso));

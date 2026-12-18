@@ -457,7 +457,7 @@ def corpo_varredura(itens: list[dict], data_label: str, dona: str, site: str = "
         for item in sorted(lista, key=lambda i: i.get("publicado_em") or "", reverse=True):
             quando = ""
             if item.get("publicado_em"):
-                quando = f" · {datetime.fromisoformat(item['publicado_em']):%d/%m}"
+                quando = f" · {datetime.fromisoformat(item['publicado_em']):%d/%m/%Y}"
             ia = item.get("ia") or {}
             rel = f" · relevância {ia['relevancia']}" if "relevancia" in ia else ""
             titulo = item["titulo"].replace("[", "(").replace("]", ")")

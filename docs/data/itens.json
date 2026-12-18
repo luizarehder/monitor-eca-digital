@@ -248,7 +248,6 @@
    "resumo": "On 12/18/2026, the ANPD published the Preliminary Study on Notification, Reporting and Digital Due Process Mechanisms.",
    "por_que_importa": "This deals with the reporting channels provided for in Article 28 of the ECA Digital and the content removal provided for in Article 29, with the safeguards of Article 30 for those whose content was removed."
   },
-  "trad_hash": "0339af8d1931",
   "oficial": true
  },
  {
@@ -596,7 +595,6 @@
    "resumo": "The Senate Education Committee approved on 12/16/2026, in the form of a substitute, PL 4.594/2025, which requires judicial authorization for commercial digital content involving minors. The text proceeds to the CCJ and CDH.",
    "por_que_importa": "Addresses a bill that conditions commercial content involving minors on judicial authorization. It is close to Art. 22 of Law No. 15.211/2025, which prohibits profiling for advertising directed at children and adolescents."
   },
-  "trad_hash": "7bd122dcee39",
   "ia": {
    "relevancia": 4,
    "categoria": "legislacao",
@@ -751,7 +749,6 @@
    "resumo": "ANPD, through Decision Order CD/ANPD No. 226/2026, requires annual transparency and risk management reports from platforms with more than 5 million monthly active users. The first report is due March 1, 2027.",
    "por_que_importa": "Relates to Art. 31 of Law No. 15.211/2025, which provides for semiannual transparency reports. It follows the reporting deadline set by ANPD on 08/11/2026."
   },
-  "trad_hash": "6149e3f068a5",
   "ia": {
    "relevancia": 5,
    "categoria": "regulamentacao",
@@ -850,7 +847,6 @@
    "resumo": "On 12/16/2026, the ANPD published the Preliminary Study on Transparency Reports, addressing standardization of benchmarks, data availability and access.",
    "por_que_importa": "This deals with the semiannual transparency reports provided for in Article 31 of the ECA Digital, for providers with more than 1 million child and adolescent users. It follows up on the ANPD notice of 12/16/2026 regarding reports from platforms with more than 5 million users."
   },
-  "trad_hash": "6d076aa12f5c",
   "oficial": true
  },
  {
@@ -1118,7 +1114,6 @@
    "resumo": "Amendment submitted to PL 2.628/2022, the bill that gave rise to the ECA Digital, with justification published by the Federal Senate. The specific content of the amendment is not stated in the title.",
    "por_que_importa": "Amendment to PL 2.628/2022, the bill that gave rise to Law No. 15.211/2025. The Senate approved the final version on 08/27/2025, and the law was signed on 09/17/2025."
   },
-  "trad_hash": "343af6466ad2",
   "ia": {
    "relevancia": 4,
    "categoria": "legislacao",
@@ -1193,7 +1188,6 @@
    "resumo": "ANPD took part in the launch of the Three-Year Plan of the National Policy for the Protection of Children and Adolescents in the Digital Environment, approved by the Intersectoral Committee on December 4, 2026 after public consultation. The event took place in Brasília during the National Week of Human Rights.",
    "por_que_importa": "Plan linked to the national policy created by Decree No. 12.880/2026, published on 03/18/2026 to regulate Law No. 15.211/2025. It advances the implementation of that policy."
   },
-  "trad_hash": "0d483ce3c67d",
   "ia": {
    "relevancia": 3,
    "categoria": "regulamentacao",
@@ -1475,7 +1469,6 @@
    "resumo": "ANPD, together with UNDP, published a notice to select a partner institution for the 2nd edition of the Regulatory Sandbox on digital games and children. Proposals are accepted until January 18, with funding of R$ 750 thousand and results expected on February 26, 2027.",
    "por_que_importa": "Follows the Safety by Design Guide of 12/07/2026, which addresses dark patterns in games. The notice relies on the game safeguards in Art. 21 of the ECA Digital."
   },
-  "trad_hash": "2b6e1a83ddae",
   "ia": {
    "relevancia": 5,
    "categoria": "regulamentacao",
@@ -1676,7 +1669,6 @@
    "resumo": "ANPD published guidance on age assurance tools. The document guides platforms on the age verification required by the ECA Digital.",
    "por_que_importa": "Follows ANPD's preliminary guidance of 03/20/2026 on age assurance. Art. 10 of the ECA Digital addresses age assurance mechanisms for age-appropriate experiences."
   },
-  "trad_hash": "3f04ea901158",
   "ia": {
    "relevancia": 5,
    "categoria": "regulamentacao",
@@ -2890,7 +2882,6 @@
    "resumo": "Article analyzes the ANPD's suspension of Discord's Go Live feature on August 12, 2026, confirmed by the Board of Directors, questioning the agency's precautionary power in light of the reserved jurisdiction under the ECA Digital.",
    "por_que_importa": "The article analyzes the ANPD's preventive measure against Discord dated 08/12/2026 (August 12, 2026), upheld by the Board of Directors on 11/18/2026 (November 18, 2026). It discusses the supervisory jurisdiction under Art. 34 and the sanctions under Art. 35 of the ECA Digital."
   },
-  "trad_hash": "002c7591c8c3",
   "ia": {
    "relevancia": 5,
    "categoria": "debate_publico",
@@ -3870,7 +3861,6 @@
    "resumo": "The ANPD ordered the suspension, for users in Brazil, of the Go Live feature of Discord Inc. until proof of child protection measures and prior authorization is provided; the company has 3 business days to submit a statement and 10 business days to appeal.",
    "por_que_importa": "This relates to the preventive measure of 08/12/2026 concerning Discord live streams. It is grounded in Article 6, items II and III, of the ECA Digital, on risks of content and practices affecting the health of children and adolescents."
   },
-  "trad_hash": "294990a742b9",
   "oficial": true
  },
  {
@@ -3982,7 +3972,6 @@
    "resumo": "The ANPD ordered the immediate suspension of the processing of facial biometrics of children and adolescents in the public school system of Paraná for attendance control; SEED/PR has 10 business days to demonstrate compliance.",
    "por_que_importa": "This relates to Technical Note No. 4/2026 on the same case and to the sanctioning proceeding initiated on 12/03/2026 against the Government of Paraná. It deals with Article 14 of the LGPD on children's data."
   },
-  "trad_hash": "8780694777b3",
   "oficial": true
  },
  {
@@ -4026,7 +4015,6 @@
    "resumo": "In Technical Note No. 4/2026, the ANPD concluded that the facial recognition of students in the Paraná state school system for attendance recording has no adequate legal basis and proposes a preventive suspension measure.",
    "por_que_importa": "This follows the sanctioning proceeding initiated on 12/03/2026 against the Government of Paraná. It applies Article 14 of the LGPD and ANPD Board Resolution CD/ANPD No. 1/2023 to the processing of sensitive data of children."
   },
-  "trad_hash": "9a64d04340ea",
   "oficial": true
  },
  {
@@ -4061,7 +4049,6 @@
    "resumo": "Questions and answers document from the ANPD, the MJSP, and the Secom/PR on the ECA Digital. It addresses age verification, parental supervision, prohibition of profiling for advertising, reward boxes in games, minimum age for social networks, the National Center for the Protection of Children and Adolescents, and judicial authorization for child influencers.",
    "por_que_importa": "The document explains Law No. 15.211/2025 and its implementing decree, which address age verification (art. 9), parental supervision (art. 17), prohibition of profiling for advertising (art. 22), and reward boxes (art. 20)."
   },
-  "trad_hash": "f6740b40b88c",
   "oficial": true
  },
  {
@@ -4104,7 +4091,6 @@
    "resumo": "The ANPD published a Frequently Asked Questions page on the ECA Digital, created on 03/19/2026 and modified on 07/30/2026.",
    "por_que_importa": "This follows the ANPD guidance on the ECA Digital, in force since 03/17/2026 (Law No. 15.211/2025, Article 41-A), and the joint Question and Answer of 07/30/2026."
   },
-  "trad_hash": "b586ac2b9138",
   "oficial": true
  },
  {
@@ -4419,7 +4405,6 @@
    "resumo": "The ANPD published Technological Radar No. 5, on age assurance mechanisms, created on 10/14/2025 and modified on 07/27/2026.",
    "por_que_importa": "This deals with the age verification required by the ECA Digital under Article 9 and Article 10, which provides for age assurance mechanisms for age-appropriate experiences."
   },
-  "trad_hash": "e4b25974f3e2",
   "oficial": true
  },
  {

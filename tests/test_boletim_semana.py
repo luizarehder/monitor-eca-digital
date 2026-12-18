@@ -29,3 +29,14 @@ class SemanaTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DatasTest(unittest.TestCase):
+    def test_formatos(self):
+        d = datetime.fromisoformat("2026-12-08T12:00:00-03:00")
+        self.assertEqual(r.data_fmt(d, "pt"), "08/12/2026")
+        self.assertEqual(r.data_fmt(d, "en"), "December 8, 2026")
+        self.assertEqual(r.periodo_curto("2026-12-11T12:11:00+00:00", "2026-12-18T12:11:00+00:00", "pt"),
+                         "11/12/2026 a 18/12/2026")
+        self.assertEqual(r.periodo_curto("2026-12-11T12:11:00+00:00", "2026-12-18T12:11:00+00:00", "en"),
+                         "December 11 – December 18, 2026")

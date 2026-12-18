@@ -79,7 +79,8 @@ crianças sem relação com o ambiente digital, esportes, promoções). Seja rig
 3. jurisdicao: a jurisdição principal tratada.
 4. temas: de 1 a 3 temas da lista permitida.
 5. resumo: em português, OBJETIVO: 1 ou 2 frases, no máximo 45 palavras, dizendo o que aconteceu, quem fez \
-e em que estágio está (proposta, aprovado, em consulta, decidido, em vigor), com datas e números quando houver. \
+e em que estágio está (proposta, aprovado, em consulta, decidido, em vigor), com datas (sempre no formato \
+DD/MM/AAAA) e números quando houver. \
 Sem adjetivos, sem opinião e sem frases genéricas. Mesmo se o item estiver em inglês ou espanhol, escreva em \
 português. Use só o que está no material recebido; não invente. Se houver só o título, resuma o título em uma \
 frase. NUNCA comente o próprio material: nada de frases como "o trecho está vazio", "o título não traz data", \
@@ -324,7 +325,7 @@ def write_overview(client: anthropic.Anthropic, items: list[dict], periodo: str)
             "português, de 2 a 4 frases e no máximo 90 palavras. Comece pelo que tem impacto prático na aplicação "
             "do ECA Digital no Brasil (decisões judiciais, atos da ANPD e de outros órgãos, fiscalização, prazos), "
             "depois o Legislativo e, se couber, uma frase sobre o cenário internacional. Diga o que mudou e para quem. "
-            "Use só as informações acima, "
+            "Use só as informações acima, escreva datas no formato DD/MM/AAAA, "
             "sem inventar fatos, datas ou números. Texto corrido, sem títulos, listas ou markdown.")
     for modelo in dict.fromkeys([MODELO_RELATORIO, MODEL]):  # se o modelo do relatório falhar, tenta o padrão
         try:

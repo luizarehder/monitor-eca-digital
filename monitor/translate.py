@@ -134,7 +134,9 @@ class TradutorClaude:
                   "required": ["traducoes"], "additionalProperties": False}
         system = ("Você é tradutor jurídico. Traduza cada texto para o " + idioma + ", com fidelidade e no mesmo "
                   "registro. Mantenha sem traduzir nomes próprios, siglas e estes termos: "
-                  + ", ".join(TERMOS_PROTEGIDOS) + ". Devolva as traduções na mesma ordem e na mesma quantidade.")
+                  + ", ".join(TERMOS_PROTEGIDOS) + ". Datas: em inglês, escreva por extenso no formato \"December 18, 2026\" "
+                  "(mês, dia, ano); em português, no formato DD/MM/AAAA. Devolva as traduções na mesma ordem e na "
+                  "mesma quantidade.")
         saida: list[str] = []
         for inicio in range(0, len(textos), LOTE):
             lote = textos[inicio:inicio + LOTE]

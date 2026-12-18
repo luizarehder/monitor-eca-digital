@@ -143,6 +143,11 @@ def juntar_repetidos(sel: dict, grupos: list[list[str]]) -> tuple[dict, dict]:
     return {k: [i for i in v if i["id"] not in fora] for k, v in sel.items()}, tambem
 
 
+def data_fmt(d: datetime, lang: str) -> str:
+    """Padrão do Monitor: DD/MM/AAAA em português e "December 18, 2026" em inglês."""
+    return f"{TXT['en']['meses'][d.month - 1]} {d.day}, {d.year}" if lang == "en" else f"{d.day:02d}/{d.month:02d}/{d.year}"
+
+
 def periodo_texto(inicio: str, fim: str, lang: str) -> str:
     a, b = datetime.fromisoformat(inicio).astimezone(TZ), datetime.fromisoformat(fim).astimezone(TZ)
     a = a + timedelta(seconds=1)  # o início é exclusivo
@@ -182,7 +187,7 @@ def gerar(items: list[dict], client, agora: datetime, meta: Path) -> dict | None
     if not any(sel.values()):
         log.info("Relatório: nenhum item relevante no período; não gerado.")
         return None
-    periodo = periodo_texto(inicio.isoformat(), agora.isoformat(), "pt")
+    periodo = periodo_curto(inicio.isoformat(), agora.isoformat(), "pt")
     panorama, tambem = "", {}
     if client is not None:
         from .classify import agrupar_repetidos
@@ -231,7 +236,7 @@ def _data_curta(item: dict, lang: str) -> str:
     if not quando:
         return ""
     d = datetime.fromisoformat(quando).astimezone(TZ)
-    return f"{TXT['en']['meses'][d.month - 1][:3]} {d.day}" if lang == "en" else f"{d.day:02d}/{d.month:02d}"
+    return data_fmt(d, lang)
 
 
 NORMAS_ROT = {
@@ -305,17 +310,14 @@ ROXO, TINTA, CINZA, FUNDO_PAN, LINHA, ESCURO, LILAS = ("#5b3fa8", "#221e2c", "#6
 
 
 def periodo_curto(inicio: str, fim: str, lang: str) -> str:
-    """"10 a 17/12/2026" (PT) ou "Dec 10–17, 2026" (EN)."""
+    """"11/12/2026 a 18/12/2026" (PT) ou "December 11 – December 18, 2026" (EN)."""
     a = datetime.fromisoformat(inicio).astimezone(TZ) + timedelta(seconds=1)
     b = datetime.fromisoformat(fim).astimezone(TZ)
     if lang == "en":
         m = TXT["en"]["meses"]
-        if (a.month, a.year) == (b.month, b.year):
-            return f"{m[b.month - 1][:3]} {a.day}–{b.day}, {b.year}"
-        return f"{m[a.month - 1][:3]} {a.day} – {m[b.month - 1][:3]} {b.day}, {b.year}"
-    if (a.month, a.year) == (b.month, b.year):
-        return f"{a.day:02d} a {b.day:02d}/{b.month:02d}/{b.year}"
-    return f"{a.day:02d}/{a.month:02d} a {b.day:02d}/{b.month:02d}/{b.year}"
+        inicio_txt = f"{m[a.month - 1]} {a.day}" + ("" if a.year == b.year else f", {a.year}")
+        return f"{inicio_txt} – {data_fmt(b, 'en')}"
+    return f"{data_fmt(a, 'pt')} a {data_fmt(b, 'pt')}"
 
 
 def _edicao(rel: dict, lang: str) -> str:
