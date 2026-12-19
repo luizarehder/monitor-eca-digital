@@ -1,5 +1,88 @@
 [
  {
+  "id": "c1b0a8db2cba3572",
+  "titulo": "Eca Digital: quando famílias precisam de alvará judicial para postar fotos dos filhos? E as escolas? Tire suas dúvidas",
+  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTnFTYVJJQ243LWw2ZTBKRkRFc0JRbDZkOTlzazdIT1FEcHdLUENhYzNYQm1PMUMzYVkwSWFRbnBicGFDUC1wZjdUUTZqMWJCbFI4dUp2VUxfdGdsRGpsNVctZC1DNE5YdUpFeU1PU3ZkYlU3bmNCMkg3T0dGc1o0aEVmMEVfcl9VbTROU2FrSWwzYW9oTU1xR2owV0dEVFNFSllkTHlSOEM4WnJycFljeWpGTGxDQUpmWThWMEw5OEhuRWtCNUUzYTZmYTgzMzd3Q0lUd1lkRkxoWW1FMlNOaDdUZU4xc2NiYVQyTThVVEZuUEhPTFZvWjEtZmpRdVRyUnfSAZACQVVfeXFMTkItUUpwNHJoZ2JDVi01LXZlbXNCekNZazhGTHRRZWd1TzE1Y0dNZTFlR2lodHRmTGRxZXlEQl9BMDVqQmZxTWhvbmhxeVdSbURRdmFKLVBqX2QyZlRZQ3hqMFJtbnU2V1J4SC01Nzk0VG1qMzRLb0VmNl9zV0NkVFd6UVRidDJvY0lPSVNpNWRoU3ZTb3IxblFIcnB1dFRqZGlsZVhMeklMR3F5eDlIZmQ4LUxuODRadHhSSWxuUURCc2pOZGhWeUc2eGJSR1dYbVdJUzJVWnF4RGpmcTNsS1NJSzBvT2JjNEgtOHBNMHN5VWwtSHltOFUyOVhqQjVxN3BXWU9ZQ0xIVG5MSFNGS0w?oc=5",
+  "veiculo": "O GLOBO",
+  "fonte": "Google News · ECA Digital",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-19T06:30:00+00:00",
+  "dominio": "oglobo.globo.com",
+  "coletado_em": "2026-12-19T12:55:38.505650+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "dados_pessoais_criancas",
+    "supervisao_parental",
+    "educacao_escolas"
+   ],
+   "resumo": "O Globo publica perguntas e respostas sobre quando famílias precisam de alvará judicial para postar fotos dos filhos e sobre o caso das escolas.",
+   "por_que_importa": "",
+   "entidades": [
+    "O Globo"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
+  },
+  "en": {
+   "titulo": "ECA Digital: when do families need a court permit to post photos of their children? And what about schools? Get your questions answered.",
+   "resumo": "O Globo publishes questions and answers about when families need a court permit to post photos of their children, and about the case of schools."
+  },
+  "trad_hash": "8bd66b7a141a",
+  "oficial": false
+ },
+ {
+  "id": "ccd9b833faf24301",
+  "titulo": "ANPD publica estudo sobre mecanismos de denúncia das plataformas e devido processo digital",
+  "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-estudo-sobre-mecanismos-de-denuncia-plataformas-devido-processo-digital",
+  "veiculo": "Governo Federal",
+  "fonte": "Google News · ECA Digital",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-18T13:35:00+00:00",
+  "dominio": "gov.br",
+  "coletado_em": "2026-12-19T12:55:38.505650+00:00",
+  "ia": {
+   "relevancia": 3,
+   "categoria": "regulamentacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "conteudo_nocivo_moderacao",
+    "governanca_autoridade"
+   ],
+   "resumo": "A ANPD publicou em 18/12/2026 o Estudo Preliminar: Mecanismos de Notificação, Denúncia e Devido Processo Digital, elaborado pela Sitec, sobre obrigações de provedores previstas no ECA Digital e nos Decretos 12.975/2026 e 12.976/2026.",
+   "por_que_importa": "O art. 28 do ECA Digital prevê canais de denúncia de violações e o art. 30 garante direitos a quem teve conteúdo removido. Dá sequência ao Estudo Preliminar sobre Relatórios de Transparência de 16/12/2026, que trata do art. 31.",
+   "entidades": [
+    "ANPD",
+    "Sitec",
+    "Digital Services Act",
+    "Online Safety Act",
+    "Ticianne Darin"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMWN1NE9ib19KeWl3UGZlTUxPb3BQUkhQSlBTLXNtQ3JCbEhFRVdlWDRETlNXY2FPX1dVanFCS3RkX1lVYjFXdU9JVFphVGNrM3ZGeDVEZFAzWnRsX1NmSm1ycEduTFBmOTdCU2I3dDVFQlJmYWJmY3VhbHFqQVlQa1ZTdFN2MzZrU0xBbEVtS3RNV1V4VTBkd0lidkZUMlplVkhMQUU0eFNNV2U0amh6TFVvWDM1dFdvUFhqbjY5TElVTHJHYXFlbjQyUmM?oc=5",
+  "leitura": {
+   "status": "ok",
+   "em": "2026-12-19T12:58:10.418863+00:00"
+  },
+  "en": {
+   "titulo": "ANPD publishes study on platforms' reporting mechanisms and digital due process",
+   "resumo": "On December 18, 2026, ANPD published the Preliminary Study: Notification, Reporting and Digital Due Process Mechanisms, prepared by Sitec, on the obligations of providers set out in the ECA Digital and in Decrees 12.975/2026 and 12.976/2026.",
+   "por_que_importa": "Article 28 of the ECA Digital provides for channels to report violations, and Article 30 guarantees rights to those whose content has been removed. It follows the Preliminary Study on Transparency Reports of December 16, 2026, which addresses Article 31."
+  },
+  "trad_hash": "ad79a6970ab6",
+  "oficial": true
+ },
+ {
   "id": "afaa41f58b0901c5",
   "titulo": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
   "url": "https://www.bbc.com/news/articles/cm4gnnnyq5pzo",
@@ -501,38 +584,6 @@
   "oficial": true
  },
  {
-  "id": "12e2fd2eb9052f59",
-  "titulo": "Crianças terão mais proteção para atuação na internet",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc0F3WG5fejRnT1MyWnJUSnVNcUZyVXdaUHV0djV5aDF6dndVeDlnNXo0V1JLd0lKejJwYjM3cUI2ZWtTd2gyUTRFY1hxQkxJRk15X0g0RkFCSjRiUmxaRTMteWdrZWlNdUE3emZkVHRVNGhhc3N1aDlTZjhBMnRJdTNfaFllZjBLMk5iMkR3bDJDZWZWQlN2ZGNWSkUxZEtyUWpDMmlFbmxrdHpW?oc=5",
-  "veiculo": "Senado Federal",
-  "fonte": "Agência Senado",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-16T17:22:00+00:00",
-  "coletado_em": "2026-12-16T19:55:05.825399+00:00",
-  "en": {
-   "titulo": "Children Will Have More Protection When Online",
-   "resumo": "Report from Agência Senado on greater protection for children when they are active on the internet."
-  },
-  "trad_hash": "6623c54de672",
-  "ia": {
-   "relevancia": 2,
-   "categoria": "debate_publico",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Reportagem da Agência Senado trata de maior proteção para crianças na atuação na internet.",
-   "por_que_importa": "",
-   "entidades": [
-    "Senado Federal"
-   ],
-   "modelo": "claude-haiku-5-5"
-  },
-  "oficial": true
- },
- {
   "id": "ee098ef3f4a84815",
   "titulo": "ANPD exige relatório de transparência de plataformas com mais de 5 milhões de usuários",
   "url": "https://telesintese.com.br/anpd-exige-relatorio-de-transparencia-de-plataformas-com-mais-de-5-milhoes-de-usuarios/",
@@ -897,6 +948,51 @@
    "titulo": "Crianças Sabidas podcast discusses the safe use of artificial intelligence"
   },
   "trad_hash": "a8880582de0e",
+  "oficial": true
+ },
+ {
+  "id": "02602edf85c44b40",
+  "titulo": "Attitudes of children and parents to social media age restrictions ahead of implementation",
+  "url": "https://www.esafety.gov.au/research/social-media-age-restrictions-evaluation/attitudes-of-children-and-parents-to-social-media-age-restrictions-ahead-of-implementation",
+  "veiculo": "eSafety Commissioner",
+  "fonte": "Austrália · idade mínima redes",
+  "grupo": "internacional",
+  "idioma": "en",
+  "trecho": "",
+  "publicado_em": "2026-12-15T08:00:00+00:00",
+  "dominio": "esafety.gov.au",
+  "coletado_em": "2026-12-19T12:55:38.505650+00:00",
+  "ia": {
+   "relevancia": 3,
+   "categoria": "sociedade_civil_academia",
+   "jurisdicao": "australia",
+   "temas": [
+    "idade_minima_redes_sociais",
+    "verificacao_idade"
+   ],
+   "resumo": "A eSafety Commissioner publicou estudo sobre atitudes de crianças e pais em relação às restrições de idade em redes sociais antes da implementação.",
+   "por_que_importa": "Trata de restrição de idade em redes sociais, tema do Art. 24 do ECA Digital, que exige que contas de menores de 16 anos sejam vinculadas a um responsável.",
+   "entidades": [
+    "eSafety Commissioner"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcmVhcjNGN19FeE1SUWJuMmxCWXJVbHN4Zk9wVEppSXlZOEx2dTBxcWltYlNid0pDMWl5OE4zekNQVlpEd08zTHRBUmtPNDAwY09rQ0lqLTk1RDNsWlBROGs5cEpfU0RGdDN5LXViX1lyZjgzTHp4THZ1T0ZSMDdGRm9VMHdXQ0VMMVV2dDdsU3g5d2lwQl9wVElUS1VjckV0bC1lVzg2a1E1Szc1VlpmalhFYmpWbks2ZEtqMTJmUmwydlp1VGJIV01kVHhydEhoVjdJUkNjQjZtOUdFTDlqTGhORmRibkZad3R2RWEwWXdoQjhCdGhWQ2Fqbw?oc=5",
+  "leitura": {
+   "status": "falha",
+   "em": "2026-12-19T12:58:10.418863+00:00"
+  },
+  "en": {
+   "titulo": "Attitudes of children and parents to social media age restrictions ahead of implementation",
+   "resumo": "The eSafety Commissioner published a study on the attitudes of children and parents toward social media age restrictions before implementation.",
+   "por_que_importa": "It addresses social media age restrictions, the subject of Article 24 of the ECA Digital, which requires that accounts of minors under 16 be linked to a guardian."
+  },
+  "pt": {
+   "titulo": "Atitudes de crianças e pais em relação às restrições de idade nas redes sociais antes da implementação"
+  },
+  "trad_hash": "2e179f2b2771",
   "oficial": true
  },
  {

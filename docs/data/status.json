@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-18T19:48:02.844237+00:00",
- "novos": 7,
+ "atualizado_em": "2026-12-19T12:55:38.505650+00:00",
+ "novos": 31,
  "no_boletim": 0,
- "total": 122,
- "ia": "ok (7 classificados)",
+ "total": 124,
+ "ia": "ok (31 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
    "mantidos": 12,
-   "fora_da_lista": 21
+   "fora_da_lista": 19
   },
   {
    "fonte": "Google News · PL 2628",
@@ -22,9 +22,9 @@
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 98,
-   "mantidos": 3,
-   "fora_da_lista": 3
+   "coletados": 100,
+   "mantidos": 1,
+   "fora_da_lista": 4
   },
   {
    "fonte": "Google News · Proteção de crianças online",
@@ -43,14 +43,14 @@
   {
    "fonte": "Normas relacionadas · LGPD e dados de crianças",
    "status": "ok",
-   "coletados": 95,
+   "coletados": 100,
    "mantidos": 1,
    "fora_da_lista": 0
   },
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 44,
+   "coletados": 42,
    "mantidos": 0,
    "fora_da_lista": 2
   },
@@ -59,19 +59,19 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 4,
-   "fora_da_lista": 7
+   "fora_da_lista": 10
   },
   {
    "fonte": "Normas relacionadas · Classificação indicativa",
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 0
+   "fora_da_lista": 1
   },
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 54,
+   "coletados": 53,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -80,7 +80,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 3
+   "fora_da_lista": 2
   },
   {
    "fonte": "Normas relacionadas · Apostas e loot boxes",
@@ -100,8 +100,8 @@
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 10,
-   "fora_da_lista": 4
+   "mantidos": 11,
+   "fora_da_lista": 5
   },
   {
    "fonte": "ANPD · Documentos técnicos",
@@ -121,14 +121,14 @@
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 12,
+   "mantidos": 9,
    "fora_da_lista": 0
   },
   {
    "fonte": "Câmara · Proposições (API)",
    "status": "ok",
-   "coletados": 1,
-   "mantidos": 1,
+   "coletados": 0,
+   "mantidos": 0,
    "fora_da_lista": 0
   },
   {
@@ -147,8 +147,10 @@
   },
   {
    "fonte": "STJ · Informativo de Jurisprudência",
-   "status": "erro",
-   "detalhe": "403 Client Error: Forbidden for url: https://processo.stj.jus.br/jurisprudencia/externo/InformativoFeed"
+   "status": "ok",
+   "coletados": 947,
+   "mantidos": 0,
+   "fora_da_lista": 0
   },
   {
    "fonte": "STJ · Notícias (Google News)",
@@ -174,14 +176,14 @@
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 76,
+   "coletados": 77,
    "mantidos": 1,
    "fora_da_lista": 0
   },
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 64,
+   "coletados": 67,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -223,7 +225,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 81,
+   "coletados": 84,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -239,14 +241,14 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 3
+   "fora_da_lista": 1
   },
   {
    "fonte": "UK · Online Safety Act",
    "status": "ok",
    "coletados": 100,
    "mantidos": 3,
-   "fora_da_lista": 11
+   "fora_da_lista": 10
   },
   {
    "fonte": "UE · DSA e menores",
@@ -266,8 +268,8 @@
    "fonte": "Austrália · idade mínima redes",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 7,
-   "fora_da_lista": 16
+   "mantidos": 5,
+   "fora_da_lista": 14
   },
   {
    "fonte": "Global · age verification laws",
@@ -286,13 +288,13 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 63,
+   "coletados": 62,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (45 traduzidos. 13.239 caracteres)",
+ "traducao": "ok. Claude (3 traduzidos. 1.204 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "nada a ler",
+ "leitura": "ok (1 lidas, 0 com assinatura, 1 sem texto; 1 resumos refeitos)",
  "curadoria_em": "2026-12-18T17:47:44.738234+00:00"
 }
