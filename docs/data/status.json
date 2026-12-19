@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-19T15:29:20.884101+00:00",
- "novos": 14,
+ "atualizado_em": "2026-12-19T17:09:09.209279+00:00",
+ "novos": 12,
  "no_boletim": 0,
  "total": 121,
- "ia": "ok (14 classificados)",
+ "ia": "ok (12 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 40,
+   "coletados": 41,
    "mantidos": 0,
    "fora_da_lista": 1
   },
@@ -59,7 +59,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 4,
-   "fora_da_lista": 10
+   "fora_da_lista": 9
   },
   {
    "fonte": "Normas relacionadas · Classificação indicativa",
@@ -248,7 +248,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 3,
-   "fora_da_lista": 11
+   "fora_da_lista": 12
   },
   {
    "fonte": "UE · DSA e menores",
@@ -288,13 +288,13 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 62,
+   "coletados": 61,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (1 traduzidos. 478 caracteres)",
+ "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "ok (0 lidas, 1 com assinatura, 0 sem texto; 1 resumos refeitos)",
+ "leitura": "nada a ler",
  "curadoria_em": "2026-12-18T17:47:44.738234+00:00"
 }
