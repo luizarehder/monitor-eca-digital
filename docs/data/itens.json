@@ -1,5 +1,52 @@
 [
  {
+  "id": "c22d5e2d18d53d70",
+  "titulo": "Google vai compartilhar faixa etária de brasileiros a partir de 2027",
+  "url": "https://www.estadao.com.br/tecmundo/ciberseguranca/google-vai-compartilhar-faixa-etaria-de-brasileiros-a-partir-de-2027/",
+  "veiculo": "Estadão",
+  "fonte": "Google News · ECA Digital",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-19T13:00:00+00:00",
+  "dominio": "estadao.com.br",
+  "coletado_em": "2026-12-19T15:29:20.884101+00:00",
+  "ia": {
+   "relevancia": 4,
+   "categoria": "implementacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "verificacao_idade",
+    "lojas_aplicativos",
+    "dados_pessoais_criancas"
+   ],
+   "resumo": "O Google começou a notificar usuários do Android e da Play Store no Brasil sobre o compartilhamento de faixa etária com apps, com início previsto para janeiro de 2027. A notificação começou em 17/12/2026.",
+   "por_que_importa": "Dá sequência ao guia de Segurança por Design e às obrigações de aferição de idade do Art. 12 do ECA Digital, que exige que lojas de aplicativos e sistemas operacionais enviem sinal de idade aos aplicativos.",
+   "entidades": [
+    "Google",
+    "Google Play Store",
+    "Estadão",
+    "ANPD"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPamwxZ3AwYUxQeUpMVXBFOUZ0NnQ2LS1jVXptMWlZZXVVYW9zalRPNHo4bFh5aWVSZjROVldILWJjR1QtblJ6LXFGLWxhYmxjb2Z6NVdTNm5hcnotZFhmMGNjaE1vbWJ1b24wc1Z4amFxR1k5VG1XOWJXUmgzekVtUk9YaXVEYURlYUlvMkJOUHRJNnpKME1IYVlERDJSVlN6Z0FCMnh2bE9lMjJvd1pHcW1tWmc2STNTUG5vc9IBwgFBVV95cUxPMDkyZWJTaW5nWERqZDFVbEloMjkxb2lpREtNQ3ZFaWdxa0xSVzFWbWEyaVVZeU5WOFI4ZWt4a2J0WGZ6WVBlYm9fOFVrWDlIUFNYMXlGaWpUTGxhcVREN3hLY2xvUjJzRVE2ak93YnVscENFcU9mWXphSUtrLTVzd3VCQ0RmTEswY2M4WlhNcmVEckRRVEg4amtFRTBFYjlldThzY0pKRDV4a1NHdDZnQUVNM2tzcTMyZFpoY0pyN2U2QQ?oc=5",
+  "assinatura": true,
+  "leitura": {
+   "status": "assinatura",
+   "em": "2026-12-19T15:32:05.455431+00:00"
+  },
+  "en": {
+   "titulo": "Google will share Brazilians' age range starting in 2027",
+   "resumo": "Google has begun notifying Android and Play Store users in Brazil about the sharing of age range with apps, with the start scheduled for January 2027. The notification began on December 17, 2026.",
+   "por_que_importa": "It follows up on the Security by Design guide and the age verification obligations of Art. 12 of the ECA Digital, which requires app stores and operating systems to send age signals to applications."
+  },
+  "trad_hash": "d605d0ce18d7",
+  "oficial": false
+ },
+ {
   "id": "c1b0a8db2cba3572",
   "titulo": "Eca Digital: quando famílias precisam de alvará judicial para postar fotos dos filhos? E as escolas? Tire suas dúvidas",
   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTnFTYVJJQ243LWw2ZTBKRkRFc0JRbDZkOTlzazdIT1FEcHdLUENhYzNYQm1PMUMzYVkwSWFRbnBicGFDUC1wZjdUUTZqMWJCbFI4dUp2VUxfdGdsRGpsNVctZC1DNE5YdUpFeU1PU3ZkYlU3bmNCMkg3T0dGc1o0aEVmMEVfcl9VbTROU2FrSWwzYW9oTU1xR2owV0dEVFNFSllkTHlSOEM4WnJycFljeWpGTGxDQUpmWThWMEw5OEhuRWtCNUUzYTZmYTgzMzd3Q0lUd1lkRkxoWW1FMlNOaDdUZU4xc2NiYVQyTThVVEZuUEhPTFZvWjEtZmpRdVRyUnfSAZACQVVfeXFMTkItUUpwNHJoZ2JDVi01LXZlbXNCekNZazhGTHRRZWd1TzE1Y0dNZTFlR2lodHRmTGRxZXlEQl9BMDVqQmZxTWhvbmhxeVdSbURRdmFKLVBqX2QyZlRZQ3hqMFJtbnU2V1J4SC01Nzk0VG1qMzRLb0VmNl9zV0NkVFd6UVRidDJvY0lPSVNpNWRoU3ZTb3IxblFIcnB1dFRqZGlsZVhMeklMR3F5eDlIZmQ4LUxuODRadHhSSWxuUURCc2pOZGhWeUc2eGJSR1dYbVdJUzJVWnF4RGpmcTNsS1NJSzBvT2JjNEgtOHBNMHN5VWwtSHltOFUyOVhqQjVxN3BXWU9ZQ0xIVG5MSFNGS0w?oc=5",
@@ -35,52 +82,6 @@
   },
   "trad_hash": "8bd66b7a141a",
   "oficial": false
- },
- {
-  "id": "ccd9b833faf24301",
-  "titulo": "ANPD publica estudo sobre mecanismos de denúncia das plataformas e devido processo digital",
-  "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-estudo-sobre-mecanismos-de-denuncia-plataformas-devido-processo-digital",
-  "veiculo": "Governo Federal",
-  "fonte": "Google News · ECA Digital",
-  "grupo": "nacional",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-18T13:35:00+00:00",
-  "dominio": "gov.br",
-  "coletado_em": "2026-12-19T12:55:38.505650+00:00",
-  "ia": {
-   "relevancia": 3,
-   "categoria": "regulamentacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "conteudo_nocivo_moderacao",
-    "governanca_autoridade"
-   ],
-   "resumo": "A ANPD publicou em 18/12/2026 o Estudo Preliminar: Mecanismos de Notificação, Denúncia e Devido Processo Digital, elaborado pela Sitec, sobre obrigações de provedores previstas no ECA Digital e nos Decretos 12.975/2026 e 12.976/2026.",
-   "por_que_importa": "O art. 28 do ECA Digital prevê canais de denúncia de violações e o art. 30 garante direitos a quem teve conteúdo removido. Dá sequência ao Estudo Preliminar sobre Relatórios de Transparência de 16/12/2026, que trata do art. 31.",
-   "entidades": [
-    "ANPD",
-    "Sitec",
-    "Digital Services Act",
-    "Online Safety Act",
-    "Ticianne Darin"
-   ],
-   "norma": "eca_digital",
-   "modelo": "claude-haiku-5-5",
-   "contexto_v": 2
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMWN1NE9ib19KeWl3UGZlTUxPb3BQUkhQSlBTLXNtQ3JCbEhFRVdlWDRETlNXY2FPX1dVanFCS3RkX1lVYjFXdU9JVFphVGNrM3ZGeDVEZFAzWnRsX1NmSm1ycEduTFBmOTdCU2I3dDVFQlJmYWJmY3VhbHFqQVlQa1ZTdFN2MzZrU0xBbEVtS3RNV1V4VTBkd0lidkZUMlplVkhMQUU0eFNNV2U0amh6TFVvWDM1dFdvUFhqbjY5TElVTHJHYXFlbjQyUmM?oc=5",
-  "leitura": {
-   "status": "ok",
-   "em": "2026-12-19T12:58:10.418863+00:00"
-  },
-  "en": {
-   "titulo": "ANPD publishes study on platforms' reporting mechanisms and digital due process",
-   "resumo": "On December 18, 2026, ANPD published the Preliminary Study: Notification, Reporting and Digital Due Process Mechanisms, prepared by Sitec, on the obligations of providers set out in the ECA Digital and in Decrees 12.975/2026 and 12.976/2026.",
-   "por_que_importa": "Article 28 of the ECA Digital provides for channels to report violations, and Article 30 guarantees rights to those whose content has been removed. It follows the Preliminary Study on Transparency Reports of December 16, 2026, which addresses Article 31."
-  },
-  "trad_hash": "ad79a6970ab6",
-  "oficial": true
  },
  {
   "id": "afaa41f58b0901c5",
@@ -660,48 +661,6 @@
   "oficial": false
  },
  {
-  "id": "4860ac58b8ab6fbd",
-  "titulo": "Estudo Preliminar sobre Relatórios de Transparência (ANPD)",
-  "url": "https://www.gov.br/anpd/pt-br/assuntos/relatorios-transparencia/estudo-preliminar-relatorios-de-transparencia.pdf",
-  "veiculo": "ANPD",
-  "fonte": "ANPD · Documentos técnicos",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "A ANPD publicou em sua página de Relatórios de Transparência um estudo preliminar em PDF de 7,62 MB sobre relatórios de transparência. A página não traz o conteúdo do estudo, apenas o título e a data de publicação. O art. 31 do ECA Digital prevê relatórios semestrais de transparência para provedores com mais de 1 milhão de usuários crianças e adolescentes. A ANPD é a autoridade de fiscalização, conforme o art. 34.",
-  "publicado_em": "2026-12-16T12:00:00-03:00",
-  "documento": true,
-  "coletado_em": "2026-12-18T18:00:03.083593+00:00",
-  "documento_lido": true,
-  "ia": {
-   "relevancia": 4,
-   "categoria": "regulamentacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "governanca_autoridade",
-    "outro"
-   ],
-   "resumo": "A ANPD publicou em 16/12/2026 o Estudo Preliminar sobre Relatórios de Transparência, tratando de padronização de referenciais, disponibilidade de dados e acesso.",
-   "por_que_importa": "Trata dos relatórios semestrais de transparência previstos no art. 31 do ECA Digital, para provedores com mais de 1 milhão de usuários crianças e adolescentes. Dá sequência à notificação da ANPD de 16/12/2026 sobre relatórios de plataformas com mais de 5 milhões de usuários.",
-   "entidades": [
-    "ANPD"
-   ],
-   "norma": "eca_digital",
-   "modelo": "claude-haiku-5-5",
-   "contexto_v": 2
-  },
-  "leitura": {
-   "status": "sem_texto",
-   "em": "2026-12-18T18:04:33.291130+00:00"
-  },
-  "en": {
-   "titulo": "Preliminary Study on Transparency Reports (ANPD)",
-   "resumo": "On December 16, 2026, ANPD published the Preliminary Study on Transparency Reports, addressing standardization of benchmarks, data availability, and access.",
-   "por_que_importa": "This addresses the semiannual transparency reports provided for in Article 31 of the ECA Digital, for providers with more than 1 million child and adolescent users. It follows ANPD's December 16, 2026 notice on reports from platforms with more than 5 million users."
-  },
-  "oficial": true,
-  "trad_hash": "6d3882f66eb6"
- },
- {
   "id": "c909e1de109849cb",
   "titulo": "Estratégias de engajamento de crianças no Instagram entre anúncios e conteúdos da marca Danoninho",
   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcS0xYXlpMDZ1cTRoUGRKTjdnM2MxblptZ3BBeF9aT0VweHVRcnFjRGx6NHVPaUxPLU51QmxwZmthMC1NSVV2WVBuRVY2QjY2RVN4NXl5QkQzZzc5SWJMY1lpbS01Y3dFSDZVdVVWdUUxTElrVFItV3F0MktZNjFIYzl4VlA2Zw?oc=5",
@@ -948,51 +907,6 @@
    "titulo": "Crianças Sabidas podcast discusses the safe use of artificial intelligence"
   },
   "trad_hash": "a8880582de0e",
-  "oficial": true
- },
- {
-  "id": "02602edf85c44b40",
-  "titulo": "Attitudes of children and parents to social media age restrictions ahead of implementation",
-  "url": "https://www.esafety.gov.au/research/social-media-age-restrictions-evaluation/attitudes-of-children-and-parents-to-social-media-age-restrictions-ahead-of-implementation",
-  "veiculo": "eSafety Commissioner",
-  "fonte": "Austrália · idade mínima redes",
-  "grupo": "internacional",
-  "idioma": "en",
-  "trecho": "",
-  "publicado_em": "2026-12-15T08:00:00+00:00",
-  "dominio": "esafety.gov.au",
-  "coletado_em": "2026-12-19T12:55:38.505650+00:00",
-  "ia": {
-   "relevancia": 3,
-   "categoria": "sociedade_civil_academia",
-   "jurisdicao": "australia",
-   "temas": [
-    "idade_minima_redes_sociais",
-    "verificacao_idade"
-   ],
-   "resumo": "A eSafety Commissioner publicou estudo sobre atitudes de crianças e pais em relação às restrições de idade em redes sociais antes da implementação.",
-   "por_que_importa": "Trata de restrição de idade em redes sociais, tema do Art. 24 do ECA Digital, que exige que contas de menores de 16 anos sejam vinculadas a um responsável.",
-   "entidades": [
-    "eSafety Commissioner"
-   ],
-   "norma": "eca_digital",
-   "modelo": "claude-haiku-5-5",
-   "contexto_v": 2
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcmVhcjNGN19FeE1SUWJuMmxCWXJVbHN4Zk9wVEppSXlZOEx2dTBxcWltYlNid0pDMWl5OE4zekNQVlpEd08zTHRBUmtPNDAwY09rQ0lqLTk1RDNsWlBROGs5cEpfU0RGdDN5LXViX1lyZjgzTHp4THZ1T0ZSMDdGRm9VMHdXQ0VMMVV2dDdsU3g5d2lwQl9wVElUS1VjckV0bC1lVzg2a1E1Szc1VlpmalhFYmpWbks2ZEtqMTJmUmwydlp1VGJIV01kVHhydEhoVjdJUkNjQjZtOUdFTDlqTGhORmRibkZad3R2RWEwWXdoQjhCdGhWQ2Fqbw?oc=5",
-  "leitura": {
-   "status": "falha",
-   "em": "2026-12-19T12:58:10.418863+00:00"
-  },
-  "en": {
-   "titulo": "Attitudes of children and parents to social media age restrictions ahead of implementation",
-   "resumo": "The eSafety Commissioner published a study on the attitudes of children and parents toward social media age restrictions before implementation.",
-   "por_que_importa": "It addresses social media age restrictions, the subject of Article 24 of the ECA Digital, which requires that accounts of minors under 16 be linked to a guardian."
-  },
-  "pt": {
-   "titulo": "Atitudes de crianças e pais em relação às restrições de idade nas redes sociais antes da implementação"
-  },
-  "trad_hash": "2e179f2b2771",
   "oficial": true
  },
  {
@@ -2025,39 +1939,6 @@
    "modelo": "claude-haiku-5-5"
   },
   "oficial": true
- },
- {
-  "id": "1764eaa1b039a970",
-  "titulo": "Para que serve o bonequinho que apareceu no WhatsApp e o que muda no app",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbTBnTTBfTDdXUVNNR2NHcXdjLXZDMjlveDNoNjRGTVo0eXU5T0h6LTl1WEpDWkJhcmNVLWR0Q25NaFRKdzlHaU1wdXZ6dDM5REVlOWxPQzg2Nlhyd3VSQlg2TkhUczdQZEFqaVFIYnQ5eVFxUGtSN19Gb29YZVpoWkRnSHZadFhhR2k0U3pEWkhQQVF1RXhLTnBlTXBHUVcwM1d3cVc1Z2lnWGJFN184SkRVdHZINU4yc3M0WDluVHZkNFFSaTRXZUdnYll0UQ?oc=5",
-  "veiculo": "UOL",
-  "fonte": "UOL · coluna de Lilian Cintra de Melo",
-  "grupo": "nacional",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-09T08:00:00+00:00",
-  "dominio": "uol.com.br",
-  "coletado_em": "2026-12-18T12:11:17.639831+00:00",
-  "ia": {
-   "relevancia": 1,
-   "categoria": "debate_publico",
-   "jurisdicao": "outra",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "Explicação sobre o bonequinho que apareceu no WhatsApp e as mudanças no aplicativo.",
-   "por_que_importa": "",
-   "entidades": [
-    "WhatsApp"
-   ],
-   "norma": "eca_digital",
-   "modelo": "claude-haiku-5-5"
-  },
-  "en": {
-   "titulo": "What is the little figure that appeared on WhatsApp for and what changes in the app"
-  },
-  "trad_hash": "90fa230d3eaf",
-  "oficial": false
  },
  {
   "id": "28858f9489149b7f",
