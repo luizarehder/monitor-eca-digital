@@ -24,7 +24,7 @@
       if (t === "claro" || t === "escuro") document.documentElement.dataset.tema = t;
     })();
   </script>
-  <link rel="stylesheet" href="style.css?v=20261219b">
+  <link rel="stylesheet" href="style.css?v=20261220a">
 </head>
 <body>
   <header class="masthead">
@@ -48,6 +48,7 @@
       </div>
       <nav class="views" aria-label="Seções">
         <a href="#monitor" data-view="monitor" data-i18n="v_monitor">Monitor</a>
+        <a href="#painel" data-view="painel" data-i18n="v_painel">Painel</a>
         <a href="#biblioteca" data-view="biblioteca" data-i18n="v_biblioteca">Biblioteca</a>
         <a href="#sobre" data-view="sobre" data-i18n="v_sobre">Sobre e dados</a>
         <a href="#contato" data-view="contato" data-i18n="v_contato">Contato</a>
@@ -106,6 +107,31 @@
           </div>
         </div>
       </div>
+    </section>
+
+    <!-- ───────── Painel (gráficos de tipos e temas) ───────── -->
+    <section id="view-painel" class="painel" hidden>
+      <div class="painel-head">
+        <div>
+          <h2 data-i18n="painel_titulo">Painel</h2>
+          <p class="sheet-intro" data-i18n="painel_intro"></p>
+        </div>
+        <select id="p-periodo" aria-label="Período"></select>
+      </div>
+      <div class="kpis" id="p-kpis"></div>
+      <div class="painel-grid">
+        <div class="chart-card">
+          <h3 data-i18n="painel_tipos">Tipos de material</h3>
+          <p class="chart-sub" data-i18n="painel_tipos_sub"></p>
+          <ol class="hbars" id="p-tipos"></ol>
+        </div>
+        <div class="chart-card">
+          <h3 data-i18n="painel_temas">Temas que mais aparecem</h3>
+          <p class="chart-sub" data-i18n="painel_temas_sub"></p>
+          <ol class="hbars" id="p-temas"></ol>
+        </div>
+      </div>
+      <p class="note painel-nota" data-i18n="painel_nota"></p>
     </section>
 
     <!-- ───────── Biblioteca ───────── -->
@@ -244,6 +270,6 @@
 
   <footer class="wrap foot" data-i18n="rodape"></footer>
   <button class="to-top" id="to-top" type="button" hidden><span aria-hidden="true">↑</span> <span data-i18n="topo">Voltar ao topo</span></button>
-    <script src="app.js?v=20261219b"></script>
+    <script src="app.js?v=20261220a"></script>
 </body>
 </html>

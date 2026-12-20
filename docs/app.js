@@ -6,11 +6,18 @@ const L = {
   pt: {
     titulo: "Monitor ECA Digital",
     subtitulo: "Decisões, atos da ANPD, projetos de lei, estudos e notícias sobre a Lei nº 15.211/2025 e a proteção de crianças e adolescentes no ambiente digital.",
-    v_monitor: "Monitor", v_sobre: "Sobre e dados", v_biblioteca: "Biblioteca", v_contato: "Contato",
+    v_monitor: "Monitor", v_painel: "Painel", v_sobre: "Sobre e dados", v_biblioteca: "Biblioteca", v_contato: "Contato",
     fb_msg: "Mensagem", fb_nome: "Nome (opcional)", fb_email: "E-mail para resposta (opcional)", fb_enviar: "Enviar",
     fb_privacidade: "Sua mensagem vai só para a responsável pelo Monitor e não é publicada. Quer mandar um arquivo? Cole um link (Drive, Dropbox…) na mensagem ou escreva para monitorecadigital@gmail.com.",
     fb_vazio: "Escreva sua mensagem antes de enviar.", fb_enviando: "Enviando…", fb_ok: "Obrigada! Sua mensagem foi enviada.",
     fb_erro: "Não foi possível enviar agora. Tente de novo ou escreva para monitorecadigital@gmail.com.",
+    painel_titulo: "Painel",
+    painel_intro: "Um retrato do que a varredura encontrou: que tipo de material aparece mais e quais temas dominam o debate. Clique numa barra para ver os itens.",
+    painel_tipos: "Tipos de material", painel_tipos_sub: "Quantos itens de cada tipo, no período escolhido.",
+    painel_temas: "Temas que mais aparecem", painel_temas_sub: "Os 10 temas mais frequentes. Um item pode tratar de mais de um tema.",
+    painel_nota: "Tipos e temas são atribuídos pela IA que lê cada item e conferidos na revisão semanal.",
+    kpi_itens: "itens no período", kpi_alta: "de relevância alta", kpi_brasil: "do Brasil", kpi_inter: "de outros países",
+    painel_vazio: "Nenhum item neste período.", ver_itens: "ver os itens",
     bib_titulo: "Biblioteca",
     bib_intro: "Levantamento bibliográfico sobre o ECA Digital e a proteção de crianças e adolescentes no ambiente digital: normas, documentos institucionais, pesquisa acadêmica e materiais de referência, do mais recente ao mais antigo.",
     bib_busca: "Buscar título, autoria ou resumo", bib_json: "Baixar a lista (JSON)",
@@ -44,11 +51,18 @@ const L = {
   en: {
     titulo: "ECA Digital Monitor",
     subtitulo: "Court decisions, ANPD guidance, bills, studies and news on Brazil's Digital Statute for Children and Adolescents (Law 15.211/2025) and child online safety.",
-    v_monitor: "Monitor", v_sobre: "About & data", v_biblioteca: "Library", v_contato: "Contact",
+    v_monitor: "Monitor", v_painel: "Dashboard", v_sobre: "About & data", v_biblioteca: "Library", v_contato: "Contact",
     fb_msg: "Message", fb_nome: "Name (optional)", fb_email: "Email for a reply (optional)", fb_enviar: "Send",
     fb_privacidade: "Your message goes only to the person who runs the Monitor and is not published. Want to send a file? Paste a link (Drive, Dropbox…) in your message or write to monitorecadigital@gmail.com.",
     fb_vazio: "Please write a message before sending.", fb_enviando: "Sending…", fb_ok: "Thank you! Your message was sent.",
     fb_erro: "Could not send right now. Please try again or write to monitorecadigital@gmail.com.",
+    painel_titulo: "Dashboard",
+    painel_intro: "A snapshot of what the scan has found: which kinds of material appear most and which topics dominate the debate. Click a bar to see the items.",
+    painel_tipos: "Types of material", painel_tipos_sub: "How many items of each type, in the selected period.",
+    painel_temas: "Most frequent topics", painel_temas_sub: "The 10 most frequent topics. An item can cover more than one topic.",
+    painel_nota: "Types and topics are assigned by the AI that reads each item and checked in the weekly review.",
+    kpi_itens: "items in the period", kpi_alta: "high relevance", kpi_brasil: "from Brazil", kpi_inter: "from other countries",
+    painel_vazio: "No items in this period.", ver_itens: "see the items",
     bib_titulo: "Library",
     bib_intro: "A bibliography on ECA Digital and the protection of children and adolescents online: legislation, institutional documents, academic research and reference materials, newest first. Titles and summaries are shown in their original language.",
     bib_busca: "Search title, author or summary", bib_json: "Download the list (JSON)",
@@ -250,6 +264,7 @@ function fillSelect(sel, first, entries) {
 function buildFilters() {
   fillSelect($("f-periodo"), null, T("periodos"));
   fillSelect($("f-ordem"), null, T("ordens"));
+  fillSelect($("p-periodo"), null, T("periodos"));
   fillSelect($("b-ordem"), null, T("ordens"));
   fillSelect($("f-tema"), T("todos_temas"), Object.entries(TEMAS[LANG]));
   fillSelect($("f-grupo"), T("todos_grupos"), Object.entries(GRUPOS[LANG]));
@@ -363,6 +378,58 @@ function setTab(key, { focus } = {}) {
   if (focus) $(`tab-${TAB}`)?.focus();
 }
 
+// ───────────────────────── painel ─────────────────────────
+// Dois gráficos de barras (tipos de material e temas) que obedecem ao período escolhido no próprio painel.
+// Cada barra é um botão: leva ao Monitor já com a aba ou o tema selecionado.
+
+function pctTxt(n, total) { return total ? `${Math.round((n / total) * 100)}%` : "0%"; }
+
+function barra({ label, n, max, total, cor, attrs }) {
+  const w = max ? Math.max(2, (n / max) * 100) : 0;
+  const dica = `${label}: ${n} ${n === 1 ? T("item") : T("itens")} (${pctTxt(n, total)}), ${T("ver_itens")}`;
+  return `<li><button type="button" class="hbar" ${attrs} title="${esc(dica)}" aria-label="${esc(dica)}"${cor ? ` style="--c: var(--c-${cor}); --cs: var(--s-${cor})"` : ""}>
+    <span class="hbar-lbl">${esc(label)}</span>
+    <span class="hbar-track"><span class="hbar-fill" style="width:${w.toFixed(1)}%"></span></span>
+    <span class="hbar-n">${n}<small>${pctTxt(n, total)}</small></span></button></li>`;
+}
+
+function renderPainel() {
+  const f = { q: "", periodo: $("p-periodo").value, tema: "", grupo: "", rel: HAS_IA ? 2 : 0, escopo: "" };
+  const list = ITEMS.filter((it) => passes(it, f));
+  const total = list.length;
+  const alta = list.filter((it) => !it.manual && rel(it) >= 4).length;
+  const br = list.filter(BR).length;
+  $("p-kpis").innerHTML = [[total, "kpi_itens"], [alta, "kpi_alta"], [br, "kpi_brasil"], [total - br, "kpi_inter"]]
+    .map(([n, k]) => `<div class="kpi"><b>${n}</b><span>${esc(T(k))}</span></div>`).join("");
+
+  const tipos = TABS.filter((t) => t.cat || t.key === "internacional")
+    .map((t) => ({ t, n: list.filter((it) => tabOf(it) === t).length }))
+    .filter((x) => x.n).sort((a, b) => b.n - a.n);
+  const maxT = Math.max(0, ...tipos.map((x) => x.n));
+  $("p-tipos").innerHTML = tipos.length ? tipos.map(({ t, n }) =>
+    barra({ label: t[LANG][1], n, max: maxT, total, cor: t.cor, attrs: `data-ir-tab="${t.key}"` })).join("")
+    : `<li class="empty">${esc(T("painel_vazio"))}</li>`;
+
+  const cont = {};
+  for (const it of list) for (const tm of new Set(it.ia?.temas || [])) if (tm !== "outro" && TEMAS[LANG][tm]) cont[tm] = (cont[tm] || 0) + 1;
+  const temas = Object.entries(cont).sort((a, b) => b[1] - a[1] || TEMAS[LANG][a[0]].localeCompare(TEMAS[LANG][b[0]])).slice(0, 10);
+  const maxM = Math.max(0, ...temas.map((x) => x[1]));
+  $("p-temas").innerHTML = temas.length ? temas.map(([tm, n]) =>
+    barra({ label: TEMAS[LANG][tm], n, max: maxM, total, cor: "", attrs: `data-ir-tema="${tm}"` })).join("")
+    : `<li class="empty">${esc(T("painel_vazio"))}</li>`;
+}
+
+// Leva do painel para o Monitor com o mesmo período e a aba (tipo) ou o tema escolhido.
+function irDoPainel(b) {
+  limpar(PADRAO_MONITOR);
+  $("f-periodo").value = $("p-periodo").value;
+  if (b.dataset.irTema) { $("f-tema").value = b.dataset.irTema; document.querySelector(".more-filters").open = true; TAB = "todos"; }
+  if (b.dataset.irTab) TAB = b.dataset.irTab;
+  shown = PAGE;
+  location.hash = `monitor/${TAB}`;
+  window.scrollTo(0, 0);
+}
+
 // ───────────────────────── biblioteca ─────────────────────────
 
 const BIB_EN = {
@@ -470,7 +537,7 @@ async function enviarFeedback(e) {
 
 // ───────────────────────── navegação e idioma ─────────────────────────
 
-const VIEWS = ["monitor", "biblioteca", "sobre", "contato"];
+const VIEWS = ["monitor", "painel", "biblioteca", "sobre", "contato"];
 
 function route() {
   const [view, sub] = location.hash.slice(1).split("/");
@@ -483,8 +550,9 @@ function route() {
     if (sub && TABS.some((t) => t.key === sub) && sub !== TAB) { TAB = sub; shown = PAGE; }
     render();
   }
+  if (v === "painel") renderPainel();
   if (v === "biblioteca") renderBib();
-  $("mt-note").hidden = !T("aviso_mt") || v === "biblioteca" || v === "contato";  // a biblioteca não é traduzida
+  $("mt-note").hidden = !T("aviso_mt") || v === "biblioteca" || v === "contato" || v === "painel";  // a biblioteca não é traduzida
 }
 
 function applyLang(lang, { save } = {}) {
@@ -577,6 +645,8 @@ async function init() {
     }
     if (e.target.id === "widen") { $("f-periodo").value = ""; shown = PAGE; render(); }
   });
+  $("p-periodo").addEventListener("input", renderPainel);
+  $("view-painel").addEventListener("click", (e) => { const b = e.target.closest(".hbar"); if (b) irDoPainel(b); });
   $("lib-filters").addEventListener("input", () => { bibShown = PAGE; renderBib(); });
   $("lib-more").addEventListener("click", () => { bibShown += PAGE; renderBib(); });
   $("lib-cats").addEventListener("click", (e) => {
