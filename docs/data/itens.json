@@ -221,6 +221,52 @@
   "oficial": true
  },
  {
+  "id": "4d5ec07ce45dd529",
+  "titulo": "ANPD atualiza Regimento Interno com a nova organização e o funcionamento da Agência",
+  "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-atualiza-regimento-interno-com-a-nova-organizacao-e-funcionamento-da-agencia",
+  "veiculo": "Governo Federal",
+  "fonte": "ANPD (notícias)",
+  "grupo": "oficial",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-18T10:25:00+00:00",
+  "dominio": "gov.br",
+  "coletado_em": "2026-12-20T15:42:27.035067+00:00",
+  "ia": {
+   "relevancia": 3,
+   "categoria": "regulamentacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "governanca_autoridade"
+   ],
+   "resumo": "A ANPD publicou seu novo Regimento Interno, aprovado pela Resolução CD/ANPD nº 36/2026, que organiza competências sobre proteção de dados, direitos de crianças e adolescentes no ambiente digital e deveres de provedores de aplicações.",
+   "por_que_importa": "Dá sequência à Lei nº 15.352/2026, que transformou a ANPD em agência reguladora, e distribui a ela a fiscalização prevista no art. 34 do ECA Digital. O Decreto nº 12.881/2026 reorganizou a autarquia.",
+   "entidades": [
+    "ANPD",
+    "Resolução CD/ANPD nº 36/2026",
+    "Decreto nº 12.881/2026",
+    "Lei nº 15.352/2026",
+    "Iagê Miola",
+    "Núbia Rocha"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeXN3cXJCaEhPZGU5U2lVT1pYWUNrLW5NS2FjaHU4QjZhakdack1xWnJSdXozMVFRS3gxZXd3ZWo0VzFHV2hMX2VnWVNwcUo0STZaRVZUb0FROElVMUhjZ0VndmstblNIRXFIalZ2UVM1UEtQQzBrd3lHaWdRaGdiWVNXXzRfMzJ2clVCRjhlLWQ2Wk9uVnRFSlc4MWF2NjROMmdPamFleU9kNU5oTHp2TzNxb2VGV0JHd2dsdlBSOU1HbW1WbzBGVw?oc=5",
+  "leitura": {
+   "status": "ok",
+   "em": "2026-12-20T15:45:06.315095+00:00"
+  },
+  "en": {
+   "titulo": "ANPD updates its Internal Regulations to reflect the new organization and operation of the Agency",
+   "resumo": "The ANPD has published its new Internal Regulations, approved by CD/ANPD Resolution No. 36/2026, which sets out the powers concerning data protection, the rights of children and adolescents in the digital environment, and the duties of application providers.",
+   "por_que_importa": "It follows Law No. 15.352/2026, which transformed the ANPD into a regulatory agency, and assigns to it the oversight provided for in art. 34 of the ECA Digital. Decree No. 12.881/2026 reorganized the autarchy."
+  },
+  "trad_hash": "062fc32b4c5e",
+  "oficial": true
+ },
+ {
   "id": "afcd0eddb414f516",
   "titulo": "Ofcom's Investigations Into AI Platforms: The Online Safety Act's Framework",
   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRlFRSWhlcHduSEN1d3BMVGREQ0xEaXlKbGhId2U2ajdzRHZwRk9URmJUbHJIUU1qZlNOUERiNVhsMWZnV1haNHBJNUlRTE9PLUVfem8zeDN1SFI4U3Bwcy14dE5TNkRlb0lmakJlU3NhVTVCUk1ndEQ2SUhqbzk3enU5c0twQklxZ1BCVDk1ZnlwNEtHaTBCeHdoQWp3cllnYS1pcUctLWRhUk9palVSLXJqYkMwNW5hVjhaM2Zfek5yQk1saHFGWTkwZlJmNlNOdTA0?oc=5",
@@ -707,6 +753,40 @@
    "modelo": "claude-haiku-5-5"
   },
   "oficial": false
+ },
+ {
+  "id": "d4499f98f7add815",
+  "titulo": "ECA Digital",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwUFZIU1lFcXE4a1hhcFRQX29CNGcwcTN3Q2JqV1NkRXR5UUNJOTI0TG43X2lUNEFqNTcyZkZobm5JQVI3cGQyM3BnSUh3aTZiR3RfZlZrLTUxMHY1WC1PUzVkdGhLb3JLQ19IUHln?oc=5",
+  "veiculo": "www.gov.br",
+  "fonte": "Google News · ECA Digital",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-16T08:00:00+00:00",
+  "dominio": "gov.br",
+  "coletado_em": "2026-12-20T15:42:27.035067+00:00",
+  "ia": {
+   "relevancia": 1,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "outro"
+   ],
+   "resumo": "Página do portal gov.br sobre o ECA Digital, sem fato novo identificado no título.",
+   "por_que_importa": "",
+   "entidades": [
+    "gov.br"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
+  },
+  "en": {
+   "titulo": "ECA Digital"
+  },
+  "trad_hash": "dcacde7dd20a",
+  "oficial": true
  },
  {
   "id": "c909e1de109849cb",
