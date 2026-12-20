@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-20T17:22:01.341556+00:00",
- "novos": 3,
+ "atualizado_em": "2026-12-20T19:22:16.379207+00:00",
+ "novos": 2,
  "no_boletim": 0,
- "total": 123,
- "ia": "ok (3 classificados)",
+ "total": 122,
+ "ia": "ok (2 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
@@ -15,14 +15,14 @@
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 47,
+   "coletados": 46,
    "mantidos": 0,
    "fora_da_lista": 0
   },
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 100,
+   "coletados": 96,
    "mantidos": 0,
    "fora_da_lista": 5
   },
@@ -43,7 +43,7 @@
   {
    "fonte": "Normas relacionadas · LGPD e dados de crianças",
    "status": "ok",
-   "coletados": 98,
+   "coletados": 100,
    "mantidos": 1,
    "fora_da_lista": 0
   },
@@ -71,7 +71,7 @@
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 52,
+   "coletados": 53,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -100,7 +100,7 @@
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 8,
+   "mantidos": 9,
    "fora_da_lista": 3
   },
   {
@@ -255,7 +255,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 8
+   "fora_da_lista": 7
   },
   {
    "fonte": "EUA · KOSA / COPPA",
@@ -269,7 +269,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 9
+   "fora_da_lista": 8
   },
   {
    "fonte": "Global · age verification laws",
