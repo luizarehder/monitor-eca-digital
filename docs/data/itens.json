@@ -47,43 +47,6 @@
   "oficial": false
  },
  {
-  "id": "c1b0a8db2cba3572",
-  "titulo": "Eca Digital: quando famílias precisam de alvará judicial para postar fotos dos filhos? E as escolas? Tire suas dúvidas",
-  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTnFTYVJJQ243LWw2ZTBKRkRFc0JRbDZkOTlzazdIT1FEcHdLUENhYzNYQm1PMUMzYVkwSWFRbnBicGFDUC1wZjdUUTZqMWJCbFI4dUp2VUxfdGdsRGpsNVctZC1DNE5YdUpFeU1PU3ZkYlU3bmNCMkg3T0dGc1o0aEVmMEVfcl9VbTROU2FrSWwzYW9oTU1xR2owV0dEVFNFSllkTHlSOEM4WnJycFljeWpGTGxDQUpmWThWMEw5OEhuRWtCNUUzYTZmYTgzMzd3Q0lUd1lkRkxoWW1FMlNOaDdUZU4xc2NiYVQyTThVVEZuUEhPTFZvWjEtZmpRdVRyUnfSAZACQVVfeXFMTkItUUpwNHJoZ2JDVi01LXZlbXNCekNZazhGTHRRZWd1TzE1Y0dNZTFlR2lodHRmTGRxZXlEQl9BMDVqQmZxTWhvbmhxeVdSbURRdmFKLVBqX2QyZlRZQ3hqMFJtbnU2V1J4SC01Nzk0VG1qMzRLb0VmNl9zV0NkVFd6UVRidDJvY0lPSVNpNWRoU3ZTb3IxblFIcnB1dFRqZGlsZVhMeklMR3F5eDlIZmQ4LUxuODRadHhSSWxuUURCc2pOZGhWeUc2eGJSR1dYbVdJUzJVWnF4RGpmcTNsS1NJSzBvT2JjNEgtOHBNMHN5VWwtSHltOFUyOVhqQjVxN3BXWU9ZQ0xIVG5MSFNGS0w?oc=5",
-  "veiculo": "O GLOBO",
-  "fonte": "Google News · ECA Digital",
-  "grupo": "nacional",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-19T06:30:00+00:00",
-  "dominio": "oglobo.globo.com",
-  "coletado_em": "2026-12-19T12:55:38.505650+00:00",
-  "ia": {
-   "relevancia": 2,
-   "categoria": "debate_publico",
-   "jurisdicao": "brasil",
-   "temas": [
-    "dados_pessoais_criancas",
-    "supervisao_parental",
-    "educacao_escolas"
-   ],
-   "resumo": "O Globo publica perguntas e respostas sobre quando famílias precisam de alvará judicial para postar fotos dos filhos e sobre o caso das escolas.",
-   "por_que_importa": "",
-   "entidades": [
-    "O Globo"
-   ],
-   "norma": "eca_digital",
-   "modelo": "claude-haiku-5-5",
-   "contexto_v": 2
-  },
-  "en": {
-   "titulo": "ECA Digital: when do families need a court permit to post photos of their children? And what about schools? Get your questions answered.",
-   "resumo": "O Globo publishes questions and answers about when families need a court permit to post photos of their children, and about the case of schools."
-  },
-  "trad_hash": "8bd66b7a141a",
-  "oficial": false
- },
- {
   "id": "95deadb1dc17aab7",
   "titulo": "Norway targets 16-year age limit for social media in 2027",
   "url": "https://www.straitstimes.com/world/europe/norway-targets-16-year-age-limit-for-social-media-in-2027",
