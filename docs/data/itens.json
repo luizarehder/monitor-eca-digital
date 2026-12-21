@@ -1,5 +1,162 @@
 [
  {
+  "id": "43eaf899bcbde5da",
+  "titulo": "Massachusetts ties access to popular social media features to age assurance",
+  "url": "https://www.biometricupdate.com/202612/massachusetts-ties-access-to-popular-social-media-features-to-age-assurance",
+  "veiculo": "Biometric Update",
+  "fonte": "Global · age verification laws",
+  "grupo": "internacional",
+  "idioma": "en",
+  "trecho": "",
+  "publicado_em": "2026-12-21T14:50:00+00:00",
+  "dominio": "biometricupdate.com",
+  "coletado_em": "2026-12-21T14:54:55.295840+00:00",
+  "ia": {
+   "relevancia": 3,
+   "categoria": "legislacao",
+   "jurisdicao": "estados_unidos",
+   "temas": [
+    "verificacao_idade",
+    "idade_minima_redes_sociais",
+    "supervisao_parental"
+   ],
+   "resumo": "A governadora Maura Healey sancionou em 17/12 lei de Massachusetts que condiciona a desativação de recursos de segurança obrigatórios em redes sociais à aferição de idade, com vigência das regras de redes sociais em 01/01/2028.",
+   "por_que_importa": "Lei estrangeira sobre aferição de idade e restrição a conta de menores de 14 anos em redes sociais; no Brasil, o art. 9 do ECA Digital trata da verificação de idade e o art. 24 das contas de menores de 16 anos vinculadas a responsável.",
+   "entidades": [
+    "Massachusetts",
+    "Maura Healey",
+    "Andrea Joy Campbell",
+    "Brendan Crighton",
+    "NetChoice",
+    "Microsoft"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTC1WMmE2TlBkS1pXUXcwUUlQdHNacXJLQnJEZWNhcHN3bDZEaWtNSFFRenZfMWY3Uzh2RVJiRFNqVzFaWnZMV3czek1vQ1Jsb2dwREd0QldON3E0bE1RVUhFTURTT0dDLTNKUWlBQ3kzR0Z3V1o1VTBrQXpiR2V5LVdTNC13ZkhQbU1YQmFvaFFEUWZObmhfQ3ktaTJDWGFjOWs1dzhYRXNzTlBUWFlvTU9paDA?oc=5",
+  "leitura": {
+   "status": "ok",
+   "em": "2026-12-21T14:57:55.475475+00:00"
+  },
+  "en": {
+   "titulo": "Massachusetts ties access to popular social media features to age assurance",
+   "resumo": "Governor Maura Healey signed on 12/17 a Massachusetts law that conditions the deactivation of mandatory safety features on social media to age assurance, with the social media rules taking effect on January 1, 2028.",
+   "por_que_importa": "Foreign law on age assurance and restriction of accounts for minors under 14 on social media; in Brazil, article 9 of the ECA Digital addresses age verification, and article 24 addresses accounts of minors under 16 linked to a guardian."
+  },
+  "pt": {
+   "titulo": "Massachusetts vincula o acesso a recursos populares de redes sociais à verificação de idade"
+  },
+  "trad_hash": "d341c593cdb4",
+  "oficial": false
+ },
+ {
+  "id": "5c4bb9018eef0216",
+  "titulo": "O que o ECA Digital ainda não entregou na moderação de conteúdo",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRFJYdnNTdjR5Q1Q0UV9vQ1hoRnZmRFdreUcwN0FBZG1RbjhIaXR6NWRnd3dwazgtUWVnNnZNWkVOcnFsbjBfVEFlakdSa2NNbFc0eEVHYXRXenR4WTU2WTI2b2RDaXJOdFM2VzM0c20wNWFTZEh6amlMdlNnNldXR19UVXh0WU96cmc4QW1sV3lFQ0N4a0F5SGljRi1WZ0w1ZVVTNVV2bFRBUF9NV0JiNtIBtgFBVV95cUxOZ1QxdVVPcHd5QVNvdWtVVEE1NVplOEg0QTdWWFVqckdwUTBveVJucXpJalRrRU1lUFliazVyMTN1QzNfZmhYLTUzdHQ0WC1rdW5sUXhtTEJCZkNwbjBhME9yeGstUVRZTmRjQ1ZWLWpqcGZjNjlmVl8wRlhFbEdoMDNEZmwwaGZVbVUzNklBMTBIN2M4T01CT2pxUExzOEJobHlOLXEtUjhGdy1vZmQzZWZpRjNadw?oc=5",
+  "veiculo": "Estadão",
+  "fonte": "Google News · ECA Digital",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-21T08:30:00+00:00",
+  "dominio": "estadao.com.br",
+  "coletado_em": "2026-12-21T14:54:55.295840+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "conteudo_nocivo_moderacao"
+   ],
+   "resumo": "Reportagem do Estadão questiona o que o ECA Digital ainda não entregou na moderação de conteúdo.",
+   "por_que_importa": "",
+   "entidades": [
+    "Estadão",
+    "ECA Digital"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
+  },
+  "en": {
+   "titulo": "What the ECA Digital has not yet delivered on content moderation",
+   "resumo": "Estadão report questions what the ECA Digital has not yet delivered on content moderation."
+  },
+  "trad_hash": "5245e384687f",
+  "oficial": false
+ },
+ {
+  "id": "ad80ddbd42523cd7",
+  "titulo": "ANPD publica edital do 1º concurso público de sua história, com 50 vagas para especialistas",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcGlKSDFGdzNHaG9CWnRFUXBIUVBIcTJqc0dwVEVBNXFwcmFsb3hibG9XZ2hPYTFTR2tlYlRmQjVYV2Nja2QyT09lZ2pVRkE0MVU3VGN3eFVfWVNMaGI2WlVmQjdieklRTEE0TWVWUnZRZVVFdEhzNk52VldxRWdJbEsyNFdOOW5aTENjOGJ0MFFYTEhWYWpZcXRZa2tPY1RHazV2Qk9QRG1GOGpjcVpqX1diSzlZMkt4RTBVS2luTkJ0by1yOG1tekphcnlQVnNINEVnSA?oc=5",
+  "veiculo": "Governo Federal",
+  "fonte": "ANPD (notícias)",
+  "grupo": "oficial",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-21T05:22:00+00:00",
+  "dominio": "gov.br",
+  "coletado_em": "2026-12-21T14:54:55.295840+00:00",
+  "ia": {
+   "relevancia": 1,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "governanca_autoridade"
+   ],
+   "resumo": "A ANPD publicou edital do seu primeiro concurso público, com 50 vagas para especialistas.",
+   "por_que_importa": "",
+   "entidades": [
+    "ANPD"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
+  },
+  "en": {
+   "titulo": "ANPD publishes notice of the 1st public competition in its history, with 50 positions for specialists"
+  },
+  "trad_hash": "91aa9908b4f0",
+  "oficial": true
+ },
+ {
+  "id": "5aa7836f418d62df",
+  "titulo": "Condenação de influencer por exploração de adolescentes reforça urgência da verificação de idade e acelera adaptação das plataformas digitais",
+  "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNbmk2QzduTk4wd3FkQ0xIWTAwal9QX0NaZzRsMl9wOHR6WmJHWEp1SEpQRzhTb0xMWFFsTGlOcDVpeXFFVGJSNndJZW1fd3R2bHZJd0hQUGt2c01ia3J4VS1SbnY2OFp6Nk1yelpVVEpuQXBHUEFFWEJNLXBoQ1J3ejMtdlU2bFI2dlF5X0pLcndHazZNbEhNc3M4MnBHaFRLY0xqSVQ1R1dNaFlmTlkwUVdlYXVkZ2toTTdlVHFlbHVGaDhSb2kxdHBSdUFaV0pEUmhJY0loeEMyeXFVek5Pb29NbEdQeGtYRkl5YTFJZ0FMV19yNGIwcHNnaWdVb3pmRE5WRG84LXNVcXY2MGh2LUhzeFJ3R2xYUUx4amNRcw?oc=5",
+  "veiculo": "Ministério Público do Estado de Mato Grosso",
+  "fonte": "MPF / Ministério Público",
+  "grupo": "oficial",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-21T00:22:54+00:00",
+  "dominio": "mpmt.mp.br",
+  "coletado_em": "2026-12-21T14:54:55.295840+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "exploracao_abuso_sexual",
+    "verificacao_idade"
+   ],
+   "resumo": "O Ministério Público do Estado de Mato Grosso divulgou a condenação de um influencer por exploração de adolescentes.",
+   "por_que_importa": "",
+   "entidades": [
+    "Ministério Público do Estado de Mato Grosso"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 2
+  },
+  "en": {
+   "titulo": "Conviction of influencer for exploitation of adolescents reinforces the urgency of age verification and accelerates the adaptation of digital platforms",
+   "resumo": "The Public Prosecutor's Office of the State of Mato Grosso announced the conviction of an influencer for exploitation of adolescents."
+  },
+  "trad_hash": "fced565c0fbc",
+  "oficial": true
+ },
+ {
   "id": "c22d5e2d18d53d70",
   "titulo": "Google vai compartilhar faixa etária de brasileiros a partir de 2027",
   "url": "https://www.estadao.com.br/tecmundo/ciberseguranca/google-vai-compartilhar-faixa-etaria-de-brasileiros-a-partir-de-2027/",
