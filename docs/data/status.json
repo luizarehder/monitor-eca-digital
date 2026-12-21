@@ -1,28 +1,28 @@
 {
- "atualizado_em": "2026-12-21T14:54:55.295840+00:00",
- "novos": 14,
+ "atualizado_em": "2026-12-21T19:50:15.348334+00:00",
+ "novos": 9,
  "no_boletim": 0,
  "total": 126,
- "ia": "ok (14 classificados)",
+ "ia": "ok (9 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
    "mantidos": 11,
-   "fora_da_lista": 15
+   "fora_da_lista": 14
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 46,
+   "coletados": 45,
    "mantidos": 0,
    "fora_da_lista": 0
   },
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 99,
+   "coletados": 100,
    "mantidos": 0,
    "fora_da_lista": 5
   },
@@ -31,7 +31,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 3
+   "fora_da_lista": 1
   },
   {
    "fonte": "Google News · Publicidade infantil e jogos",
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 53,
+   "coletados": 55,
    "mantidos": 0,
    "fora_da_lista": 1
   },
@@ -66,12 +66,12 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 0
+   "fora_da_lista": 1
   },
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 53,
+   "coletados": 52,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -101,7 +101,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 8,
-   "fora_da_lista": 2
+   "fora_da_lista": 1
   },
   {
    "fonte": "ANPD · Documentos técnicos",
@@ -121,7 +121,7 @@
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 4,
+   "mantidos": 3,
    "fora_da_lista": 0
   },
   {
@@ -134,7 +134,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 76,
+   "coletados": 77,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -176,7 +176,7 @@
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 74,
+   "coletados": 72,
    "mantidos": 1,
    "fora_da_lista": 0
   },
@@ -225,7 +225,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 90,
+   "coletados": 91,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -233,7 +233,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 97,
+   "mantidos": 70,
    "fora_da_lista": 0
   },
   {
@@ -248,7 +248,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 3,
-   "fora_da_lista": 13
+   "fora_da_lista": 15
   },
   {
    "fonte": "UE · DSA e menores",
@@ -262,7 +262,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 4,
-   "fora_da_lista": 4
+   "fora_da_lista": 3
   },
   {
    "fonte": "Austrália · idade mínima redes",
@@ -276,7 +276,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 1
+   "fora_da_lista": 2
   },
   {
    "fonte": "Global · organizações internacionais",
@@ -288,13 +288,13 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 64,
+   "coletados": 65,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (4 traduzidos. 1.044 caracteres)",
+ "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "ok (1 lidas, 0 com assinatura, 0 sem texto; 1 resumos refeitos)",
+ "leitura": "nada a ler",
  "curadoria_em": "2026-12-18T17:47:44.738234+00:00"
 }
