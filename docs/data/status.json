@@ -1,28 +1,28 @@
 {
- "atualizado_em": "2026-12-21T21:06:52.077853+00:00",
- "novos": 1,
+ "atualizado_em": "2026-12-21T22:40:01.741932+00:00",
+ "novos": 0,
  "no_boletim": 0,
  "total": 126,
- "ia": "ok (1 classificados)",
+ "ia": "ok (0 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
    "mantidos": 10,
-   "fora_da_lista": 14
+   "fora_da_lista": 15
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 45,
+   "coletados": 46,
    "mantidos": 0,
    "fora_da_lista": 0
   },
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 99,
+   "coletados": 98,
    "mantidos": 0,
    "fora_da_lista": 5
   },
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 56,
+   "coletados": 58,
    "mantidos": 0,
    "fora_da_lista": 1
   },
@@ -105,16 +105,14 @@
   },
   {
    "fonte": "ANPD · Documentos técnicos",
-   "status": "ok",
-   "coletados": 49,
-   "mantidos": 49,
-   "fora_da_lista": 0
+   "status": "erro",
+   "detalhe": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos (Caused by NewConnectionError(\"HTTPSConnection(host='"
   },
   {
    "fonte": "Agência Câmara",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
+   "mantidos": 2,
    "fora_da_lista": 0
   },
   {
@@ -126,10 +124,8 @@
   },
   {
    "fonte": "Câmara · Proposições (API)",
-   "status": "ok",
-   "coletados": 0,
-   "mantidos": 0,
-   "fora_da_lista": 0
+   "status": "erro",
+   "detalhe": "HTTPSConnectionPool(host='dadosabertos.camara.leg.br', port=443): Max retries exceeded with url: /api/v2/proposicoes?keywords=crian%C3%A7as+internet&dataApresentacaoInicio=2026-12-11&ordem=DESC&ordena"
   },
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
@@ -147,10 +143,8 @@
   },
   {
    "fonte": "STJ · Informativo de Jurisprudência",
-   "status": "ok",
-   "coletados": 947,
-   "mantidos": 0,
-   "fora_da_lista": 0
+   "status": "erro",
+   "detalhe": "403 Client Error: Forbidden for url: https://processo.stj.jus.br/jurisprudencia/externo/InformativoFeed"
   },
   {
    "fonte": "STJ · Notícias (Google News)",
@@ -233,7 +227,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 59,
+   "mantidos": 53,
    "fora_da_lista": 0
   },
   {
@@ -255,7 +249,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 3
+   "fora_da_lista": 2
   },
   {
    "fonte": "EUA · KOSA / COPPA",
