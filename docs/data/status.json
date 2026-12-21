@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-21T19:50:15.348334+00:00",
- "novos": 9,
+ "atualizado_em": "2026-12-21T21:06:52.077853+00:00",
+ "novos": 1,
  "no_boletim": 0,
  "total": 126,
- "ia": "ok (9 classificados)",
+ "ia": "ok (1 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 11,
+   "mantidos": 10,
    "fora_da_lista": 14
   },
   {
@@ -22,7 +22,7 @@
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 100,
+   "coletados": 99,
    "mantidos": 0,
    "fora_da_lista": 5
   },
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 55,
+   "coletados": 56,
    "mantidos": 0,
    "fora_da_lista": 1
   },
@@ -59,7 +59,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 3,
-   "fora_da_lista": 5
+   "fora_da_lista": 6
   },
   {
    "fonte": "Normas relacionadas · Classificação indicativa",
@@ -100,8 +100,8 @@
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 8,
-   "fora_da_lista": 1
+   "mantidos": 7,
+   "fora_da_lista": 2
   },
   {
    "fonte": "ANPD · Documentos técnicos",
@@ -233,7 +233,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 70,
+   "mantidos": 59,
    "fora_da_lista": 0
   },
   {
@@ -255,14 +255,14 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 5
+   "fora_da_lista": 3
   },
   {
    "fonte": "EUA · KOSA / COPPA",
    "status": "ok",
    "coletados": 100,
    "mantidos": 4,
-   "fora_da_lista": 3
+   "fora_da_lista": 2
   },
   {
    "fonte": "Austrália · idade mínima redes",
