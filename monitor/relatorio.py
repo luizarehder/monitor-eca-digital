@@ -169,18 +169,19 @@ def carregar(meta: Path) -> list[dict]:
 
 def salvar(meta: Path, registros: list[dict]) -> None:
     """Grava só datas e contagens: nada do conteúdo do relatório vai para o repositório público."""
-    publicos = [{k: r[k] for k in ("data", "inicio", "fim", "itens", "numero") if k in r} for r in registros]
+    publicos = [{k: r[k] for k in ("data", "inicio", "fim", "itens", "numero", "pendente") if k in r} for r in registros]
     publicos.sort(key=lambda r: r["data"], reverse=True)
     meta.parent.mkdir(parents=True, exist_ok=True)
     meta.write_text(json.dumps(publicos, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def gerar(items: list[dict], client, agora: datetime, meta: Path) -> dict | None:
-    """Monta o relatório da semana (em memória) e registra suas datas. Retorna o relatório completo."""
+    """Monta o relatório da semana, só em memória. As datas são gravadas depois do envio (registrar_envio)."""
     from .classify import write_overview
 
     data_label = agora.astimezone(TZ).date().isoformat()
-    registros = [r for r in carregar(meta) if r["data"] != data_label]  # refazer no mesmo dia substitui
+    todos = carregar(meta)
+    registros = [r for r in todos if r["data"] != data_label]  # refazer no mesmo dia substitui
     anteriores = sorted(registros, key=lambda r: r["fim"], reverse=True)
     inicio = datetime.fromisoformat(anteriores[0]["fim"]) if anteriores else agora - timedelta(days=7)
     sel = selecionar(items, inicio, agora)
@@ -202,10 +203,22 @@ def gerar(items: list[dict], client, agora: datetime, meta: Path) -> dict | None
     if os.environ.get("RELATORIO_TESTE") == "true":
         rel["teste"] = True  # envio de teste (execução manual): não conta como edição nem muda o período da próxima
     else:
-        salvar(meta, registros + [rel])
+        # nova tentativa no mesmo dia: só para as línguas que ficaram sem o e-mail
+        pendente = next((r["pendente"] for r in todos if r["data"] == data_label and r.get("pendente")), None)
+        if pendente:
+            rel["linguas"] = pendente
     log.info("Relatório %s: %d destaques, %d internacionais.", data_label, len(sel["destaques"]),
              len(sel["internacional"]))
     return rel
+
+
+def registrar_envio(rel: dict, meta: Path, exigir_envio: bool = True) -> None:
+    """Grava a edição depois do envio. Se nenhum e-mail saiu, não grava nada, e a próxima varredura do dia tenta
+    de novo. Se só uma língua saiu, a outra fica em "pendente", para a nova tentativa não repetir a que já foi."""
+    if rel.get("teste") or (exigir_envio and not rel.get("enviadas")):
+        return
+    registro = {**rel, "pendente": rel["faltam"]} if rel.get("faltam") else rel
+    salvar(meta, [r for r in carregar(meta) if r["data"] != rel["data"]] + [registro])
 
 
 def traduzir_panorama(rel: dict) -> None:
@@ -676,17 +689,29 @@ def montar_email(rel: dict, items: list[dict], arquivos: list[Path], lang: str, 
 
 
 def enviar_email(rel: dict, items: list[dict], arquivos: list[Path]) -> int:
-    """Envia um e-mail por língua, cada um com o corpo e o PDF daquela língua. Retorna nº de destinatários."""
+    """Envia um e-mail por língua, cada um com o corpo e o PDF daquela língua. Retorna nº de destinatários.
+
+    Anota em rel["enviadas"] e rel["faltam"] as línguas que saíram e as que não saíram (ver registrar_envio)."""
     import smtplib
 
-    total = 0
+    alvo = {k: v for k, v in destinatarios().items() if v and k in rel.get("linguas", ("pt", "en"))}
+    rel["enviadas"], rel["faltam"] = [], list(alvo)
+    total, erro = 0, None
     with smtplib.SMTP(os.environ["SMTP_HOST"], int(os.environ.get("SMTP_PORT") or "587"), timeout=60) as smtp:
         smtp.starttls()
         if os.environ.get("SMTP_USER"):
             smtp.login(os.environ["SMTP_USER"], os.environ.get("SMTP_PASSWORD", ""))
-        for lang, para in destinatarios().items():
-            if para:
+        for lang, para in alvo.items():
+            try:
                 smtp.send_message(montar_email(rel, items, arquivos, lang, para))
-                log.info("Boletim (%s) enviado para %d destinatário(s).", lang, len(para))
-                total += len(para)
+            except Exception as exc:  # noqa: BLE001 — uma língua com problema não impede a outra
+                log.error("Boletim (%s) não enviado: %s", lang, type(exc).__name__)  # sem endereços no log público
+                erro = exc
+                continue
+            log.info("Boletim (%s) enviado para %d destinatário(s).", lang, len(para))
+            rel["enviadas"].append(lang)
+            rel["faltam"].remove(lang)
+            total += len(para)
+    if erro:
+        raise RuntimeError(f"boletim não enviado em: {', '.join(rel['faltam'])} ({type(erro).__name__})")
     return total
