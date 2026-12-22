@@ -1,5 +1,88 @@
 [
  {
+  "id": "ba10327104dd3a24",
+  "titulo": "Eca Digital: exposição de crianças em redes sociais passam a ter novas regras",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaHZFQ0dVSFFfUURfTDNSc1pKV2djNjFhMjdrUmg3cXdBeUZQZmIydnhDUjJtNllNdzNOdE9kOHVqR0NGYzQ5bFFsb1RGSHR2UnJ0M0l3TVp4cjE2Um9MbHU0NE8xTTd5dXI3QldnMGNfd09BVUNOS1U4ZHZEMGNUajZEa2s0MEx1b3R4Q3RtbkMtQU5sdG5HMldJRERtUGxZT0N2eVFZZThyR1A0bEtvWXUtZmRTMEsxaXRwSGdCcFFXaTE3VzZDT2NXc24xM05v?oc=5",
+  "veiculo": "R7",
+  "fonte": "Google News · ECA Digital",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-22T13:52:16+00:00",
+  "dominio": "noticias.r7.com",
+  "coletado_em": "2026-12-22T17:35:14.746606+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "outro"
+   ],
+   "resumo": "Reportagem do R7 informa que a exposição de crianças em redes sociais passa a ter novas regras no ECA Digital.",
+   "por_que_importa": "",
+   "entidades": [
+    "R7",
+    "ECA Digital"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "en": {
+   "titulo": "ECA Digital: new rules take effect for the exposure of children on social media",
+   "resumo": "A R7 report states that new rules on the exposure of children on social media take effect under the ECA Digital."
+  },
+  "trad_hash": "5f3238f79c1c",
+  "oficial": false
+ },
+ {
+  "id": "f0daf5d4310eaae7",
+  "titulo": "IA e ambiente digital seguro estão entre as prioridades da Agenda Regulatória da ANPD para 2027-2028",
+  "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/ia-e-ambiente-digital-seguro-estao-entre-as-prioridades-da-agenda-regulatoria-da-anpd-para-2027-2028",
+  "veiculo": "Governo Federal",
+  "fonte": "ANPD (notícias)",
+  "grupo": "oficial",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-22T13:04:00+00:00",
+  "dominio": "gov.br",
+  "coletado_em": "2026-12-22T17:35:14.746606+00:00",
+  "ia": {
+   "relevancia": 4,
+   "categoria": "regulamentacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "supervisao_parental",
+    "design_viciante",
+    "inteligencia_artificial"
+   ],
+   "resumo": "Em 22/12/2026, a ANPD publicou a Agenda Regulatória 2027-2028, com 21 ações. Entre elas estão supervisão parental, padrões de design seguro e a interação de crianças e adolescentes com IA generativa.",
+   "por_que_importa": "Prevê regulamentar a supervisão parental (art. 17 do ECA Digital) e os deveres de prevenção (art. 5), e dá sequência ao guia da ANPD de 27/11/2026 sobre quem está sujeito ao ECA Digital.",
+   "entidades": [
+    "ANPD",
+    "Lorena Giuberti Coutinho",
+    "Lucas Borges",
+    "Decreto nº 12.975/2026",
+    "Decreto nº 12.976/2026"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc292UUNVaWRjVVZBMnpTelpCQWhxVGZzYzBmX0xfVUJlZmNNUU04OGo1aGV1TW1BcWVBa3NVUllwU2dsSW1yLTlERHNjVDYyTTZJUnFDM1RQTUFrNExhRkZxQWRsVVdpam5XQlp4R1NaMVRBZ2dWOHpvVzF2aDRES3NOVlZRdFNCUVNWdzU3ZHBaZ2U1OThUd0lEQ0tpRTltZUYydTI5b0VYVTBtRmx3aXk4YUNRU2tXakhDZmI3eUFmZElJTGt2WnBJdUxnVnU2TVJsbTZmMi1CTEtOSTNURzVn?oc=5",
+  "leitura": {
+   "status": "ok",
+   "em": "2026-12-22T17:38:41.536216+00:00"
+  },
+  "en": {
+   "titulo": "AI and a safe digital environment are among the priorities of the ANPD's 2027-2028 Regulatory Agenda",
+   "resumo": "On December 22, 2026, the ANPD published the 2027-2028 Regulatory Agenda, with 21 actions. Among them are parental supervision, safe design standards, and the interaction of children and adolescents with generative AI.",
+   "por_que_importa": "It plans to regulate parental supervision (Article 17 of the ECA Digital) and prevention duties (Article 5), and follows up on the ANPD's November 27, 2026 guidance on who is subject to the ECA Digital."
+  },
+  "trad_hash": "947fbfb50aaf",
+  "oficial": true
+ },
+ {
   "id": "972db4577f7927a3",
   "titulo": "Câmara adia para fevereiro de 2027 a votação do marco legal da IA (PL 2.338/2023)",
   "url": "https://www.correiobraziliense.com.br/politica/2026/12/7558117-ia-camara-adia-votacao-do-marco-legal-da-inteligencia-artificial.html",
@@ -81,6 +164,53 @@
    "titulo": "Massachusetts vincula o acesso a recursos populares de redes sociais à verificação de idade"
   },
   "trad_hash": "d341c593cdb4",
+  "oficial": false
+ },
+ {
+  "id": "205a612bf32e9f0c",
+  "titulo": "Marco da IA: 49 entidades pedem adiamento da votação na Câmara",
+  "url": "https://telesintese.com.br/marco-da-ia-49-entidades-pedem-adiamento-da-votacao-na-camara/",
+  "veiculo": "TeleSíntese",
+  "fonte": "Normas relacionadas · PL da IA, tramitação",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-21T13:46:47+00:00",
+  "dominio": "telesintese.com.br",
+  "coletado_em": "2026-12-22T17:35:14.746606+00:00",
+  "ia": {
+   "relevancia": 3,
+   "categoria": "legislacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "inteligencia_artificial",
+    "governanca_autoridade"
+   ],
+   "resumo": "A Brasscom e outras 48 entidades pediram à Câmara e ao Senado o adiamento, para depois do recesso, da votação do PL 2.338/2023, prevista para 21/12/2026, em carta aberta divulgada em 20/12/2026.",
+   "por_que_importa": "Dá sequência ao parecer de 16/12/2026 que prevê regras para chatbots de crianças e adolescentes. Toca o ECA Digital nos riscos de conteúdo (art. 6), uso compulsivo (art. 8) e exploração sexual (art. 27).",
+   "entidades": [
+    "Brasscom",
+    "ABES",
+    "FecomercioSP",
+    "ANPD",
+    "Câmara dos Deputados",
+    "Senado Federal"
+   ],
+   "norma": "pl_ia",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOajRkTGVmWENZT0dxWEJtWE83bVh2cUtrZTgtVDlLUm5mMlZZOTd2cjNrYktmR2VuYUxOU29oZDJCRGFxYUNaRU1JYWtCQjEzd3ViLWdLdGZiNUhlRmYtal9veHh5Si1CWTY2QzJnWW13Q0d6MHhtYkN5d25seC1qS0FvNWlTUTBrTzRBZldGZnhXQWs?oc=5",
+  "leitura": {
+   "status": "ok",
+   "em": "2026-12-22T17:38:41.536216+00:00"
+  },
+  "en": {
+   "titulo": "AI Framework: 49 entities call for postponing the Chamber of Deputies vote",
+   "resumo": "Brasscom and 48 other entities asked the Chamber of Deputies and the Senate to postpone, until after the recess, the vote on PL 2.338/2023, scheduled for December 21, 2026, in an open letter released on December 20, 2026.",
+   "por_que_importa": "It follows up on the December 16, 2026 report that sets rules for chatbots used by children and adolescents. It addresses the ECA Digital on content risks (Article 6), compulsive use (Article 8), and sexual exploitation (Article 27)."
+  },
+  "trad_hash": "aa7693ca47d4",
   "oficial": false
  },
  {
@@ -188,6 +318,51 @@
   },
   "trad_hash": "fced565c0fbc",
   "oficial": true
+ },
+ {
+  "id": "051df1a60e553094",
+  "titulo": "Agenda de política: Câmara e Senado devem votar regulamentação da inteligência artificial",
+  "url": "https://valor.globo.com/politica/noticia/2026/12/20/agenda-de-politica-camara-e-senado-devem-votar-regulamentacao-da-inteligencia-artificial.ghtml",
+  "veiculo": "Valor Econômico",
+  "fonte": "Normas relacionadas · PL da IA, tramitação",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-20T10:00:00+00:00",
+  "dominio": "valor.globo.com",
+  "coletado_em": "2026-12-22T17:35:14.746606+00:00",
+  "ia": {
+   "relevancia": 3,
+   "categoria": "legislacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "inteligencia_artificial"
+   ],
+   "resumo": "A Câmara dos Deputados marcou sessão plenária para 21/12/2026 para votar a regulamentação da inteligência artificial, e o Senado votaria o projeto em 22/12/2026 se houver aprovação.",
+   "por_que_importa": "Dá sequência ao parecer de 16/12/2026 que prevê regras para chatbots usados por crianças e adolescentes. Toca conteúdos de risco do ECA Digital (art. 6) e uso compulsivo (art. 8).",
+   "entidades": [
+    "Câmara dos Deputados",
+    "Senado Federal",
+    "Congresso Nacional",
+    "Comissão Representativa do Congresso Nacional"
+   ],
+   "norma": "pl_ia",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZFYzMFJEcF9LMjYzcWNvWDQ3THNuNHgtX1hjYlZqVnpRUGt6c1VnYlNHMHB2VnBOUXFTdEdfYWE2dGQxWDl3Nm9MXy0teTcydWxpMnhVdG5PdFhWSkRmZldPeHRBd3ppczBKQmFBZ2ZIUTVoMnQ4cGhFWEU0Ynl2MXpBa1ZMa3VZdldqLUxveS1XSU45aGlJRnI2clpySmRfQ2hJbXJfeWE1Rnpfcy05Y2QxcGx6YkdXUzlrUEJFeUdtOGVWZHdxYkZ6bDVkYlIwYVJlV1cwanNENDFxY0M00gHuAUFVX3lxTE9PVmU5NzN5YnhtRjNEMUxPZzBlajhVa0JTUklXTnhDbHY1cDhHalRuNVVGT09vbmdNalJwRTdZZ1BHY1d4b2pDdTMtRE1TbnZlMkRFU1M3b1BJeEVtV0N5TmJZclZ2MWZlYy1waDB5OWZ1MWhkSHUyRmxBVzlpek1vMW03eXhXR2o0b1VMSlppVnpfTF9SVjZINzIxZG1BOTY1cnpvdTFqU3NuWE1vRzd6WUp0NmNuZEcxeUN4RDNZUW5uaTl6MjY1NUwxSEt3VkVEYlZUR2dkcU03aGFLUzllVUVaM2pBckVDdGRFSFE?oc=5",
+  "assinatura": true,
+  "leitura": {
+   "status": "assinatura",
+   "em": "2026-12-22T17:38:41.536216+00:00"
+  },
+  "en": {
+   "titulo": "Policy agenda: the Chamber of Deputies and the Senate are expected to vote on artificial intelligence regulation",
+   "resumo": "The Chamber of Deputies scheduled a plenary session for December 21, 2026 to vote on artificial intelligence regulation, and the Senate would vote on the bill on December 22, 2026 if it is approved.",
+   "por_que_importa": "It follows up on the December 16, 2026 report that sets rules for chatbots used by children and adolescents. It addresses risk content under the ECA Digital (Article 6) and compulsive use (Article 8)."
+  },
+  "trad_hash": "26db9af49de3",
+  "oficial": false
  },
  {
   "id": "c22d5e2d18d53d70",
@@ -353,24 +528,24 @@
     "idade_minima_redes_sociais"
    ],
    "resumo": "O PL 6158/2026 propõe proibir a venda, locação, cessão e disponibilização a crianças e adolescentes de jogos eletrônicos classificados como não recomendados para menores de 18 anos. A proposição aguarda despacho do Presidente da Câmara.",
-   "por_que_importa": "Altera o Estatuto da Criança e do Adolescente (Lei nº 8.069/1990), e não a Lei nº 15.211/2025. Trata de classificação de jogos, tema ligado à proteção contra conteúdos de risco do art. 6 do ECA Digital.",
+   "por_que_importa": "O PL altera o Estatuto da Criança e do Adolescente (Lei 8.069/1990) e trata da classificação etária de jogos, tema do art. 8 do ECA Digital. Não altera a Lei 15.211/2025 diretamente.",
    "entidades": [
     "Câmara dos Deputados"
    ],
    "norma": "classificacao_indicativa",
    "modelo": "claude-haiku-5-5",
-   "contexto_v": 2
+   "contexto_v": 3
   },
   "leitura": {
    "status": "ok",
    "em": "2026-12-18T12:14:31.356776+00:00"
   },
   "en": {
-   "titulo": "PL 6158/2026: Amends Law No. 8,069, of July 13, 1990 (Statute of the Child and Adolescent), to prohibit the sale, rental, assignment, and making available to children and adolescents of electronic games classified as not recommended for persons under 18 (eighteen) years of age.",
-   "resumo": "PL 6158/2026 proposes prohibiting the sale, rental, assignment, and making available to children and adolescents of electronic games classified as not recommended for persons under 18 years of age. The bill awaits dispatch by the President of the Chamber of Deputies.",
-   "por_que_importa": "Amends the Statute of the Child and Adolescent (Law No. 8,069/1990), and not Law No. 15.211/2025. It addresses game classification, a topic linked to protection against risk content under Art. 6 of the ECA Digital."
+   "titulo": "PL 6158/2026: Amends Law No. 8.069 of July 13, 1990 (Statute of the Child and Adolescent) to prohibit the sale, rental, assignment, and making available to children and adolescents of electronic games rated as not recommended for persons under 18 (eighteen) years of age.",
+   "resumo": "PL 6158/2026 proposes prohibiting the sale, rental, assignment, and making available to children and adolescents of electronic games rated as not recommended for persons under 18. The bill awaits referral by the Speaker of the Chamber of Deputies.",
+   "por_que_importa": "The bill amends the Statute of the Child and Adolescent (Law 8.069/1990) and addresses the age rating of games, a subject of Article 8 of the ECA Digital. It does not directly amend Law 15.211/2025."
   },
-  "trad_hash": "4b12a74c7536",
+  "trad_hash": "77f85d081cfd",
   "oficial": true
  },
  {
@@ -418,6 +593,53 @@
   },
   "trad_hash": "062fc32b4c5e",
   "oficial": true
+ },
+ {
+  "id": "e51d66230345dadf",
+  "titulo": "Marco Legal da IA: Câmara adia novamente votação",
+  "url": "https://www.mobiletime.com.br/noticias/18/12/2026/marco-legal-de-ia-adia/",
+  "veiculo": "Mobile Time",
+  "fonte": "Normas relacionadas · PL da IA, tramitação",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-18T03:46:16+00:00",
+  "dominio": "mobiletime.com.br",
+  "coletado_em": "2026-12-22T17:35:14.746606+00:00",
+  "ia": {
+   "relevancia": 3,
+   "categoria": "legislacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "inteligencia_artificial",
+    "governanca_autoridade"
+   ],
+   "resumo": "A Câmara dos Deputados adiou pela segunda vez, em 17/12/2026, a votação do PL 2.338/2023 (Marco Legal da IA), com nova data prevista para 21/12/2026 sinalizada por Davi Alcolumbre.",
+   "por_que_importa": "Dá sequência ao parecer de 16/12/2026 do PL 2.338/2023, que prevê regras para chatbots usados por crianças e adolescentes, tema ligado aos arts. 6 e 8 do ECA Digital.",
+   "entidades": [
+    "Câmara dos Deputados",
+    "Aguinaldo Ribeiro",
+    "Davi Alcolumbre",
+    "Adriana Ventura",
+    "Google",
+    "Movimento Brasil Competitivo"
+   ],
+   "norma": "pl_ia",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aR2xFc1ZmWVJvVkRTeTVidm5tZEtNT0g3ZW5ReWdHdGNQZU44X0dvekhrbEFDWXpoMHM5VkpnaTItMFBpOE1iSUlodkd6QV9oM2xabl8yX201VDg0aEViSlNPY1NtUko0eHRocFNrcXRBSTRHUEcyR1lTYlVPQQ?oc=5",
+  "leitura": {
+   "status": "ok",
+   "em": "2026-12-22T17:38:41.536216+00:00"
+  },
+  "en": {
+   "titulo": "AI Legal Framework: Chamber postpones vote again",
+   "resumo": "The Chamber of Deputies postponed for a second time, on December 17, 2026, the vote on PL 2.338/2023 (Legal Framework for AI), with a new date of December 21, 2026 signaled by Davi Alcolumbre.",
+   "por_que_importa": "It follows up on the December 16, 2026 report on PL 2.338/2023, which sets rules for chatbots used by children and adolescents, a topic linked to Articles 6 and 8 of the ECA Digital."
+  },
+  "trad_hash": "9580fe3cfa57",
+  "oficial": false
  },
  {
   "id": "2e0f3af875bcd011",
@@ -746,6 +968,53 @@
    ],
    "modelo": "claude-haiku-5-5"
   },
+  "oficial": false
+ },
+ {
+  "id": "200ae797665d4f7f",
+  "titulo": "Câmara aprova urgência para regulamentação da Inteligência Artificial",
+  "url": "https://valor.globo.com/politica/noticia/2026/12/16/por-298-a-145-votos-camara-aprova-requerimento-de-urgencia-para-projeto-de-lei-que-regulamenta-ia.ghtml",
+  "veiculo": "Valor Econômico",
+  "fonte": "Normas relacionadas · PL da IA, tramitação",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-16T17:40:09+00:00",
+  "dominio": "valor.globo.com",
+  "coletado_em": "2026-12-22T17:35:14.746606+00:00",
+  "ia": {
+   "relevancia": 3,
+   "categoria": "legislacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "inteligencia_artificial",
+    "conteudo_nocivo_moderacao"
+   ],
+   "resumo": "A Câmara dos Deputados aprovou em 16/12/2026 o regime de urgência para o PL 2.338/2023, marco legal da IA, com parecer do relator Aguinaldo Ribeiro (PP-PB) que inclui regras para chatbots voltados a crianças e adolescentes.",
+   "por_que_importa": "Dá sequência ao parecer de 16/12/2026 sobre chatbots usados por crianças. O tema se liga ao art. 6 do ECA Digital (conteúdos de risco) e ao art. 8 (uso compulsivo).",
+   "entidades": [
+    "Câmara dos Deputados",
+    "Aguinaldo Ribeiro",
+    "Eduardo Gomes",
+    "ANPD",
+    "Conselho Brasileiro de Inteligência Artificial"
+   ],
+   "norma": "pl_ia",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQjB0c2ZUWnJ5T2FidEtuQUZUbE1XRzhzN29yMGh5NEZubTB2NHJpd0g0TEsxbVpVZ1FnbDFhYU10QV9VWGoyYXJOVnBLRUE1alJuZWVqVVNnb1VBOVg0SEpZRG9tWEdtLWJDUGYzYlhzYnMyMU9qallVLUEtNHd1dzRpSnBDcUtKN0RKLVY5ZWtUTW85bnFXVkhQN21remJCYkpObjl3YUxCcGtVMXBjbENrbV92MnlabjRQdnZYbDVuSE5ZUXNuaWRfMW1ic3F3WWI4T3NCWlp6U0VqR00tTHNJRC1XMlhRNFRv0gH6AUFVX3lxTE5XRnJCQ2pnZW1Ya2JjemFXWHhQN3FrSmN3bFBZaVB3bjJHRGdtWWhPVEQ5Y3VWU3RZNGRadVhIVzdXRi0zeGJ2MWNJVFFEajh2a0JGeGdYUXlSWUZGaFRMY0VqeFZ4SjVjM0tpcExEb2t6Qy1pb3hhRkNIaXdlak1zVWxUcUdCandPWVBPbWFOZFVad2l1WGpCZFI0SWUtbzgxdWJWRU9TYlFMWXMyNjZyYTR2UEZNcW9TZEQ4OHBZZWUwZE9uVFMtYTRHWndFSV9SSW1yMUxCM05CT29mc1NadXFIbkgzbTNnTjNzQWg4N2NwMVV6RE82dHc?oc=5",
+  "assinatura": true,
+  "leitura": {
+   "status": "assinatura",
+   "em": "2026-12-22T17:38:41.536216+00:00"
+  },
+  "en": {
+   "titulo": "Chamber approves urgency for artificial intelligence regulation",
+   "resumo": "The Chamber of Deputies approved urgency procedure on December 16, 2026 for PL 2.338/2023, the AI legal framework, with a report by rapporteur Aguinaldo Ribeiro (PP-PB) that includes rules for chatbots aimed at children and adolescents.",
+   "por_que_importa": "It follows up on the December 16, 2026 report on chatbots used by children. The topic connects to Article 6 of the ECA Digital (risk content) and Article 8 (compulsive use)."
+  },
+  "trad_hash": "5e0fe78b7740",
   "oficial": false
  },
  {
@@ -1838,7 +2107,7 @@
     "exploracao_abuso_sexual"
    ],
    "resumo": "A Comissão da Câmara sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil realiza audiência pública para discutir o impacto da inteligência artificial na violência sexual contra crianças e adolescentes.",
-   "por_que_importa": "Discussão no Legislativo sobre IA e violência sexual infantojuvenil. O art. 27 do ECA Digital trata da remoção e comunicação às autoridades de conteúdo de exploração e abuso sexual, e o PL 2.338/2023 regula a IA.",
+   "por_que_importa": "A audiência trata do uso de IA na violência sexual infantojuvenil, tema ligado ao art. 27 do ECA Digital (remoção e comunicação de exploração e abuso sexual). Também se relaciona ao PL 2.338/2023, em tramitação.",
    "entidades": [
     "Câmara dos Deputados",
     "Fernando Rodolfo",
@@ -1846,7 +2115,7 @@
    ],
    "norma": "pl_ia",
    "modelo": "claude-haiku-5-5",
-   "contexto_v": 2
+   "contexto_v": 3
   },
   "url_google": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYm9tNXcwWlloTXo5RWFtZ3dCbko4MzNMVjNWdTVNUFh5SEp6N0dZOG1qcmFfZWRSZm1UQ29kSHUyQWwyZGFyWDNMYWc5YjJLRWdJR01IMjFOR2t4cHBhY2tOc1hERU5vM3FhUjBhTXlndzFCUDk0QTBuODdOajdRaklnaFVTWU45TlJmR3BxcG43RXpYUmpFQm5OQmtMRlAyVkZVaUI2UmVUM1hjNEdzU05kQ2dCaFdwem9xTnFvbmpRUDdqNzE4QkxtQWc1STgzQ2pnaVZ0b3QzVlR3a0dB?oc=5",
   "leitura": {
@@ -1854,11 +2123,11 @@
    "em": "2026-12-18T12:14:31.356776+00:00"
   },
   "en": {
-   "titulo": "Hearing Discusses the Impact of Artificial Intelligence on Sexual Violence Against Children and Adolescents",
-   "resumo": "The Chamber of Deputies Committee on the Prevention and Combating of Sexual Violence Against Children and Adolescents holds a public hearing to discuss the impact of artificial intelligence on sexual violence against children and adolescents.",
-   "por_que_importa": "Legislative discussion on AI and sexual violence against children and adolescents. Article 27 of the ECA Digital addresses the removal of content depicting sexual exploitation and abuse and its reporting to authorities, and PL 2.338/2023 regulates AI."
+   "titulo": "Hearing discusses the impact of artificial intelligence on sexual violence against children and adolescents",
+   "resumo": "The Chamber of Deputies' Committee on the Prevention and Combating of Child and Adolescent Sexual Violence is holding a public hearing to discuss the impact of artificial intelligence on sexual violence against children and adolescents.",
+   "por_que_importa": "The hearing addresses the use of AI in child and adolescent sexual violence, a topic linked to Article 27 of the ECA Digital (removal and reporting of sexual exploitation and abuse). It also relates to PL 2.338/2023, which is pending."
   },
-  "trad_hash": "229c002f8bdd",
+  "trad_hash": "67f5291a0dae",
   "oficial": true
  },
  {
@@ -3979,7 +4248,7 @@
     "educacao_escolas"
    ],
    "resumo": "A ANPD determinou a suspensão imediata do tratamento de biometria facial de crianças e adolescentes da rede pública do Paraná para controle de frequência; a SEED/PR tem 10 dias úteis para comprovar.",
-   "por_que_importa": "Relaciona-se à Nota Técnica nº 4/2026 sobre o mesmo caso e ao processo sancionador instaurado em 03/12/2026 contra o Governo do Paraná. Trata do art. 14 da LGPD sobre dados de crianças.",
+   "por_que_importa": "A decisão aplica a LGPD, cujo art. 14 trata de dados de crianças e adolescentes, e toca o art. 25 do ECA Digital, que exige regras documentadas para o tratamento desses dados. Dá sequência à Nota Técnica nº 4/2026 da ANPD, de 31/07/2026.",
    "entidades": [
     "ANPD",
     "SEED/PR",
@@ -3987,7 +4256,7 @@
    ],
    "norma": "lgpd",
    "modelo": "claude-haiku-5-5",
-   "contexto_v": 2
+   "contexto_v": 3
   },
   "leitura": {
    "status": "sem_texto",
@@ -3995,11 +4264,11 @@
   },
   "en": {
    "titulo": "Decision Order No. 2/2026/SFI: suspension of facial recognition of children and adolescents by SEED/PR",
-   "resumo": "ANPD ordered the immediate suspension of the processing of facial biometrics of children and adolescents in the public school system of Paraná for attendance control; SEED/PR has 10 business days to prove compliance.",
-   "por_que_importa": "It relates to Technical Note No. 4/2026 on the same case and to the sanctioning proceeding opened on December 3, 2026 against the Government of Paraná. It addresses Article 14 of the LGPD on children's data."
+   "resumo": "The ANPD ordered the immediate suspension of facial biometric processing of children and adolescents in the public school system of Paraná for attendance control; SEED/PR has 10 business days to provide proof.",
+   "por_que_importa": "The decision applies the LGPD, whose Article 14 addresses data of children and adolescents, and touches Article 25 of the ECA Digital, which requires documented rules for processing such data. It follows up on ANPD Technical Note No. 4/2026, dated July 31, 2026."
   },
   "oficial": true,
-  "trad_hash": "af744d7ee1ec"
+  "trad_hash": "1e4343d100f7"
  },
  {
   "id": "59fe453cb2d1a50e",
@@ -4023,7 +4292,7 @@
     "educacao_escolas"
    ],
    "resumo": "A ANPD concluiu na Nota Técnica nº 4/2026 que o reconhecimento facial de estudantes da rede estadual do Paraná para registro de frequência não tem hipótese legal adequada e propõe medida preventiva de suspensão.",
-   "por_que_importa": "Dá sequência ao processo sancionador instaurado em 03/12/2026 contra o Governo do Paraná. Aplica o art. 14 da LGPD e o Enunciado CD/ANPD nº 1/2023 ao tratamento de dados sensíveis de crianças.",
+   "por_que_importa": "A nota analisa o reconhecimento facial de estudantes com base no art. 14 da LGPD, que trata de dados de crianças e adolescentes. Relaciona-se ao art. 25 do ECA Digital, sobre regras para o tratamento de dados desse público.",
    "entidades": [
     "ANPD",
     "SEED/PR",
@@ -4031,19 +4300,19 @@
    ],
    "norma": "lgpd",
    "modelo": "claude-haiku-5-5",
-   "contexto_v": 2
+   "contexto_v": 3
   },
   "leitura": {
    "status": "sem_texto",
    "em": "2026-12-18T18:04:33.291130+00:00"
   },
   "en": {
-   "titulo": "Technical Note No. 4/2026/CPDP/CGF/SFI/ANPD: processing of students' biometric data by SEED/PR through facial recognition",
-   "resumo": "In Technical Note No. 4/2026, ANPD concluded that the facial recognition of students in the state public school system of Paraná for attendance recording has no adequate legal basis and proposes the preventive measure of suspension.",
-   "por_que_importa": "This continues the sanctioning proceeding opened on December 3, 2026 against the Government of Paraná. It applies Article 14 of the LGPD and CD/ANPD Precedent No. 1/2023 to the processing of sensitive data of children."
+   "titulo": "Technical Note No. 4/2026/CPDP/CGF/SFI/ANPD: processing of students' biometric data by SEED/PR using facial recognition",
+   "resumo": "In Technical Note No. 4/2026, the ANPD concluded that facial recognition of students in the Paraná state school system for attendance recording has no adequate legal basis and proposed a preventive suspension measure.",
+   "por_que_importa": "The note analyzes facial recognition of students based on Article 14 of the LGPD, which addresses data of children and adolescents. It relates to Article 25 of the ECA Digital, on rules for processing this group's data."
   },
   "oficial": true,
-  "trad_hash": "6fc709ad6112"
+  "trad_hash": "914354c638a9"
  },
  {
   "id": "66cb9189479e48a4",
@@ -4877,14 +5146,14 @@
     "publicidade_perfilamento"
    ],
    "resumo": "A ANPD publicou estudo preliminar de setembro de 2022 com três interpretações sobre bases legais para tratar dados de crianças e adolescentes, propondo aplicar os arts. 7º e 11 da LGPD com observância do melhor interesse.",
-   "por_que_importa": "Trata do art. 14 da LGPD, sobre consentimento parental para dados de crianças. É anterior ao ECA Digital, cujos arts. 22 e 26 proíbem perfilamento para publicidade direcionada a crianças e adolescentes.",
+   "por_que_importa": "O estudo é anterior à Lei 15.211/2025 e trata das bases legais do art. 14 da LGPD para dados de crianças e adolescentes. Antecede o regime do ECA Digital, que passou a vigorar em 17/03/2026.",
    "entidades": [
     "ANPD",
     "LGPD"
    ],
    "norma": "lgpd",
    "modelo": "claude-haiku-5-5",
-   "contexto_v": 2
+   "contexto_v": 3
   },
   "leitura": {
    "status": "sem_texto",
@@ -4892,10 +5161,10 @@
   },
   "en": {
    "titulo": "ANPD, Preliminary Study: legal bases applicable to the processing of personal data of children and adolescents",
-   "resumo": "In September 2022, the ANPD published a preliminary study presenting three interpretations on legal bases for processing data of children and adolescents, proposing the application of Articles 7 and 11 of the LGPD in observance of the best interests of the child.",
-   "por_que_importa": "This deals with Article 14 of the LGPD, on parental consent for children's data. It predates the ECA Digital, whose Articles 22 and 26 prohibit profiling for targeted advertising directed at children and adolescents."
+   "resumo": "The ANPD published a preliminary study from September 2022 with three interpretations of legal bases for processing data of children and adolescents, proposing the application of Articles 7 and 11 of the LGPD while observing the best interests of the child.",
+   "por_que_importa": "The study predates Law 15.211/2025 and addresses the legal bases of Article 14 of the LGPD for data of children and adolescents. It precedes the ECA Digital regime, which took effect on March 17, 2026."
   },
-  "trad_hash": "eb24b1bc582e",
+  "trad_hash": "fabd70374313",
   "oficial": true
  }
 ]

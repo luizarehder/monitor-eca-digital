@@ -2,9 +2,17 @@
 <rss version="2.0">
   <channel>
     <title>Monitor ECA Digital</title>
-    <link>https://github.com</link>
+    <link>https://monitorecadigital.com.br</link>
     <description>Notícias, normas e decisões sobre o ECA Digital e a proteção de crianças e adolescentes no ambiente digital.</description>
     <language>pt-br</language>
+    <item>
+      <title>IA e ambiente digital seguro estão entre as prioridades da Agenda Regulatória da ANPD para 2027-2028</title>
+      <link>https://www.gov.br/anpd/pt-br/assuntos/noticias/ia-e-ambiente-digital-seguro-estao-entre-as-prioridades-da-agenda-regulatoria-da-anpd-para-2027-2028</link>
+      <guid isPermaLink="false">f0daf5d4310eaae7</guid>
+      <description>Governo Federal — Em 22/12/2026, a ANPD publicou a Agenda Regulatória 2027-2028, com 21 ações. Entre elas estão supervisão parental, padrões de design seguro e a interação de crianças e adolescentes com IA generativa.</description>
+      <category>Regulamentação</category>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 +0000</pubDate>
+    </item>
     <item>
       <title>Câmara adia para fevereiro de 2027 a votação do marco legal da IA (PL 2.338/2023)</title>
       <link>https://www.correiobraziliense.com.br/politica/2026/12/7558117-ia-camara-adia-votacao-do-marco-legal-da-inteligencia-artificial.html</link>
@@ -20,6 +28,22 @@
       <description>Biometric Update — A governadora Maura Healey sancionou em 17/12 lei de Massachusetts que condiciona a desativação de recursos de segurança obrigatórios em redes sociais à aferição de idade, com vigência das regras de redes sociais em 01/01/2028.</description>
       <category>Legislativo</category>
       <pubDate>Mon, 21 Dec 2026 14:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Marco da IA: 49 entidades pedem adiamento da votação na Câmara</title>
+      <link>https://telesintese.com.br/marco-da-ia-49-entidades-pedem-adiamento-da-votacao-na-camara/</link>
+      <guid isPermaLink="false">205a612bf32e9f0c</guid>
+      <description>TeleSíntese — A Brasscom e outras 48 entidades pediram à Câmara e ao Senado o adiamento, para depois do recesso, da votação do PL 2.338/2023, prevista para 21/12/2026, em carta aberta divulgada em 20/12/2026.</description>
+      <category>Legislativo</category>
+      <pubDate>Mon, 21 Dec 2026 13:46:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Agenda de política: Câmara e Senado devem votar regulamentação da inteligência artificial</title>
+      <link>https://valor.globo.com/politica/noticia/2026/12/20/agenda-de-politica-camara-e-senado-devem-votar-regulamentacao-da-inteligencia-artificial.ghtml</link>
+      <guid isPermaLink="false">051df1a60e553094</guid>
+      <description>Valor Econômico — A Câmara dos Deputados marcou sessão plenária para 21/12/2026 para votar a regulamentação da inteligência artificial, e o Senado votaria o projeto em 22/12/2026 se houver aprovação.</description>
+      <category>Legislativo</category>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Google vai compartilhar faixa etária de brasileiros a partir de 2027</title>
@@ -54,6 +78,14 @@
       <pubDate>Fri, 18 Dec 2026 10:25:00 +0000</pubDate>
     </item>
     <item>
+      <title>Marco Legal da IA: Câmara adia novamente votação</title>
+      <link>https://www.mobiletime.com.br/noticias/18/12/2026/marco-legal-de-ia-adia/</link>
+      <guid isPermaLink="false">e51d66230345dadf</guid>
+      <description>Mobile Time — A Câmara dos Deputados adiou pela segunda vez, em 17/12/2026, a votação do PL 2.338/2023 (Marco Legal da IA), com nova data prevista para 21/12/2026 sinalizada por Davi Alcolumbre.</description>
+      <category>Legislativo</category>
+      <pubDate>Fri, 18 Dec 2026 03:46:16 +0000</pubDate>
+    </item>
+    <item>
       <title>FTC finaliza mudanças na Regra de Proteção da Privacidade Online de Crianças (Children's Online Privacy Protection Rule)</title>
       <link>https://www.legal500.com/intelligence/united-states/privacy/ftc-finalizes-changes-to-the-children's-online-privacy-protection-rule</link>
       <guid isPermaLink="false">cb836b6e24cb0c70</guid>
@@ -84,6 +116,14 @@
       <description>Senado Federal — A Comissão de Educação do Senado aprovou em 16/12/2026, na forma de substitutivo, o PL 4.594/2025, que exige autorização judicial para conteúdos digitais comerciais com menores. O texto segue para CCJ e CDH.</description>
       <category>Legislativo</category>
       <pubDate>Wed, 16 Dec 2026 18:11:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Câmara aprova urgência para regulamentação da Inteligência Artificial</title>
+      <link>https://valor.globo.com/politica/noticia/2026/12/16/por-298-a-145-votos-camara-aprova-requerimento-de-urgencia-para-projeto-de-lei-que-regulamenta-ia.ghtml</link>
+      <guid isPermaLink="false">200ae797665d4f7f</guid>
+      <description>Valor Econômico — A Câmara dos Deputados aprovou em 16/12/2026 o regime de urgência para o PL 2.338/2023, marco legal da IA, com parecer do relator Aguinaldo Ribeiro (PP-PB) que inclui regras para chatbots voltados a crianças e adolescentes.</description>
+      <category>Legislativo</category>
+      <pubDate>Wed, 16 Dec 2026 17:40:09 +0000</pubDate>
     </item>
     <item>
       <title>Comissão aprova projeto que proíbe menores de participar de anúncios de loterias e jogos de azar</title>

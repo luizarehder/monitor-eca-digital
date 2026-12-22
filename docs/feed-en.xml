@@ -2,9 +2,16 @@
 <rss version="2.0">
   <channel>
     <title>ECA Digital Monitor (Brazil)</title>
-    <link>https://github.com</link>
+    <link>https://monitorecadigital.com.br/?lang=en</link>
     <description>News, rules and decisions on Brazil's Digital Statute for Children and Adolescents (ECA Digital, Law 15.211/2025) and child online safety. Machine-translated from Portuguese.</description>
     <language>en</language>
+    <item>
+      <title>AI and a safe digital environment are among the priorities of the ANPD's 2027-2028 Regulatory Agenda</title>
+      <link>https://www.gov.br/anpd/pt-br/assuntos/noticias/ia-e-ambiente-digital-seguro-estao-entre-as-prioridades-da-agenda-regulatoria-da-anpd-para-2027-2028</link>
+      <guid isPermaLink="false">f0daf5d4310eaae7</guid>
+      <description>Governo Federal — On December 22, 2026, the ANPD published the 2027-2028 Regulatory Agenda, with 21 actions. Among them are parental supervision, safe design standards, and the interaction of children and adolescents with generative AI.</description>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 +0000</pubDate>
+    </item>
     <item>
       <title>Chamber of Deputies postpones vote on the AI bill (PL 2,338/2023) to February 2027</title>
       <link>https://www.correiobraziliense.com.br/politica/2026/12/7558117-ia-camara-adia-votacao-do-marco-legal-da-inteligencia-artificial.html</link>
@@ -18,6 +25,20 @@
       <guid isPermaLink="false">43eaf899bcbde5da</guid>
       <description>Biometric Update — Governor Maura Healey signed on 12/17 a Massachusetts law that conditions the deactivation of mandatory safety features on social media to age assurance, with the social media rules taking effect on January 1, 2028.</description>
       <pubDate>Mon, 21 Dec 2026 14:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI Framework: 49 entities call for postponing the Chamber of Deputies vote</title>
+      <link>https://telesintese.com.br/marco-da-ia-49-entidades-pedem-adiamento-da-votacao-na-camara/</link>
+      <guid isPermaLink="false">205a612bf32e9f0c</guid>
+      <description>TeleSíntese — Brasscom and 48 other entities asked the Chamber of Deputies and the Senate to postpone, until after the recess, the vote on PL 2.338/2023, scheduled for December 21, 2026, in an open letter released on December 20, 2026.</description>
+      <pubDate>Mon, 21 Dec 2026 13:46:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Policy agenda: the Chamber of Deputies and the Senate are expected to vote on artificial intelligence regulation</title>
+      <link>https://valor.globo.com/politica/noticia/2026/12/20/agenda-de-politica-camara-e-senado-devem-votar-regulamentacao-da-inteligencia-artificial.ghtml</link>
+      <guid isPermaLink="false">051df1a60e553094</guid>
+      <description>Valor Econômico — The Chamber of Deputies scheduled a plenary session for December 21, 2026 to vote on artificial intelligence regulation, and the Senate would vote on the bill on December 22, 2026 if it is approved.</description>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Google will share Brazilians' age range starting in 2027</title>
@@ -34,10 +55,10 @@
       <pubDate>Fri, 18 Dec 2026 16:50:00 +0000</pubDate>
     </item>
     <item>
-      <title>PL 6158/2026: Amends Law No. 8,069, of July 13, 1990 (Statute of the Child and Adolescent), to prohibit the sale, rental, assignment, and making available to children and adolescents of electronic games classified as not recommended for persons under 18 (eighteen) years of age.</title>
+      <title>PL 6158/2026: Amends Law No. 8.069 of July 13, 1990 (Statute of the Child and Adolescent) to prohibit the sale, rental, assignment, and making available to children and adolescents of electronic games rated as not recommended for persons under 18 (eighteen) years of age.</title>
       <link>https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662686</link>
       <guid isPermaLink="false">323a837079ab82d6</guid>
-      <description>Câmara dos Deputados — PL 6158/2026 proposes prohibiting the sale, rental, assignment, and making available to children and adolescents of electronic games classified as not recommended for persons under 18 years of age. The bill awaits dispatch by the President of the Chamber of Deputies.</description>
+      <description>Câmara dos Deputados — PL 6158/2026 proposes prohibiting the sale, rental, assignment, and making available to children and adolescents of electronic games rated as not recommended for persons under 18. The bill awaits referral by the Speaker of the Chamber of Deputies.</description>
       <pubDate>Fri, 18 Dec 2026 12:12:21 +0000</pubDate>
     </item>
     <item>
@@ -46,6 +67,13 @@
       <guid isPermaLink="false">4d5ec07ce45dd529</guid>
       <description>Governo Federal — The ANPD has published its new Internal Regulations, approved by CD/ANPD Resolution No. 36/2026, which sets out the powers concerning data protection, the rights of children and adolescents in the digital environment, and the duties of application providers.</description>
       <pubDate>Fri, 18 Dec 2026 10:25:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI Legal Framework: Chamber postpones vote again</title>
+      <link>https://www.mobiletime.com.br/noticias/18/12/2026/marco-legal-de-ia-adia/</link>
+      <guid isPermaLink="false">e51d66230345dadf</guid>
+      <description>Mobile Time — The Chamber of Deputies postponed for a second time, on December 17, 2026, the vote on PL 2.338/2023 (Legal Framework for AI), with a new date of December 21, 2026 signaled by Davi Alcolumbre.</description>
+      <pubDate>Fri, 18 Dec 2026 03:46:16 +0000</pubDate>
     </item>
     <item>
       <title>FTC Finalizes Changes To The Children's Online Privacy Protection Rule</title>
@@ -74,6 +102,13 @@
       <guid isPermaLink="false">2d7e360c7f8ac0bb</guid>
       <description>Senado Federal — The Senate Education Committee approved on December 16, 2026, in the form of a substitute, PL 4.594/2025, which requires judicial authorization for commercial digital content aimed at minors. The text now goes to the CCJ and CDH.</description>
       <pubDate>Wed, 16 Dec 2026 18:11:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chamber approves urgency for artificial intelligence regulation</title>
+      <link>https://valor.globo.com/politica/noticia/2026/12/16/por-298-a-145-votos-camara-aprova-requerimento-de-urgencia-para-projeto-de-lei-que-regulamenta-ia.ghtml</link>
+      <guid isPermaLink="false">200ae797665d4f7f</guid>
+      <description>Valor Econômico — The Chamber of Deputies approved urgency procedure on December 16, 2026 for PL 2.338/2023, the AI legal framework, with a report by rapporteur Aguinaldo Ribeiro (PP-PB) that includes rules for chatbots aimed at children and adolescents.</description>
+      <pubDate>Wed, 16 Dec 2026 17:40:09 +0000</pubDate>
     </item>
     <item>
       <title>Committee approves bill prohibiting minors from taking part in lottery and gambling advertisements</title>
@@ -139,10 +174,10 @@
       <pubDate>Wed, 09 Dec 2026 21:14:04 +0000</pubDate>
     </item>
     <item>
-      <title>Hearing Discusses the Impact of Artificial Intelligence on Sexual Violence Against Children and Adolescents</title>
+      <title>Hearing discusses the impact of artificial intelligence on sexual violence against children and adolescents</title>
       <link>https://www.camara.leg.br/noticias/1327189-audiencia-discute-impacto-da-inteligencia-artificial-na-violencia-sexual-contra-criancas-e-adolescentes</link>
       <guid isPermaLink="false">aec9435ba0b78b5b</guid>
-      <description>Portal da Câmara dos Deputados — The Chamber of Deputies Committee on the Prevention and Combating of Sexual Violence Against Children and Adolescents holds a public hearing to discuss the impact of artificial intelligence on sexual violence against children and adolescents.</description>
+      <description>Portal da Câmara dos Deputados — The Chamber of Deputies' Committee on the Prevention and Combating of Child and Adolescent Sexual Violence is holding a public hearing to discuss the impact of artificial intelligence on sexual violence against children and adolescents.</description>
       <pubDate>Wed, 09 Dec 2026 18:04:43 +0000</pubDate>
     </item>
     <item>
@@ -345,14 +380,14 @@
       <title>Decision Order No. 2/2026/SFI: suspension of facial recognition of children and adolescents by SEED/PR</title>
       <link>https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/despacho-decisorio-2-2026-sfi_educacao_parana.pdf/@@display-file/file</link>
       <guid isPermaLink="false">91baf995621954cb</guid>
-      <description>ANPD — ANPD ordered the immediate suspension of the processing of facial biometrics of children and adolescents in the public school system of Paraná for attendance control; SEED/PR has 10 business days to prove compliance.</description>
+      <description>ANPD — The ANPD ordered the immediate suspension of facial biometric processing of children and adolescents in the public school system of Paraná for attendance control; SEED/PR has 10 business days to provide proof.</description>
       <pubDate>Tue, 04 Aug 2026 12:00:00 -0300</pubDate>
     </item>
     <item>
-      <title>Technical Note No. 4/2026/CPDP/CGF/SFI/ANPD: processing of students' biometric data by SEED/PR through facial recognition</title>
+      <title>Technical Note No. 4/2026/CPDP/CGF/SFI/ANPD: processing of students' biometric data by SEED/PR using facial recognition</title>
       <link>https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/nota_tecnica_4_versao_publica-educacao_parana.pdf/@@display-file/file</link>
       <guid isPermaLink="false">59fe453cb2d1a50e</guid>
-      <description>ANPD — In Technical Note No. 4/2026, ANPD concluded that the facial recognition of students in the state public school system of Paraná for attendance recording has no adequate legal basis and proposes the preventive measure of suspension.</description>
+      <description>ANPD — In Technical Note No. 4/2026, the ANPD concluded that facial recognition of students in the Paraná state school system for attendance recording has no adequate legal basis and proposed a preventive suspension measure.</description>
       <pubDate>Fri, 31 Jul 2026 12:00:00 -0300</pubDate>
     </item>
     <item>
@@ -513,7 +548,7 @@
       <title>ANPD, Preliminary Study: legal bases applicable to the processing of personal data of children and adolescents</title>
       <link>https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/estudo-preliminar-tratamento-de-dados-crianca-e-adolescente.pdf/@@display-file/file</link>
       <guid isPermaLink="false">ef629d23b740ae02</guid>
-      <description>ANPD — In September 2022, the ANPD published a preliminary study presenting three interpretations on legal bases for processing data of children and adolescents, proposing the application of Articles 7 and 11 of the LGPD in observance of the best interests of the child.</description>
+      <description>ANPD — The ANPD published a preliminary study from September 2022 with three interpretations of legal bases for processing data of children and adolescents, proposing the application of Articles 7 and 11 of the LGPD while observing the best interests of the child.</description>
       <pubDate>Thu, 08 Sep 2022 12:00:00 -0300</pubDate>
     </item>
   </channel>

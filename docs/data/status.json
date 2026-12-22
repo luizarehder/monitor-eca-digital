@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-22T13:42:35.209324+00:00",
- "novos": 1,
+ "atualizado_em": "2026-12-22T17:35:14.746606+00:00",
+ "novos": 31,
  "no_boletim": 0,
- "total": 128,
- "ia": "ok (1 classificados)",
+ "total": 134,
+ "ia": "ok (31 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 9,
+   "mantidos": 11,
    "fora_da_lista": 12
   },
   {
@@ -22,9 +22,9 @@
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 99,
+   "coletados": 96,
    "mantidos": 0,
-   "fora_da_lista": 5
+   "fora_da_lista": 4
   },
   {
    "fonte": "Google News · Proteção de crianças online",
@@ -36,7 +36,7 @@
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 50,
+   "coletados": 49,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -50,16 +50,23 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 59,
+   "coletados": 60,
    "mantidos": 0,
    "fora_da_lista": 1
+  },
+  {
+   "fonte": "Normas relacionadas · PL da IA, tramitação",
+   "status": "ok",
+   "coletados": 100,
+   "mantidos": 29,
+   "fora_da_lista": 50
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
    "status": "ok",
    "coletados": 100,
    "mantidos": 3,
-   "fora_da_lista": 4
+   "fora_da_lista": 5
   },
   {
    "fonte": "Normas relacionadas · Classificação indicativa",
@@ -87,7 +94,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 3
+   "fora_da_lista": 2
   },
   {
    "fonte": "Normas relacionadas · Publicidade infantil",
@@ -100,13 +107,15 @@
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 8,
-   "fora_da_lista": 1
+   "mantidos": 10,
+   "fora_da_lista": 2
   },
   {
    "fonte": "ANPD · Documentos técnicos",
-   "status": "erro",
-   "detalhe": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos (Caused by NewConnectionError(\"HTTPSConnection(host='"
+   "status": "ok",
+   "coletados": 49,
+   "mantidos": 49,
+   "fora_da_lista": 0
   },
   {
    "fonte": "Agência Câmara",
@@ -124,8 +133,10 @@
   },
   {
    "fonte": "Câmara · Proposições (API)",
-   "status": "erro",
-   "detalhe": "HTTPSConnectionPool(host='dadosabertos.camara.leg.br', port=443): Max retries exceeded with url: /api/v2/proposicoes?keywords=crian%C3%A7as+internet&dataApresentacaoInicio=2026-12-12&ordem=DESC&ordena"
+   "status": "ok",
+   "coletados": 0,
+   "mantidos": 0,
+   "fora_da_lista": 0
   },
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
@@ -143,8 +154,10 @@
   },
   {
    "fonte": "STJ · Informativo de Jurisprudência",
-   "status": "erro",
-   "detalhe": "403 Client Error: Forbidden for url: https://processo.stj.jus.br/jurisprudencia/externo/InformativoFeed"
+   "status": "ok",
+   "coletados": 947,
+   "mantidos": 0,
+   "fora_da_lista": 0
   },
   {
    "fonte": "STJ · Notícias (Google News)",
@@ -170,14 +183,14 @@
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 72,
+   "coletados": 71,
    "mantidos": 1,
    "fora_da_lista": 0
   },
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 66,
+   "coletados": 65,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -227,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 35,
+   "mantidos": 32,
    "fora_da_lista": 0
   },
   {
@@ -242,7 +255,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 3,
-   "fora_da_lista": 14
+   "fora_da_lista": 12
   },
   {
    "fonte": "UE · DSA e menores",
@@ -270,7 +283,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 3
+   "fora_da_lista": 2
   },
   {
    "fonte": "Global · organizações internacionais",
@@ -287,8 +300,8 @@
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
+ "traducao": "ok. Claude (11 traduzidos. 5.279 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "nada a ler",
+ "leitura": "ok (20 lidas, 7 com assinatura, 0 sem texto; 27 resumos refeitos)",
  "curadoria_em": "2026-12-18T17:47:44.738234+00:00"
 }
