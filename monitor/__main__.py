@@ -281,6 +281,8 @@ def main(argv: list[str] | None = None) -> None:
             except Exception as exc:  # noqa: BLE001 — a coleta segue; o alerta deixa a execução vermelha no fim
                 log.error("Falha ao enviar o relatório por e-mail: %s", exc)
                 _alerta(f"falha ao enviar o relatório por e-mail: {exc}")
+        # só conta como edição o que saiu (com --sem-email, basta ter sido gerado)
+        relatorio.registrar_envio(registro, RELATORIOS_META, exigir_envio=not args.sem_email)
 
     # 6. Issue de revisão da varredura
     if args.abrir_issue and args.revisao_semanal:  # varredura diária, revisão uma vez por semana
