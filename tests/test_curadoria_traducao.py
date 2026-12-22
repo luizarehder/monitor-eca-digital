@@ -461,9 +461,12 @@ class RelatorioPrivadoTest(unittest.TestCase):
             docs = Path(tmp) / "docs" / "data"
             docs.mkdir(parents=True)
             m, _ = curadoria.item_manual(curadoria.ler_formulario(FORM_NOVO), datetime.now(timezone.utc))
+            m["publicado_em"] = m["coletado_em"]  # publicado nesta semana, senão não entra no boletim
             (docs / "itens.json").write_text(json.dumps([m]))
             base = self._rodar(tmp, ["--relatorio"], env)
             self.assertFalse((base / "saida" / "ALERTA.txt").exists())
+            registro = json.loads((base / "rel.json").read_text())
+            self.assertEqual([(r["numero"], "pendente" in r) for r in registro], [(1, False)])
         # um e-mail por língua, cada um com o corpo e o PDF daquela língua
         self.assertEqual(len(enviados), 2)
         pt, en = enviados
@@ -474,6 +477,46 @@ class RelatorioPrivadoTest(unittest.TestCase):
         self.assertEqual([p.get_filename() for p in pt.iter_attachments()], [f"Boletim ECA Digital - {data_anexo(pt)}.pdf"])
         self.assertEqual([p.get_filename() for p in en.iter_attachments()], [f"ECA Digital Bulletin - {data_anexo(en)}.pdf"])
         self.assertIn('lang="en"', en.get_body(("html",)).get_content())
+
+
+    def test_falha_no_envio_permite_nova_tentativa(self):
+        """Só conta como edição o que saiu; a nova tentativa do dia manda apenas a língua que faltou."""
+        enviados, falhar = [], {"luiza@exemplo.com", "reader@exemplo.com"}
+
+        class FakeSMTP:
+            def __init__(self, *a, **k): pass
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+            def starttls(self): pass
+            def login(self, u, p): pass
+            def send_message(self, msg):
+                if msg["Bcc"] in falhar:
+                    raise OSError(f"recusado: {msg['Bcc']}")
+                enviados.append(msg["Bcc"])
+
+        with tempfile.TemporaryDirectory() as tmp, mock.patch("smtplib.SMTP", FakeSMTP):
+            env = {"SMTP_HOST": "smtp.exemplo.com", "SMTP_USER": "monitor@exemplo.com", "SMTP_PASSWORD": "x",
+                   "RELATORIO_PARA": "luiza@exemplo.com", "RELATORIO_PARA_EN": "reader@exemplo.com"}
+            docs = Path(tmp) / "docs" / "data"
+            docs.mkdir(parents=True)
+            m, _ = curadoria.item_manual(curadoria.ler_formulario(FORM_NOVO), datetime.now(timezone.utc))
+            m["publicado_em"] = m["coletado_em"]
+            (docs / "itens.json").write_text(json.dumps([m]))
+            meta, alerta = Path(tmp) / "rel.json", Path(tmp) / "saida" / "ALERTA.txt"
+
+            self._rodar(tmp, ["--relatorio"], env)  # nada sai: a edição não é registrada
+            self.assertFalse(meta.exists())
+            self.assertNotIn("@", alerta.read_text())  # o alerta aparece em página pública
+
+            falhar.remove("luiza@exemplo.com")
+            self._rodar(tmp, ["--relatorio"], env)  # só o português sai
+            self.assertEqual(json.loads(meta.read_text())[0]["pendente"], ["en"])
+
+            falhar.clear()
+            self._rodar(tmp, ["--relatorio"], env)  # agora só o inglês, sem repetir o português
+            registro = json.loads(meta.read_text())
+            self.assertEqual([(r["numero"], "pendente" in r) for r in registro], [(1, False)])
+        self.assertEqual(enviados, ["luiza@exemplo.com", "reader@exemplo.com"])
 
 
 def data_anexo(msg):
