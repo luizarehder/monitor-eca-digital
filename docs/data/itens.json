@@ -1,5 +1,38 @@
 [
  {
+  "id": "972db4577f7927a3",
+  "titulo": "Câmara adia para fevereiro de 2027 a votação do marco legal da IA (PL 2.338/2023)",
+  "url": "https://www.correiobraziliense.com.br/politica/2026/12/7558117-ia-camara-adia-votacao-do-marco-legal-da-inteligencia-artificial.html",
+  "veiculo": "Correio Braziliense",
+  "fonte": "Curadoria manual",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-22T12:00:00-03:00",
+  "coletado_em": "2026-12-22T14:11:16.971029+00:00",
+  "manual": true,
+  "ia": {
+   "relevancia": 3,
+   "categoria": "legislacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "inteligencia_artificial"
+   ],
+   "resumo": "Em 21/12/2026, após reunião do presidente da Câmara, Hugo Motta, com o relator Aguinaldo Ribeiro e líderes partidários, a votação do PL 2.338/2023 foi adiada para a primeira semana de fevereiro de 2027.",
+   "por_que_importa": "Dá sequência ao parecer de 16/12/2026, que prevê regras para chatbots usados por crianças e adolescentes. O texto ainda pode mudar até a votação.",
+   "entidades": [],
+   "modelo": "curadoria",
+   "norma": "pl_ia"
+  },
+  "en": {
+   "titulo": "Chamber of Deputies postpones vote on the AI bill (PL 2,338/2023) to February 2027",
+   "resumo": "On December 21, 2026, after a meeting between Chamber president Hugo Motta, rapporteur Aguinaldo Ribeiro and party leaders, the vote on Bill 2,338/2023 was postponed to the first week of February 2027.",
+   "por_que_importa": "It follows the December 16, 2026 report, which sets rules for chatbots used by children and adolescents. The text may still change before the vote."
+  },
+  "trad_hash": "9336c05f1309",
+  "oficial": false
+ },
+ {
   "id": "43eaf899bcbde5da",
   "titulo": "Massachusetts ties access to popular social media features to age assurance",
   "url": "https://www.biometricupdate.com/202612/massachusetts-ties-access-to-popular-social-media-features-to-age-assurance",
@@ -834,6 +867,41 @@
    "modelo": "claude-haiku-5-5"
   },
   "oficial": false
+ },
+ {
+  "id": "862715ec189a5ca5",
+  "titulo": "Parecer do marco legal da IA (PL 2.338/2023) prevê regras para chatbots usados por crianças e adolescentes",
+  "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218504&filename=PRLP+2+%3D%3E+PL+2338/2023",
+  "veiculo": "Câmara dos Deputados",
+  "fonte": "Curadoria manual",
+  "grupo": "curadoria",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-16T12:00:00-03:00",
+  "coletado_em": "2026-12-22T14:11:16.971029+00:00",
+  "manual": true,
+  "ia": {
+   "relevancia": 4,
+   "categoria": "legislacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "inteligencia_artificial",
+    "conteudo_nocivo_moderacao",
+    "exploracao_abuso_sexual"
+   ],
+   "resumo": "O relator Aguinaldo Ribeiro apresentou parecer em 16/12/2026. Chatbots voltados a menores teriam de avisar, no início e a cada três horas, que são IA, e impedir conteúdo sexual ou que incentive automutilação e suicídio. O texto proíbe conteúdo sintético sexualizado de crianças e adolescentes.",
+   "por_que_importa": "O PL 2.338/2023 foi aprovado pelo Senado em 10/12/2024 e tramita na Câmara, que aprovou a urgência em 16/12/2026.",
+   "entidades": [],
+   "modelo": "curadoria",
+   "norma": "pl_ia"
+  },
+  "en": {
+   "titulo": "Rapporteur's report on the AI bill (PL 2,338/2023) sets rules for chatbots used by children and adolescents",
+   "resumo": "Rapporteur Aguinaldo Ribeiro presented the report on December 16, 2026. Chatbots aimed at minors would have to disclose, at the start and every three hours, that they are AI, and block sexual content or content encouraging self-harm and suicide. The text bans sexualized synthetic content depicting children and adolescents.",
+   "por_que_importa": "The Senate passed Bill 2,338/2023 on December 10, 2024. It is now before the Chamber of Deputies, which approved urgent consideration on December 16, 2026."
+  },
+  "trad_hash": "2f9eee4cde76",
+  "oficial": true
  },
  {
   "id": "d4499f98f7add815",

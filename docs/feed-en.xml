@@ -2,9 +2,16 @@
 <rss version="2.0">
   <channel>
     <title>ECA Digital Monitor (Brazil)</title>
-    <link>https://monitorecadigital.com.br/?lang=en</link>
+    <link>https://github.com</link>
     <description>News, rules and decisions on Brazil's Digital Statute for Children and Adolescents (ECA Digital, Law 15.211/2025) and child online safety. Machine-translated from Portuguese.</description>
     <language>en</language>
+    <item>
+      <title>Chamber of Deputies postpones vote on the AI bill (PL 2,338/2023) to February 2027</title>
+      <link>https://www.correiobraziliense.com.br/politica/2026/12/7558117-ia-camara-adia-votacao-do-marco-legal-da-inteligencia-artificial.html</link>
+      <guid isPermaLink="false">972db4577f7927a3</guid>
+      <description>Correio Braziliense — On December 21, 2026, after a meeting between Chamber president Hugo Motta, rapporteur Aguinaldo Ribeiro and party leaders, the vote on Bill 2,338/2023 was postponed to the first week of February 2027.</description>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 -0300</pubDate>
+    </item>
     <item>
       <title>Massachusetts ties access to popular social media features to age assurance</title>
       <link>https://www.biometricupdate.com/202612/massachusetts-ties-access-to-popular-social-media-features-to-age-assurance</link>
@@ -81,6 +88,13 @@
       <guid isPermaLink="false">ee098ef3f4a84815</guid>
       <description>TeleSíntese — Through Decision Order CD/ANPD No. 226/2026, ANPD requires annual transparency and risk management reports from platforms with more than 5 million monthly active users. The first report is due March 1, 2027.</description>
       <pubDate>Wed, 16 Dec 2026 15:32:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rapporteur's report on the AI bill (PL 2,338/2023) sets rules for chatbots used by children and adolescents</title>
+      <link>https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218504&amp;filename=PRLP+2+%3D%3E+PL+2338/2023</link>
+      <guid isPermaLink="false">862715ec189a5ca5</guid>
+      <description>Câmara dos Deputados — Rapporteur Aguinaldo Ribeiro presented the report on December 16, 2026. Chatbots aimed at minors would have to disclose, at the start and every three hours, that they are AI, and block sexual content or content encouraging self-harm and suicide. The text bans sexualized synthetic content depicting children and adolescents.</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 -0300</pubDate>
     </item>
     <item>
       <title>AMENDMENT No. (to PL 2628/2022) JUSTIFICATION</title>

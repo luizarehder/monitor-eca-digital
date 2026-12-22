@@ -2,9 +2,17 @@
 <rss version="2.0">
   <channel>
     <title>Monitor ECA Digital</title>
-    <link>https://monitorecadigital.com.br</link>
+    <link>https://github.com</link>
     <description>Notícias, normas e decisões sobre o ECA Digital e a proteção de crianças e adolescentes no ambiente digital.</description>
     <language>pt-br</language>
+    <item>
+      <title>Câmara adia para fevereiro de 2027 a votação do marco legal da IA (PL 2.338/2023)</title>
+      <link>https://www.correiobraziliense.com.br/politica/2026/12/7558117-ia-camara-adia-votacao-do-marco-legal-da-inteligencia-artificial.html</link>
+      <guid isPermaLink="false">972db4577f7927a3</guid>
+      <description>Correio Braziliense — Em 21/12/2026, após reunião do presidente da Câmara, Hugo Motta, com o relator Aguinaldo Ribeiro e líderes partidários, a votação do PL 2.338/2023 foi adiada para a primeira semana de fevereiro de 2027.</description>
+      <category>Legislativo</category>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 -0300</pubDate>
+    </item>
     <item>
       <title>Massachusetts vincula o acesso a recursos populares de redes sociais à verificação de idade</title>
       <link>https://www.biometricupdate.com/202612/massachusetts-ties-access-to-popular-social-media-features-to-age-assurance</link>
@@ -92,6 +100,14 @@
       <description>TeleSíntese — A ANPD, pelo Despacho Decisório CD/ANPD nº 226/2026, exige relatórios anuais de transparência e gestão de riscos de plataformas com mais de 5 milhões de usuários ativos mensais. O primeiro relatório vence em 1º de março de 2027.</description>
       <category>Regulamentação</category>
       <pubDate>Wed, 16 Dec 2026 15:32:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Parecer do marco legal da IA (PL 2.338/2023) prevê regras para chatbots usados por crianças e adolescentes</title>
+      <link>https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218504&amp;filename=PRLP+2+%3D%3E+PL+2338/2023</link>
+      <guid isPermaLink="false">862715ec189a5ca5</guid>
+      <description>Câmara dos Deputados — O relator Aguinaldo Ribeiro apresentou parecer em 16/12/2026. Chatbots voltados a menores teriam de avisar, no início e a cada três horas, que são IA, e impedir conteúdo sexual ou que incentive automutilação e suicídio. O texto proíbe conteúdo sintético sexualizado de crianças e adolescentes.</description>
+      <category>Legislativo</category>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 -0300</pubDate>
     </item>
     <item>
       <title>EMENDA Nº (ao PL 2628/2022) JUSTIFICAÇÃO</title>

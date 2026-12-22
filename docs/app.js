@@ -161,7 +161,7 @@ const NORMAS = {
     regulacao_plataformas: "Platform regulation", celulares_escolas: "Phones in schools",
     apostas_jogos: "Gambling and loot boxes", publicidade_infantil: "Advertising to children" },
 };
-const normaDe = (it) => (it.ia?.norma && it.ia.norma !== "eca_digital" && !it.manual) ? it.ia.norma : "";
+const normaDe = (it) => (it.ia?.norma && it.ia.norma !== "eca_digital") ? it.ia.norma : "";
 const GRUPOS = {
   pt: { curadoria: "Curadoria", oficial: "Fontes oficiais", nacional: "Imprensa nacional", sociedade_civil: "Sociedade civil e academia", internacional: "Fontes internacionais" },
   en: { curadoria: "Curated items", oficial: "Official sources", nacional: "Brazilian press", sociedade_civil: "Civil society and academia", internacional: "International sources" },
