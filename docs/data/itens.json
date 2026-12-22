@@ -19,7 +19,7 @@
     "inteligencia_artificial"
    ],
    "resumo": "Em 21/12/2026, após reunião do presidente da Câmara, Hugo Motta, com o relator Aguinaldo Ribeiro e líderes partidários, a votação do PL 2.338/2023 foi adiada para a primeira semana de fevereiro de 2027.",
-   "por_que_importa": "Dá sequência ao parecer de 16/12/2026, que prevê regras para chatbots usados por crianças e adolescentes. O texto ainda pode mudar até a votação.",
+   "por_que_importa": "O parecer de 16/12/2026 prevê regras para proteger crianças e adolescentes em chatbots, em temas que o ECA Digital já trata, como conteúdos de risco (art. 6º) e uso compulsivo (art. 8º). O texto ainda pode mudar até a votação.",
    "entidades": [],
    "modelo": "curadoria",
    "norma": "pl_ia"
@@ -27,9 +27,9 @@
   "en": {
    "titulo": "Chamber of Deputies postpones vote on the AI bill (PL 2,338/2023) to February 2027",
    "resumo": "On December 21, 2026, after a meeting between Chamber president Hugo Motta, rapporteur Aguinaldo Ribeiro and party leaders, the vote on Bill 2,338/2023 was postponed to the first week of February 2027.",
-   "por_que_importa": "It follows the December 16, 2026 report, which sets rules for chatbots used by children and adolescents. The text may still change before the vote."
+   "por_que_importa": "The December 16, 2026 report sets rules to protect children and adolescents using chatbots, on topics ECA Digital already covers, such as risky content (Article 6) and compulsive use (Article 8). The text may still change before the vote."
   },
-  "trad_hash": "9336c05f1309",
+  "trad_hash": "910a32034713",
   "oficial": false
  },
  {
@@ -890,7 +890,7 @@
     "exploracao_abuso_sexual"
    ],
    "resumo": "O relator Aguinaldo Ribeiro apresentou parecer em 16/12/2026. Chatbots voltados a menores teriam de avisar, no início e a cada três horas, que são IA, e impedir conteúdo sexual ou que incentive automutilação e suicídio. O texto proíbe conteúdo sintético sexualizado de crianças e adolescentes.",
-   "por_que_importa": "O PL 2.338/2023 foi aprovado pelo Senado em 10/12/2024 e tramita na Câmara, que aprovou a urgência em 16/12/2026.",
+   "por_que_importa": "As regras tocam temas do ECA Digital: conteúdos de risco para crianças e adolescentes (art. 6º), uso compulsivo (art. 8º) e exploração e abuso sexual (art. 27). O Senado aprovou o projeto em 10/12/2024, e a Câmara aprovou a urgência em 16/12/2026.",
    "entidades": [],
    "modelo": "curadoria",
    "norma": "pl_ia"
@@ -898,9 +898,9 @@
   "en": {
    "titulo": "Rapporteur's report on the AI bill (PL 2,338/2023) sets rules for chatbots used by children and adolescents",
    "resumo": "Rapporteur Aguinaldo Ribeiro presented the report on December 16, 2026. Chatbots aimed at minors would have to disclose, at the start and every three hours, that they are AI, and block sexual content or content encouraging self-harm and suicide. The text bans sexualized synthetic content depicting children and adolescents.",
-   "por_que_importa": "The Senate passed Bill 2,338/2023 on December 10, 2024. It is now before the Chamber of Deputies, which approved urgent consideration on December 16, 2026."
+   "por_que_importa": "The rules touch on ECA Digital topics: content that poses risks to children and adolescents (Article 6), compulsive use (Article 8), and sexual exploitation and abuse (Article 27). The Senate passed the bill on December 10, 2024, and the Chamber approved urgent consideration on December 16, 2026."
   },
-  "trad_hash": "2f9eee4cde76",
+  "trad_hash": "0e334d98738e",
   "oficial": true
  },
  {

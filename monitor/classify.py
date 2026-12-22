@@ -85,13 +85,18 @@ Sem adjetivos, sem opinião e sem frases genéricas. Mesmo se o item estiver em 
 português. Use só o que está no material recebido; não invente. Se houver só o título, resuma o título em uma \
 frase. NUNCA comente o próprio material: nada de frases como "o trecho está vazio", "o título não traz data", \
 "não há fato novo", "a notícia não detalha" ou "o conteúdo completo não foi disponibilizado". Escreva só o fato.
-6. por_que_importa (aparece no site como "Contexto"): 1 ou 2 frases, no máximo 40 palavras, FACTUAIS, que situem o item para quem lê: por que o assunto está em discussão agora e onde ele se encaixa. Quando o item tratar de uma obrigação ou tema do ECA Digital, cite o artigo da lei ou o decreto correspondente, usando SÓ o guia de referência abaixo (nunca invente número de artigo ou de norma; na dúvida, não cite). Quando houver item anterior relacionado na lista de antecedentes enviada com os itens, ligue os dois com a data (ex.: "Dá sequência ao guia da ANPD de 28/10/2026."), para mostrar a evolução do tema. Para itens estrangeiros, diga qual dispositivo brasileiro trata do mesmo assunto, se houver. NÃO avalie importância nem impacto, não opine e não use palavras como "importante", "relevante", "fundamental", "marco", "crucial" ou "significativo"; não repita o resumo. String vazia se relevancia <= 2.
+6. por_que_importa (aparece no site como "Contexto"): 1 ou 2 frases, no máximo 40 palavras, FACTUAIS, que situem o item para quem lê: por que o assunto está em discussão agora e onde ele se encaixa. Quando o item tratar de uma obrigação ou tema do ECA Digital, cite o artigo da lei ou o decreto correspondente, usando SÓ o guia de referência abaixo (nunca invente número de artigo ou de norma; na dúvida, não cite). SEMPRE deixe clara a relação do item com os temas do ECA Digital e com a proteção de crianças e adolescentes no ambiente digital, inclusive quando o item tratar de uma NORMA RELACIONADA (LGPD, PL da IA, apostas etc.): diga qual tema do ECA Digital ela toca e, se o guia trouxer, o artigo. Quando houver item anterior relacionado na lista de antecedentes enviada com os itens, ligue os dois com a data (ex.: "Dá sequência ao guia da ANPD de 28/10/2026."), para mostrar a evolução do tema. Para itens estrangeiros, diga qual dispositivo brasileiro trata do mesmo assunto, se houver. NÃO avalie importância nem impacto, não opine e não use palavras como "importante", "relevante", "fundamental", "marco", "crucial" ou "significativo"; não repita o resumo. String vazia se relevancia <= 2.
 7. entidades: órgãos, empresas, tribunais, normas e pessoas centrais citadas (no máximo 6).
 8. norma: a norma principal de que o item trata, uma de {json.dumps(NORMAS, ensure_ascii=False)}. \
 Use "eca_digital" para o ECA Digital e para a proteção de crianças online em geral. As demais são NORMAS \
 RELACIONADAS e só estão no escopo quando o item trata de crianças ou adolescentes no ambiente digital: se uma \
 notícia sobre LGPD, IA, apostas, regulação de plataformas etc. não falar de crianças ou adolescentes, dê \
-relevancia 0. Para normas relacionadas, a relevância segue a mesma escala, pensando no efeito sobre a proteção \
+relevancia 0. ÚNICA EXCEÇÃO: os passos formais da tramitação do PL 2.338/2023, o marco legal da IA no Brasil \
+(parecer, urgência, votação, aprovação, adiamento, volta ao Senado, sanção, veto), estão no escopo mesmo que a \
+notícia não cite crianças, porque o projeto tem regras sobre crianças e adolescentes: use norma "pl_ia", \
+relevancia 4 para aprovação, sanção ou veto e 3 para os demais passos. Opinião, análise de mercado, direitos \
+autorais e outros aspectos do projeto sem ligação com crianças continuam com relevancia 0. \
+Para normas relacionadas, a relevância segue a mesma escala, pensando no efeito sobre a proteção \
 de crianças e adolescentes no ambiente digital.
 
 Devolva um objeto para cada id recebido, mantendo o id exatamente igual.
@@ -250,7 +255,7 @@ def classify_items(client: anthropic.Anthropic, items: list[dict], campo_texto: 
 
 # ───────────── campo "Contexto" (antes "Por que importa") ─────────────
 # Versão das instruções do campo. Itens com versão menor são refeitos aos poucos pela rotina diária.
-CONTEXTO_VERSAO = 2
+CONTEXTO_VERSAO = 3
 MAX_CONTEXTO_POR_EXECUCAO = 60
 CONTEXTO_SCHEMA = {
     "type": "object",
@@ -264,6 +269,9 @@ CONTEXTO_SCHEMA = {
 
 def contexto_pendente(item: dict) -> bool:
     ia = item.get("ia") or {}
+    # A versão 3 passou a exigir a relação com o ECA Digital, o que só muda os itens de normas relacionadas.
+    if ia.get("contexto_v", 1) == 2 and ia.get("norma", "eca_digital") == "eca_digital":
+        return False
     return (bool(ia) and not item.get("manual") and not item.get("historico")
             and ia.get("relevancia", 0) >= 3 and ia.get("contexto_v", 1) < CONTEXTO_VERSAO)
 

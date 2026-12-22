@@ -137,7 +137,8 @@ gerais da ANPD são "regulamentacao"; decisões de tribunais são "jurisprudenci
 números). Sem comentários sobre o próprio texto ("o documento analisa...") e sem adjetivos.
 - por_que_importa (aparece como "Contexto"): em português, 1 ou 2 frases, no máximo 40 palavras, factuais: por que o \
 assunto está em discussão e qual artigo do ECA Digital ou decreto trata dele, citando só o guia de referência \
-abaixo (na dúvida, não cite). Sem avaliar importância nem opinar.
+abaixo (na dúvida, não cite). Deixe sempre clara a relação com os temas do ECA Digital e com a proteção de \
+crianças e adolescentes no ambiente digital, inclusive quando o documento tratar de outra norma. Sem avaliar importância nem opinar.
 - avisos: em português, o que a pesquisadora deve conferir (ex.: data não encontrada, medidas ainda propostas e \
 não decididas, documento incompleto); "" se nada.
 

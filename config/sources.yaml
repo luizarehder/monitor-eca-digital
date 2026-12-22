@@ -22,6 +22,13 @@ grupos:
     provedores, big tech, big techs, youtube, instagram, tiktok, facebook, google, roblox, discord, whatsapp,
     influenciador, influenciadores, publicidade infantil, dados pessoais, lgpd, marco civil, verificação de idade,
     inteligência artificial, pornografia, apostas, bets, cyberbullying, ciberbullying]
+  pl_ia: &pl_ia [pl 2338, pl 2.338, projeto de lei 2338, projeto de lei 2.338, marco legal da ia, marco da ia,
+    marco legal da inteligência artificial, marco da inteligência artificial, marco regulatório da ia,
+    marco regulatório da inteligência artificial, regulamentação da ia, regulamentação da inteligência artificial,
+    regulamenta a inteligência artificial, regulamenta a ia, regulação da ia, regulação da inteligência artificial]
+  tramitacao: &tramitacao [aprova, aprovam, aprovado, aprovada, aprovação, rejeita, vota, votam, votar, votação,
+    adia, adiada, adiado, adiamento, fica para, urgência, parecer, relatório, texto-base, substitutivo, destaques,
+    sanção, sanciona, sancionado, sancionada, veto, veta, vetos, promulga, vai ao senado, volta ao senado]
 
 config:
   # Itens publicados há mais de N dias são ignorados (evita reprocessar arquivo antigo).
@@ -243,6 +250,11 @@ fontes:
   - {nome: "Normas relacionadas · PL da IA (PL 2338)", tipo: google_news, grupo: nacional, idioma: pt,
      consulta: '("PL 2338" OR "PL 2.338" OR "marco legal da inteligência artificial" OR "regulação da IA") (crianças OR adolescentes OR menores)',
      exigir_todos: [*criancas]}
+  # Passos da tramitação do PL da IA (votação, aprovação, adiamento, sanção): as manchetes quase nunca citam
+  # crianças, então aqui o título precisa falar do projeto E de um passo; a IA descarta opinião e outros temas.
+  - {nome: "Normas relacionadas · PL da IA, tramitação", tipo: google_news, grupo: nacional, idioma: pt,
+     consulta: '("PL 2338" OR "PL 2.338" OR "marco legal da inteligência artificial" OR "marco legal da IA" OR "marco da IA" OR "regulamentação da inteligência artificial") (Câmara OR Senado OR sanção OR veto) when:10d',
+     exigir_todos: [*pl_ia, *tramitacao]}
   - {nome: "Normas relacionadas · IA, chatbots e deepfakes com menores", tipo: google_news, grupo: nacional, idioma: pt,
      consulta: '(chatbot OR chatbots OR "inteligência artificial" OR deepfake OR "nudez falsa" OR "nudes falsos") (crianças OR adolescentes OR menores)',
      exigir_todos: [*criancas]}
