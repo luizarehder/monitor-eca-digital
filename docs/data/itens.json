@@ -987,6 +987,52 @@
   "oficial": true
  },
  {
+  "id": "16bf0019c3365434",
+  "titulo": "MPSE lança cartilha “ECA Digital” para orientar famílias, jovens e educadores sobre segurança on-line",
+  "url": "https://www.mpse.mp.br/mpse-lanca-cartilha-eca-digital-para-orientar-familias-jovens-e-educadores-sobre-seguranca-on-line/",
+  "veiculo": "Ministério Público de Sergipe",
+  "fonte": "Google News · ECA Digital",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-16T11:21:00+00:00",
+  "dominio": "mpse.mp.br",
+  "coletado_em": "2026-12-23T17:23:01.674239+00:00",
+  "ia": {
+   "relevancia": 3,
+   "categoria": "sociedade_civil_academia",
+   "jurisdicao": "brasil",
+   "temas": [
+    "supervisao_parental",
+    "educacao_escolas",
+    "jogos_loot_boxes"
+   ],
+   "resumo": "O Ministério Público de Sergipe lançou em 16/12/2026 a cartilha \"ECA Digital – Seus Direitos Não Ficam Off-line\", com orientações para famílias, jovens e educadores sobre a Lei nº 15.211/2025 e o Decreto nº 12.880/2026.",
+   "por_que_importa": "Trata do dever de informar pais, responsáveis e jovens sobre riscos (art. 16 do ECA Digital) e da supervisão parental (art. 17). Também aborda a proibição de caixas de recompensa em jogos (art. 20).",
+   "entidades": [
+    "Ministério Público de Sergipe",
+    "CAOpIA",
+    "ANPD",
+    "SaferNet Brasil"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYjB4ZllyRlZvTXBHak1wXzJpb2dhUXB4QVNiY3ptNTIwSGJaUm1WT3hkZkRwdTFfR1dzbnJOWE5oV1RIdFpyVDZXY1UycnVBSXhoRHFyS0MzVGt4Y0h0M3VnV0JzNUVSZXJCM0pMTV9xX1J5a2p5Q3BDTDBUZTJyU3YweWtfNTNrOXlwLU9LWk85U2JUV0ZZUnpxaXhCOG9VT0Q0N2w1UnFPalBnUTBIWVFMQWdPaHRROV9GSUtfZw?oc=5",
+  "leitura": {
+   "status": "ok",
+   "em": "2026-12-23T17:25:31.840651+00:00"
+  },
+  "en": {
+   "titulo": "MPSE launches \"ECA Digital\" booklet to guide families, young people, and educators on online safety",
+   "resumo": "On December 16, 2026, the Public Ministry of Sergipe launched the booklet \"ECA Digital – Your Rights Don't Go Offline,\" with guidance for families, young people, and educators on Lei nº 15.211/2025 and Decreto nº 12.880/2026.",
+   "por_que_importa": "It addresses the duty to inform parents, guardians, and young people about risks (art. 16 of the ECA Digital) and parental supervision (art. 17). It also covers the prohibition of loot boxes in games (art. 20)."
+  },
+  "trad_hash": "419fd63256fb",
+  "oficial": true
+ },
+ {
   "id": "d4499f98f7add815",
   "titulo": "ECA Digital",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwUFZIU1lFcXE4a1hhcFRQX29CNGcwcTN3Q2JqV1NkRXR5UUNJOTI0TG43X2lUNEFqNTcyZkZobm5JQVI3cGQyM3BnSUh3aTZiR3RfZlZrLTUxMHY1WC1PUzVkdGhLb3JLQ19IUHln?oc=5",

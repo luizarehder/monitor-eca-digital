@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-23T10:17:28.928031+00:00",
- "novos": 0,
+ "atualizado_em": "2026-12-23T17:23:01.674239+00:00",
+ "novos": 4,
  "no_boletim": 0,
- "total": 130,
- "ia": "ok (0 classificados)",
+ "total": 131,
+ "ia": "ok (4 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 12,
-   "fora_da_lista": 14
+   "mantidos": 13,
+   "fora_da_lista": 8
   },
   {
    "fonte": "Google News · PL 2628",
@@ -22,9 +22,9 @@
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 97,
+   "coletados": 98,
    "mantidos": 0,
-   "fora_da_lista": 4
+   "fora_da_lista": 3
   },
   {
    "fonte": "Google News · Proteção de crianças online",
@@ -36,14 +36,14 @@
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 49,
+   "coletados": 48,
    "mantidos": 0,
    "fora_da_lista": 0
   },
   {
    "fonte": "Normas relacionadas · LGPD e dados de crianças",
    "status": "ok",
-   "coletados": 98,
+   "coletados": 100,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -52,7 +52,7 @@
    "status": "ok",
    "coletados": 60,
    "mantidos": 0,
-   "fora_da_lista": 1
+   "fora_da_lista": 0
   },
   {
    "fonte": "Normas relacionadas · PL da IA, tramitação",
@@ -66,7 +66,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 3,
-   "fora_da_lista": 6
+   "fora_da_lista": 4
   },
   {
    "fonte": "Normas relacionadas · Classificação indicativa",
@@ -87,7 +87,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 3
+   "fora_da_lista": 2
   },
   {
    "fonte": "Normas relacionadas · Apostas e loot boxes",
@@ -107,8 +107,8 @@
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 10,
-   "fora_da_lista": 4
+   "mantidos": 11,
+   "fora_da_lista": 5
   },
   {
    "fonte": "ANPD · Documentos técnicos",
@@ -128,7 +128,7 @@
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3,
+   "mantidos": 4,
    "fora_da_lista": 0
   },
   {
@@ -190,7 +190,7 @@
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 63,
+   "coletados": 65,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -232,7 +232,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 92,
+   "coletados": 93,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 29,
+   "mantidos": 24,
    "fora_da_lista": 0
   },
   {
@@ -255,14 +255,14 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 3,
-   "fora_da_lista": 10
+   "fora_da_lista": 11
   },
   {
    "fonte": "UE · DSA e menores",
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 3
   },
   {
    "fonte": "EUA · KOSA / COPPA",
@@ -276,14 +276,14 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 3
+   "fora_da_lista": 1
   },
   {
    "fonte": "Global · age verification laws",
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 3
+   "fora_da_lista": 2
   },
   {
    "fonte": "Global · organizações internacionais",
@@ -300,8 +300,8 @@
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
+ "traducao": "ok. Claude (1 traduzidos. 518 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "nada a ler",
+ "leitura": "ok (1 lidas, 1 com assinatura, 0 sem texto; 2 resumos refeitos)",
  "curadoria_em": "2026-12-18T17:47:44.738234+00:00"
 }
