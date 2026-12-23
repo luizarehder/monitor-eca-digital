@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-22T20:52:38.802698+00:00",
- "novos": 1,
+ "atualizado_em": "2026-12-23T10:17:28.928031+00:00",
+ "novos": 0,
  "no_boletim": 0,
  "total": 130,
- "ia": "ok (1 classificados)",
+ "ia": "ok (0 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 11,
+   "mantidos": 12,
    "fora_da_lista": 14
   },
   {
@@ -22,7 +22,7 @@
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 96,
+   "coletados": 97,
    "mantidos": 0,
    "fora_da_lista": 4
   },
@@ -31,12 +31,12 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 1
+   "fora_da_lista": 0
   },
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 50,
+   "coletados": 49,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 59,
+   "coletados": 60,
    "mantidos": 0,
    "fora_da_lista": 1
   },
@@ -58,7 +58,7 @@
    "fonte": "Normas relacionadas · PL da IA, tramitação",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 28,
+   "mantidos": 27,
    "fora_da_lista": 49
   },
   {
@@ -66,7 +66,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 3,
-   "fora_da_lista": 5
+   "fora_da_lista": 6
   },
   {
    "fonte": "Normas relacionadas · Classificação indicativa",
@@ -78,7 +78,7 @@
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 54,
+   "coletados": 53,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -94,7 +94,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 3
+   "fora_da_lista": 2
   },
   {
    "fonte": "Normas relacionadas · Publicidade infantil",
@@ -108,7 +108,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 10,
-   "fora_da_lista": 2
+   "fora_da_lista": 4
   },
   {
    "fonte": "ANPD · Documentos técnicos",
@@ -183,14 +183,14 @@
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 71,
+   "coletados": 70,
    "mantidos": 1,
    "fora_da_lista": 0
   },
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 64,
+   "coletados": 63,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 31,
+   "mantidos": 29,
    "fora_da_lista": 0
   },
   {
@@ -255,21 +255,21 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 3,
-   "fora_da_lista": 12
+   "fora_da_lista": 10
   },
   {
    "fonte": "UE · DSA e menores",
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 3
+   "fora_da_lista": 2
   },
   {
    "fonte": "EUA · KOSA / COPPA",
    "status": "ok",
    "coletados": 100,
    "mantidos": 4,
-   "fora_da_lista": 2
+   "fora_da_lista": 1
   },
   {
    "fonte": "Austrália · idade mínima redes",
@@ -283,19 +283,19 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 2
+   "fora_da_lista": 3
   },
   {
    "fonte": "Global · organizações internacionais",
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 2
+   "fora_da_lista": 3
   },
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 64,
+   "coletados": 63,
    "mantidos": 0,
    "fora_da_lista": 0
   }
