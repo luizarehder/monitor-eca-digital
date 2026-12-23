@@ -1,28 +1,28 @@
 {
- "atualizado_em": "2026-12-23T17:23:01.674239+00:00",
- "novos": 4,
+ "atualizado_em": "2026-12-23T19:03:23.491904+00:00",
+ "novos": 1,
  "no_boletim": 0,
- "total": 131,
- "ia": "ok (4 classificados)",
+ "total": 132,
+ "ia": "ok (1 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
    "mantidos": 13,
-   "fora_da_lista": 8
+   "fora_da_lista": 9
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 45,
+   "coletados": 44,
    "mantidos": 0,
    "fora_da_lista": 0
   },
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 98,
+   "coletados": 97,
    "mantidos": 0,
    "fora_da_lista": 3
   },
@@ -128,7 +128,7 @@
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 4,
+   "mantidos": 3,
    "fora_da_lista": 0
   },
   {
@@ -141,7 +141,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 78,
+   "coletados": 79,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -190,7 +190,7 @@
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 65,
+   "coletados": 66,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 24,
+   "mantidos": 25,
    "fora_da_lista": 0
   },
   {
@@ -255,14 +255,14 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 3,
-   "fora_da_lista": 11
+   "fora_da_lista": 7
   },
   {
    "fonte": "UE · DSA e menores",
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 3
+   "fora_da_lista": 2
   },
   {
    "fonte": "EUA · KOSA / COPPA",
@@ -290,7 +290,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 3
+   "fora_da_lista": 2
   },
   {
    "fonte": "América Latina",
@@ -300,8 +300,8 @@
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (1 traduzidos. 518 caracteres)",
+ "traducao": "ok. Claude (1 traduzidos. 629 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "ok (1 lidas, 1 com assinatura, 0 sem texto; 2 resumos refeitos)",
+ "leitura": "ok (1 lidas, 0 com assinatura, 0 sem texto; 1 resumos refeitos)",
  "curadoria_em": "2026-12-18T17:47:44.738234+00:00"
 }
