@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-23T19:03:23.491904+00:00",
- "novos": 1,
+ "atualizado_em": "2026-12-23T20:44:45.894555+00:00",
+ "novos": 0,
  "no_boletim": 0,
  "total": 132,
- "ia": "ok (1 classificados)",
+ "ia": "ok (0 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
@@ -22,7 +22,7 @@
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 97,
+   "coletados": 98,
    "mantidos": 0,
    "fora_da_lista": 3
   },
@@ -59,7 +59,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 27,
-   "fora_da_lista": 49
+   "fora_da_lista": 50
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -141,7 +141,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 79,
+   "coletados": 78,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -190,7 +190,7 @@
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 66,
+   "coletados": 67,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -255,7 +255,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 3,
-   "fora_da_lista": 7
+   "fora_da_lista": 12
   },
   {
    "fonte": "UE · DSA e menores",
@@ -300,8 +300,8 @@
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (1 traduzidos. 629 caracteres)",
+ "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "ok (1 lidas, 0 com assinatura, 0 sem texto; 1 resumos refeitos)",
+ "leitura": "nada a ler",
  "curadoria_em": "2026-12-18T17:47:44.738234+00:00"
 }
