@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-24T17:17:52.558018+00:00",
- "novos": 0,
+ "atualizado_em": "2026-12-24T18:49:51.025929+00:00",
+ "novos": 1,
  "no_boletim": 0,
  "total": 132,
- "ia": "ok (0 classificados)",
+ "ia": "ok (1 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
    "mantidos": 12,
-   "fora_da_lista": 6
+   "fora_da_lista": 8
   },
   {
    "fonte": "Google News · PL 2628",
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 61,
+   "coletados": 62,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -58,8 +58,8 @@
    "fonte": "Normas relacionadas · PL da IA, tramitação",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 28,
-   "fora_da_lista": 48
+   "mantidos": 29,
+   "fora_da_lista": 47
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -78,7 +78,7 @@
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 53,
+   "coletados": 54,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -133,8 +133,10 @@
   },
   {
    "fonte": "Câmara · Proposições (API)",
-   "status": "erro",
-   "detalhe": "HTTPSConnectionPool(host='dadosabertos.camara.leg.br', port=443): Max retries exceeded with url: /api/v2/proposicoes?keywords=crian%C3%A7as+internet&dataApresentacaoInicio=2026-12-14&ordem=DESC&ordena"
+   "status": "ok",
+   "coletados": 0,
+   "mantidos": 0,
+   "fora_da_lista": 0
   },
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
@@ -238,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 23,
+   "mantidos": 20,
    "fora_da_lista": 0
   },
   {
@@ -288,7 +290,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 3
   },
   {
    "fonte": "América Latina",
@@ -300,6 +302,6 @@
  ],
  "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "nada a ler",
+ "leitura": "ok (0 lidas, 0 com assinatura, 1 sem texto; 1 resumos refeitos)",
  "curadoria_em": "2026-12-18T17:47:44.738234+00:00"
 }
