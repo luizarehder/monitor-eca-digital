@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-24T18:49:51.025929+00:00",
- "novos": 1,
+ "atualizado_em": "2026-12-24T20:41:18.066896+00:00",
+ "novos": 0,
  "no_boletim": 0,
  "total": 132,
- "ia": "ok (1 classificados)",
+ "ia": "ok (0 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 12,
-   "fora_da_lista": 8
+   "mantidos": 11,
+   "fora_da_lista": 9
   },
   {
    "fonte": "Google News · PL 2628",
@@ -22,7 +22,7 @@
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 98,
+   "coletados": 99,
    "mantidos": 0,
    "fora_da_lista": 3
   },
@@ -58,8 +58,8 @@
    "fonte": "Normas relacionadas · PL da IA, tramitação",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 29,
-   "fora_da_lista": 47
+   "mantidos": 28,
+   "fora_da_lista": 48
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -78,7 +78,7 @@
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 54,
+   "coletados": 53,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -121,7 +121,7 @@
    "fonte": "Agência Câmara",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3,
+   "mantidos": 2,
    "fora_da_lista": 0
   },
   {
@@ -141,7 +141,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 79,
+   "coletados": 80,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 20,
+   "mantidos": 19,
    "fora_da_lista": 0
   },
   {
@@ -283,7 +283,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 3
+   "fora_da_lista": 2
   },
   {
    "fonte": "Global · organizações internacionais",
@@ -295,13 +295,13 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 63,
+   "coletados": 64,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
  "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "ok (0 lidas, 0 com assinatura, 1 sem texto; 1 resumos refeitos)",
+ "leitura": "nada a ler",
  "curadoria_em": "2026-12-18T17:47:44.738234+00:00"
 }
