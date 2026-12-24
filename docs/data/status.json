@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-23T20:44:45.894555+00:00",
- "novos": 0,
+ "atualizado_em": "2026-12-24T10:17:29.408627+00:00",
+ "novos": 1,
  "no_boletim": 0,
  "total": 132,
- "ia": "ok (0 classificados)",
+ "ia": "ok (1 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 13,
-   "fora_da_lista": 9
+   "mantidos": 12,
+   "fora_da_lista": 7
   },
   {
    "fonte": "Google News · PL 2628",
@@ -22,7 +22,7 @@
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 98,
+   "coletados": 100,
    "mantidos": 0,
    "fora_da_lista": 3
   },
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 60,
+   "coletados": 61,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -58,7 +58,7 @@
    "fonte": "Normas relacionadas · PL da IA, tramitação",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 27,
+   "mantidos": 28,
    "fora_da_lista": 50
   },
   {
@@ -66,7 +66,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 3,
-   "fora_da_lista": 4
+   "fora_da_lista": 5
   },
   {
    "fonte": "Normas relacionadas · Classificação indicativa",
@@ -78,7 +78,7 @@
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 53,
+   "coletados": 52,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -87,7 +87,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 1
   },
   {
    "fonte": "Normas relacionadas · Apostas e loot boxes",
@@ -107,15 +107,13 @@
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 11,
-   "fora_da_lista": 5
+   "mantidos": 12,
+   "fora_da_lista": 6
   },
   {
    "fonte": "ANPD · Documentos técnicos",
-   "status": "ok",
-   "coletados": 49,
-   "mantidos": 49,
-   "fora_da_lista": 0
+   "status": "erro",
+   "detalhe": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos (Caused by NewConnectionError(\"HTTPSConnection(host='"
   },
   {
    "fonte": "Agência Câmara",
@@ -128,20 +126,18 @@
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3,
+   "mantidos": 2,
    "fora_da_lista": 0
   },
   {
    "fonte": "Câmara · Proposições (API)",
-   "status": "ok",
-   "coletados": 0,
-   "mantidos": 0,
-   "fora_da_lista": 0
+   "status": "erro",
+   "detalhe": "HTTPSConnectionPool(host='dadosabertos.camara.leg.br', port=443): Max retries exceeded with url: /api/v2/proposicoes?keywords=crian%C3%A7as+internet&dataApresentacaoInicio=2026-12-14&ordem=DESC&ordena"
   },
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 78,
+   "coletados": 80,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -154,10 +150,8 @@
   },
   {
    "fonte": "STJ · Informativo de Jurisprudência",
-   "status": "ok",
-   "coletados": 947,
-   "mantidos": 0,
-   "fora_da_lista": 0
+   "status": "erro",
+   "detalhe": "403 Client Error: Forbidden for url: https://processo.stj.jus.br/jurisprudencia/externo/InformativoFeed"
   },
   {
    "fonte": "STJ · Notícias (Google News)",
@@ -211,7 +205,7 @@
   {
    "fonte": "SaferNet",
    "status": "ok",
-   "coletados": 38,
+   "coletados": 39,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -232,7 +226,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 93,
+   "coletados": 87,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -240,7 +234,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 25,
+   "mantidos": 26,
    "fora_da_lista": 0
   },
   {
@@ -248,21 +242,21 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 1
   },
   {
    "fonte": "UK · Online Safety Act",
    "status": "ok",
    "coletados": 100,
    "mantidos": 3,
-   "fora_da_lista": 12
+   "fora_da_lista": 11
   },
   {
    "fonte": "UE · DSA e menores",
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 3
   },
   {
    "fonte": "EUA · KOSA / COPPA",
@@ -275,7 +269,7 @@
    "fonte": "Austrália · idade mínima redes",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
+   "mantidos": 0,
    "fora_da_lista": 1
   },
   {
@@ -283,7 +277,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 2
+   "fora_da_lista": 3
   },
   {
    "fonte": "Global · organizações internacionais",
@@ -295,13 +289,13 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 63,
+   "coletados": 64,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
  "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "nada a ler",
+ "leitura": "ok (1 lidas, 0 com assinatura, 0 sem texto; 1 resumos refeitos)",
  "curadoria_em": "2026-12-18T17:47:44.738234+00:00"
 }
