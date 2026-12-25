@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-25T17:15:05.628245+00:00",
- "novos": 18,
+ "atualizado_em": "2026-12-25T18:45:25.291814+00:00",
+ "novos": 0,
  "no_boletim": 0,
  "total": 132,
- "ia": "ok (18 classificados)",
+ "ia": "ok (0 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
@@ -15,7 +15,7 @@
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 44,
+   "coletados": 45,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 63,
+   "coletados": 62,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -59,7 +59,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 27,
-   "fora_da_lista": 48
+   "fora_da_lista": 49
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -149,7 +149,7 @@
    "fonte": "STF · Notícias (Google News)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0,
+   "mantidos": 1,
    "fora_da_lista": 0
   },
   {
@@ -183,7 +183,7 @@
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 72,
+   "coletados": 70,
    "mantidos": 1,
    "fora_da_lista": 0
   },
@@ -232,7 +232,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 93,
+   "coletados": 92,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -262,7 +262,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 3
   },
   {
    "fonte": "EUA · KOSA / COPPA",
@@ -276,7 +276,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 1
+   "fora_da_lista": 0
   },
   {
    "fonte": "Global · age verification laws",
@@ -300,7 +300,7 @@
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (1 traduzidos. 198 caracteres)",
+ "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
  "relatorio": "não solicitado",
  "leitura": "nada a ler",
  "curadoria_em": "2026-12-25T14:09:32.954327+00:00"
