@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-24T20:41:18.066896+00:00",
- "novos": 0,
+ "atualizado_em": "2026-12-25T10:17:33.462258+00:00",
+ "novos": 17,
  "no_boletim": 0,
- "total": 132,
- "ia": "ok (0 classificados)",
+ "total": 134,
+ "ia": "ok (17 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
    "mantidos": 11,
-   "fora_da_lista": 9
+   "fora_da_lista": 8
   },
   {
    "fonte": "Google News · PL 2628",
@@ -22,7 +22,7 @@
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 99,
+   "coletados": 95,
    "mantidos": 0,
    "fora_da_lista": 3
   },
@@ -36,7 +36,7 @@
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 48,
+   "coletados": 47,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -58,15 +58,15 @@
    "fonte": "Normas relacionadas · PL da IA, tramitação",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 28,
+   "mantidos": 27,
    "fora_da_lista": 48
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3,
-   "fora_da_lista": 5
+   "mantidos": 0,
+   "fora_da_lista": 3
   },
   {
    "fonte": "Normas relacionadas · Classificação indicativa",
@@ -78,7 +78,7 @@
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 53,
+   "coletados": 52,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -107,8 +107,8 @@
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 12,
-   "fora_da_lista": 7
+   "mantidos": 13,
+   "fora_da_lista": 8
   },
   {
    "fonte": "ANPD · Documentos técnicos",
@@ -121,14 +121,14 @@
    "fonte": "Agência Câmara",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2,
+   "mantidos": 1,
    "fora_da_lista": 0
   },
   {
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3,
+   "mantidos": 4,
    "fora_da_lista": 0
   },
   {
@@ -141,7 +141,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 80,
+   "coletados": 79,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -183,14 +183,14 @@
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 70,
+   "coletados": 71,
    "mantidos": 1,
    "fora_da_lista": 0
   },
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 67,
+   "coletados": 69,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -211,7 +211,7 @@
   {
    "fonte": "SaferNet",
    "status": "ok",
-   "coletados": 39,
+   "coletados": 38,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 19,
+   "mantidos": 20,
    "fora_da_lista": 0
   },
   {
@@ -248,14 +248,14 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 1
+   "fora_da_lista": 2
   },
   {
    "fonte": "UK · Online Safety Act",
    "status": "ok",
    "coletados": 100,
    "mantidos": 2,
-   "fora_da_lista": 9
+   "fora_da_lista": 6
   },
   {
    "fonte": "UE · DSA e menores",
@@ -275,7 +275,7 @@
    "fonte": "Austrália · idade mínima redes",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
+   "mantidos": 0,
    "fora_da_lista": 1
   },
   {
@@ -283,25 +283,25 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 2
+   "fora_da_lista": 1
   },
   {
    "fonte": "Global · organizações internacionais",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0,
-   "fora_da_lista": 3
+   "mantidos": 1,
+   "fora_da_lista": 2
   },
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 64,
+   "coletados": 66,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
- "relatorio": "não solicitado",
- "leitura": "nada a ler",
+ "traducao": "ok. Claude (2 traduzidos. 744 caracteres)",
+ "relatorio": "gerado",
+ "leitura": "ok (1 lidas, 0 com assinatura, 0 sem texto; 1 resumos refeitos)",
  "curadoria_em": "2026-12-18T17:47:44.738234+00:00"
 }

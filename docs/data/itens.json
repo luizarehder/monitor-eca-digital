@@ -1,5 +1,41 @@
 [
  {
+  "id": "13b69b23aac77c7b",
+  "titulo": "Lilian Cintra de Melo: Você perguntou se seu filho queria a foto dele no Natal nas redes sociais?",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxON0dpRm9pbTA2WHFrUFhVR01kbXphTm45bTAtVTJQVFkwVGhyRzl6cDh2YVV4Y0E5R3ZCRFBwWUlEenl5RHJMN3lmRGZvSlljTkRYclpLY3RPVXU1Y01NWk5BbFE5Y3BwZXYyRjZwSzdWVnZkVUo2OTJPU2tfTndMRm1QWXFZb2dhd1VqMzEyNWFSX1dFRG5xUEZTSkNSZWk2a1lIZmdPS2V2X1Q1LV9aT3RuNER1ZWFuTFZRWjU2S0E1QjVMaEhQTnlxbXBwNVlKeWJPNUtEZm5ZeTFOeU84?oc=5",
+  "veiculo": "UOL",
+  "fonte": "UOL · coluna de Lilian Cintra de Melo",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-25T08:30:00+00:00",
+  "dominio": "uol.com.br",
+  "coletado_em": "2026-12-25T10:17:33.462258+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "dados_pessoais_criancas"
+   ],
+   "resumo": "Coluna de Lilian Cintra de Melo questiona se pais perguntam aos filhos antes de publicar fotos deles no Natal nas redes sociais.",
+   "por_que_importa": "",
+   "entidades": [
+    "Lilian Cintra de Melo",
+    "UOL"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "en": {
+   "titulo": "Lilian Cintra de Melo: Did you ask your child whether they wanted their Christmas photo posted on social media?",
+   "resumo": "Column by Lilian Cintra de Melo asks whether parents ask their children before posting photos of them at Christmas on social media."
+  },
+  "trad_hash": "7ab03b567302",
+  "oficial": false
+ },
+ {
   "id": "94e8626e1f045bc0",
   "titulo": "Comissão aprova projeto que criminaliza apologia à pedofilia com bonecos de aparência infantil",
   "url": "https://www.camara.leg.br/noticias/1332394-comissao-aprova-projeto-que-criminaliza-apologia-a-pedofilia-com-bonecos-de-aparencia-infantil",
@@ -159,6 +195,52 @@
    "por_que_importa": "The December 16, 2026 report sets rules to protect children and adolescents using chatbots, on topics ECA Digital already covers, such as risky content (Article 6) and compulsive use (Article 8). The text may still change before the vote."
   },
   "trad_hash": "910a32034713",
+  "oficial": false
+ },
+ {
+  "id": "58aa56809dc0297f",
+  "titulo": "Roblox é processada nos EUA por segurança de crianças na plataforma",
+  "url": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/21/roblox-e-processada-nos-eua-por-seguranca-de-criancas-na-plataforma.ghtm",
+  "veiculo": "UOL",
+  "fonte": "UOL · coluna de Lilian Cintra de Melo",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-21T23:37:11+00:00",
+  "dominio": "uol.com.br",
+  "coletado_em": "2026-12-25T10:17:33.462258+00:00",
+  "ia": {
+   "relevancia": 3,
+   "categoria": "fiscalizacao",
+   "jurisdicao": "estados_unidos",
+   "temas": [
+    "verificacao_idade",
+    "exploracao_abuso_sexual"
+   ],
+   "resumo": "A Comissão Federal de Comércio dos EUA processa a Roblox por supostamente enganar pais sobre a segurança de crianças na plataforma. Pensilvânia e Utah participam da ação, informou a autoridade na segunda-feira (21).",
+   "por_que_importa": "Trata de verificação de idade e do contato de adultos com crianças em jogos, temas do ECA Digital. No Brasil, o art. 6 trata de riscos como abuso sexual, o art. 27 exige remoção desses conteúdos e o art. 34 atribui a fiscalização à ANPD.",
+   "entidades": [
+    "Comissão Federal de Comércio dos EUA",
+    "Roblox",
+    "Pensilvânia",
+    "Utah",
+    "NBC News"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTHo2Z1I0TkZ5NU9IaXEwQUtoVkIyR0ZMSlljZG5ocXNZZE1xLVBGNUp0R2RialVVZndaY2JyR29NblhsdG5zQ0JFMDktdllRNEpWUWt4dkJkRDlheHMtbHBTNGVCb3BPaUFPaTJLTXJURmFOM1d3SmtxRjBoWU9wSi0wUV8yUWEwYkNNdE1VdEw5OHZCUE1yN0FUZ1l1TVUzTUxsemEzZ2dteWRjdVlTVVNpRHRkZjRfdkdOMFYwLW9Idi0yZ1hn?oc=5",
+  "leitura": {
+   "status": "ok",
+   "em": "2026-12-25T10:20:09.756377+00:00"
+  },
+  "en": {
+   "titulo": "Roblox Sued in the U.S. Over Child Safety on the Platform",
+   "resumo": "The U.S. Federal Trade Commission is suing Roblox for allegedly deceiving parents about child safety on the platform. Pennsylvania and Utah are joining the lawsuit, the agency announced on Monday (21).",
+   "por_que_importa": "It addresses age verification and adult contact with children in games, topics covered by the ECA Digital. In Brazil, Article 6 addresses risks such as sexual abuse, Article 27 requires the removal of such content, and Article 34 assigns oversight to the ANPD."
+  },
+  "trad_hash": "c01d9c14a00f",
   "oficial": false
  },
  {
