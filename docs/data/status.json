@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-25T18:45:25.291814+00:00",
- "novos": 0,
+ "atualizado_em": "2026-12-25T20:36:16.778932+00:00",
+ "novos": 2,
  "no_boletim": 0,
  "total": 132,
- "ia": "ok (0 classificados)",
+ "ia": "ok (2 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
@@ -15,7 +15,7 @@
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 45,
+   "coletados": 44,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -94,7 +94,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 1
+   "fora_da_lista": 0
   },
   {
    "fonte": "Normas relacionadas · Publicidade infantil",
@@ -141,7 +141,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 78,
+   "coletados": 77,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -183,14 +183,14 @@
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 70,
+   "coletados": 71,
    "mantidos": 1,
    "fora_da_lista": 0
   },
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 69,
+   "coletados": 68,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -211,7 +211,7 @@
   {
    "fonte": "SaferNet",
    "status": "ok",
-   "coletados": 38,
+   "coletados": 39,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 31,
+   "mantidos": 32,
    "fora_da_lista": 0
   },
   {
@@ -255,7 +255,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 2,
-   "fora_da_lista": 5
+   "fora_da_lista": 2
   },
   {
    "fonte": "UE · DSA e menores",
