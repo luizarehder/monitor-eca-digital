@@ -321,6 +321,42 @@
   "oficial": true
  },
  {
+  "id": "693012b531dd2c9f",
+  "titulo": "Controle de idade na internet para proteger filhos traz riscos; previna-se",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS3lFN2JFYklTUkhfcl9QbXpzSGs2MklQNGhQdEtDb1EtRjhlQU9yZnhxV2xGbl8xaGVrZmV1NXBzSHhiN29ZMVVFdWE5TVloVlJNS2hhN3ZYMmhsYjdmdkFHMlh6SERLTklpOHNXdHhlX1JjcGxGNTNpTnNUb3F4R0xjZmZMdzdtUlRrTzU4NHNMYzFKeWlqdHZNb2RmYU96XzdEVmZmbVdQZlJlNmQzR2FDWmxpTlM3MExmaVlWTzZPQkU5TlYyc0p1aHY?oc=5",
+  "veiculo": "UOL",
+  "fonte": "UOL · coluna de Lilian Cintra de Melo",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-19T13:30:00+00:00",
+  "dominio": "uol.com.br",
+  "coletado_em": "2026-12-25T17:15:05.628245+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "verificacao_idade",
+    "supervisao_parental"
+   ],
+   "resumo": "Coluna do UOL afirma que o controle de idade na internet para proteger filhos traz riscos e orienta os pais a se previnirem.",
+   "por_que_importa": "",
+   "entidades": [
+    "UOL"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "en": {
+   "titulo": "Age verification on the internet to protect children carries risks; take precautions",
+   "resumo": "A UOL column states that age verification on the internet to protect children carries risks and advises parents to take precautions."
+  },
+  "trad_hash": "8a5685adde89",
+  "oficial": false
+ },
+ {
   "id": "c22d5e2d18d53d70",
   "titulo": "Google vai compartilhar faixa etária de brasileiros a partir de 2027",
   "url": "https://www.estadao.com.br/tecmundo/ciberseguranca/google-vai-compartilhar-faixa-etaria-de-brasileiros-a-partir-de-2027/",
