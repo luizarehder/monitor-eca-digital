@@ -2,7 +2,7 @@
  "atualizado_em": "2026-12-25T10:17:33.462258+00:00",
  "novos": 17,
  "no_boletim": 0,
- "total": 134,
+ "total": 131,
  "ia": "ok (17 classificados)",
  "fontes": [
   {
@@ -300,8 +300,8 @@
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (2 traduzidos. 744 caracteres)",
+ "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
  "relatorio": "gerado",
  "leitura": "ok (1 lidas, 0 com assinatura, 0 sem texto; 1 resumos refeitos)",
- "curadoria_em": "2026-12-18T17:47:44.738234+00:00"
+ "curadoria_em": "2026-12-25T14:09:32.954327+00:00"
 }

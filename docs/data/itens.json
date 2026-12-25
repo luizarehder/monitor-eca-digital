@@ -36,52 +36,6 @@
   "oficial": false
  },
  {
-  "id": "94e8626e1f045bc0",
-  "titulo": "Comissão aprova projeto que criminaliza apologia à pedofilia com bonecos de aparência infantil",
-  "url": "https://www.camara.leg.br/noticias/1332394-comissao-aprova-projeto-que-criminaliza-apologia-a-pedofilia-com-bonecos-de-aparencia-infantil",
-  "veiculo": "Portal da Câmara dos Deputados",
-  "fonte": "Agência Câmara",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-23T12:11:00+00:00",
-  "dominio": "camara.leg.br",
-  "coletado_em": "2026-12-23T19:03:23.491904+00:00",
-  "ia": {
-   "relevancia": 3,
-   "categoria": "legislacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "conteudo_nocivo_moderacao",
-    "exploracao_abuso_sexual"
-   ],
-   "resumo": "A Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara aprovou o PL 2685/25, de Julio Cesar Ribeiro, que criminaliza a apologia à pedofilia com bonecos de aparência infantil e altera o ECA. A proposta segue para a CCJ e depois para o Plenário.",
-   "por_que_importa": "O texto trata de conteúdo que sexualiza crianças em meios digitais, tema do art. 27 do ECA Digital (remoção e comunicação de exploração e abuso sexual) e do art. 6 (riscos de conteúdos). Dá sequência ao debate sobre proteção de crianças online no Congresso.",
-   "entidades": [
-    "Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara",
-    "Câmara dos Deputados",
-    "Julio Cesar Ribeiro",
-    "Rogéria Santos",
-    "Comissão de Constituição e Justiça e de Cidadania"
-   ],
-   "norma": "eca_digital",
-   "modelo": "claude-haiku-5-5",
-   "contexto_v": 3
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUkxvQ09SUEZKR1RXUmduWkZWVVI4MmhBY0d5c3g2eG9SZjNKSGotcFBHbXpBODhURXNfTHBWLU1CRnh1Sm1Ic1NET3J6TGJwdUIzTFhKcVpFLWplZW54em40MUdTMm8xU0N6eUtQMU5oZTRxLTlDZFc1WjI5NkdSUmY3VW5scDM3UExzT1ZrOXNJSjd6ZWQwMmYzMmVmMFZrU0Z0SVBHTDIxc3JrSldDbjdzMGd3TnNQSFRKc1FqRElyOGdGVnJidnpSM3dBcDgzSGVv?oc=5",
-  "leitura": {
-   "status": "ok",
-   "em": "2026-12-23T19:05:42.809435+00:00"
-  },
-  "en": {
-   "titulo": "Committee approves bill that criminalizes the glorification of pedophilia with childlike-looking dolls",
-   "resumo": "The Social Security, Social Assistance, Childhood, Adolescence and Family Committee of the Chamber of Deputies approved PL 2685/25, by Julio Cesar Ribeiro, which criminalizes the glorification of pedophilia with childlike-looking dolls and amends the ECA. The proposal will now go to the CCJ and then to the Plenary.",
-   "por_que_importa": "The text addresses content that sexualizes children in digital media, a subject of art. 27 of the ECA Digital (removal and reporting of sexual exploitation and abuse) and art. 6 (risks of content). It continues the debate on the protection of children online in Congress."
-  },
-  "trad_hash": "5e156dce2909",
-  "oficial": true
- },
- {
   "id": "ba10327104dd3a24",
   "titulo": "Eca Digital: exposição de crianças em redes sociais passam a ter novas regras",
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaHZFQ0dVSFFfUURfTDNSc1pKV2djNjFhMjdrUmg3cXdBeUZQZmIydnhDUjJtNllNdzNOdE9kOHVqR0NGYzQ5bFFsb1RGSHR2UnJ0M0l3TVp4cjE2Um9MbHU0NE8xTTd5dXI3QldnMGNfd09BVUNOS1U4ZHZEMGNUajZEa2s0MEx1b3R4Q3RtbkMtQU5sdG5HMldJRERtUGxZT0N2eVFZZThyR1A0bEtvWXUtZmRTMEsxaXRwSGdCcFFXaTE3VzZDT2NXc24xM05v?oc=5",
@@ -329,40 +283,6 @@
   },
   "trad_hash": "5245e384687f",
   "oficial": false
- },
- {
-  "id": "ad80ddbd42523cd7",
-  "titulo": "ANPD publica edital do 1º concurso público de sua história, com 50 vagas para especialistas",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcGlKSDFGdzNHaG9CWnRFUXBIUVBIcTJqc0dwVEVBNXFwcmFsb3hibG9XZ2hPYTFTR2tlYlRmQjVYV2Nja2QyT09lZ2pVRkE0MVU3VGN3eFVfWVNMaGI2WlVmQjdieklRTEE0TWVWUnZRZVVFdEhzNk52VldxRWdJbEsyNFdOOW5aTENjOGJ0MFFYTEhWYWpZcXRZa2tPY1RHazV2Qk9QRG1GOGpjcVpqX1diSzlZMkt4RTBVS2luTkJ0by1yOG1tekphcnlQVnNINEVnSA?oc=5",
-  "veiculo": "Governo Federal",
-  "fonte": "ANPD (notícias)",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "",
-  "publicado_em": "2026-12-21T05:22:00+00:00",
-  "dominio": "gov.br",
-  "coletado_em": "2026-12-21T14:54:55.295840+00:00",
-  "ia": {
-   "relevancia": 1,
-   "categoria": "debate_publico",
-   "jurisdicao": "brasil",
-   "temas": [
-    "governanca_autoridade"
-   ],
-   "resumo": "A ANPD publicou edital do seu primeiro concurso público, com 50 vagas para especialistas.",
-   "por_que_importa": "",
-   "entidades": [
-    "ANPD"
-   ],
-   "norma": "eca_digital",
-   "modelo": "claude-haiku-5-5",
-   "contexto_v": 2
-  },
-  "en": {
-   "titulo": "ANPD publishes notice of the 1st public competition in its history, with 50 positions for specialists"
-  },
-  "trad_hash": "91aa9908b4f0",
-  "oficial": true
  },
  {
   "id": "5aa7836f418d62df",
@@ -4618,40 +4538,6 @@
    "por_que_importa": "It gave the ANPD agency status to enforce ECA Digital and settled when the law would start to apply."
   },
   "trad_hash": "b6469f674ef7",
-  "oficial": true
- },
- {
-  "id": "7709a42570f5f417",
-  "titulo": "Nota Técnica nº 1/2026/FIS/CGF/ANPD",
-  "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/nota-tecnica-no-1-2026-fis-cgf-anpd.pdf/@@display-file/file",
-  "veiculo": "ANPD",
-  "fonte": "ANPD · Documentos técnicos",
-  "grupo": "oficial",
-  "idioma": "pt",
-  "trecho": "Ano - 2026",
-  "publicado_em": "2026-01-20T12:00:00-03:00",
-  "documento": true,
-  "coletado_em": "2026-12-18T18:00:03.083593+00:00",
-  "ia": {
-   "relevancia": 1,
-   "categoria": "regulamentacao",
-   "jurisdicao": "brasil",
-   "temas": [
-    "outro"
-   ],
-   "resumo": "A ANPD publicou a Nota Técnica nº 1/2026/FIS/CGF/ANPD.",
-   "por_que_importa": "",
-   "entidades": [
-    "ANPD"
-   ],
-   "norma": "eca_digital",
-   "modelo": "claude-haiku-5-5",
-   "contexto_v": 2
-  },
-  "en": {
-   "titulo": "Technical Note No. 1/2026/FIS/CGF/ANPD"
-  },
-  "trad_hash": "ae2f33a2868e",
   "oficial": true
  },
  {
