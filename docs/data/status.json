@@ -1,28 +1,28 @@
 {
- "atualizado_em": "2026-12-25T20:36:16.778932+00:00",
- "novos": 2,
+ "atualizado_em": "2026-12-26T10:17:28.134149+00:00",
+ "novos": 1,
  "no_boletim": 0,
  "total": 132,
- "ia": "ok (2 classificados)",
+ "ia": "ok (1 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 12,
-   "fora_da_lista": 4
+   "mantidos": 9,
+   "fora_da_lista": 5
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 44,
+   "coletados": 45,
    "mantidos": 0,
    "fora_da_lista": 0
   },
   {
    "fonte": "Google News · Verificação de idade",
    "status": "ok",
-   "coletados": 95,
+   "coletados": 99,
    "mantidos": 0,
    "fora_da_lista": 2
   },
@@ -38,7 +38,7 @@
    "status": "ok",
    "coletados": 46,
    "mantidos": 0,
-   "fora_da_lista": 0
+   "fora_da_lista": 1
   },
   {
    "fonte": "Normas relacionadas · LGPD e dados de crianças",
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 62,
+   "coletados": 66,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -59,14 +59,14 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 27,
-   "fora_da_lista": 49
+   "fora_da_lista": 47
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 3
   },
   {
    "fonte": "Normas relacionadas · Classificação indicativa",
@@ -107,7 +107,7 @@
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 12,
+   "mantidos": 7,
    "fora_da_lista": 7
   },
   {
@@ -121,14 +121,14 @@
    "fonte": "Agência Câmara",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
+   "mantidos": 0,
    "fora_da_lista": 0
   },
   {
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 4,
+   "mantidos": 2,
    "fora_da_lista": 0
   },
   {
@@ -141,7 +141,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 77,
+   "coletados": 78,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -149,7 +149,7 @@
    "fonte": "STF · Notícias (Google News)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
+   "mantidos": 0,
    "fora_da_lista": 0
   },
   {
@@ -190,7 +190,7 @@
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 68,
+   "coletados": 69,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -211,7 +211,7 @@
   {
    "fonte": "SaferNet",
    "status": "ok",
-   "coletados": 39,
+   "coletados": 38,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -232,7 +232,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 92,
+   "coletados": 93,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 32,
+   "mantidos": 24,
    "fora_da_lista": 0
   },
   {
@@ -255,14 +255,14 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 2,
-   "fora_da_lista": 2
+   "fora_da_lista": 3
   },
   {
    "fonte": "UE · DSA e menores",
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 3
+   "fora_da_lista": 2
   },
   {
    "fonte": "EUA · KOSA / COPPA",
@@ -283,19 +283,19 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 1
+   "fora_da_lista": 2
   },
   {
    "fonte": "Global · organizações internacionais",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
+   "mantidos": 0,
    "fora_da_lista": 1
   },
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 65,
+   "coletados": 62,
    "mantidos": 0,
    "fora_da_lista": 0
   }
