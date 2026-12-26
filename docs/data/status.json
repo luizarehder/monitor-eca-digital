@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-26T17:42:45.079848+00:00",
- "novos": 1,
+ "atualizado_em": "2026-12-26T19:27:10.107618+00:00",
+ "novos": 0,
  "no_boletim": 0,
  "total": 132,
- "ia": "ok (1 classificados)",
+ "ia": "ok (0 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 67,
+   "coletados": 66,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -58,8 +58,8 @@
    "fonte": "Normas relacionadas · PL da IA, tramitação",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 26,
-   "fora_da_lista": 47
+   "mantidos": 25,
+   "fora_da_lista": 45
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -107,8 +107,8 @@
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 7,
-   "fora_da_lista": 7
+   "mantidos": 9,
+   "fora_da_lista": 6
   },
   {
    "fonte": "ANPD · Documentos técnicos",
@@ -128,7 +128,7 @@
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2,
+   "mantidos": 1,
    "fora_da_lista": 0
   },
   {
@@ -141,7 +141,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 78,
+   "coletados": 79,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -183,7 +183,7 @@
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 72,
+   "coletados": 73,
    "mantidos": 1,
    "fora_da_lista": 0
   },
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 25,
+   "mantidos": 23,
    "fora_da_lista": 0
   },
   {
@@ -262,7 +262,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 1
+   "fora_da_lista": 2
   },
   {
    "fonte": "EUA · KOSA / COPPA",
