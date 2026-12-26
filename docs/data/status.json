@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-26T16:28:15.024212+00:00",
- "novos": 2,
+ "atualizado_em": "2026-12-26T17:42:45.079848+00:00",
+ "novos": 1,
  "no_boletim": 0,
  "total": 132,
- "ia": "ok (2 classificados)",
+ "ia": "ok (1 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
@@ -58,7 +58,7 @@
    "fonte": "Normas relacionadas · PL da IA, tramitação",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 27,
+   "mantidos": 26,
    "fora_da_lista": 47
   },
   {
@@ -141,7 +141,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 79,
+   "coletados": 78,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -183,7 +183,7 @@
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 73,
+   "coletados": 72,
    "mantidos": 1,
    "fora_da_lista": 0
   },
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 24,
+   "mantidos": 25,
    "fora_da_lista": 0
   },
   {
@@ -295,7 +295,7 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 62,
+   "coletados": 64,
    "mantidos": 0,
    "fora_da_lista": 0
   }
