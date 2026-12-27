@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T16:59:18.363364+00:00",
+ "atualizado_em": "2026-12-27T18:06:26.659715+00:00",
  "novos": 0,
  "no_boletim": 0,
  "total": 132,
@@ -9,8 +9,8 @@
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 6,
-   "fora_da_lista": 4
+   "mantidos": 7,
+   "fora_da_lista": 5
   },
   {
    "fonte": "Google News · PL 2628",
@@ -36,7 +36,7 @@
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 49,
+   "coletados": 47,
    "mantidos": 0,
    "fora_da_lista": 1
   },
@@ -59,7 +59,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 24,
-   "fora_da_lista": 40
+   "fora_da_lista": 41
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 13,
+   "mantidos": 12,
    "fora_da_lista": 0
   },
   {
@@ -248,7 +248,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 1
+   "fora_da_lista": 0
   },
   {
    "fonte": "UK · Online Safety Act",
