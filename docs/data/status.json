@@ -1,21 +1,21 @@
 {
- "atualizado_em": "2026-12-26T19:27:10.107618+00:00",
- "novos": 0,
+ "atualizado_em": "2026-12-27T10:17:30.393569+00:00",
+ "novos": 1,
  "no_boletim": 0,
  "total": 132,
- "ia": "ok (0 classificados)",
+ "ia": "ok (1 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 8,
+   "mantidos": 7,
    "fora_da_lista": 5
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 45,
+   "coletados": 44,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -24,7 +24,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 3
+   "fora_da_lista": 2
   },
   {
    "fonte": "Google News · Proteção de crianças online",
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 66,
+   "coletados": 56,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -59,7 +59,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 25,
-   "fora_da_lista": 45
+   "fora_da_lista": 41
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -101,13 +101,13 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 1
   },
   {
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 9,
+   "mantidos": 8,
    "fora_da_lista": 6
   },
   {
@@ -141,7 +141,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 79,
+   "coletados": 78,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -177,13 +177,13 @@
    "fonte": "CNJ · Notícias (Google News)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
+   "mantidos": 0,
    "fora_da_lista": 0
   },
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 73,
+   "coletados": 74,
    "mantidos": 1,
    "fora_da_lista": 0
   },
@@ -232,7 +232,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 93,
+   "coletados": 94,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 23,
+   "mantidos": 13,
    "fora_da_lista": 0
   },
   {
@@ -262,13 +262,13 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 1
   },
   {
    "fonte": "EUA · KOSA / COPPA",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3,
+   "mantidos": 2,
    "fora_da_lista": 0
   },
   {
@@ -283,7 +283,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 2
+   "fora_da_lista": 3
   },
   {
    "fonte": "Global · organizações internacionais",
