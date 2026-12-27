@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T18:06:26.659715+00:00",
+ "atualizado_em": "2026-12-27T19:50:46.879725+00:00",
  "novos": 0,
  "no_boletim": 0,
  "total": 132,
@@ -78,7 +78,7 @@
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 52,
+   "coletados": 54,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -107,7 +107,7 @@
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 8,
+   "mantidos": 9,
    "fora_da_lista": 8
   },
   {
@@ -141,7 +141,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 78,
+   "coletados": 79,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -183,14 +183,14 @@
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 77,
+   "coletados": 75,
    "mantidos": 1,
    "fora_da_lista": 0
   },
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 68,
+   "coletados": 69,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 12,
+   "mantidos": 10,
    "fora_da_lista": 0
   },
   {
@@ -262,7 +262,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 1
+   "fora_da_lista": 0
   },
   {
    "fonte": "EUA · KOSA / COPPA",
