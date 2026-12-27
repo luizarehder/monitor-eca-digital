@@ -1,21 +1,21 @@
 {
- "atualizado_em": "2026-12-27T10:17:30.393569+00:00",
- "novos": 1,
+ "atualizado_em": "2026-12-27T16:59:18.363364+00:00",
+ "novos": 0,
  "no_boletim": 0,
  "total": 132,
- "ia": "ok (1 classificados)",
+ "ia": "ok (0 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 7,
-   "fora_da_lista": 5
+   "mantidos": 6,
+   "fora_da_lista": 4
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 44,
+   "coletados": 45,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -36,7 +36,7 @@
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 47,
+   "coletados": 49,
    "mantidos": 0,
    "fora_da_lista": 1
   },
@@ -58,8 +58,8 @@
    "fonte": "Normas relacionadas · PL da IA, tramitação",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 25,
-   "fora_da_lista": 41
+   "mantidos": 24,
+   "fora_da_lista": 40
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -101,14 +101,14 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 1
+   "fora_da_lista": 2
   },
   {
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
    "mantidos": 8,
-   "fora_da_lista": 6
+   "fora_da_lista": 8
   },
   {
    "fonte": "ANPD · Documentos técnicos",
@@ -183,7 +183,7 @@
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 74,
+   "coletados": 77,
    "mantidos": 1,
    "fora_da_lista": 0
   },
@@ -232,7 +232,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 94,
+   "coletados": 93,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -268,7 +268,7 @@
    "fonte": "EUA · KOSA / COPPA",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2,
+   "mantidos": 1,
    "fora_da_lista": 0
   },
   {
@@ -282,8 +282,8 @@
    "fonte": "Global · age verification laws",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
-   "fora_da_lista": 3
+   "mantidos": 0,
+   "fora_da_lista": 2
   },
   {
    "fonte": "Global · organizações internacionais",
