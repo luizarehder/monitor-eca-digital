@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-28T20:51:00.752851+00:00",
- "novos": 1,
+ "atualizado_em": "2026-12-28T22:33:35.995042+00:00",
+ "novos": 2,
  "no_boletim": 0,
  "total": 134,
- "ia": "ok (1 classificados)",
+ "ia": "ok (2 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
@@ -65,7 +65,7 @@
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
+   "mantidos": 2,
    "fora_da_lista": 1
   },
   {
@@ -112,8 +112,10 @@
   },
   {
    "fonte": "ANPD · Documentos técnicos",
-   "status": "erro",
-   "detalhe": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos (Caused by NewConnectionError(\"HTTPSConnection(host='"
+   "status": "ok",
+   "coletados": 50,
+   "mantidos": 50,
+   "fora_da_lista": 0
   },
   {
    "fonte": "Agência Câmara",
@@ -131,8 +133,10 @@
   },
   {
    "fonte": "Câmara · Proposições (API)",
-   "status": "erro",
-   "detalhe": "HTTPSConnectionPool(host='dadosabertos.camara.leg.br', port=443): Max retries exceeded with url: /api/v2/proposicoes?keywords=crian%C3%A7as+internet&dataApresentacaoInicio=2026-12-18&ordem=DESC&ordena"
+   "status": "ok",
+   "coletados": 0,
+   "mantidos": 0,
+   "fora_da_lista": 0
   },
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
@@ -150,8 +154,10 @@
   },
   {
    "fonte": "STJ · Informativo de Jurisprudência",
-   "status": "erro",
-   "detalhe": "403 Client Error: Forbidden for url: https://processo.stj.jus.br/jurisprudencia/externo/InformativoFeed"
+   "status": "ok",
+   "coletados": 947,
+   "mantidos": 0,
+   "fora_da_lista": 0
   },
   {
    "fonte": "STJ · Notícias (Google News)",
@@ -234,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 6,
+   "mantidos": 5,
    "fora_da_lista": 0
   },
   {
@@ -294,8 +300,8 @@
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (1 traduzidos. 169 caracteres)",
+ "traducao": "ok. Claude (1 traduzidos. 372 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "nada a ler",
+ "leitura": "ok (0 lidas, 0 com assinatura, 1 sem texto; 0 resumos refeitos)",
  "curadoria_em": "2026-12-25T14:09:32.954327+00:00"
 }

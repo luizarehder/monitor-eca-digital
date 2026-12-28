@@ -72,6 +72,48 @@
   "oficial": false
  },
  {
+  "id": "41a122fc041d9bc2",
+  "titulo": "Radar Tecnológico Ransomware (ANPD)",
+  "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/radar_tecnologico_ransomware-web.pdf",
+  "veiculo": "ANPD",
+  "fonte": "ANPD · Documentos técnicos",
+  "grupo": "oficial",
+  "idioma": "pt",
+  "trecho": "A ANPD publicou em 24/12/2026 o Radar Tecnológico sobre ransomware, em formato PDF de 907,38 KB, na seção de Documentos Técnicos e Orientativos. O tema trata de segurança da informação e proteção de dados, que se relaciona ao dever de segurança previsto no art. 5 do ECA Digital para proteger crianças e adolescentes no ambiente digital.",
+  "publicado_em": "2026-12-24T12:00:00-03:00",
+  "documento": true,
+  "coletado_em": "2026-12-28T22:33:35.995042+00:00",
+  "documento_lido": true,
+  "ia": {
+   "relevancia": 3,
+   "categoria": "regulamentacao",
+   "jurisdicao": "brasil",
+   "temas": [
+    "governanca_autoridade",
+    "outro"
+   ],
+   "resumo": "A ANPD publicou em 24/12/2026 o Radar Tecnológico sobre ransomware, em PDF, na seção de Documentos Técnicos e Orientativos.",
+   "por_que_importa": "O documento trata de segurança da informação e proteção de dados, ligado ao dever de segurança do art. 5 do ECA Digital. Dá sequência ao guia da ANPD sobre quem está sujeito ao ECA Digital, publicado em 27/11/2026.",
+   "entidades": [
+    "ANPD"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "leitura": {
+   "status": "sem_texto",
+   "em": "2026-12-28T22:36:02.869926+00:00"
+  },
+  "en": {
+   "titulo": "Technological Radar on Ransomware (ANPD)",
+   "resumo": "On December 24, 2026, the ANPD published the Technological Radar on ransomware, in PDF format, in the Technical and Guidance Documents section.",
+   "por_que_importa": "The document addresses information security and data protection, linked to the security duty set out in art. 5 of the ECA Digital. It follows up on the ANPD guide on who is subject to the ECA Digital, published on November 27, 2026."
+  },
+  "trad_hash": "20f786c6e639",
+  "oficial": true
+ },
+ {
   "id": "26ce29c5add324f6",
   "titulo": "Especialistas fazem alerta aos pais após inteligência artificial elogiar suposta adolescente por esconder relação com professor",
   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeTdCR3oyY244SHphdDUzbXZuYzBmMVhVVHNveFdwbmkyWkpmOTVYQnNxQXNvZzR2aEZ4TURrdWJ5Yk9LY1pUY3BucHVNVnAzclRyRWNDTFd5bnZ1cERvRENTUmVWczRJZm53X2k3dEtMTWFkTmNvcUI5dmVQN1R4OEpKVWx5N0t3Q01iVy1TVm5Hdl9FMTZwXy13NjRkVFpya1B2ZU4wSUxERV9UczNiMDNMZUpma1pfeTEtaGJ5UkVSYW5pQmJFUGhudFNjbnhUUWJmQlNUNWdJbERiR3ZuV3pLZUd2QXp0RlFrb29GQzFXcUo0aWtqeDBIYkZHcjVi?oc=5",
@@ -521,55 +563,6 @@
    "titulo": "Noruega pretende fixar limite de idade de 16 anos para redes sociais em 2027"
   },
   "trad_hash": "6482356ba08f",
-  "oficial": false
- },
- {
-  "id": "afaa41f58b0901c5",
-  "titulo": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-  "url": "https://www.bbc.com/news/articles/cm4gnnnyq5pzo",
-  "veiculo": "BBC",
-  "fonte": "UK · Online Safety Act",
-  "grupo": "internacional",
-  "idioma": "en",
-  "trecho": "",
-  "publicado_em": "2026-12-18T12:26:05+00:00",
-  "dominio": "bbc.com",
-  "coletado_em": "2026-12-18T16:17:18.465656+00:00",
-  "ia": {
-   "relevancia": 2,
-   "categoria": "jurisprudencia",
-   "jurisdicao": "reino_unido",
-   "temas": [
-    "governanca_autoridade",
-    "outro"
-   ],
-   "resumo": "A High Court do Reino Unido rejeitou a contestação da Meta às multas e taxas que a Ofcom pode aplicar sob o Online Safety Act, com base na receita mundial das empresas.",
-   "por_que_importa": "",
-   "entidades": [
-    "Meta",
-    "Ofcom",
-    "High Court",
-    "Epic Games",
-    "5Rights Foundation",
-    "Roblox"
-   ],
-   "norma": "eca_digital",
-   "modelo": "claude-haiku-5-5",
-   "contexto_v": 2
-  },
-  "url_google": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yNEszREUzVEJIc3ZoY1ZQeXQ0RVFfa19heWJWZjNZNVNFRFBST3lwbDVqYmtwRDFWUlJDRkFNSl9iZUd1TElGTnJ1dEtkNEw0OUNxWWVnelBfMjA?oc=5",
-  "leitura": {
-   "status": "ok",
-   "em": "2026-12-18T16:20:41.589342+00:00"
-  },
-  "en": {
-   "titulo": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-   "resumo": "The UK High Court rejected Meta's challenge to the fines and charges that Ofcom may impose under the Online Safety Act, based on the companies' worldwide revenue."
-  },
-  "pt": {
-   "titulo": "Meta perde contestação judicial contra as multas da Lei de Segurança Online (Online Safety Act) do Ofcom"
-  },
-  "trad_hash": "96963d0e5b61",
   "oficial": false
  },
  {
