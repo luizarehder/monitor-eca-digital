@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-28T10:17:29.078358+00:00",
+ "atualizado_em": "2026-12-28T20:51:00.752851+00:00",
  "novos": 1,
  "no_boletim": 0,
- "total": 133,
+ "total": 134,
  "ia": "ok (1 classificados)",
  "fontes": [
   {
@@ -10,7 +10,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 6,
-   "fora_da_lista": 4
+   "fora_da_lista": 7
   },
   {
    "fonte": "Google News · PL 2628",
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 55,
+   "coletados": 56,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -58,8 +58,8 @@
    "fonte": "Normas relacionadas · PL da IA, tramitação",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 20,
-   "fora_da_lista": 39
+   "mantidos": 21,
+   "fora_da_lista": 37
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -72,13 +72,13 @@
    "fonte": "Normas relacionadas · Classificação indicativa",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0,
+   "mantidos": 1,
    "fora_da_lista": 0
   },
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 53,
+   "coletados": 56,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -112,10 +112,8 @@
   },
   {
    "fonte": "ANPD · Documentos técnicos",
-   "status": "ok",
-   "coletados": 49,
-   "mantidos": 49,
-   "fora_da_lista": 0
+   "status": "erro",
+   "detalhe": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos (Caused by NewConnectionError(\"HTTPSConnection(host='"
   },
   {
    "fonte": "Agência Câmara",
@@ -133,10 +131,8 @@
   },
   {
    "fonte": "Câmara · Proposições (API)",
-   "status": "ok",
-   "coletados": 0,
-   "mantidos": 0,
-   "fora_da_lista": 0
+   "status": "erro",
+   "detalhe": "HTTPSConnectionPool(host='dadosabertos.camara.leg.br', port=443): Max retries exceeded with url: /api/v2/proposicoes?keywords=crian%C3%A7as+internet&dataApresentacaoInicio=2026-12-18&ordem=DESC&ordena"
   },
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
@@ -154,10 +150,8 @@
   },
   {
    "fonte": "STJ · Informativo de Jurisprudência",
-   "status": "ok",
-   "coletados": 947,
-   "mantidos": 0,
-   "fora_da_lista": 0
+   "status": "erro",
+   "detalhe": "403 Client Error: Forbidden for url: https://processo.stj.jus.br/jurisprudencia/externo/InformativoFeed"
   },
   {
    "fonte": "STJ · Notícias (Google News)",
@@ -190,7 +184,7 @@
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 69,
+   "coletados": 68,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -232,7 +226,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 92,
+   "coletados": 89,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -240,7 +234,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 8,
+   "mantidos": 6,
    "fora_da_lista": 0
   },
   {
@@ -262,13 +256,13 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 0
+   "fora_da_lista": 1
   },
   {
    "fonte": "EUA · KOSA / COPPA",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
+   "mantidos": 0,
    "fora_da_lista": 0
   },
   {
@@ -283,7 +277,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 3
   },
   {
    "fonte": "Global · organizações internacionais",
@@ -295,12 +289,12 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 64,
+   "coletados": 66,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (1 traduzidos. 246 caracteres)",
+ "traducao": "ok. Claude (1 traduzidos. 169 caracteres)",
  "relatorio": "não solicitado",
  "leitura": "nada a ler",
  "curadoria_em": "2026-12-25T14:09:32.954327+00:00"
