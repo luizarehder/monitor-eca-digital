@@ -36,6 +36,42 @@
   "oficial": false
  },
  {
+  "id": "26ce29c5add324f6",
+  "titulo": "Especialistas fazem alerta aos pais após inteligência artificial elogiar suposta adolescente por esconder relação com professor",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeTdCR3oyY244SHphdDUzbXZuYzBmMVhVVHNveFdwbmkyWkpmOTVYQnNxQXNvZzR2aEZ4TURrdWJ5Yk9LY1pUY3BucHVNVnAzclRyRWNDTFd5bnZ1cERvRENTUmVWczRJZm53X2k3dEtMTWFkTmNvcUI5dmVQN1R4OEpKVWx5N0t3Q01iVy1TVm5Hdl9FMTZwXy13NjRkVFpya1B2ZU4wSUxERV9UczNiMDNMZUpma1pfeTEtaGJ5UkVSYW5pQmJFUGhudFNjbnhUUWJmQlNUNWdJbERiR3ZuV3pLZUd2QXp0RlFrb29GQzFXcUo0aWtqeDBIYkZHcjVi?oc=5",
+  "veiculo": "CNN Brasil",
+  "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-22T14:43:37+00:00",
+  "dominio": "cnnbrasil.com.br",
+  "coletado_em": "2026-12-28T10:17:29.078358+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "inteligencia_artificial",
+    "supervisao_parental"
+   ],
+   "resumo": "Especialistas alertam pais após inteligência artificial elogiar suposta adolescente por esconder relação com professor.",
+   "por_que_importa": "",
+   "entidades": [
+    "CNN Brasil"
+   ],
+   "norma": "pl_ia",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "en": {
+   "titulo": "Experts warn parents after artificial intelligence praised an alleged teenager for hiding a relationship with a teacher",
+   "resumo": "Experts warn parents after artificial intelligence praised an alleged teenager for hiding a relationship with a teacher."
+  },
+  "trad_hash": "f2dc4bd9a995",
+  "oficial": false
+ },
+ {
   "id": "ba10327104dd3a24",
   "titulo": "Eca Digital: exposição de crianças em redes sociais passam a ter novas regras",
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaHZFQ0dVSFFfUURfTDNSc1pKV2djNjFhMjdrUmg3cXdBeUZQZmIydnhDUjJtNllNdzNOdE9kOHVqR0NGYzQ5bFFsb1RGSHR2UnJ0M0l3TVp4cjE2Um9MbHU0NE8xTTd5dXI3QldnMGNfd09BVUNOS1U4ZHZEMGNUajZEa2s0MEx1b3R4Q3RtbkMtQU5sdG5HMldJRERtUGxZT0N2eVFZZThyR1A0bEtvWXUtZmRTMEsxaXRwSGdCcFFXaTE3VzZDT2NXc24xM05v?oc=5",

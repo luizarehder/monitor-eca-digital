@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-27T19:50:46.879725+00:00",
- "novos": 0,
+ "atualizado_em": "2026-12-28T10:17:29.078358+00:00",
+ "novos": 1,
  "no_boletim": 0,
- "total": 132,
- "ia": "ok (0 classificados)",
+ "total": 133,
+ "ia": "ok (1 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 7,
-   "fora_da_lista": 5
+   "mantidos": 6,
+   "fora_da_lista": 4
   },
   {
    "fonte": "Google News · PL 2628",
@@ -36,7 +36,7 @@
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 47,
+   "coletados": 50,
    "mantidos": 0,
    "fora_da_lista": 1
   },
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 56,
+   "coletados": 55,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -58,15 +58,15 @@
    "fonte": "Normas relacionadas · PL da IA, tramitação",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 24,
-   "fora_da_lista": 41
+   "mantidos": 20,
+   "fora_da_lista": 39
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0,
-   "fora_da_lista": 2
+   "mantidos": 1,
+   "fora_da_lista": 1
   },
   {
    "fonte": "Normas relacionadas · Classificação indicativa",
@@ -78,7 +78,7 @@
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 54,
+   "coletados": 53,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -107,7 +107,7 @@
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 9,
+   "mantidos": 7,
    "fora_da_lista": 8
   },
   {
@@ -141,7 +141,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 79,
+   "coletados": 80,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -183,8 +183,8 @@
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 75,
-   "mantidos": 1,
+   "coletados": 77,
+   "mantidos": 0,
    "fora_da_lista": 0
   },
   {
@@ -232,7 +232,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 93,
+   "coletados": 92,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 10,
+   "mantidos": 8,
    "fora_da_lista": 0
   },
   {
@@ -254,8 +254,8 @@
    "fonte": "UK · Online Safety Act",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2,
-   "fora_da_lista": 2
+   "mantidos": 0,
+   "fora_da_lista": 1
   },
   {
    "fonte": "UE · DSA e menores",
@@ -300,7 +300,7 @@
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
+ "traducao": "ok. Claude (1 traduzidos. 246 caracteres)",
  "relatorio": "não solicitado",
  "leitura": "nada a ler",
  "curadoria_em": "2026-12-25T14:09:32.954327+00:00"
