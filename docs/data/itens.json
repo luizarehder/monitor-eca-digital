@@ -1,5 +1,87 @@
 [
  {
+  "id": "c5d4ab8edf7264f0",
+  "titulo": "Da Etiópia à Argentina, ECA Digital coloca o Brasil como referência do Sul Global na proteção de crianças na internet",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQllqVGdJNldNR3pqcmFPZlJueUtKUHhLam9nZ1N6Sl9ENlZrX1BjVm9jSkRJVXhHLUE4dm14T2VFOWFsdFYzTXEwbmVzU0libWxraG9oOXVrSVpmTU1jTDgxTHZfNUUyOG1lRjJRY0d3S3VLMmRzUGhuVDlPREhGS2F2dXpRZlNwaEM2TGMxamY5TFVCcXVtaGdoalJ0NkkxUm1jRFRWUlQxeWsxRkdQYUswZHgzdUZpNkJ6cllKa2otb01yUk0yTnFOdnFJVzI0MlM3WDVqbnJSNjR2OHpRYmpzNVpyR1pxRjByR3RaQ2w4WFRi?oc=5",
+  "veiculo": "Governo Federal",
+  "fonte": "Google News · ECA Digital",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-29T16:57:28+00:00",
+  "dominio": "gov.br",
+  "coletado_em": "2026-12-29T18:04:44.672211+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "governanca_autoridade"
+   ],
+   "resumo": "O Governo Federal publicou matéria afirmando que o ECA Digital posiciona o Brasil como referência do Sul Global na proteção de crianças na internet.",
+   "por_que_importa": "",
+   "entidades": [
+    "Governo Federal",
+    "ECA Digital"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "en": {
+   "titulo": "From Ethiopia to Argentina, ECA Digital positions Brazil as a Global South reference in protecting children online",
+   "resumo": "The Federal Government published an article stating that ECA Digital positions Brazil as a Global South reference in protecting children online."
+  },
+  "trad_hash": "abbc676282a8",
+  "oficial": true
+ },
+ {
+  "id": "6f9fcbda8fc8c3d3",
+  "titulo": "Greece to enforce social media ban for children from Jan 1",
+  "url": "https://www.straitstimes.com/world/europe/greece-to-enforce-social-media-ban-for-children-from-jan-1",
+  "veiculo": "The Straits Times",
+  "fonte": "Global · age verification laws",
+  "grupo": "internacional",
+  "idioma": "en",
+  "trecho": "",
+  "publicado_em": "2026-12-29T15:29:00+00:00",
+  "dominio": "straitstimes.com",
+  "coletado_em": "2026-12-29T18:04:44.672211+00:00",
+  "ia": {
+   "relevancia": 3,
+   "categoria": "debate_publico",
+   "jurisdicao": "outra",
+   "temas": [
+    "idade_minima_redes_sociais",
+    "verificacao_idade"
+   ],
+   "resumo": "O The Straits Times informou que a Grécia aplicará proibição de redes sociais para crianças a partir de 01/01, sem indicar o ano.",
+   "por_que_importa": "Trata de idade mínima para redes sociais, tema do art. 24 do ECA Digital, que exige vinculação de contas de menores de 16 anos a um responsável. No Brasil, o mesmo assunto é tratado pelo ECA Digital.",
+   "entidades": [
+    "Grécia",
+    "The Straits Times"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQWJTVkhVZjVMeHN5WkR5TGxTaWY4d0tlTUZJY2JrQmpONlZSV1VHV0hBZC1MaXUteC1NRWMxR0o1bG4tOEFaTHBGN0QybVBERkduTGJ1eDBPVzNkTm53akliNG1sZnZ6QW9HSWNsa2FTN2Vfc2NXZG1jWVFWZi1wWHItN2Q3NThrbmxwMWZyZ3FEdmtCeUlRbjhOTkdFeE1RQ1E?oc=5",
+  "leitura": {
+   "status": "sem_texto",
+   "em": "2026-12-29T18:07:43.061630+00:00"
+  },
+  "en": {
+   "titulo": "Greece to enforce social media ban for children from Jan 1",
+   "resumo": "The Straits Times reported that Greece will enforce a social media ban for children starting January 1, without indicating the year.",
+   "por_que_importa": "It deals with the minimum age for social media, a subject of art. 24 of ECA Digital, which requires linking accounts of minors under 16 to a guardian. In Brazil, the same subject is addressed by ECA Digital."
+  },
+  "pt": {
+   "titulo": "Grécia vai aplicar proibição de redes sociais para crianças a partir de 1º de janeiro"
+  },
+  "trad_hash": "fc606a848e36",
+  "oficial": false
+ },
+ {
   "id": "cc0e8bd7d12efd74",
   "titulo": "Pediatras reforçam que Classificação Indicativa avalie design de serviços digitais",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWW9nLWVqRjhUTHN1YzBMY2N4U0VWSFd4emZ5Mkk0UHdLQ3ZXUXJjUHJ4WHp0aVd5SElQeWlFUU5La21YcUwxeVljVXVmSkxQVUIxU2ZQX2lPTWR1UlpTamhfZzFOV0VMMHhWZG9EUl92cThRRnZMQ1VOUGVFU1QwTEVOUGVtc2k2MWNoNmJQSktoOXNQRGVqZ05uVk5TLS1pNWk2ckF0dlRfcFZKU3d4UUdpV0RIVE5xQTRvWDEzUXhQLUNlbk5v?oc=5",
