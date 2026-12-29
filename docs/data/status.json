@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-28T22:33:35.995042+00:00",
- "novos": 2,
+ "atualizado_em": "2026-12-29T00:13:19.644343+00:00",
+ "novos": 0,
  "no_boletim": 0,
  "total": 134,
- "ia": "ok (2 classificados)",
+ "ia": "ok (0 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 56,
+   "coletados": 55,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -58,8 +58,8 @@
    "fonte": "Normas relacionadas · PL da IA, tramitação",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 21,
-   "fora_da_lista": 37
+   "mantidos": 20,
+   "fora_da_lista": 35
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -78,7 +78,7 @@
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 56,
+   "coletados": 55,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -211,7 +211,7 @@
   {
    "fonte": "SaferNet",
    "status": "ok",
-   "coletados": 38,
+   "coletados": 37,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -232,7 +232,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 89,
+   "coletados": 88,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -283,7 +283,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 3
+   "fora_da_lista": 4
   },
   {
    "fonte": "Global · organizações internacionais",
@@ -300,8 +300,8 @@
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (1 traduzidos. 372 caracteres)",
+ "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "ok (0 lidas, 0 com assinatura, 1 sem texto; 0 resumos refeitos)",
+ "leitura": "nada a ler",
  "curadoria_em": "2026-12-25T14:09:32.954327+00:00"
 }
