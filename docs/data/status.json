@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-29T18:04:44.672211+00:00",
- "novos": 4,
+ "atualizado_em": "2026-12-29T20:01:53.927112+00:00",
+ "novos": 0,
  "no_boletim": 0,
  "total": 136,
- "ia": "ok (4 classificados)",
+ "ia": "ok (0 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 5,
-   "fora_da_lista": 5
+   "mantidos": 6,
+   "fora_da_lista": 8
   },
   {
    "fonte": "Google News · PL 2628",
@@ -36,7 +36,7 @@
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 50,
+   "coletados": 51,
    "mantidos": 0,
    "fora_da_lista": 1
   },
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 53,
+   "coletados": 54,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 4,
+   "mantidos": 3,
    "fora_da_lista": 0
   },
   {
@@ -300,8 +300,8 @@
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (2 traduzidos. 651 caracteres)",
+ "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "ok (0 lidas, 0 com assinatura, 1 sem texto; 0 resumos refeitos)",
+ "leitura": "nada a ler",
  "curadoria_em": "2026-12-25T14:09:32.954327+00:00"
 }
