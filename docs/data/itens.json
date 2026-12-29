@@ -154,6 +154,40 @@
   "oficial": false
  },
  {
+  "id": "f3767abb5bee3f04",
+  "titulo": "Crianças que passam muito tempo na internet têm maior probabilidade de fumar cigarros, diz estudo",
+  "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOTkNQTzNwczhrVUxCaURVYWRYdWJ1YzFWTEQxdUJWZkZ0bGZTVkM2ZmhzbC1PZmNSanZGQ1ZVUlhhckdZRUU2UVpvWUFQRU1DYXEzNTM0NWNUS3Mxcll3QkJBYXE2MGNSXzNkRnpCQ1otWUU2Z0ptNE02Z0N1QmpPOXRLcTB3d2ozNVJwdGpFcl9iRHdFb0FCdDY0em1DRWE5bF9XQmE4eFJNR0lBNGgwVnJHRlJ4SzVzRlE2MHYwYV9tX0ZWX1RZX3dNYmpMdDFQb3RkWGYyZ1RCNnhEZHRqSV8yUUdlRGthdlZFai15UExTZFJMVzhqc0NqSU0zVDI3R1dpQzV0SWQ0RUhEZDRXcS1pMzJIZGN3NFNYNm84WkhHOHQt?oc=5",
+  "veiculo": "Terra",
+  "fonte": "Academia / pesquisa",
+  "grupo": "sociedade_civil",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-24T21:48:33+00:00",
+  "dominio": "terra.com.br",
+  "coletado_em": "2026-12-29T21:51:08.514535+00:00",
+  "ia": {
+   "relevancia": 1,
+   "categoria": "sociedade_civil_academia",
+   "jurisdicao": "outra",
+   "temas": [
+    "design_viciante"
+   ],
+   "resumo": "Estudo divulgado pelo Terra associa tempo prolongado de crianças na internet a maior probabilidade de fumar cigarros.",
+   "por_que_importa": "",
+   "entidades": [
+    "Terra"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "en": {
+   "titulo": "Children who spend a lot of time on the internet are more likely to smoke cigarettes, study says"
+  },
+  "trad_hash": "8a4347b0f7e0",
+  "oficial": false
+ },
+ {
   "id": "41a122fc041d9bc2",
   "titulo": "Radar Tecnológico Ransomware (ANPD)",
   "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/radar_tecnologico_ransomware-web.pdf",

@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-29T20:01:53.927112+00:00",
- "novos": 0,
+ "atualizado_em": "2026-12-29T21:51:08.514535+00:00",
+ "novos": 2,
  "no_boletim": 0,
- "total": 136,
- "ia": "ok (0 classificados)",
+ "total": 137,
+ "ia": "ok (2 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
@@ -15,7 +15,7 @@
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 45,
+   "coletados": 46,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 54,
+   "coletados": 55,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -66,7 +66,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 2,
-   "fora_da_lista": 0
+   "fora_da_lista": 1
   },
   {
    "fonte": "Normas relacionadas · Classificação indicativa",
@@ -121,7 +121,7 @@
    "fonte": "Agência Câmara",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0,
+   "mantidos": 1,
    "fora_da_lista": 0
   },
   {
@@ -183,14 +183,14 @@
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 77,
+   "coletados": 78,
    "mantidos": 0,
    "fora_da_lista": 1
   },
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 68,
+   "coletados": 69,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -247,7 +247,7 @@
    "fonte": "Academia / pesquisa",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0,
+   "mantidos": 1,
    "fora_da_lista": 0
   },
   {
@@ -295,12 +295,12 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 64,
+   "coletados": 63,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
+ "traducao": "ok. Claude (1 traduzidos. 97 caracteres)",
  "relatorio": "não solicitado",
  "leitura": "nada a ler",
  "curadoria_em": "2026-12-25T14:09:32.954327+00:00"
