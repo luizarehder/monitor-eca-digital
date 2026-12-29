@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T00:13:19.644343+00:00",
+ "atualizado_em": "2026-12-29T10:17:23.407587+00:00",
  "novos": 0,
  "no_boletim": 0,
  "total": 134,
@@ -9,7 +9,7 @@
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 6,
+   "mantidos": 4,
    "fora_da_lista": 7
   },
   {
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 55,
+   "coletados": 54,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -59,7 +59,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 20,
-   "fora_da_lista": 35
+   "fora_da_lista": 31
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -78,7 +78,7 @@
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 55,
+   "coletados": 53,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -183,14 +183,14 @@
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 77,
+   "coletados": 76,
    "mantidos": 0,
    "fora_da_lista": 0
   },
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 68,
+   "coletados": 67,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -232,7 +232,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 88,
+   "coletados": 89,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -295,7 +295,7 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 66,
+   "coletados": 63,
    "mantidos": 0,
    "fora_da_lista": 0
   }
