@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-30T19:38:04.456577+00:00",
- "novos": 1,
+ "atualizado_em": "2026-12-30T21:27:25.136701+00:00",
+ "novos": 0,
  "no_boletim": 0,
  "total": 138,
- "ia": "ok (1 classificados)",
+ "ia": "ok (0 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 55,
+   "coletados": 54,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -59,7 +59,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 19,
-   "fora_da_lista": 24
+   "fora_da_lista": 23
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -141,7 +141,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 81,
+   "coletados": 80,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -190,7 +190,7 @@
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 68,
+   "coletados": 69,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -232,7 +232,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 91,
+   "coletados": 93,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -255,7 +255,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 1
+   "fora_da_lista": 2
   },
   {
    "fonte": "UE · DSA e menores",
@@ -283,7 +283,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 1
+   "fora_da_lista": 0
   },
   {
    "fonte": "Global · organizações internacionais",
@@ -300,7 +300,7 @@
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (1 traduzidos. 73 caracteres)",
+ "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
  "relatorio": "não solicitado",
  "leitura": "nada a ler",
  "curadoria_em": "2026-12-25T14:09:32.954327+00:00"
