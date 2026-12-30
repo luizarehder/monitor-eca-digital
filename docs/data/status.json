@@ -1,21 +1,21 @@
 {
- "atualizado_em": "2026-12-30T17:42:28.714748+00:00",
- "novos": 0,
+ "atualizado_em": "2026-12-30T19:38:04.456577+00:00",
+ "novos": 1,
  "no_boletim": 0,
- "total": 137,
- "ia": "ok (0 classificados)",
+ "total": 138,
+ "ia": "ok (1 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
    "mantidos": 6,
-   "fora_da_lista": 9
+   "fora_da_lista": 10
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 46,
+   "coletados": 47,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -31,7 +31,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 5
+   "fora_da_lista": 6
   },
   {
    "fonte": "Google News · Publicidade infantil e jogos",
@@ -58,8 +58,8 @@
    "fonte": "Normas relacionadas · PL da IA, tramitação",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 20,
-   "fora_da_lista": 23
+   "mantidos": 19,
+   "fora_da_lista": 24
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -107,7 +107,7 @@
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 6,
+   "mantidos": 7,
    "fora_da_lista": 8
   },
   {
@@ -128,7 +128,7 @@
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2,
+   "mantidos": 3,
    "fora_da_lista": 0
   },
   {
@@ -190,7 +190,7 @@
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 70,
+   "coletados": 68,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0,
+   "mantidos": 1,
    "fora_da_lista": 0
   },
   {
@@ -255,7 +255,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 1
   },
   {
    "fonte": "UE · DSA e menores",
@@ -295,12 +295,12 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 62,
+   "coletados": 61,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
+ "traducao": "ok. Claude (1 traduzidos. 73 caracteres)",
  "relatorio": "não solicitado",
  "leitura": "nada a ler",
  "curadoria_em": "2026-12-25T14:09:32.954327+00:00"
