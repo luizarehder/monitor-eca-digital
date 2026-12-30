@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-30T10:17:27.521395+00:00",
- "novos": 1,
+ "atualizado_em": "2026-12-30T17:42:28.714748+00:00",
+ "novos": 0,
  "no_boletim": 0,
  "total": 137,
- "ia": "ok (1 classificados)",
+ "ia": "ok (0 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
@@ -30,8 +30,8 @@
    "fonte": "Google News · Proteção de crianças online",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
-   "fora_da_lista": 2
+   "mantidos": 0,
+   "fora_da_lista": 5
   },
   {
    "fonte": "Google News · Publicidade infantil e jogos",
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 57,
+   "coletados": 55,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -59,7 +59,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 20,
-   "fora_da_lista": 25
+   "fora_da_lista": 23
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -107,7 +107,7 @@
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 7,
+   "mantidos": 6,
    "fora_da_lista": 8
   },
   {
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2,
+   "mantidos": 0,
    "fora_da_lista": 0
   },
   {
@@ -283,7 +283,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 2
+   "fora_da_lista": 1
   },
   {
    "fonte": "Global · organizações internacionais",
@@ -295,7 +295,7 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 61,
+   "coletados": 62,
    "mantidos": 0,
    "fora_da_lista": 0
   }
