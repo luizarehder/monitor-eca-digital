@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-29T21:51:08.514535+00:00",
- "novos": 2,
+ "atualizado_em": "2026-12-30T10:17:27.521395+00:00",
+ "novos": 1,
  "no_boletim": 0,
  "total": 137,
- "ia": "ok (2 classificados)",
+ "ia": "ok (1 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
    "mantidos": 6,
-   "fora_da_lista": 8
+   "fora_da_lista": 9
   },
   {
    "fonte": "Google News · PL 2628",
@@ -24,21 +24,21 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 1
   },
   {
    "fonte": "Google News · Proteção de crianças online",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0,
-   "fora_da_lista": 1
+   "mantidos": 1,
+   "fora_da_lista": 2
   },
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
    "coletados": 51,
    "mantidos": 0,
-   "fora_da_lista": 1
+   "fora_da_lista": 0
   },
   {
    "fonte": "Normas relacionadas · LGPD e dados de crianças",
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 55,
+   "coletados": 57,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -59,14 +59,14 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 20,
-   "fora_da_lista": 29
+   "fora_da_lista": 25
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
    "status": "ok",
    "coletados": 100,
    "mantidos": 2,
-   "fora_da_lista": 1
+   "fora_da_lista": 2
   },
   {
    "fonte": "Normas relacionadas · Classificação indicativa",
@@ -78,7 +78,7 @@
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 54,
+   "coletados": 53,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -183,14 +183,14 @@
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 78,
+   "coletados": 76,
    "mantidos": 0,
    "fora_da_lista": 1
   },
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 69,
+   "coletados": 70,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -232,7 +232,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 90,
+   "coletados": 91,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3,
+   "mantidos": 2,
    "fora_da_lista": 0
   },
   {
@@ -262,7 +262,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 1
+   "fora_da_lista": 2
   },
   {
    "fonte": "EUA · KOSA / COPPA",
@@ -283,7 +283,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 1
+   "fora_da_lista": 2
   },
   {
    "fonte": "Global · organizações internacionais",
@@ -295,12 +295,12 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 63,
+   "coletados": 61,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (1 traduzidos. 97 caracteres)",
+ "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
  "relatorio": "não solicitado",
  "leitura": "nada a ler",
  "curadoria_em": "2026-12-25T14:09:32.954327+00:00"
