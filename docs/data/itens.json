@@ -1,5 +1,76 @@
 [
  {
+  "id": "979c561625f47ee7",
+  "titulo": "Children's rights in the digital world",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnLXdXVU84TFZTNVNyRURjclNkeW82Wi1paUZnYjNKUF8yMnFwQ2J1cXl1elR3ZXlYT2hFdm9RRWttdXJHZmUxNnRmaDk1d1BhdWJXNXBhcW5IVWZMRGdrVUJYWGhIQQ?oc=5",
+  "veiculo": "Unicef",
+  "fonte": "Global · organizações internacionais",
+  "grupo": "internacional",
+  "idioma": "en",
+  "trecho": "",
+  "publicado_em": "2026-12-31T08:23:57+00:00",
+  "dominio": "unicef.org",
+  "coletado_em": "2026-12-31T21:25:41.982394+00:00",
+  "ia": {
+   "relevancia": 1,
+   "categoria": "sociedade_civil_academia",
+   "jurisdicao": "global_multilateral",
+   "temas": [
+    "outro"
+   ],
+   "resumo": "A Unicef publicou material intitulado \"Children's rights in the digital world\" sobre direitos de crianças no ambiente digital.",
+   "por_que_importa": "",
+   "entidades": [
+    "Unicef"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "en": {
+   "titulo": "Children's rights in the digital world"
+  },
+  "pt": {
+   "titulo": "Os direitos das crianças no mundo digital"
+  },
+  "trad_hash": "2aeb91b2ce4f",
+  "oficial": true
+ },
+ {
+  "id": "603281d3ad6c68e3",
+  "titulo": "Que internet a América Latina está criando para suas crianças?",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ0dNdGRydWRjc3BidkdEM2lPVzhFQ2EzbHRzYVc2WTdIUWJDSF8yQlhqb0JITEpDV1ZfZ3J5ZVhHMXBQMUtPdFltb04zTTBVdXo2ZDQwY3p2NWpURjhyWmRvb0Jrai1hazhRZWtvTlh3cGtSQXNadktBcXR4TGRxVHB4YlNBZmVfeXJQUzZmSHVRUEFfd2RmREkwWC0xcjVQaTRveHJyYnFYNjEyVnc?oc=5",
+  "veiculo": "JOTA Info",
+  "fonte": "Academia / pesquisa",
+  "grupo": "sociedade_civil",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-31T08:20:09+00:00",
+  "dominio": "jota.info",
+  "coletado_em": "2026-12-31T21:25:41.982394+00:00",
+  "ia": {
+   "relevancia": 1,
+   "categoria": "debate_publico",
+   "jurisdicao": "america_latina",
+   "temas": [
+    "outro"
+   ],
+   "resumo": "Reportagem do JOTA Info com o título \"Que internet a América Latina está criando para suas crianças?\", publicada na seção de academia e pesquisa.",
+   "por_que_importa": "",
+   "entidades": [
+    "JOTA Info"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "en": {
+   "titulo": "What kind of internet is Latin America building for its children?"
+  },
+  "trad_hash": "9f8ff35748b4",
+  "oficial": false
+ },
+ {
   "id": "9f153eec7639ef08",
   "titulo": "FTC Issues Final Amendments To The Children's Online Privacy Protection Rule (COPPA): A Detailed Look At What's Changed",
   "url": "https://www.legal500.com/intelligence/united-states/privacy/ftc-issues-final-amendments-to-the-childrens-online-privacy-protection-rule-coppa-a-detailed-look-at-whats-changed",

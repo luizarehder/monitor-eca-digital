@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-31T19:55:00.455600+00:00",
- "novos": 0,
+ "atualizado_em": "2026-12-31T21:25:41.982394+00:00",
+ "novos": 2,
  "no_boletim": 0,
- "total": 139,
- "ia": "ok (0 classificados)",
+ "total": 141,
+ "ia": "ok (2 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 56,
+   "coletados": 55,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -59,7 +59,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 14
+   "fora_da_lista": 9
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -78,7 +78,7 @@
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 52,
+   "coletados": 51,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -101,13 +101,13 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 0
+   "fora_da_lista": 2
   },
   {
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 5,
+   "mantidos": 4,
    "fora_da_lista": 7
   },
   {
@@ -141,7 +141,7 @@
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 80,
+   "coletados": 81,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -247,7 +247,7 @@
    "fonte": "Academia / pesquisa",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
+   "mantidos": 2,
    "fora_da_lista": 0
   },
   {
@@ -289,7 +289,7 @@
    "fonte": "Global · organizações internacionais",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0,
+   "mantidos": 1,
    "fora_da_lista": 1
   },
   {
@@ -300,7 +300,7 @@
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
+ "traducao": "ok. Claude (2 traduzidos. 100 caracteres)",
  "relatorio": "não solicitado",
  "leitura": "nada a ler",
  "curadoria_em": "2026-12-25T14:09:32.954327+00:00"
