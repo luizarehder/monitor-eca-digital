@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-31T10:17:28.955347+00:00",
- "novos": 1,
+ "atualizado_em": "2026-12-31T17:55:48.806683+00:00",
+ "novos": 0,
  "no_boletim": 0,
  "total": 139,
- "ia": "ok (1 classificados)",
+ "ia": "ok (0 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 5,
-   "fora_da_lista": 10
+   "mantidos": 4,
+   "fora_da_lista": 8
   },
   {
    "fonte": "Google News · PL 2628",
@@ -36,7 +36,7 @@
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 50,
+   "coletados": 51,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 55,
+   "coletados": 56,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -58,8 +58,8 @@
    "fonte": "Normas relacionadas · PL da IA, tramitação",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 7,
-   "fora_da_lista": 18
+   "mantidos": 3,
+   "fora_da_lista": 16
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -101,14 +101,14 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 0
   },
   {
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 5,
-   "fora_da_lista": 8
+   "mantidos": 4,
+   "fora_da_lista": 7
   },
   {
    "fonte": "ANPD · Documentos técnicos",
@@ -190,7 +190,7 @@
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 70,
+   "coletados": 71,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -295,13 +295,13 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 62,
+   "coletados": 63,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (1 traduzidos. 506 caracteres)",
+ "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "ok (1 lidas, 0 com assinatura, 0 sem texto; 1 resumos refeitos)",
+ "leitura": "nada a ler",
  "curadoria_em": "2026-12-25T14:09:32.954327+00:00"
 }
