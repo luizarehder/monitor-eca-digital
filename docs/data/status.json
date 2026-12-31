@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-30T21:27:25.136701+00:00",
- "novos": 0,
+ "atualizado_em": "2026-12-31T10:17:28.955347+00:00",
+ "novos": 1,
  "no_boletim": 0,
- "total": 138,
- "ia": "ok (0 classificados)",
+ "total": 139,
+ "ia": "ok (1 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 6,
+   "mantidos": 5,
    "fora_da_lista": 10
   },
   {
@@ -30,13 +30,13 @@
    "fonte": "Google News · Proteção de crianças online",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0,
-   "fora_da_lista": 6
+   "mantidos": 1,
+   "fora_da_lista": 5
   },
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 51,
+   "coletados": 50,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 54,
+   "coletados": 55,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -58,8 +58,8 @@
    "fonte": "Normas relacionadas · PL da IA, tramitação",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 19,
-   "fora_da_lista": 23
+   "mantidos": 7,
+   "fora_da_lista": 18
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -78,7 +78,7 @@
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 53,
+   "coletados": 52,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -107,7 +107,7 @@
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 7,
+   "mantidos": 5,
    "fora_da_lista": 8
   },
   {
@@ -121,14 +121,14 @@
    "fonte": "Agência Câmara",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
+   "mantidos": 0,
    "fora_da_lista": 0
   },
   {
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3,
+   "mantidos": 2,
    "fora_da_lista": 0
   },
   {
@@ -183,14 +183,14 @@
   {
    "fonte": "MPF / Ministério Público",
    "status": "ok",
-   "coletados": 76,
+   "coletados": 77,
    "mantidos": 0,
    "fora_da_lista": 1
   },
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 69,
+   "coletados": 70,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -232,7 +232,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 93,
+   "coletados": 95,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -255,20 +255,20 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 0
   },
   {
    "fonte": "UE · DSA e menores",
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 1
   },
   {
    "fonte": "EUA · KOSA / COPPA",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 0,
+   "mantidos": 1,
    "fora_da_lista": 0
   },
   {
@@ -295,13 +295,13 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 61,
+   "coletados": 62,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
+ "traducao": "ok. Claude (1 traduzidos. 506 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "nada a ler",
+ "leitura": "ok (1 lidas, 0 com assinatura, 0 sem texto; 1 resumos refeitos)",
  "curadoria_em": "2026-12-25T14:09:32.954327+00:00"
 }

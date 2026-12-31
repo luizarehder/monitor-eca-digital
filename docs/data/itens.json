@@ -1,5 +1,52 @@
 [
  {
+  "id": "9f153eec7639ef08",
+  "titulo": "FTC Issues Final Amendments To The Children's Online Privacy Protection Rule (COPPA): A Detailed Look At What's Changed",
+  "url": "https://www.legal500.com/intelligence/united-states/privacy/ftc-issues-final-amendments-to-the-childrens-online-privacy-protection-rule-coppa-a-detailed-look-at-whats-changed",
+  "veiculo": "Legal 500",
+  "fonte": "EUA · KOSA / COPPA",
+  "grupo": "internacional",
+  "idioma": "en",
+  "trecho": "",
+  "publicado_em": "2026-12-30T19:42:34+00:00",
+  "dominio": "legal500.com",
+  "coletado_em": "2026-12-31T10:17:28.955347+00:00",
+  "ia": {
+   "relevancia": 3,
+   "categoria": "regulamentacao",
+   "jurisdicao": "estados_unidos",
+   "temas": [
+    "dados_pessoais_criancas",
+    "publicidade_perfilamento"
+   ],
+   "resumo": "A Federal Trade Commission (FTC) dos Estados Unidos publicou em 19/12/2012 as emendas finais à COPPA, que ampliam o conceito de informação pessoal de crianças menores de 13 anos, com vigência prevista para 01/07/2013.",
+   "por_que_importa": "Tema equivalente no Brasil: LGPD, art. 14, sobre dados de crianças e adolescentes, e ECA Digital, art. 25, sobre regras documentadas para tratamento de dados de crianças.",
+   "entidades": [
+    "Federal Trade Commission (FTC)",
+    "COPPA",
+    "Jon Leibowitz"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "url_google": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSGNVR2tiNnRNT3BvRklWVDJ0RW9aV3NXSGxqM2FuUUVGT2J0OWdUQnlzb0dBaGo5NWk3d3ZpTl9venZaN2pQRGJnNW56dlNiUGZwOUgtLVFXS194dl9yakw4ZlZMSDQ4TWdUeFVTOVNSdXllX3BJMjFRQURRb2lXQ0ljdGpNZjRXeENXT3c1RE11SG5aU0E2MUNiTmhhaWxPYm1veXdlSjVha3kzeVUxVXk3MVNEaTZoX2RzV1lRd1AzRVpUc2ZnVTN3TEN0TFd6YjZSa2JnYkxZTXhTYmNFc3Zhc3dYZ2xkNWRCNWpBRlhDMm0xd1pfXzljbGM0UEkyTlVIUw?oc=5",
+  "leitura": {
+   "status": "ok",
+   "em": "2026-12-31T10:20:05.275338+00:00"
+  },
+  "en": {
+   "titulo": "FTC Issues Final Amendments To The Children's Online Privacy Protection Rule (COPPA): A Detailed Look At What's Changed",
+   "resumo": "The United States Federal Trade Commission (FTC) published the final amendments to COPPA on December 19, 2012, which expand the concept of personal information of children under 13 years of age, with effectiveness scheduled for July 1, 2013.",
+   "por_que_importa": "Equivalent topic in Brazil: LGPD, Article 14, on data of children and adolescents, and ECA Digital, Article 25, on documented rules for the processing of children's data."
+  },
+  "pt": {
+   "titulo": "FTC publica alterações finais na Regra de Proteção da Privacidade Online de Crianças (COPPA): uma análise detalhada do que mudou"
+  },
+  "trad_hash": "7b9be4ca34f5",
+  "oficial": false
+ },
+ {
   "id": "d61379f62843dd24",
   "titulo": "Alerta no celular vai divulgar desaparecimento de idosos, crianças e PcDs",
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTFqWVZOSk1EWWZmbWg3VjJyRVJkTjJCOUplaWQ2cmt1UVRnT1Qyamd1NUpWbHlSMnV0MlZXMzVyblctNUFMYy10NHpMVDQzRkRTZlVOSkVyaWhKLUtGRWJabndfaGRfNmhwTVpiNVhrTmcxU2pjeEZQSTZGaVZQM09QdnA3UE9rMUJxVmZDWEVwQW5GQ2F4UWJIbjYtaFRCcUwxa3d5MG5lZ25mSk81UV9YOFFLLVd5TVVxMml5T1EzTjlnNXVKZg?oc=5",
