@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T17:55:48.806683+00:00",
+ "atualizado_em": "2026-12-31T19:55:00.455600+00:00",
  "novos": 0,
  "no_boletim": 0,
  "total": 139,
@@ -9,13 +9,13 @@
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 4,
-   "fora_da_lista": 8
+   "mantidos": 5,
+   "fora_da_lista": 10
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 47,
+   "coletados": 46,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -58,8 +58,8 @@
    "fonte": "Normas relacionadas · PL da IA, tramitação",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3,
-   "fora_da_lista": 16
+   "mantidos": 1,
+   "fora_da_lista": 14
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -107,7 +107,7 @@
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 4,
+   "mantidos": 5,
    "fora_da_lista": 7
   },
   {
@@ -262,7 +262,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 1
+   "fora_da_lista": 2
   },
   {
    "fonte": "EUA · KOSA / COPPA",
