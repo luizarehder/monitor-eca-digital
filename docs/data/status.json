@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2027-01-01T10:17:24.617833+00:00",
- "novos": 9,
+ "atualizado_em": "2027-01-01T18:15:58.282411+00:00",
+ "novos": 98,
  "no_boletim": 0,
- "total": 143,
- "ia": "ok (9 classificados)",
+ "total": 144,
+ "ia": "ok (98 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2,
-   "fora_da_lista": 8
+   "mantidos": 3,
+   "fora_da_lista": 9
   },
   {
    "fonte": "Google News · PL 2628",
@@ -59,7 +59,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 6
+   "fora_da_lista": 4
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -78,7 +78,7 @@
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 51,
+   "coletados": 53,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -107,8 +107,8 @@
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 3,
-   "fora_da_lista": 6
+   "mantidos": 2,
+   "fora_da_lista": 4
   },
   {
    "fonte": "ANPD · Documentos técnicos",
@@ -190,7 +190,7 @@
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 71,
+   "coletados": 72,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -232,7 +232,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 95,
+   "coletados": 94,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 10,
+   "mantidos": 99,
    "fora_da_lista": 0
   },
   {
@@ -300,8 +300,8 @@
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (2 traduzidos. 411 caracteres)",
- "relatorio": "gerado",
+ "traducao": "ok. Claude (1 traduzidos. 188 caracteres)",
+ "relatorio": "não solicitado",
  "leitura": "nada a ler",
  "curadoria_em": "2026-12-25T14:09:32.954327+00:00"
 }
