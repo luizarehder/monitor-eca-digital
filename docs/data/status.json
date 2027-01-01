@@ -1,21 +1,21 @@
 {
- "atualizado_em": "2026-12-31T21:25:41.982394+00:00",
- "novos": 2,
+ "atualizado_em": "2027-01-01T10:17:24.617833+00:00",
+ "novos": 9,
  "no_boletim": 0,
- "total": 141,
- "ia": "ok (2 classificados)",
+ "total": 143,
+ "ia": "ok (9 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 5,
-   "fora_da_lista": 10
+   "mantidos": 2,
+   "fora_da_lista": 8
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 46,
+   "coletados": 47,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -30,7 +30,7 @@
    "fonte": "Google News · Proteção de crianças online",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
+   "mantidos": 2,
    "fora_da_lista": 5
   },
   {
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 55,
+   "coletados": 54,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -58,15 +58,15 @@
    "fonte": "Normas relacionadas · PL da IA, tramitação",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
-   "fora_da_lista": 9
+   "mantidos": 0,
+   "fora_da_lista": 6
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2,
-   "fora_da_lista": 2
+   "mantidos": 1,
+   "fora_da_lista": 1
   },
   {
    "fonte": "Normas relacionadas · Classificação indicativa",
@@ -107,8 +107,8 @@
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 4,
-   "fora_da_lista": 7
+   "mantidos": 3,
+   "fora_da_lista": 6
   },
   {
    "fonte": "ANPD · Documentos técnicos",
@@ -128,7 +128,7 @@
    "fonte": "Agência Senado",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2,
+   "mantidos": 1,
    "fora_da_lista": 0
   },
   {
@@ -240,7 +240,7 @@
    "fonte": "UOL · coluna de Lilian Cintra de Melo",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
+   "mantidos": 10,
    "fora_da_lista": 0
   },
   {
@@ -295,13 +295,13 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 63,
+   "coletados": 61,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (2 traduzidos. 100 caracteres)",
- "relatorio": "não solicitado",
+ "traducao": "ok. Claude (2 traduzidos. 411 caracteres)",
+ "relatorio": "gerado",
  "leitura": "nada a ler",
  "curadoria_em": "2026-12-25T14:09:32.954327+00:00"
 }

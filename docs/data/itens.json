@@ -1,5 +1,41 @@
 [
  {
+  "id": "f6fee3bb6e4df25f",
+  "titulo": "Lilian Cintra de Melo: Proteção para crianças e adolescentes na internet: o que avançou em 2026",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOTFYVklTZzF2X3lMUzAyaHhtcjRnOGJCeXRvZEVOZXRQbGJlQ1BaSl9MdnFrOWhhc3puWU5rSE91Tm4xZlZHWHp1aHhaV0xIQy1DcUNRTGFKQzdVekthTnp3ZnJ4Qy1MVGZOcm1GTTJOclpfZ0hLaG1SbkJaak5KNlV2eml1djE2QUpkZ25TNy1QRnVLNWJSVUtZbzdQNk1NZm5aajFod3pvRTJlQXNWMkh2NVpRSHg0bFBob01EQkRpbjhrX2VuSmc2S1hxWWZmQ1pKMUxxNktGeGV3?oc=5",
+  "veiculo": "UOL",
+  "fonte": "UOL · coluna de Lilian Cintra de Melo",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2027-01-01T08:30:00+00:00",
+  "dominio": "uol.com.br",
+  "coletado_em": "2027-01-01T10:17:24.617833+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "outro"
+   ],
+   "resumo": "A coluna de Lilian Cintra de Melo no UOL faz balanço do que avançou em 2026 na proteção de crianças e adolescentes na internet.",
+   "por_que_importa": "",
+   "entidades": [
+    "Lilian Cintra de Melo",
+    "UOL"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "en": {
+   "titulo": "Lilian Cintra de Melo: Protection for Children and Adolescents on the Internet: What Advanced in 2026",
+   "resumo": "Lilian Cintra de Melo's column in UOL takes stock of what advanced in 2026 in the protection of children and adolescents on the internet."
+  },
+  "trad_hash": "9b316a57374f",
+  "oficial": false
+ },
+ {
   "id": "979c561625f47ee7",
   "titulo": "Children's rights in the digital world",
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnLXdXVU84TFZTNVNyRURjclNkeW82Wi1paUZnYjNKUF8yMnFwQ2J1cXl1elR3ZXlYT2hFdm9RRWttdXJHZmUxNnRmaDk1d1BhdWJXNXBhcW5IVWZMRGdrVUJYWGhIQQ?oc=5",
@@ -231,6 +267,41 @@
    "titulo": "Grécia vai aplicar proibição de redes sociais para crianças a partir de 1º de janeiro"
   },
   "trad_hash": "fc606a848e36",
+  "oficial": false
+ },
+ {
+  "id": "5fbfdfaf79b67b17",
+  "titulo": "Saiba como denunciar imagens de abuso sexual infantil em ambientes digitais",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FUW1KSHdHd09sRXBGUVpMVWFkdUVFN2hkWUhKNF8xRmttYXdZQ1ZHUEpFb3JUcFdMUVE0WTNWcE9PT3pQZEZoVTRxRzlLaVBkckVIdm5fZmlhSnlPbGZTTTZ2YUpJQVVKNnF6MFVBMmd5RU1uNWhwTUhKcjNjdw?oc=5",
+  "veiculo": "Intercept Brasil",
+  "fonte": "Google News · Proteção de crianças online",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2026-12-29T15:00:00+00:00",
+  "dominio": "intercept.com.br",
+  "coletado_em": "2027-01-01T10:17:24.617833+00:00",
+  "ia": {
+   "relevancia": 2,
+   "categoria": "debate_publico",
+   "jurisdicao": "brasil",
+   "temas": [
+    "exploracao_abuso_sexual"
+   ],
+   "resumo": "O Intercept Brasil publica orientação sobre como denunciar imagens de abuso sexual infantil em ambientes digitais.",
+   "por_que_importa": "",
+   "entidades": [
+    "Intercept Brasil"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "en": {
+   "titulo": "Learn how to report images of child sexual abuse in digital environments",
+   "resumo": "Intercept Brasil publishes guidance on how to report images of child sexual abuse in digital environments."
+  },
+  "trad_hash": "a573792e5608",
   "oficial": false
  },
  {
