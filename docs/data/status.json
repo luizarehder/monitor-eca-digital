@@ -1,21 +1,21 @@
 {
- "atualizado_em": "2027-01-01T21:43:23.081337+00:00",
- "novos": 19,
+ "atualizado_em": "2027-01-02T10:17:23.733491+00:00",
+ "novos": 43,
  "no_boletim": 0,
  "total": 140,
- "ia": "ok (19 classificados)",
+ "ia": "ok (43 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
    "status": "ok",
    "coletados": 100,
    "mantidos": 3,
-   "fora_da_lista": 8
+   "fora_da_lista": 7
   },
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 47,
+   "coletados": 48,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -38,7 +38,7 @@
    "status": "ok",
    "coletados": 51,
    "mantidos": 0,
-   "fora_da_lista": 0
+   "fora_da_lista": 1
   },
   {
    "fonte": "Normas relacionadas · LGPD e dados de crianças",
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 53,
+   "coletados": 55,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -59,7 +59,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 1
   },
   {
    "fonte": "Normas relacionadas · IA, chatbots e deepfakes com menores",
@@ -78,7 +78,7 @@
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 51,
+   "coletados": 50,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -87,7 +87,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 1
+   "fora_da_lista": 0
   },
   {
    "fonte": "Normas relacionadas · Apostas e loot boxes",
@@ -101,14 +101,14 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 1
+   "fora_da_lista": 2
   },
   {
    "fonte": "ANPD (notícias)",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 2,
-   "fora_da_lista": 4
+   "mantidos": 0,
+   "fora_da_lista": 2
   },
   {
    "fonte": "ANPD · Documentos técnicos",
@@ -290,18 +290,18 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 1,
-   "fora_da_lista": 1
+   "fora_da_lista": 0
   },
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 60,
+   "coletados": 61,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
  "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "nada a ler",
+ "leitura": "ok (0 lidas, 0 com assinatura, 1 sem texto; 0 resumos refeitos)",
  "curadoria_em": "2027-01-01T21:47:59.157261+00:00"
 }
