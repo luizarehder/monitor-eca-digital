@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2027-01-02T18:28:30.195226+00:00",
- "novos": 6,
+ "atualizado_em": "2027-01-02T20:05:50.271672+00:00",
+ "novos": 3,
  "no_boletim": 0,
  "total": 140,
- "ia": "ok (6 classificados)",
+ "ia": "ok (3 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
@@ -15,7 +15,7 @@
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 46,
+   "coletados": 47,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -87,7 +87,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 1
+   "fora_da_lista": 0
   },
   {
    "fonte": "Normas relacionadas · Apostas e loot boxes",
@@ -133,13 +133,15 @@
   },
   {
    "fonte": "Câmara · Proposições (API)",
-   "status": "erro",
-   "detalhe": "HTTPSConnectionPool(host='dadosabertos.camara.leg.br', port=443): Max retries exceeded with url: /api/v2/proposicoes?keywords=crian%C3%A7as+internet&dataApresentacaoInicio=2026-12-23&ordem=DESC&ordena"
+   "status": "ok",
+   "coletados": 0,
+   "mantidos": 0,
+   "fora_da_lista": 0
   },
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 79,
+   "coletados": 80,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -230,7 +232,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 92,
+   "coletados": 93,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -260,7 +262,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 1
   },
   {
    "fonte": "EUA · KOSA / COPPA",
@@ -293,7 +295,7 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 61,
+   "coletados": 62,
    "mantidos": 0,
    "fora_da_lista": 0
   }
