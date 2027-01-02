@@ -1,5 +1,39 @@
 [
  {
+  "id": "254744ca4ba19f12",
+  "titulo": "Reino Unido se torna primeiro país da Europa a aplicar proibição geracional da venda de tabaco",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbjF4QjJkMDdLSWotQzFHR01oY1hwWTc2b2p5cTdScks0b200MjNYbDRBM0wxQ2lFcXVoWE55X2UzZ2o1LWJmTVhFd2dWaUZCZ01jY2JYZGhGQ1ExX3V0QzZPUW1JYjdoTnFDcTl2UkZlTE03SkhxZU8yVGtTQ1c2eXcxemZKRW42bGNKakxIYmVZM0R4QmZoNWMzbl9RT0Jhc2J3bXJ4MW5QVnNLeThNZmZaUVVDUWRZT3hPa2Z5bXE3SHk4NldRS01DcTBQX25lQ3VOYlNNVC1Zd0VienpjX3ptVC02MEdGeTQ5QS1WMWJvR0U?oc=5",
+  "veiculo": "UOL Notícias",
+  "fonte": "UOL · coluna de Lilian Cintra de Melo",
+  "grupo": "nacional",
+  "idioma": "pt",
+  "trecho": "",
+  "publicado_em": "2027-01-01T15:30:15+00:00",
+  "dominio": "noticias.uol.com.br",
+  "coletado_em": "2027-01-02T16:56:01.842129+00:00",
+  "ia": {
+   "relevancia": 1,
+   "categoria": "debate_publico",
+   "jurisdicao": "reino_unido",
+   "temas": [
+    "outro"
+   ],
+   "resumo": "Reino Unido torna-se o primeiro país europeu a aplicar proibição geracional da venda de tabaco.",
+   "por_que_importa": "",
+   "entidades": [
+    "Reino Unido"
+   ],
+   "norma": "eca_digital",
+   "modelo": "claude-haiku-5-5",
+   "contexto_v": 3
+  },
+  "en": {
+   "titulo": "United Kingdom becomes first country in Europe to enforce a generational ban on tobacco sales"
+  },
+  "trad_hash": "8e063d5d49df",
+  "oficial": false
+ },
+ {
   "id": "d69cd57cf8b83e20",
   "titulo": "Férias: como proteger crianças e adolescentes dos riscos na internet",
   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOVdBTzB5dVlqLTNVVEhMNW9najg1bmM4M3RWbjRvT2ExdUlOVEhaNVJkOWFremliRWI0bHRYR3h6UGlTSzZkM2IwVllrU1g2WkVWSWY1dUNlZlJnWEJiVTlNd1V4Z216bS13Tm5ZZkpiU3dJMVhxNkUzbXJkbGxIOHQybnRrX3NUb1F3bktsNm5teWRJM1F5elZQd2p6LTFPZTM4d3dLNXRfaWxLOGRsMi1LdkhKdkNaYkxNX01IcHJCSUVmVTVqNjk0SjR2MEpibXZQU25MMWg1eGxlSTQ4?oc=5",

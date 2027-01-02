@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2027-01-02T10:17:23.733491+00:00",
- "novos": 43,
+ "atualizado_em": "2027-01-02T16:56:01.842129+00:00",
+ "novos": 19,
  "no_boletim": 0,
- "total": 140,
- "ia": "ok (43 classificados)",
+ "total": 141,
+ "ia": "ok (19 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
@@ -15,7 +15,7 @@
   {
    "fonte": "Google News · PL 2628",
    "status": "ok",
-   "coletados": 48,
+   "coletados": 46,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -78,7 +78,7 @@
   {
    "fonte": "Normas relacionadas · Regulação de plataformas e dever de cuidado",
    "status": "ok",
-   "coletados": 50,
+   "coletados": 51,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -108,7 +108,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 2
+   "fora_da_lista": 1
   },
   {
    "fonte": "ANPD · Documentos técnicos",
@@ -190,7 +190,7 @@
   {
    "fonte": "Senacon / Procon",
    "status": "ok",
-   "coletados": 72,
+   "coletados": 71,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -211,7 +211,7 @@
   {
    "fonte": "SaferNet",
    "status": "ok",
-   "coletados": 37,
+   "coletados": 36,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -232,7 +232,7 @@
   {
    "fonte": "Instituto Alana",
    "status": "ok",
-   "coletados": 94,
+   "coletados": 92,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -282,7 +282,7 @@
    "fonte": "Global · age verification laws",
    "status": "ok",
    "coletados": 100,
-   "mantidos": 1,
+   "mantidos": 0,
    "fora_da_lista": 0
   },
   {
@@ -295,13 +295,13 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 61,
+   "coletados": 62,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
+ "traducao": "ok. Claude (1 traduzidos. 94 caracteres)",
  "relatorio": "não solicitado",
- "leitura": "ok (0 lidas, 0 com assinatura, 1 sem texto; 0 resumos refeitos)",
+ "leitura": "nada a ler",
  "curadoria_em": "2027-01-01T21:47:59.157261+00:00"
 }
