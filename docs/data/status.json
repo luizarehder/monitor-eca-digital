@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2027-01-02T16:56:01.842129+00:00",
- "novos": 19,
+ "atualizado_em": "2027-01-02T18:28:30.195226+00:00",
+ "novos": 6,
  "no_boletim": 0,
- "total": 141,
- "ia": "ok (19 classificados)",
+ "total": 140,
+ "ia": "ok (6 classificados)",
  "fontes": [
   {
    "fonte": "Google News · ECA Digital",
@@ -36,7 +36,7 @@
   {
    "fonte": "Google News · Publicidade infantil e jogos",
    "status": "ok",
-   "coletados": 51,
+   "coletados": 52,
    "mantidos": 0,
    "fora_da_lista": 1
   },
@@ -50,7 +50,7 @@
   {
    "fonte": "Normas relacionadas · PL da IA (PL 2338)",
    "status": "ok",
-   "coletados": 55,
+   "coletados": 53,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -87,7 +87,7 @@
    "status": "ok",
    "coletados": 100,
    "mantidos": 0,
-   "fora_da_lista": 0
+   "fora_da_lista": 1
   },
   {
    "fonte": "Normas relacionadas · Apostas e loot boxes",
@@ -133,15 +133,13 @@
   },
   {
    "fonte": "Câmara · Proposições (API)",
-   "status": "ok",
-   "coletados": 0,
-   "mantidos": 0,
-   "fora_da_lista": 0
+   "status": "erro",
+   "detalhe": "HTTPSConnectionPool(host='dadosabertos.camara.leg.br', port=443): Max retries exceeded with url: /api/v2/proposicoes?keywords=crian%C3%A7as+internet&dataApresentacaoInicio=2026-12-23&ordem=DESC&ordena"
   },
   {
    "fonte": "Tribunais (STF/STJ/TJs)",
    "status": "ok",
-   "coletados": 81,
+   "coletados": 79,
    "mantidos": 0,
    "fora_da_lista": 0
   },
@@ -295,12 +293,12 @@
   {
    "fonte": "América Latina",
    "status": "ok",
-   "coletados": 62,
+   "coletados": 61,
    "mantidos": 0,
    "fora_da_lista": 0
   }
  ],
- "traducao": "ok. Claude (1 traduzidos. 94 caracteres)",
+ "traducao": "ok. Claude (0 traduzidos. 0 caracteres)",
  "relatorio": "não solicitado",
  "leitura": "nada a ler",
  "curadoria_em": "2027-01-01T21:47:59.157261+00:00"
